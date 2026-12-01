@@ -1,17 +1,53 @@
 {
-  "updated_at": "2026-12-01T20:54:58Z",
+  "updated_at": "2026-12-01T20:56:51Z",
   "window_minutes": 5,
   "tickers": [
     {
+      "symbol": "CHARITY",
+      "mint": "6KZpwZAz1TZmwH9o9d2MrtUGcGoyZC1q7KaDZNnHx3E3",
+      "mentions": 2,
+      "mentions_prev": 1,
+      "velocity": 2.0,
+      "engagement": 1,
+      "first_seen_at": "2026-12-01T20:51:55Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Braden_DeGen/status/2127869188337524760",
+          "author": "Braden_DeGen",
+          "text": "$CHARITY $5K MC 🚀 Low-cap gem on the radar 🔥 Vip is where it all started CA)6KZpwZAz1TZmwH9o9d2MrtUGcGoyZC1q7KaDZNnHx3E3 #Solana #CryptoAlpha #Memecoin #Degen #bbvpicks4 https://t.co/74BepHJwuY",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-01T20:55:23Z"
+        },
+        {
+          "url": "https://x.com/Sol_b33y/status/2127868316924727342",
+          "author": "Sol_b33y",
+          "text": "6X on $CHARITY 🕊️ Prints on TG and posted to yall....🖨 8qe7mX3Dt9ZdYe4NrizF9s6bvpVj2CDJ9N9FZGdXpump #solana #memecoin #memecoin1000x https://t.co/n26t4dljuS https://t.co/sxt1Rho4lM",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-01T20:51:55Z"
+        }
+      ]
+    },
+    {
       "symbol": "SWORDCAT",
       "mint": "J3jd3fxbd9g8mDs7MfNHqNecjFzKd4MPmpyJTmJKpump",
-      "mentions": 2,
-      "mentions_prev": 0,
-      "velocity": 2.0,
+      "mentions": 3,
+      "mentions_prev": 2,
+      "velocity": 1.5,
       "engagement": 0,
       "first_seen_at": "2026-12-01T20:50:57Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
+        {
+          "url": "https://x.com/kraven_calls/status/2127869132221694336",
+          "author": "kraven_calls",
+          "text": "Nice 30x up on my call $swordcat TG printing massively 💱 🎉 Dm let's print more... J3jd3fxbd9g8mDs7MfNHqNecjFzKd4MPmpyJTmJKpump #memecoin #Solana #Eth #memecoin1000x https://t.co/Klpl5uRx0J https://t.…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-01T20:55:09Z"
+        },
         {
           "url": "https://x.com/kraven_calls/status/2127868759394455873",
           "author": "kraven_calls",
@@ -34,11 +70,11 @@
       "symbol": "PUMPMAS",
       "mint": "EwUVBpdM5vw1CJHRMSLywzVjyQSJZpy6qboxEPBKpump",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 2,
       "first_seen_at": "2026-12-01T20:51:02Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/Aj81955787/status/2127868095721037892",
@@ -51,14 +87,34 @@
       ]
     },
     {
+      "symbol": "ONEMORE",
+      "mint": "GKWFSQHszfYHuqKaeiqyyCqbkDzvQU5RtFzNfSespump",
+      "mentions": 1,
+      "mentions_prev": 1,
+      "velocity": 1.0,
+      "engagement": 1,
+      "first_seen_at": "2026-12-01T20:54:40Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/breakevencat/status/2127869008779280759",
+          "author": "breakevencat",
+          "text": "“one more trade,” he said at 3am the cat clicked yep One More Trade ($ONEMORE) is live CA: GKWFSQHszfYHuqKaeiqyyCqbkDzvQU5RtFzNfSespump https://t.co/J7kGDEGEPp https://t.co/qhtrFjtPB5 #ONEMORE #pumpf…",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-01T20:54:40Z"
+        }
+      ]
+    },
+    {
       "symbol": "NEED",
       "mint": "D2wN1qSTXiKAoARVvH2Ck5yMv5zXeZd1swRmtmGjpump",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 1,
       "first_seen_at": "2026-12-01T20:53:16Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/NeedMoneyorg/status/2127868658550521949",
@@ -71,42 +127,62 @@
       ]
     },
     {
-      "symbol": "ONEMORE",
-      "mint": "GKWFSQHszfYHuqKaeiqyyCqbkDzvQU5RtFzNfSespump",
+      "symbol": "DEEP",
+      "mint": "DpyVL7crxmDAgKuCZ6heGVkPzGAWyx7fkRDRrASadeep",
       "mentions": 1,
       "mentions_prev": 0,
       "velocity": 1.0,
       "engagement": 0,
-      "first_seen_at": "2026-12-01T20:54:40Z",
+      "first_seen_at": "2026-12-01T20:55:49Z",
       "is_new": true,
       "sample_posts": [
         {
-          "url": "https://x.com/breakevencat/status/2127869008779280759",
-          "author": "breakevencat",
-          "text": "“one more trade,” he said at 3am the cat clicked yep One More Trade ($ONEMORE) is live CA: GKWFSQHszfYHuqKaeiqyyCqbkDzvQU5RtFzNfSespump https://t.co/J7kGDEGEPp https://t.co/qhtrFjtPB5 #ONEMORE #pumpf…",
+          "url": "https://x.com/Logan_jnr22q39/status/2127869297599148148",
+          "author": "Logan_jnr22q39",
+          "text": "@ANIMEGEMSS @Pumpfun $DEEP is catching my attention. Always interesting to discover projects building their presence in the crypto space. Keeping this one on my radar. 👀 $CA: DpyVL7crxmDAgKuCZ6heGVkP…",
           "likes": 0,
           "reposts": 0,
-          "created_at": "2026-12-01T20:54:40Z"
+          "created_at": "2026-12-01T20:55:49Z"
         }
       ]
     },
     {
-      "symbol": "CHARITY",
-      "mint": "8qe7mX3Dt9ZdYe4NrizF9s6bvpVj2CDJ9N9FZGdXpump",
+      "symbol": "TOADSHIFT",
+      "mint": null,
       "mentions": 1,
       "mentions_prev": 0,
       "velocity": 1.0,
       "engagement": 0,
-      "first_seen_at": "2026-12-01T20:51:55Z",
+      "first_seen_at": "2026-12-01T20:56:14Z",
       "is_new": true,
       "sample_posts": [
         {
-          "url": "https://x.com/Sol_b33y/status/2127868316924727342",
-          "author": "Sol_b33y",
-          "text": "6X on $CHARITY 🕊️ Prints on TG and posted to yall....🖨 8qe7mX3Dt9ZdYe4NrizF9s6bvpVj2CDJ9N9FZGdXpump #solana #memecoin #memecoin1000x https://t.co/n26t4dljuS https://t.co/sxt1Rho4lM",
+          "url": "https://x.com/valoransd/status/2127869404192887130",
+          "author": "valoransd",
+          "text": "5:58 PM. Coffee cold. Truck running. Boss on the radio: “Hey, one more thing.” Meet Shift Toad 🐸🦺 A Solana memecoin concept for everyone who’s heard “one more thing” at quitting time. Finish the sent…",
           "likes": 0,
           "reposts": 0,
-          "created_at": "2026-12-01T20:51:55Z"
+          "created_at": "2026-12-01T20:56:14Z"
+        }
+      ]
+    },
+    {
+      "symbol": "EMMA",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-01T20:56:10Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/solhousesignals/status/2127869385620471965",
+          "author": "solhousesignals",
+          "text": "$EMMA didn't stop at 2x — 20x now 💰 📊 Called at $5.5K MC → now $51.6K 🧠 Spotted by our AI scanner before the pump → link in bio #EMMA #solhousesignal #cryptogems #degen #memecoin https://t.co/MfnLWEp…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-01T20:56:10Z"
         }
       ]
     },
@@ -114,11 +190,11 @@
       "symbol": "FANNY",
       "mint": "5qp2oAiERFNy8BxPuKUTvrNrJ9PhbwpALk6fMAnMpump",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-01T20:53:04Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/SolanaMemesScan/status/2127868606763487642",
@@ -135,12 +211,17 @@
     {
       "phrase": "pumpfun",
       "mentions": 4,
-      "sample_post_url": "https://x.com/breakevencat/status/2127869008779280759"
+      "sample_post_url": "https://x.com/Logan_jnr22q39/status/2127869297599148148"
     },
     {
       "phrase": "memecoin1000x",
+      "mentions": 3,
+      "sample_post_url": "https://x.com/kraven_calls/status/2127869132221694336"
+    },
+    {
+      "phrase": "Degen",
       "mentions": 2,
-      "sample_post_url": "https://x.com/Sol_b33y/status/2127868316924727342"
+      "sample_post_url": "https://x.com/Braden_DeGen/status/2127869188337524760"
     },
     {
       "phrase": "ONEMORE",
@@ -178,6 +259,21 @@
       "sample_post_url": "https://x.com/Aj81955787/status/2127868095721037892"
     },
     {
+      "phrase": "solana memecoin",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/valoransd/status/2127869404192887130"
+    },
+    {
+      "phrase": "CryptoAlpha",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/Braden_DeGen/status/2127869188337524760"
+    },
+    {
+      "phrase": "bbvpicks4",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/Braden_DeGen/status/2127869188337524760"
+    },
+    {
       "phrase": "AlphaGems",
       "mentions": 1,
       "sample_post_url": "https://x.com/kraven_calls/status/2127868759394455873"
@@ -203,9 +299,14 @@
       "sample_post_url": "https://x.com/0xElPatron95/status/2127868308968132802"
     },
     {
-      "phrase": "Pulsechain",
+      "phrase": "EMMA",
       "mentions": 1,
-      "sample_post_url": "https://x.com/plsmafiaio/status/2127868386252370226"
+      "sample_post_url": "https://x.com/solhousesignals/status/2127869385620471965"
+    },
+    {
+      "phrase": "solhousesignal",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/solhousesignals/status/2127869385620471965"
     }
   ],
   "new_launches": [
