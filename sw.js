@@ -1,5 +1,5 @@
 /* Pump Radar — app-shell cache only. API calls always go to the network. */
-const CACHE = "pump-radar-v1";
+const CACHE = "pump-radar-v2";
 const SHELL = [
   "./",
   "./index.html",

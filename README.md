@@ -22,6 +22,7 @@ python3 -m http.server 8080
 | **New** | Fresh Solana pools (many still on the Pump.fun bonding curve) plus recently updated DexScreener token profiles. |
 | **Near grad** | Tokens still on the Pump.fun bonding curve (`dexId` = pumpfun), sorted by FDV. Graduation progress is **approximate** (~$69k FDV historically). Pump.fun’s official API is not readable from a browser page (CORS). |
 | **Social** | Recent posts from r/SatoshiStreetBets, r/CryptoMoonShots, r/memecoins, r/solana, and r/pumpfun via the Arctic Shift public archive. Cashtags are linked when they match a loaded token. |
+| **X Buzz** | A committed snapshot of recent X/Twitter posts (`data/x-buzz.json`), refreshed by a scheduled job (~30 min), not by the browser. Trending `$tickers` by velocity/mentions, NEW badges, topic chips, launch CAs, and DexScreener price/signal when the mint is known. Stale warning if `updated_at` is older than 2 hours. |
 | **Watch** | **Heuristic picks** — the live top 10 momentum scores that pass liquidity / age / volume filters, auto-refreshed. **Pins** — coins you star; saved in `localStorage` on that phone and kept even if they drop off the auto list. |
 
 Search filters the current list. Press Enter to query DexScreener (ticker or mint).
@@ -35,6 +36,7 @@ Each token gets a **0–100 momentum score** and a zone. The breakdown is visibl
 3. **Trend alignment (0–20)** — 5m / 1h / 24h percent change, including a “pullback” pattern (1h up, 5m cooled).
 4. **Liquidity quality (0–18)** — USD liquidity and liquidity / market-cap ratio.
 5. **Age (0–12)** — very new pairs score poorly; mid-age pairs score higher.
+6. **X buzz bonus (0–8)** — modest add-on from `data/x-buzz.json`, so the tape still dominates: +1 for any mentions, +3 if 3+ mentions, +3 if velocity ≥ 2, +2 if the ticker is new this window and has at least 5 likes+reposts (capped at 8). Added after the market-score caps, then the total is clamped at 100. High-buzz coins can enter the auto watchlist only if they still pass the liquidity / age / volume / “Avoid” filters.
 
 **Hard red flags** (called out in red, and they cap or exclude a token from auto-picks): liquidity under $5k, age under 10 minutes, liquidity under 3% of cap, one-sided flow on a brand-new coin, plus parabolic 5m pumps or sharp dumps.
 
@@ -60,17 +62,105 @@ Requests were made with an `Origin` of a third-party site (as a GitHub Pages pag
 | **Reddit official JSON** | `https://www.reddit.com/r/{sub}/new.json`, `https://api.reddit.com/...`, `https://old.reddit.com/...` | **No** | From this environment: **403** HTML (bot/IP wall) and **no** `Access-Control-Allow-Origin`. Even from a home iPhone, the official JSON API is not CORS-open, so a static page on GitHub Pages cannot read it in Safari. |
 | **Arctic Shift** (Reddit archive) | `https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=...&limit=20&sort=desc` | **Yes** | HTTP 200, `Access-Control-Allow-Origin: *`. Confirmed working for r/SatoshiStreetBets, r/CryptoMoonShots, r/memecoins, r/solana, and r/pumpfun (the sub exists). Used only as a public archive; it can lag or omit removed posts. |
 | **FOMO (fomo.family)** | `https://prod-api.fomo.family/...` | **No live tape** | FOMO is a **social trading app** (follow traders, trade pump.fun-style coins on mobile). Its official API requires a logged-in Bearer token and only allows CORS from `https://fomo.family` (unauthenticated calls returned 431 unauthorized). Independent `https://api.fomoapi.io` is CORS-open for `/health` but **data routes need an API key**. The dashboard therefore links to `https://fomo.family` and `https://fomo.family/tokens/solana/{mint}` instead of inventing a feed. |
-| **X / Twitter** | — | **No live tape** | Official APIs need keys and a backend. Each coin has a deep link: `https://x.com/search?q=$TICKER&f=live`, plus official X/Twitter URLs when DexScreener lists them. |
+| **X / Twitter (committed snapshot)** | `data/x-buzz.json` on this repo, built with the Grok Bot **X connector** (`search_posts_all`; there is no `search_posts_recent` tool). The page fetches `./data/x-buzz.json` every 60s (cache-busted). | **Yes, as a file** — not a live firehose from Safari | See **X Buzz snapshot** below. The browser still cannot call X directly (no API keys). Cards also keep `$ticker` search deep links. |
 | **Telegram** | — | **No live tape** | Same constraint. When DexScreener provides a `t.me` (or similar) link it is shown on the card / Rules sheet. |
+
+
+## X Buzz snapshot
+
+The official X API is not callable from this static page. Instead a **scheduled job** (not the dashboard itself) should search X about every 30 minutes via the Grok Bot X connector, write `data/x-buzz.json`, and commit it. The first seed in this repo was built from six `search_posts_all` queries over a 180-minute window on 1 Dec 2026 (America/Los_Angeles). Ongoing runs can use `--window-minutes 30`.
+
+### `data/x-buzz.json` schema
+
+```json
+{
+  "updated_at": "2026-12-01T18:05:18Z",
+  "window_minutes": 180,
+  "tickers": [
+    {
+      "symbol": "TOY",
+      "mint": "CWQ24kZuMQNVQdojNATvdKbaPKwgw6wM8SoXFCcNsFuM",
+      "mentions": 9,
+      "mentions_prev": 0,
+      "velocity": 9.0,
+      "engagement": 6,
+      "first_seen_at": "2026-12-01T17:12:00Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/user/status/123",
+          "author": "user",
+          "text": "Post text clipped to 200 characters…",
+          "likes": 2,
+          "reposts": 0,
+          "created_at": "2026-12-01T17:12:00Z"
+        }
+      ]
+    }
+  ],
+  "topics": [
+    { "phrase": "pump.fun", "mentions": 12, "sample_post_url": "https://x.com/user/status/123" }
+  ],
+  "new_launches": [
+    {
+      "symbol": "KRUSTY",
+      "mint": "6dsryDSxzioGoqnPqqbJeqqF3dDk5DpzqsFnntujpump",
+      "post_url": "https://x.com/user/status/123",
+      "author": "user",
+      "created_at": "2026-12-01T18:00:57Z"
+    }
+  ]
+}
+```
+
+Field notes:
+
+- `updated_at` — ISO-8601 UTC when the file was built.
+- `window_minutes` — length of the search window used for this run.
+- `tickers[].mint` — optional Solana contract address, extracted from posts (base58, 32–44 characters, often ending in `pump`, or labeled CA/mint/contract).
+- `mentions_prev` — that ticker’s `mentions` in the previous file (0 on first seen).
+- `velocity` — `mentions / max(mentions_prev, 1)`. A brand-new ticker therefore has velocity equal to this window’s mention count.
+- `engagement` — sum of likes + reposts across posts that mentioned the ticker this window.
+- `first_seen_at` — kept from the previous file when present, otherwise the earliest post in this window.
+- `is_new` — true when the ticker was not in the previous `tickers` list.
+- `sample_posts[].text` — clipped to 200 characters.
+- `topics` — hashtags plus a short phrase list (`pump.fun`, `just launched`, `contract address`, …).
+- `new_launches[].symbol` — optional (some posts share a CA without a `$ticker`).
+
+### Building a new snapshot
+
+1. Save raw posts (a JSON list of post objects, one X API envelope, or a **list of envelopes** from several searches) to `/workspace/xbuzz-raw.json`. Useful fields: `text` or `note_tweet.text`, `url` or `id`, author `username` (or `author_id` plus `includes.users`), `public_metrics`, `created_at`.
+2. Run:
+
+```bash
+python3 tools/build_x_buzz.py \
+  --posts /workspace/xbuzz-raw.json \
+  --prev data/x-buzz.json \
+  --out data/x-buzz.json \
+  --window-minutes 30
+```
+
+Omit `--prev` on the very first run (every ticker will be `is_new`). Suggested connector queries, each with `start_time` set to now minus the window and `sort_order=recency`:
+
+- `(pump.fun OR pumpfun) (CA OR contract OR mint) -is:retweet`
+- `memecoin solana -is:retweet`
+- `memecoin trending -is:retweet`
+- `(launched OR "just launched" OR "new ca") (solana OR pump.fun OR pumpfun) -is:retweet`
+- `"contract address" (solana OR pump.fun OR pumpfun) -is:retweet`
+- `(pumpfun OR pump.fun OR $pump) (memecoin OR ticker OR token) -is:retweet`
+
+3. Commit and push `data/x-buzz.json` so GitHub Pages can serve it.
 
 ## Files
 
 ```
 index.html              Page shell, Apple web-app meta tags
 styles.css              Dark, mobile-first layout (safe-area aware)
-app.js                  Fetches, scoring, watchlist, UI
+app.js                  Fetches, scoring, watchlist, X Buzz tab, UI
 sw.js                   App-shell service worker (offline HTML/CSS/JS; APIs stay network-only)
 manifest.webmanifest    Add-to-Home-Screen / standalone display
+data/x-buzz.json        Committed X/Twitter buzz snapshot
+tools/build_x_buzz.py   Build the snapshot from raw posts
 apple-touch-icon.png    iOS home-screen icon
 favicon-32.png
 icons/icon-192.png

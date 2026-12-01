@@ -3,6 +3,8 @@
 
 const REFRESH_MS = 25000;
 const REDDIT_MS = 120000;
+const XBUZZ_MS = 60000;
+const XBUZZ_STALE_MS = 2 * 3600 * 1000;
 const GRAD_FDV = 69000;
 const AUTO_WATCH_N = 10;
 const LS_PINS = "pump-radar-pins-v1";
@@ -31,9 +33,11 @@ const state = {
     dex: { status: "idle", detail: "DexScreener" },
     gt: { status: "idle", detail: "GeckoTerminal" },
     reddit: { status: "idle", detail: "Reddit (Arctic Shift)" },
+    xbuzz: { status: "idle", detail: "X Buzz" },
     pump: { status: "blocked", detail: "Pump.fun API blocked by CORS" },
     fomo: { status: "blocked", detail: "FOMO has no public keyless API" },
   },
+  xBuzz: null,
   lastOk: 0,
   nextDue: 0,
   busy: false,
@@ -49,6 +53,7 @@ function init() {
   refreshAll(true);
   setInterval(tick, 250);
   setInterval(() => refreshReddit().then(renderSocial), REDDIT_MS);
+  setInterval(() => refreshXBuzz().then(() => { renderSources(); renderXBuzz(); renderLists(); }), XBUZZ_MS);
   if ("serviceWorker" in navigator) {
     navigator.serviceWorker.register("./sw.js").catch(() => {});
   }
@@ -64,6 +69,7 @@ function bind() {
     state.filter = search.value.trim();
     renderLists();
     renderSocial();
+    renderXBuzz();
   });
   search.addEventListener("keydown", (e) => {
     if (e.key === "Enter") {
@@ -98,7 +104,12 @@ async function refreshAll(manual) {
   document.getElementById("btn-refresh").classList.add("busy");
   document.getElementById("countdown").textContent = "…";
   try {
-    await Promise.all([refreshMarket(), state.posts.length && !manual ? Promise.resolve() : refreshReddit()]);
+    await Promise.all([
+      refreshMarket(),
+      state.posts.length && !manual ? Promise.resolve() : refreshReddit(),
+      refreshXBuzz(),
+    ]);
+    rescoreAll();
     state.lastOk = Date.now();
     state.fromCache = false;
     persistCache();
@@ -176,6 +187,7 @@ async function refreshMarket() {
   for (const a of dexPack.addresses) if (!have.has(a)) enrich.push(a);
   for (const a of state.pins) if (!have.has(a)) enrich.push(a);
   for (const hit of state.searchHits) if (hit.address && !have.has(hit.address)) enrich.push(hit.address);
+  for (const mint of buzzMints()) if (!have.has(mint)) enrich.push(mint);
 
   const extra = await loadDexTokens(unique(enrich));
   incoming.push(...extra);
@@ -597,10 +609,24 @@ function scoreToken(t) {
     flags.push("One-sided flow on a brand-new coin (possible bots / wash)");
   }
 
+  // 6. X buzz bonus (0–8) — modest, so tape still dominates. Documented in README.
+  let buzzPts = 0;
+  const buzz = buzzForToken(t);
+  if (buzz) {
+    if (buzz.mentions >= 3) buzzPts += 3;
+    else if (buzz.mentions >= 1) buzzPts += 1;
+    if (num(buzz.velocity) >= 2) buzzPts += 3;
+    if (buzz.is_new && num(buzz.engagement) >= 5) buzzPts += 2;
+    buzzPts = clamp(buzzPts, 0, 8);
+    const win = (state.xBuzz && state.xBuzz.window_minutes) || "?";
+    reasons.push(`X buzz: ${buzz.mentions} mentions in the last ${win}m, velocity ${buzz.velocity}×${buzz.is_new ? " (new this window)" : ""} — +${buzzPts} bonus`);
+  }
+  parts.push({ label: "X buzz", pts: buzzPts, max: 8, note: buzz ? `${buzz.mentions} mentions` : "none in feed" });
+
   let score = Math.round(buyPts + accPts + trendPts + liqPts + agePts);
   if (flags.some((f) => /Low liquidity|Very new|Thin liquidity/.test(f))) score = Math.min(score, 55);
   if (flags.length >= 2) score = Math.min(score, 45);
-  score = clamp(score, 0, 100);
+  score = clamp(score + buzzPts, 0, 100);
 
   const hardRisk = flags.some((f) => /Low liquidity|Very new|Thin liquidity|One-sided flow/.test(f));
   const extended = c5 >= 80 || (c1 >= 80 && c5 > 20);
@@ -659,6 +685,8 @@ function scoreToken(t) {
     hardRisk,
     isPump,
     progress: isPump && (t.fdv || t.mcap) ? clamp(((t.fdv || t.mcap) / GRAD_FDV) * 100, 0, 120) : null,
+    buzzPts,
+    buzzMentions: buzz ? buzz.mentions : 0,
   };
 }
 
@@ -670,6 +698,50 @@ function isPumpDex(id) {
 function isBonding(t) {
   const s = String(t.dexId || "").toLowerCase().replace(/[^a-z]/g, "");
   return s === "pumpfun";
+}
+
+function buzzForToken(t) {
+  const rows = (state.xBuzz && state.xBuzz.tickers) || [];
+  const sym = (t.symbol || "").toUpperCase();
+  const addr = t.address;
+  return rows.find((r) => (r.mint && r.mint === addr) || (r.symbol && r.symbol.toUpperCase() === sym && sym)) || null;
+}
+
+function buzzMints() {
+  const out = [];
+  const buzz = state.xBuzz;
+  if (!buzz) return out;
+  for (const t of buzz.tickers || []) if (t.mint) out.push(t.mint);
+  for (const L of buzz.new_launches || []) if (L.mint) out.push(L.mint);
+  return unique(out);
+}
+
+function tokenForBuzz(symbol, mint) {
+  if (mint && state.tokens.has(mint)) return state.tokens.get(mint);
+  const sym = (symbol || "").toUpperCase();
+  if (!sym) return null;
+  for (const t of state.tokens.values()) {
+    if ((t.symbol || "").toUpperCase() === sym) return t;
+  }
+  return null;
+}
+
+async function refreshXBuzz() {
+  try {
+    const data = await fetchJson(`./data/x-buzz.json?t=${Date.now()}`, { timeout: 12000, retries: 1 });
+    if (!data || !Array.isArray(data.tickers)) throw new Error("bad x-buzz schema");
+    state.xBuzz = data;
+    const at = Date.parse(data.updated_at);
+    const age = Number.isFinite(at) ? Date.now() - at : Infinity;
+    const stale = age > XBUZZ_STALE_MS;
+    const n = data.tickers.length;
+    setSource("xbuzz", stale ? "warn" : "ok", stale
+      ? `X Buzz stale · ${n} tickers`
+      : `X Buzz · ${n} tickers`);
+    if (state.tokens.size) rescoreAll();
+  } catch (err) {
+    setSource("xbuzz", state.xBuzz ? "warn" : "err", "X Buzz file missing or failed");
+  }
 }
 
 function autoWatchlist(tokens) {
@@ -839,12 +911,14 @@ function setTab(tab) {
   });
   renderLists();
   if (tab === "social") renderSocial();
+  if (tab === "xbuzz") renderXBuzz();
 }
 
 function renderAll() {
   renderSources();
   renderLists();
   renderSocial();
+  renderXBuzz();
 }
 
 function renderSources() {
@@ -852,6 +926,12 @@ function renderSources() {
   el.innerHTML = Object.values(state.sources).map((s) =>
     `<span class="chip ${esc(s.status)}" title="${esc(s.detail)}"><i></i>${esc(s.detail)}</span>`
   ).join("");
+}
+
+function rescoreAll() {
+  for (const t of state.tokens.values()) {
+    try { t.signal = scoreToken(t); } catch (err) { console.warn("score", t.address, err); }
+  }
 }
 
 function allTokens() {
@@ -1011,6 +1091,162 @@ function linkBtn(label, href) {
 function xSearch(symbol) {
   const q = symbol ? `$${symbol}` : "";
   return `https://x.com/search?q=${encodeURIComponent(q)}&src=typed_query&f=live`;
+}
+
+function renderXBuzz() {
+  const panel = document.getElementById("panel-xbuzz");
+  if (!panel) return;
+  const data = state.xBuzz;
+  if (!data) {
+    const err = state.sources.xbuzz && state.sources.xbuzz.status === "err";
+    panel.innerHTML = `<div class="empty"><strong>${err ? "X Buzz is not available" : "Loading X Buzz…"}</strong>${err ? "The committed data/x-buzz.json file could not be loaded. A scheduled job refreshes it about every 30 minutes." : "Fetching the latest committed X snapshot."}</div>`;
+    return;
+  }
+  const at = Date.parse(data.updated_at);
+  const ageMs = Number.isFinite(at) ? Date.now() - at : Infinity;
+  const stale = ageMs > XBUZZ_STALE_MS;
+  const ageLabel = !Number.isFinite(at) ? "unknown time" : (ageMs < 60000 ? "just now" : ageMs < 3600000 ? `${Math.round(ageMs / 60000)}m ago` : `${(ageMs / 3600000).toFixed(1)}h ago`);
+  const q = state.filter.toLowerCase();
+  let tickers = data.tickers || [];
+  let launches = data.new_launches || [];
+  let topics = data.topics || [];
+  if (q) {
+    tickers = tickers.filter((t) =>
+      (t.symbol || "").toLowerCase().includes(q) ||
+      (t.mint || "").toLowerCase().includes(q) ||
+      (t.sample_posts || []).some((p) => (p.text || "").toLowerCase().includes(q) || (p.author || "").toLowerCase().includes(q))
+    );
+    launches = launches.filter((L) =>
+      (L.symbol || "").toLowerCase().includes(q) ||
+      (L.mint || "").toLowerCase().includes(q) ||
+      (L.author || "").toLowerCase().includes(q)
+    );
+    topics = topics.filter((tp) => (tp.phrase || "").toLowerCase().includes(q));
+  }
+  const ranked = tickers.slice().sort((a, b) => (b.velocity || 0) - (a.velocity || 0) || (b.mentions || 0) - (a.mentions || 0) || (b.engagement || 0) - (a.engagement || 0));
+
+  const topicHtml = topics.length
+    ? `<div class="topics">${topics.map((tp) => {
+        const href = tp.sample_post_url || `https://x.com/search?q=${encodeURIComponent(tp.phrase)}&f=live`;
+        return `<a class="topic-chip" href="${esc(href)}" target="_blank" rel="noopener noreferrer">${esc(tp.phrase)}<span class="n">${tp.mentions}</span></a>`;
+      }).join("")}</div>`
+    : "";
+
+  const launchHtml = launches.length
+    ? `<div class="section-head"><h2>New launches mentioned</h2><span class="sub">${launches.length}</span></div>
+      <div class="list">${launches.map((L) => buzzLaunchCard(L)).join("")}</div>`
+    : "";
+
+  const tickerHtml = ranked.length
+    ? `<div class="section-head"><h2>Trending tickers</h2><span class="sub">by velocity, then mentions</span></div>
+      <div class="list">${ranked.map((row) => buzzTickerCard(row)).join("")}</div>`
+    : `<div class="empty">No tickers in this snapshot${q ? " match that filter" : ""}.</div>`;
+
+  panel.innerHTML = `
+    <p class="lede">This is a committed snapshot of recent X/Twitter posts (not a live firehose — the browser cannot call X without keys). A job should refresh <code>data/x-buzz.json</code> about every 30 minutes. Mentions and velocity are heuristics, <strong>not financial advice</strong>.</p>
+    ${stale ? `<div class="stale-banner">X Buzz is stale (last update ${esc(ageLabel)}, older than 2 hours). Treat tickers as outdated until the next commit.</div>` : ""}
+    <div class="buzz-meta" style="margin-bottom:12px">
+      <span>Updated ${esc(ageLabel)}</span>
+      <span>Window ${esc(data.window_minutes || "—")}m</span>
+      <span>${(data.tickers || []).length} tickers</span>
+    </div>
+    ${topicHtml}
+    ${launchHtml}
+    ${tickerHtml}
+  `;
+  hookCards(panel);
+  panel.querySelectorAll("[data-lookup]").forEach((btn) => {
+    btn.addEventListener("click", () => lookupBuzzMint(btn.dataset.lookup));
+  });
+}
+
+function buzzLaunchCard(L) {
+  const tok = tokenForBuzz(L.symbol, L.mint);
+  const s = tok && (tok.signal || scoreToken(tok));
+  const market = tok
+    ? `<div class="stats">${stat("Price", fmtPrice(tok.priceUsd))}${stat("Liq", fmtUsd(tok.liquidity))}${stat("1h", fmtPct(tok.change1h))}${stat("Score", s ? `${s.zoneLabel} · ${s.score}` : "—")}</div>`
+    : "";
+  const actions = [
+    L.post_url ? linkBtn("Post", L.post_url) : "",
+    L.mint ? linkBtn("DexScreener", `https://dexscreener.com/solana/${L.mint}`) : "",
+    L.mint ? linkBtn("pump.fun", `https://pump.fun/coin/${L.mint}`) : "",
+    tok ? `<button type="button" class="more-btn" data-open="${esc(tok.address)}">Signal</button>`
+        : (L.mint ? `<button type="button" class="more-btn" data-lookup="${esc(L.mint)}">Look up</button>` : ""),
+  ].join("");
+  return `<article class="card">
+    <div class="card-top">
+      <div class="ident">
+        <div class="row"><span class="ticker">${esc(L.symbol ? "$" + L.symbol : "Unnamed")}</span>${L.symbol ? `<span class="badge new">Launch mention</span>` : `<span class="badge">CA only</span>`}</div>
+        <div class="name">@${esc(L.author || "unknown")} · ${esc(fmtAge(Date.parse(L.created_at) || 0))}</div>
+        ${L.mint ? `<div class="mint">${esc(L.mint)}</div>` : ""}
+      </div>
+    </div>
+    ${market}
+    <div class="card-actions">${actions}</div>
+  </article>`;
+}
+
+function buzzTickerCard(row) {
+  const tok = tokenForBuzz(row.symbol, row.mint);
+  const s = tok && (tok.signal || scoreToken(tok));
+  const badges = [];
+  if (row.is_new) badges.push(`<span class="badge new">New</span>`);
+  if (s) badges.push(`<span class="badge ${esc(s.zone)}">${esc(s.zoneLabel)} · ${s.score}</span>`);
+  const posts = (row.sample_posts || []).map((sp) =>
+    `<article class="post">
+      <a class="title" href="${esc(sp.url)}" target="_blank" rel="noopener noreferrer">@${esc(sp.author || "unknown")}</a>
+      <div class="meta"><span>${esc(fmtAge(Date.parse(sp.created_at) || 0))}</span><span>${int(sp.likes)} likes</span><span>${int(sp.reposts)} reposts</span></div>
+      <div class="name">${esc(sp.text || "")}</div>
+    </article>`
+  ).join("");
+  const market = tok
+    ? `<div class="stats">${stat("Price", fmtPrice(tok.priceUsd))}${stat("Mcap/FDV", fmtUsd(tok.mcap || tok.fdv))}${stat("Liq", fmtUsd(tok.liquidity))}${stat("1h", fmtPct(tok.change1h))}</div>`
+    : "";
+  const actions = [
+    row.symbol ? linkBtn("X search", xSearch(row.symbol)) : "",
+    row.mint ? linkBtn("DexScreener", `https://dexscreener.com/solana/${row.mint}`) : "",
+    tok ? `<button type="button" class="more-btn" data-open="${esc(tok.address)}">Rules & exits</button>`
+        : (row.mint ? `<button type="button" class="more-btn" data-lookup="${esc(row.mint)}">Look up</button>` : ""),
+  ].join("");
+  return `<article class="card">
+    <div class="card-top">
+      <div class="ident">
+        <div class="row"><span class="ticker">$${esc(row.symbol)}</span></div>
+        <div class="badges">${badges.join("")}</div>
+      </div>
+      <div class="price-col">
+        <div class="price">${tok ? fmtPrice(tok.priceUsd) : "—"}</div>
+        <div class="chg">${esc((row.velocity != null ? row.velocity + "× vel" : ""))}</div>
+      </div>
+    </div>
+    <div class="buzz-meta">
+      <span>${int(row.mentions)} mentions</span>
+      <span>was ${int(row.mentions_prev)}</span>
+      <span>${int(row.engagement)} likes+reposts</span>
+    </div>
+    ${row.mint ? `<div class="mint">${esc(row.mint)}</div>` : ""}
+    ${market}
+    ${posts}
+    <div class="card-actions">${actions}</div>
+  </article>`;
+}
+
+async function lookupBuzzMint(mint) {
+  if (!mint) return;
+  try {
+    const extra = await loadDexTokens([mint]);
+    for (const t of extra) {
+      upsertToken(state.tokens, t);
+      const held = state.tokens.get(t.address);
+      if (held) held.signal = scoreToken(held);
+    }
+    renderLists();
+    renderXBuzz();
+    if (state.tokens.get(mint)) openSheet(mint);
+    else alert("DexScreener has no Solana pair for that mint yet.");
+  } catch (err) {
+    alert("Lookup failed. DexScreener may be rate-limited — try again in a moment.");
+  }
 }
 
 function renderSocial() {
