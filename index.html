@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#09090b">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Pump Radar">
+  <meta name="description" content="Live Solana meme coin dashboard: trending, pump.fun launches, social buzz, and rule-based entry/exit heuristics. Not financial advice.">
+  <title>Pump Radar</title>
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="apple-touch-icon" href="./apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="./favicon-32.png">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="top">
+    <div class="brand">
+      <img class="logo" src="./icons/icon-192.png" alt="" width="36" height="36">
+      <div>
+        <h1>Pump Radar</h1>
+        <p class="sub" id="updated-line">Loading market data…</p>
+      </div>
+    </div>
+    <button type="button" class="icon-btn" id="btn-refresh" aria-label="Refresh now">
+      <span id="countdown">–</span>
+    </button>
+  </header>
+
+  <p class="disclaimer" role="note">
+    Signals are automated heuristics from public market data — <strong>not financial advice</strong>, not guaranteed, and tokens can go to zero. Do your own research.
+  </p>
+
+  <div class="sources" id="source-bar" aria-live="polite"></div>
+
+  <div class="toolbar">
+    <label class="search-wrap">
+      <span class="sr-only">Filter or search a ticker / mint</span>
+      <input id="search" type="search" enterkeyhint="search" placeholder="Filter or paste a ticker / mint" autocomplete="off" spellcheck="false">
+    </label>
+  </div>
+
+  <nav class="tabs" role="tablist" aria-label="Sections">
+    <button type="button" role="tab" aria-selected="true" data-tab="trending">Trending</button>
+    <button type="button" role="tab" aria-selected="false" data-tab="new">New</button>
+    <button type="button" role="tab" aria-selected="false" data-tab="grad">Near grad</button>
+    <button type="button" role="tab" aria-selected="false" data-tab="social">Social</button>
+    <button type="button" role="tab" aria-selected="false" data-tab="watch">Watch</button>
+  </nav>
+
+  <main id="panels">
+    <section id="panel-trending" class="panel" role="tabpanel" data-tab="trending"></section>
+    <section id="panel-new" class="panel hidden" role="tabpanel" data-tab="new" hidden></section>
+    <section id="panel-grad" class="panel hidden" role="tabpanel" data-tab="grad" hidden></section>
+    <section id="panel-social" class="panel hidden" role="tabpanel" data-tab="social" hidden></section>
+    <section id="panel-watch" class="panel hidden" role="tabpanel" data-tab="watch" hidden></section>
+  </main>
+
+  <div id="sheet" class="sheet" hidden>
+    <div class="sheet-backdrop" data-close-sheet></div>
+    <div class="sheet-card" role="dialog" aria-modal="true" aria-labelledby="sheet-title">
+      <div class="sheet-handle"></div>
+      <div id="sheet-body"></div>
+    </div>
+  </div>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>
