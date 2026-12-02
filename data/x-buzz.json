@@ -1,16 +1,44 @@
 {
-  "updated_at": "2026-12-02T05:00:43Z",
+  "updated_at": "2026-12-02T05:02:02Z",
   "window_minutes": 5,
   "tickers": [
+    {
+      "symbol": "RIP",
+      "mint": "ASieCKyfyH9c3fCBj4RxvvnVeZJx27uNPPzuYwtXpump",
+      "mentions": 2,
+      "mentions_prev": 1,
+      "velocity": 2.0,
+      "engagement": 1,
+      "first_seen_at": "2026-12-02T04:47:13Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/VeltrixCapital_/status/2127991317481607452",
+          "author": "VeltrixCapital_",
+          "text": "#🚀 $RIP.BUFFETT | $3K → $345K MCAP That’s approximately 115× growth from our entry. What a move! 📈🔥 CA: ASieCKyfyH9c3fCBj4RxvvnVeZJx27uNPPzuYwtXpump #Solana #SolanaMemecoins #Memecoin https://t.co/BP…",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-02T05:00:40Z"
+        },
+        {
+          "url": "https://x.com/VeltrixCapital_/status/2127990719503913091",
+          "author": "VeltrixCapital_",
+          "text": "#🚀 $RIP.BUFFETT | $3K → $276K MCAP That’s approximately 92× growth from our entry. What a move! 📈🔥 CA: ASieCKyfyH9c3fCBj4RxvvnVeZJx27uNPPzuYwtXpump #Solana #SolanaMemecoins #Memecoin https://t.co/ho3…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-02T04:58:18Z"
+        }
+      ]
+    },
     {
       "symbol": "BARKSHIRE",
       "mint": "8AYRTqCYQD8mUsFF3jaUDmpobmsuqArFkYv1Rzunbonk",
       "mentions": 4,
-      "mentions_prev": 0,
-      "velocity": 4.0,
+      "mentions_prev": 4,
+      "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-02T04:57:23Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/Sol_Kinetix/status/2127991136241279041",
@@ -39,50 +67,14 @@
       ]
     },
     {
-      "symbol": "BUFFETT",
-      "mint": "FUdPXLEE86J6xoppCDgxRrCLgxHzzzGY4QkmK6kCpump",
-      "mentions": 3,
-      "mentions_prev": 1,
-      "velocity": 3.0,
-      "engagement": 3,
-      "first_seen_at": "2026-12-02T04:44:04Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/VeltrixCapital_/status/2127990132108071037",
-          "author": "VeltrixCapital_",
-          "text": "#🚀 $BUFFETT | $29K → $451K MCAP That’s approximately 15.6× growth from our entry. What a move! 📈🔥 CA: FUdPXLEE86J6xoppCDgxRrCLgxHzzzGY4QkmK6kCpump #Solana #SolanaMemecoins #Memecoin https://t.co/GFhp…",
-          "likes": 1,
-          "reposts": 0,
-          "created_at": "2026-12-02T04:55:58Z"
-        },
-        {
-          "url": "https://x.com/VeltrixCapital_/status/2127989875672744199",
-          "author": "VeltrixCapital_",
-          "text": "#👀 $BUFFETT spotted at $29K! Watching this one closely. Let’s see how it plays out. 🚀📈 CA: FUdPXLEE86J6xoppCDgxRrCLgxHzzzGY4QkmK6kCpump #Solana #CryptoAlpha #Memecoin #Degen https://t.co/lODOaRl9am",
-          "likes": 1,
-          "reposts": 0,
-          "created_at": "2026-12-02T04:54:57Z"
-        },
-        {
-          "url": "https://x.com/MrTitanBull/status/2127989620549865710",
-          "author": "MrTitanBull",
-          "text": "Another reminder that great entries matter. $BUFFETT climbed from $33K to $519K MCAP. 15.7X ROI. Who caught this move? DM for Alpha TG. #memecoin #solana Ca: FUdPXLEE86J6xoppCDgxRrCLgxHzzzGY4QkmK6kCp…",
-          "likes": 1,
-          "reposts": 0,
-          "created_at": "2026-12-02T04:53:56Z"
-        }
-      ]
-    },
-    {
       "symbol": "BIBBLOOP",
       "mint": "Gma2G6Uc6ciGzbHPeQLuXakeQv7ZDCpb8bHjU1cKpump",
       "mentions": 2,
-      "mentions_prev": 0,
-      "velocity": 2.0,
+      "mentions_prev": 2,
+      "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-02T04:58:57Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/Sol_95X/status/2127991108898808037",
@@ -106,11 +98,11 @@
       "symbol": "GROCKTIMUS",
       "mint": "7V2oM1BRSxJyD5hFPdS26hXgyCGm1YpFcYjLtjjXpump",
       "mentions": 2,
-      "mentions_prev": 0,
-      "velocity": 2.0,
+      "mentions_prev": 2,
+      "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-02T04:55:46Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/Sol_95X/status/2127990326040097149",
@@ -134,11 +126,11 @@
       "symbol": "POINTLESS",
       "mint": null,
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-02T04:59:39Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/Legend_Britney/status/2127991059393233228",
@@ -154,11 +146,11 @@
       "symbol": "GREWANYWAY",
       "mint": "D8D6v4hgvfVquqosMUfaf2CBFrky2Euhe6B9fdfdpump",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-02T04:57:55Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/dollardeployer/status/2127990623982727626",
@@ -174,11 +166,11 @@
       "symbol": "CLAUDIA",
       "mint": "D8D6v4hgvfVquqosMUfaf2CBFrky2Euhe6B9fdfdpump",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-02T04:57:55Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/dollardeployer/status/2127990623982727626",
@@ -214,11 +206,11 @@
       "symbol": "STONKER",
       "mint": "6yudUgpgp5YMzYf4L17jmnGW3CPjdQfQ38htcaUNF3Xm",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-02T04:55:54Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/TradeSmartNor/status/2127990116379455503",
@@ -234,11 +226,11 @@
       "symbol": "DELIA",
       "mint": null,
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-02T05:00:01Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/Bull_Insider/status/2127991150422413724",
@@ -251,14 +243,34 @@
       ]
     },
     {
-      "symbol": "RIT",
-      "mint": "JDaxCbcJwjM36cs4i54f6tSJ2yPoUqAaeqK7fD3Dpump",
+      "symbol": "DOOMER",
+      "mint": null,
       "mentions": 1,
       "mentions_prev": 0,
       "velocity": 1.0,
       "engagement": 0,
-      "first_seen_at": "2026-12-02T04:58:23Z",
+      "first_seen_at": "2026-12-02T05:01:24Z",
       "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/thedoomermeme/status/2127991498813673603",
+          "author": "thedoomermeme",
+          "text": "3 days ago I launched $DOOMER on @Pumpfun and did the best I could to push it but the meta on that launchpad has shifted to only taking quick profits. I think that with Bonk coming into play now is a…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-02T05:01:24Z"
+        }
+      ]
+    },
+    {
+      "symbol": "RIT",
+      "mint": "JDaxCbcJwjM36cs4i54f6tSJ2yPoUqAaeqK7fD3Dpump",
+      "mentions": 1,
+      "mentions_prev": 1,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-02T04:58:23Z",
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/JohnCryptopeow/status/2127990739917230358",
@@ -271,22 +283,22 @@
       ]
     },
     {
-      "symbol": "RIP",
-      "mint": "ASieCKyfyH9c3fCBj4RxvvnVeZJx27uNPPzuYwtXpump",
+      "symbol": "BUFFETT",
+      "mint": "FUdPXLEE86J6xoppCDgxRrCLgxHzzzGY4QkmK6kCpump",
       "mentions": 1,
       "mentions_prev": 3,
       "velocity": 0.33,
-      "engagement": 0,
-      "first_seen_at": "2026-12-02T04:47:13Z",
+      "engagement": 1,
+      "first_seen_at": "2026-12-02T04:44:04Z",
       "is_new": false,
       "sample_posts": [
         {
-          "url": "https://x.com/VeltrixCapital_/status/2127990719503913091",
+          "url": "https://x.com/VeltrixCapital_/status/2127990132108071037",
           "author": "VeltrixCapital_",
-          "text": "#🚀 $RIP.BUFFETT | $3K → $276K MCAP That’s approximately 92× growth from our entry. What a move! 📈🔥 CA: ASieCKyfyH9c3fCBj4RxvvnVeZJx27uNPPzuYwtXpump #Solana #SolanaMemecoins #Memecoin https://t.co/ho3…",
-          "likes": 0,
+          "text": "#🚀 $BUFFETT | $29K → $451K MCAP That’s approximately 15.6× growth from our entry. What a move! 📈🔥 CA: FUdPXLEE86J6xoppCDgxRrCLgxHzzzGY4QkmK6kCpump #Solana #SolanaMemecoins #Memecoin https://t.co/GFhp…",
+          "likes": 1,
           "reposts": 0,
-          "created_at": "2026-12-02T04:58:18Z"
+          "created_at": "2026-12-02T04:55:58Z"
         }
       ]
     }
@@ -299,13 +311,18 @@
     },
     {
       "phrase": "pumpfun",
-      "mentions": 4,
-      "sample_post_url": "https://x.com/dollardeployer/status/2127990623982727626"
+      "mentions": 6,
+      "sample_post_url": "https://x.com/Big_Sammydrelex/status/2127991375333380478"
     },
     {
       "phrase": "fomo",
       "mentions": 4,
       "sample_post_url": "https://x.com/Sol_95X/status/2127991108898808037"
+    },
+    {
+      "phrase": "SolanaMemecoins",
+      "mentions": 3,
+      "sample_post_url": "https://x.com/VeltrixCapital_/status/2127991317481607452"
     },
     {
       "phrase": "Dewtee",
@@ -321,11 +338,6 @@
       "phrase": "LEAN",
       "mentions": 2,
       "sample_post_url": "https://x.com/Sol_Kinetix/status/2127991136241279041"
-    },
-    {
-      "phrase": "SolanaMemecoins",
-      "mentions": 2,
-      "sample_post_url": "https://x.com/VeltrixCapital_/status/2127990719503913091"
     },
     {
       "phrase": "memes",
@@ -353,14 +365,19 @@
       "sample_post_url": "https://x.com/TrendingMemeCns/status/2127991211352854586"
     },
     {
-      "phrase": "CryptoAlpha",
+      "phrase": "DELIA",
       "mentions": 1,
-      "sample_post_url": "https://x.com/VeltrixCapital_/status/2127989875672744199"
+      "sample_post_url": "https://x.com/Bull_Insider/status/2127991150422413724"
     },
     {
-      "phrase": "Degen",
+      "phrase": "AI",
       "mentions": 1,
-      "sample_post_url": "https://x.com/VeltrixCapital_/status/2127989875672744199"
+      "sample_post_url": "https://x.com/Bull_Insider/status/2127991150422413724"
+    },
+    {
+      "phrase": "Onchain",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/Bull_Insider/status/2127991150422413724"
     }
   ],
   "new_launches": [
@@ -407,18 +424,18 @@
       "created_at": "2026-12-02T04:56:28Z"
     },
     {
+      "symbol": "BUFFETT",
+      "mint": "FUdPXLEE86J6xoppCDgxRrCLgxHzzzGY4QkmK6kCpump",
+      "post_url": "https://x.com/VeltrixCapital_/status/2127990132108071037",
+      "author": "VeltrixCapital_",
+      "created_at": "2026-12-02T04:55:58Z"
+    },
+    {
       "symbol": "GROCKTIMUS",
       "mint": "7V2oM1BRSxJyD5hFPdS26hXgyCGm1YpFcYjLtjjXpump",
       "post_url": "https://x.com/Sol_95X/status/2127990082648895948",
       "author": "Sol_95X",
       "created_at": "2026-12-02T04:55:46Z"
-    },
-    {
-      "symbol": "BUFFETT",
-      "mint": "FUdPXLEE86J6xoppCDgxRrCLgxHzzzGY4QkmK6kCpump",
-      "post_url": "https://x.com/MrTitanBull/status/2127989620549865710",
-      "author": "MrTitanBull",
-      "created_at": "2026-12-02T04:53:56Z"
     }
   ]
 }
