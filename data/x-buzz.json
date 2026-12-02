@@ -1,1190 +1,329 @@
 {
-  "updated_at": "2026-12-02T23:14:18Z",
+  "updated_at": "2026-12-02T23:20:11Z",
   "window_minutes": 5,
   "tickers": [
     {
-      "symbol": "ZRO",
-      "mint": "6qdzMx4c9rL2X3Ns3SwZ8uEo4zReDPjdXpAEmpo7pump",
-      "mentions": 9,
+      "symbol": "POMMY",
+      "mint": "4zNeDakfioEjZrQJ5sm9YMdUHAHkeSyu9opFnKAWpump",
+      "mentions": 6,
       "mentions_prev": 0,
-      "velocity": 9.0,
-      "engagement": 18,
-      "first_seen_at": "2026-12-02T23:12:05Z",
+      "velocity": 6.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-02T23:15:25Z",
       "is_new": true,
       "sample_posts": [
         {
-          "url": "https://x.com/AeroLedgerba/status/2128266340230119897",
-          "author": "AeroLedgerba",
-          "text": "$ZRO $FLOP $XTEN $SOLCAT #gfvip #bbvipks4 #memecoin solana:nDZknLvfFRp5rgUHdzTrQsmSY5NKzoavqdLjSHVpump $CYS $UB $TRUMP $ICNT $PIEVERSE $BULL solana:WCoRVxGcpiwE6EvtDjXHJq6Kcn4nWT9Ubt1PrJHNAzM $AURA $…",
-          "likes": 1,
-          "reposts": 1,
-          "created_at": "2026-12-02T23:13:31Z"
-        },
-        {
-          "url": "https://x.com/AeroLedgerba/status/2128266310337351840",
-          "author": "AeroLedgerba",
-          "text": "$ZRO $FLOP $XTEN $SOLCAT #gfvip #bbvipks4 #memecoin $COLLECT base:0x19e8d59ff3d7a31289e0dc04db48d43b02c7ffa6 $UB $TRUMP $ICNT $PIEVERSE $BULL solana:WCoRVxGcpiwE6EvtDjXHJq6Kcn4nWT9Ubt1PrJHNAzM $AURA…",
-          "likes": 1,
-          "reposts": 1,
-          "created_at": "2026-12-02T23:13:24Z"
-        },
-        {
-          "url": "https://x.com/AeroLedgerba/status/2128266254590873877",
-          "author": "AeroLedgerba",
-          "text": "$ZRO $FLOP $XTEN $SOLCAT #gfvip #bbvipks4 #memecoin solana:nDZknLvfFRp5rgUHdzTrQsmSY5NKzoavqdLjSHVpump $CYS $UB $TRUMP $ICNT $PIEVERSE $BULL solana:WCoRVxGcpiwE6EvtDjXHJq6Kcn4nWT9Ubt1PrJHNAzM $AURA $…",
-          "likes": 1,
-          "reposts": 1,
-          "created_at": "2026-12-02T23:13:11Z"
-        }
-      ]
-    },
-    {
-      "symbol": "XTEN",
-      "mint": "6qdzMx4c9rL2X3Ns3SwZ8uEo4zReDPjdXpAEmpo7pump",
-      "mentions": 9,
-      "mentions_prev": 0,
-      "velocity": 9.0,
-      "engagement": 18,
-      "first_seen_at": "2026-12-02T23:12:05Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/AeroLedgerba/status/2128266340230119897",
-          "author": "AeroLedgerba",
-          "text": "$ZRO $FLOP $XTEN $SOLCAT #gfvip #bbvipks4 #memecoin solana:nDZknLvfFRp5rgUHdzTrQsmSY5NKzoavqdLjSHVpump $CYS $UB $TRUMP $ICNT $PIEVERSE $BULL solana:WCoRVxGcpiwE6EvtDjXHJq6Kcn4nWT9Ubt1PrJHNAzM $AURA $…",
-          "likes": 1,
-          "reposts": 1,
-          "created_at": "2026-12-02T23:13:31Z"
-        },
-        {
-          "url": "https://x.com/AeroLedgerba/status/2128266310337351840",
-          "author": "AeroLedgerba",
-          "text": "$ZRO $FLOP $XTEN $SOLCAT #gfvip #bbvipks4 #memecoin $COLLECT base:0x19e8d59ff3d7a31289e0dc04db48d43b02c7ffa6 $UB $TRUMP $ICNT $PIEVERSE $BULL solana:WCoRVxGcpiwE6EvtDjXHJq6Kcn4nWT9Ubt1PrJHNAzM $AURA…",
-          "likes": 1,
-          "reposts": 1,
-          "created_at": "2026-12-02T23:13:24Z"
-        },
-        {
-          "url": "https://x.com/AeroLedgerba/status/2128266254590873877",
-          "author": "AeroLedgerba",
-          "text": "$ZRO $FLOP $XTEN $SOLCAT #gfvip #bbvipks4 #memecoin solana:nDZknLvfFRp5rgUHdzTrQsmSY5NKzoavqdLjSHVpump $CYS $UB $TRUMP $ICNT $PIEVERSE $BULL solana:WCoRVxGcpiwE6EvtDjXHJq6Kcn4nWT9Ubt1PrJHNAzM $AURA $…",
-          "likes": 1,
-          "reposts": 1,
-          "created_at": "2026-12-02T23:13:11Z"
-        }
-      ]
-    },
-    {
-      "symbol": "SOLCAT",
-      "mint": "6qdzMx4c9rL2X3Ns3SwZ8uEo4zReDPjdXpAEmpo7pump",
-      "mentions": 9,
-      "mentions_prev": 0,
-      "velocity": 9.0,
-      "engagement": 18,
-      "first_seen_at": "2026-12-02T23:12:05Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/AeroLedgerba/status/2128266340230119897",
-          "author": "AeroLedgerba",
-          "text": "$ZRO $FLOP $XTEN $SOLCAT #gfvip #bbvipks4 #memecoin solana:nDZknLvfFRp5rgUHdzTrQsmSY5NKzoavqdLjSHVpump $CYS $UB $TRUMP $ICNT $PIEVERSE $BULL solana:WCoRVxGcpiwE6EvtDjXHJq6Kcn4nWT9Ubt1PrJHNAzM $AURA $…",
-          "likes": 1,
-          "reposts": 1,
-          "created_at": "2026-12-02T23:13:31Z"
-        },
-        {
-          "url": "https://x.com/AeroLedgerba/status/2128266310337351840",
-          "author": "AeroLedgerba",
-          "text": "$ZRO $FLOP $XTEN $SOLCAT #gfvip #bbvipks4 #memecoin $COLLECT base:0x19e8d59ff3d7a31289e0dc04db48d43b02c7ffa6 $UB $TRUMP $ICNT $PIEVERSE $BULL solana:WCoRVxGcpiwE6EvtDjXHJq6Kcn4nWT9Ubt1PrJHNAzM $AURA…",
-          "likes": 1,
-          "reposts": 1,
-          "created_at": "2026-12-02T23:13:24Z"
-        },
-        {
-          "url": "https://x.com/AeroLedgerba/status/2128266254590873877",
-          "author": "AeroLedgerba",
-          "text": "$ZRO $FLOP $XTEN $SOLCAT #gfvip #bbvipks4 #memecoin solana:nDZknLvfFRp5rgUHdzTrQsmSY5NKzoavqdLjSHVpump $CYS $UB $TRUMP $ICNT $PIEVERSE $BULL solana:WCoRVxGcpiwE6EvtDjXHJq6Kcn4nWT9Ubt1PrJHNAzM $AURA $…",
-          "likes": 1,
-          "reposts": 1,
-          "created_at": "2026-12-02T23:13:11Z"
-        }
-      ]
-    },
-    {
-      "symbol": "UB",
-      "mint": "6qdzMx4c9rL2X3Ns3SwZ8uEo4zReDPjdXpAEmpo7pump",
-      "mentions": 9,
-      "mentions_prev": 0,
-      "velocity": 9.0,
-      "engagement": 18,
-      "first_seen_at": "2026-12-02T23:12:05Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/AeroLedgerba/status/2128266340230119897",
-          "author": "AeroLedgerba",
-          "text": "$ZRO $FLOP $XTEN $SOLCAT #gfvip #bbvipks4 #memecoin solana:nDZknLvfFRp5rgUHdzTrQsmSY5NKzoavqdLjSHVpump $CYS $UB $TRUMP $ICNT $PIEVERSE $BULL solana:WCoRVxGcpiwE6EvtDjXHJq6Kcn4nWT9Ubt1PrJHNAzM $AURA $…",
-          "likes": 1,
-          "reposts": 1,
-          "created_at": "2026-12-02T23:13:31Z"
-        },
-        {
-          "url": "https://x.com/AeroLedgerba/status/2128266310337351840",
-          "author": "AeroLedgerba",
-          "text": "$ZRO $FLOP $XTEN $SOLCAT #gfvip #bbvipks4 #memecoin $COLLECT base:0x19e8d59ff3d7a31289e0dc04db48d43b02c7ffa6 $UB $TRUMP $ICNT $PIEVERSE $BULL solana:WCoRVxGcpiwE6EvtDjXHJq6Kcn4nWT9Ubt1PrJHNAzM $AURA…",
-          "likes": 1,
-          "reposts": 1,
-          "created_at": "2026-12-02T23:13:24Z"
-        },
-        {
-          "url": "https://x.com/AeroLedgerba/status/2128266254590873877",
-          "author": "AeroLedgerba",
-          "text": "$ZRO $FLOP $XTEN $SOLCAT #gfvip #bbvipks4 #memecoin solana:nDZknLvfFRp5rgUHdzTrQsmSY5NKzoavqdLjSHVpump $CYS $UB $TRUMP $ICNT $PIEVERSE $BULL solana:WCoRVxGcpiwE6EvtDjXHJq6Kcn4nWT9Ubt1PrJHNAzM $AURA $…",
-          "likes": 1,
-          "reposts": 1,
-          "created_at": "2026-12-02T23:13:11Z"
-        }
-      ]
-    },
-    {
-      "symbol": "TRUMP",
-      "mint": "6qdzMx4c9rL2X3Ns3SwZ8uEo4zReDPjdXpAEmpo7pump",
-      "mentions": 9,
-      "mentions_prev": 0,
-      "velocity": 9.0,
-      "engagement": 18,
-      "first_seen_at": "2026-12-02T23:12:05Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/AeroLedgerba/status/2128266340230119897",
-          "author": "AeroLedgerba",
-          "text": "$ZRO $FLOP $XTEN $SOLCAT #gfvip #bbvipks4 #memecoin solana:nDZknLvfFRp5rgUHdzTrQsmSY5NKzoavqdLjSHVpump $CYS $UB $TRUMP $ICNT $PIEVERSE $BULL solana:WCoRVxGcpiwE6EvtDjXHJq6Kcn4nWT9Ubt1PrJHNAzM $AURA $…",
-          "likes": 1,
-          "reposts": 1,
-          "created_at": "2026-12-02T23:13:31Z"
-        },
-        {
-          "url": "https://x.com/AeroLedgerba/status/2128266310337351840",
-          "author": "AeroLedgerba",
-          "text": "$ZRO $FLOP $XTEN $SOLCAT #gfvip #bbvipks4 #memecoin $COLLECT base:0x19e8d59ff3d7a31289e0dc04db48d43b02c7ffa6 $UB $TRUMP $ICNT $PIEVERSE $BULL solana:WCoRVxGcpiwE6EvtDjXHJq6Kcn4nWT9Ubt1PrJHNAzM $AURA…",
-          "likes": 1,
-          "reposts": 1,
-          "created_at": "2026-12-02T23:13:24Z"
-        },
-        {
-          "url": "https://x.com/AeroLedgerba/status/2128266254590873877",
-          "author": "AeroLedgerba",
-          "text": "$ZRO $FLOP $XTEN $SOLCAT #gfvip #bbvipks4 #memecoin solana:nDZknLvfFRp5rgUHdzTrQsmSY5NKzoavqdLjSHVpump $CYS $UB $TRUMP $ICNT $PIEVERSE $BULL solana:WCoRVxGcpiwE6EvtDjXHJq6Kcn4nWT9Ubt1PrJHNAzM $AURA $…",
-          "likes": 1,
-          "reposts": 1,
-          "created_at": "2026-12-02T23:13:11Z"
-        }
-      ]
-    },
-    {
-      "symbol": "ICNT",
-      "mint": "6qdzMx4c9rL2X3Ns3SwZ8uEo4zReDPjdXpAEmpo7pump",
-      "mentions": 9,
-      "mentions_prev": 0,
-      "velocity": 9.0,
-      "engagement": 18,
-      "first_seen_at": "2026-12-02T23:12:05Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/AeroLedgerba/status/2128266340230119897",
-          "author": "AeroLedgerba",
-          "text": "$ZRO $FLOP $XTEN $SOLCAT #gfvip #bbvipks4 #memecoin solana:nDZknLvfFRp5rgUHdzTrQsmSY5NKzoavqdLjSHVpump $CYS $UB $TRUMP $ICNT $PIEVERSE $BULL solana:WCoRVxGcpiwE6EvtDjXHJq6Kcn4nWT9Ubt1PrJHNAzM $AURA $…",
-          "likes": 1,
-          "reposts": 1,
-          "created_at": "2026-12-02T23:13:31Z"
-        },
-        {
-          "url": "https://x.com/AeroLedgerba/status/2128266310337351840",
-          "author": "AeroLedgerba",
-          "text": "$ZRO $FLOP $XTEN $SOLCAT #gfvip #bbvipks4 #memecoin $COLLECT base:0x19e8d59ff3d7a31289e0dc04db48d43b02c7ffa6 $UB $TRUMP $ICNT $PIEVERSE $BULL solana:WCoRVxGcpiwE6EvtDjXHJq6Kcn4nWT9Ubt1PrJHNAzM $AURA…",
-          "likes": 1,
-          "reposts": 1,
-          "created_at": "2026-12-02T23:13:24Z"
-        },
-        {
-          "url": "https://x.com/AeroLedgerba/status/2128266254590873877",
-          "author": "AeroLedgerba",
-          "text": "$ZRO $FLOP $XTEN $SOLCAT #gfvip #bbvipks4 #memecoin solana:nDZknLvfFRp5rgUHdzTrQsmSY5NKzoavqdLjSHVpump $CYS $UB $TRUMP $ICNT $PIEVERSE $BULL solana:WCoRVxGcpiwE6EvtDjXHJq6Kcn4nWT9Ubt1PrJHNAzM $AURA $…",
-          "likes": 1,
-          "reposts": 1,
-          "created_at": "2026-12-02T23:13:11Z"
-        }
-      ]
-    },
-    {
-      "symbol": "PIEVERSE",
-      "mint": "6qdzMx4c9rL2X3Ns3SwZ8uEo4zReDPjdXpAEmpo7pump",
-      "mentions": 9,
-      "mentions_prev": 0,
-      "velocity": 9.0,
-      "engagement": 18,
-      "first_seen_at": "2026-12-02T23:12:05Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/AeroLedgerba/status/2128266340230119897",
-          "author": "AeroLedgerba",
-          "text": "$ZRO $FLOP $XTEN $SOLCAT #gfvip #bbvipks4 #memecoin solana:nDZknLvfFRp5rgUHdzTrQsmSY5NKzoavqdLjSHVpump $CYS $UB $TRUMP $ICNT $PIEVERSE $BULL solana:WCoRVxGcpiwE6EvtDjXHJq6Kcn4nWT9Ubt1PrJHNAzM $AURA $…",
-          "likes": 1,
-          "reposts": 1,
-          "created_at": "2026-12-02T23:13:31Z"
-        },
-        {
-          "url": "https://x.com/AeroLedgerba/status/2128266310337351840",
-          "author": "AeroLedgerba",
-          "text": "$ZRO $FLOP $XTEN $SOLCAT #gfvip #bbvipks4 #memecoin $COLLECT base:0x19e8d59ff3d7a31289e0dc04db48d43b02c7ffa6 $UB $TRUMP $ICNT $PIEVERSE $BULL solana:WCoRVxGcpiwE6EvtDjXHJq6Kcn4nWT9Ubt1PrJHNAzM $AURA…",
-          "likes": 1,
-          "reposts": 1,
-          "created_at": "2026-12-02T23:13:24Z"
-        },
-        {
-          "url": "https://x.com/AeroLedgerba/status/2128266254590873877",
-          "author": "AeroLedgerba",
-          "text": "$ZRO $FLOP $XTEN $SOLCAT #gfvip #bbvipks4 #memecoin solana:nDZknLvfFRp5rgUHdzTrQsmSY5NKzoavqdLjSHVpump $CYS $UB $TRUMP $ICNT $PIEVERSE $BULL solana:WCoRVxGcpiwE6EvtDjXHJq6Kcn4nWT9Ubt1PrJHNAzM $AURA $…",
-          "likes": 1,
-          "reposts": 1,
-          "created_at": "2026-12-02T23:13:11Z"
-        }
-      ]
-    },
-    {
-      "symbol": "BULL",
-      "mint": "6qdzMx4c9rL2X3Ns3SwZ8uEo4zReDPjdXpAEmpo7pump",
-      "mentions": 9,
-      "mentions_prev": 0,
-      "velocity": 9.0,
-      "engagement": 18,
-      "first_seen_at": "2026-12-02T23:12:05Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/AeroLedgerba/status/2128266340230119897",
-          "author": "AeroLedgerba",
-          "text": "$ZRO $FLOP $XTEN $SOLCAT #gfvip #bbvipks4 #memecoin solana:nDZknLvfFRp5rgUHdzTrQsmSY5NKzoavqdLjSHVpump $CYS $UB $TRUMP $ICNT $PIEVERSE $BULL solana:WCoRVxGcpiwE6EvtDjXHJq6Kcn4nWT9Ubt1PrJHNAzM $AURA $…",
-          "likes": 1,
-          "reposts": 1,
-          "created_at": "2026-12-02T23:13:31Z"
-        },
-        {
-          "url": "https://x.com/AeroLedgerba/status/2128266310337351840",
-          "author": "AeroLedgerba",
-          "text": "$ZRO $FLOP $XTEN $SOLCAT #gfvip #bbvipks4 #memecoin $COLLECT base:0x19e8d59ff3d7a31289e0dc04db48d43b02c7ffa6 $UB $TRUMP $ICNT $PIEVERSE $BULL solana:WCoRVxGcpiwE6EvtDjXHJq6Kcn4nWT9Ubt1PrJHNAzM $AURA…",
-          "likes": 1,
-          "reposts": 1,
-          "created_at": "2026-12-02T23:13:24Z"
-        },
-        {
-          "url": "https://x.com/AeroLedgerba/status/2128266254590873877",
-          "author": "AeroLedgerba",
-          "text": "$ZRO $FLOP $XTEN $SOLCAT #gfvip #bbvipks4 #memecoin solana:nDZknLvfFRp5rgUHdzTrQsmSY5NKzoavqdLjSHVpump $CYS $UB $TRUMP $ICNT $PIEVERSE $BULL solana:WCoRVxGcpiwE6EvtDjXHJq6Kcn4nWT9Ubt1PrJHNAzM $AURA $…",
-          "likes": 1,
-          "reposts": 1,
-          "created_at": "2026-12-02T23:13:11Z"
-        }
-      ]
-    },
-    {
-      "symbol": "AURA",
-      "mint": "6qdzMx4c9rL2X3Ns3SwZ8uEo4zReDPjdXpAEmpo7pump",
-      "mentions": 9,
-      "mentions_prev": 0,
-      "velocity": 9.0,
-      "engagement": 18,
-      "first_seen_at": "2026-12-02T23:12:05Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/AeroLedgerba/status/2128266340230119897",
-          "author": "AeroLedgerba",
-          "text": "$ZRO $FLOP $XTEN $SOLCAT #gfvip #bbvipks4 #memecoin solana:nDZknLvfFRp5rgUHdzTrQsmSY5NKzoavqdLjSHVpump $CYS $UB $TRUMP $ICNT $PIEVERSE $BULL solana:WCoRVxGcpiwE6EvtDjXHJq6Kcn4nWT9Ubt1PrJHNAzM $AURA $…",
-          "likes": 1,
-          "reposts": 1,
-          "created_at": "2026-12-02T23:13:31Z"
-        },
-        {
-          "url": "https://x.com/AeroLedgerba/status/2128266310337351840",
-          "author": "AeroLedgerba",
-          "text": "$ZRO $FLOP $XTEN $SOLCAT #gfvip #bbvipks4 #memecoin $COLLECT base:0x19e8d59ff3d7a31289e0dc04db48d43b02c7ffa6 $UB $TRUMP $ICNT $PIEVERSE $BULL solana:WCoRVxGcpiwE6EvtDjXHJq6Kcn4nWT9Ubt1PrJHNAzM $AURA…",
-          "likes": 1,
-          "reposts": 1,
-          "created_at": "2026-12-02T23:13:24Z"
-        },
-        {
-          "url": "https://x.com/AeroLedgerba/status/2128266254590873877",
-          "author": "AeroLedgerba",
-          "text": "$ZRO $FLOP $XTEN $SOLCAT #gfvip #bbvipks4 #memecoin solana:nDZknLvfFRp5rgUHdzTrQsmSY5NKzoavqdLjSHVpump $CYS $UB $TRUMP $ICNT $PIEVERSE $BULL solana:WCoRVxGcpiwE6EvtDjXHJq6Kcn4nWT9Ubt1PrJHNAzM $AURA $…",
-          "likes": 1,
-          "reposts": 1,
-          "created_at": "2026-12-02T23:13:11Z"
-        }
-      ]
-    },
-    {
-      "symbol": "BALL",
-      "mint": "6qdzMx4c9rL2X3Ns3SwZ8uEo4zReDPjdXpAEmpo7pump",
-      "mentions": 9,
-      "mentions_prev": 0,
-      "velocity": 9.0,
-      "engagement": 18,
-      "first_seen_at": "2026-12-02T23:12:05Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/AeroLedgerba/status/2128266340230119897",
-          "author": "AeroLedgerba",
-          "text": "$ZRO $FLOP $XTEN $SOLCAT #gfvip #bbvipks4 #memecoin solana:nDZknLvfFRp5rgUHdzTrQsmSY5NKzoavqdLjSHVpump $CYS $UB $TRUMP $ICNT $PIEVERSE $BULL solana:WCoRVxGcpiwE6EvtDjXHJq6Kcn4nWT9Ubt1PrJHNAzM $AURA $…",
-          "likes": 1,
-          "reposts": 1,
-          "created_at": "2026-12-02T23:13:31Z"
-        },
-        {
-          "url": "https://x.com/AeroLedgerba/status/2128266310337351840",
-          "author": "AeroLedgerba",
-          "text": "$ZRO $FLOP $XTEN $SOLCAT #gfvip #bbvipks4 #memecoin $COLLECT base:0x19e8d59ff3d7a31289e0dc04db48d43b02c7ffa6 $UB $TRUMP $ICNT $PIEVERSE $BULL solana:WCoRVxGcpiwE6EvtDjXHJq6Kcn4nWT9Ubt1PrJHNAzM $AURA…",
-          "likes": 1,
-          "reposts": 1,
-          "created_at": "2026-12-02T23:13:24Z"
-        },
-        {
-          "url": "https://x.com/AeroLedgerba/status/2128266254590873877",
-          "author": "AeroLedgerba",
-          "text": "$ZRO $FLOP $XTEN $SOLCAT #gfvip #bbvipks4 #memecoin solana:nDZknLvfFRp5rgUHdzTrQsmSY5NKzoavqdLjSHVpump $CYS $UB $TRUMP $ICNT $PIEVERSE $BULL solana:WCoRVxGcpiwE6EvtDjXHJq6Kcn4nWT9Ubt1PrJHNAzM $AURA $…",
-          "likes": 1,
-          "reposts": 1,
-          "created_at": "2026-12-02T23:13:11Z"
-        }
-      ]
-    },
-    {
-      "symbol": "ROYALPOP",
-      "mint": "6qdzMx4c9rL2X3Ns3SwZ8uEo4zReDPjdXpAEmpo7pump",
-      "mentions": 9,
-      "mentions_prev": 0,
-      "velocity": 9.0,
-      "engagement": 18,
-      "first_seen_at": "2026-12-02T23:12:05Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/AeroLedgerba/status/2128266340230119897",
-          "author": "AeroLedgerba",
-          "text": "$ZRO $FLOP $XTEN $SOLCAT #gfvip #bbvipks4 #memecoin solana:nDZknLvfFRp5rgUHdzTrQsmSY5NKzoavqdLjSHVpump $CYS $UB $TRUMP $ICNT $PIEVERSE $BULL solana:WCoRVxGcpiwE6EvtDjXHJq6Kcn4nWT9Ubt1PrJHNAzM $AURA $…",
-          "likes": 1,
-          "reposts": 1,
-          "created_at": "2026-12-02T23:13:31Z"
-        },
-        {
-          "url": "https://x.com/AeroLedgerba/status/2128266310337351840",
-          "author": "AeroLedgerba",
-          "text": "$ZRO $FLOP $XTEN $SOLCAT #gfvip #bbvipks4 #memecoin $COLLECT base:0x19e8d59ff3d7a31289e0dc04db48d43b02c7ffa6 $UB $TRUMP $ICNT $PIEVERSE $BULL solana:WCoRVxGcpiwE6EvtDjXHJq6Kcn4nWT9Ubt1PrJHNAzM $AURA…",
-          "likes": 1,
-          "reposts": 1,
-          "created_at": "2026-12-02T23:13:24Z"
-        },
-        {
-          "url": "https://x.com/AeroLedgerba/status/2128266254590873877",
-          "author": "AeroLedgerba",
-          "text": "$ZRO $FLOP $XTEN $SOLCAT #gfvip #bbvipks4 #memecoin solana:nDZknLvfFRp5rgUHdzTrQsmSY5NKzoavqdLjSHVpump $CYS $UB $TRUMP $ICNT $PIEVERSE $BULL solana:WCoRVxGcpiwE6EvtDjXHJq6Kcn4nWT9Ubt1PrJHNAzM $AURA $…",
-          "likes": 1,
-          "reposts": 1,
-          "created_at": "2026-12-02T23:13:11Z"
-        }
-      ]
-    },
-    {
-      "symbol": "QQQ",
-      "mint": "6qdzMx4c9rL2X3Ns3SwZ8uEo4zReDPjdXpAEmpo7pump",
-      "mentions": 9,
-      "mentions_prev": 0,
-      "velocity": 9.0,
-      "engagement": 18,
-      "first_seen_at": "2026-12-02T23:12:05Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/AeroLedgerba/status/2128266340230119897",
-          "author": "AeroLedgerba",
-          "text": "$ZRO $FLOP $XTEN $SOLCAT #gfvip #bbvipks4 #memecoin solana:nDZknLvfFRp5rgUHdzTrQsmSY5NKzoavqdLjSHVpump $CYS $UB $TRUMP $ICNT $PIEVERSE $BULL solana:WCoRVxGcpiwE6EvtDjXHJq6Kcn4nWT9Ubt1PrJHNAzM $AURA $…",
-          "likes": 1,
-          "reposts": 1,
-          "created_at": "2026-12-02T23:13:31Z"
-        },
-        {
-          "url": "https://x.com/AeroLedgerba/status/2128266310337351840",
-          "author": "AeroLedgerba",
-          "text": "$ZRO $FLOP $XTEN $SOLCAT #gfvip #bbvipks4 #memecoin $COLLECT base:0x19e8d59ff3d7a31289e0dc04db48d43b02c7ffa6 $UB $TRUMP $ICNT $PIEVERSE $BULL solana:WCoRVxGcpiwE6EvtDjXHJq6Kcn4nWT9Ubt1PrJHNAzM $AURA…",
-          "likes": 1,
-          "reposts": 1,
-          "created_at": "2026-12-02T23:13:24Z"
-        },
-        {
-          "url": "https://x.com/AeroLedgerba/status/2128266254590873877",
-          "author": "AeroLedgerba",
-          "text": "$ZRO $FLOP $XTEN $SOLCAT #gfvip #bbvipks4 #memecoin solana:nDZknLvfFRp5rgUHdzTrQsmSY5NKzoavqdLjSHVpump $CYS $UB $TRUMP $ICNT $PIEVERSE $BULL solana:WCoRVxGcpiwE6EvtDjXHJq6Kcn4nWT9Ubt1PrJHNAzM $AURA $…",
-          "likes": 1,
-          "reposts": 1,
-          "created_at": "2026-12-02T23:13:11Z"
-        }
-      ]
-    },
-    {
-      "symbol": "WOJAK",
-      "mint": "6qdzMx4c9rL2X3Ns3SwZ8uEo4zReDPjdXpAEmpo7pump",
-      "mentions": 9,
-      "mentions_prev": 0,
-      "velocity": 9.0,
-      "engagement": 18,
-      "first_seen_at": "2026-12-02T23:12:05Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/AeroLedgerba/status/2128266340230119897",
-          "author": "AeroLedgerba",
-          "text": "$ZRO $FLOP $XTEN $SOLCAT #gfvip #bbvipks4 #memecoin solana:nDZknLvfFRp5rgUHdzTrQsmSY5NKzoavqdLjSHVpump $CYS $UB $TRUMP $ICNT $PIEVERSE $BULL solana:WCoRVxGcpiwE6EvtDjXHJq6Kcn4nWT9Ubt1PrJHNAzM $AURA $…",
-          "likes": 1,
-          "reposts": 1,
-          "created_at": "2026-12-02T23:13:31Z"
-        },
-        {
-          "url": "https://x.com/AeroLedgerba/status/2128266310337351840",
-          "author": "AeroLedgerba",
-          "text": "$ZRO $FLOP $XTEN $SOLCAT #gfvip #bbvipks4 #memecoin $COLLECT base:0x19e8d59ff3d7a31289e0dc04db48d43b02c7ffa6 $UB $TRUMP $ICNT $PIEVERSE $BULL solana:WCoRVxGcpiwE6EvtDjXHJq6Kcn4nWT9Ubt1PrJHNAzM $AURA…",
-          "likes": 1,
-          "reposts": 1,
-          "created_at": "2026-12-02T23:13:24Z"
-        },
-        {
-          "url": "https://x.com/AeroLedgerba/status/2128266254590873877",
-          "author": "AeroLedgerba",
-          "text": "$ZRO $FLOP $XTEN $SOLCAT #gfvip #bbvipks4 #memecoin solana:nDZknLvfFRp5rgUHdzTrQsmSY5NKzoavqdLjSHVpump $CYS $UB $TRUMP $ICNT $PIEVERSE $BULL solana:WCoRVxGcpiwE6EvtDjXHJq6Kcn4nWT9Ubt1PrJHNAzM $AURA $…",
-          "likes": 1,
-          "reposts": 1,
-          "created_at": "2026-12-02T23:13:11Z"
-        }
-      ]
-    },
-    {
-      "symbol": "MAGA",
-      "mint": "6qdzMx4c9rL2X3Ns3SwZ8uEo4zReDPjdXpAEmpo7pump",
-      "mentions": 9,
-      "mentions_prev": 0,
-      "velocity": 9.0,
-      "engagement": 18,
-      "first_seen_at": "2026-12-02T23:12:05Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/AeroLedgerba/status/2128266340230119897",
-          "author": "AeroLedgerba",
-          "text": "$ZRO $FLOP $XTEN $SOLCAT #gfvip #bbvipks4 #memecoin solana:nDZknLvfFRp5rgUHdzTrQsmSY5NKzoavqdLjSHVpump $CYS $UB $TRUMP $ICNT $PIEVERSE $BULL solana:WCoRVxGcpiwE6EvtDjXHJq6Kcn4nWT9Ubt1PrJHNAzM $AURA $…",
-          "likes": 1,
-          "reposts": 1,
-          "created_at": "2026-12-02T23:13:31Z"
-        },
-        {
-          "url": "https://x.com/AeroLedgerba/status/2128266310337351840",
-          "author": "AeroLedgerba",
-          "text": "$ZRO $FLOP $XTEN $SOLCAT #gfvip #bbvipks4 #memecoin $COLLECT base:0x19e8d59ff3d7a31289e0dc04db48d43b02c7ffa6 $UB $TRUMP $ICNT $PIEVERSE $BULL solana:WCoRVxGcpiwE6EvtDjXHJq6Kcn4nWT9Ubt1PrJHNAzM $AURA…",
-          "likes": 1,
-          "reposts": 1,
-          "created_at": "2026-12-02T23:13:24Z"
-        },
-        {
-          "url": "https://x.com/AeroLedgerba/status/2128266254590873877",
-          "author": "AeroLedgerba",
-          "text": "$ZRO $FLOP $XTEN $SOLCAT #gfvip #bbvipks4 #memecoin solana:nDZknLvfFRp5rgUHdzTrQsmSY5NKzoavqdLjSHVpump $CYS $UB $TRUMP $ICNT $PIEVERSE $BULL solana:WCoRVxGcpiwE6EvtDjXHJq6Kcn4nWT9Ubt1PrJHNAzM $AURA $…",
-          "likes": 1,
-          "reposts": 1,
-          "created_at": "2026-12-02T23:13:11Z"
-        }
-      ]
-    },
-    {
-      "symbol": "YUNC",
-      "mint": "6qdzMx4c9rL2X3Ns3SwZ8uEo4zReDPjdXpAEmpo7pump",
-      "mentions": 9,
-      "mentions_prev": 0,
-      "velocity": 9.0,
-      "engagement": 18,
-      "first_seen_at": "2026-12-02T23:12:05Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/AeroLedgerba/status/2128266340230119897",
-          "author": "AeroLedgerba",
-          "text": "$ZRO $FLOP $XTEN $SOLCAT #gfvip #bbvipks4 #memecoin solana:nDZknLvfFRp5rgUHdzTrQsmSY5NKzoavqdLjSHVpump $CYS $UB $TRUMP $ICNT $PIEVERSE $BULL solana:WCoRVxGcpiwE6EvtDjXHJq6Kcn4nWT9Ubt1PrJHNAzM $AURA $…",
-          "likes": 1,
-          "reposts": 1,
-          "created_at": "2026-12-02T23:13:31Z"
-        },
-        {
-          "url": "https://x.com/AeroLedgerba/status/2128266310337351840",
-          "author": "AeroLedgerba",
-          "text": "$ZRO $FLOP $XTEN $SOLCAT #gfvip #bbvipks4 #memecoin $COLLECT base:0x19e8d59ff3d7a31289e0dc04db48d43b02c7ffa6 $UB $TRUMP $ICNT $PIEVERSE $BULL solana:WCoRVxGcpiwE6EvtDjXHJq6Kcn4nWT9Ubt1PrJHNAzM $AURA…",
-          "likes": 1,
-          "reposts": 1,
-          "created_at": "2026-12-02T23:13:24Z"
-        },
-        {
-          "url": "https://x.com/AeroLedgerba/status/2128266254590873877",
-          "author": "AeroLedgerba",
-          "text": "$ZRO $FLOP $XTEN $SOLCAT #gfvip #bbvipks4 #memecoin solana:nDZknLvfFRp5rgUHdzTrQsmSY5NKzoavqdLjSHVpump $CYS $UB $TRUMP $ICNT $PIEVERSE $BULL solana:WCoRVxGcpiwE6EvtDjXHJq6Kcn4nWT9Ubt1PrJHNAzM $AURA $…",
-          "likes": 1,
-          "reposts": 1,
-          "created_at": "2026-12-02T23:13:11Z"
-        }
-      ]
-    },
-    {
-      "symbol": "FISH",
-      "mint": "6qdzMx4c9rL2X3Ns3SwZ8uEo4zReDPjdXpAEmpo7pump",
-      "mentions": 9,
-      "mentions_prev": 0,
-      "velocity": 9.0,
-      "engagement": 18,
-      "first_seen_at": "2026-12-02T23:12:05Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/AeroLedgerba/status/2128266340230119897",
-          "author": "AeroLedgerba",
-          "text": "$ZRO $FLOP $XTEN $SOLCAT #gfvip #bbvipks4 #memecoin solana:nDZknLvfFRp5rgUHdzTrQsmSY5NKzoavqdLjSHVpump $CYS $UB $TRUMP $ICNT $PIEVERSE $BULL solana:WCoRVxGcpiwE6EvtDjXHJq6Kcn4nWT9Ubt1PrJHNAzM $AURA $…",
-          "likes": 1,
-          "reposts": 1,
-          "created_at": "2026-12-02T23:13:31Z"
-        },
-        {
-          "url": "https://x.com/AeroLedgerba/status/2128266310337351840",
-          "author": "AeroLedgerba",
-          "text": "$ZRO $FLOP $XTEN $SOLCAT #gfvip #bbvipks4 #memecoin $COLLECT base:0x19e8d59ff3d7a31289e0dc04db48d43b02c7ffa6 $UB $TRUMP $ICNT $PIEVERSE $BULL solana:WCoRVxGcpiwE6EvtDjXHJq6Kcn4nWT9Ubt1PrJHNAzM $AURA…",
-          "likes": 1,
-          "reposts": 1,
-          "created_at": "2026-12-02T23:13:24Z"
-        },
-        {
-          "url": "https://x.com/AeroLedgerba/status/2128266254590873877",
-          "author": "AeroLedgerba",
-          "text": "$ZRO $FLOP $XTEN $SOLCAT #gfvip #bbvipks4 #memecoin solana:nDZknLvfFRp5rgUHdzTrQsmSY5NKzoavqdLjSHVpump $CYS $UB $TRUMP $ICNT $PIEVERSE $BULL solana:WCoRVxGcpiwE6EvtDjXHJq6Kcn4nWT9Ubt1PrJHNAzM $AURA $…",
-          "likes": 1,
-          "reposts": 1,
-          "created_at": "2026-12-02T23:13:11Z"
-        }
-      ]
-    },
-    {
-      "symbol": "BP",
-      "mint": "6qdzMx4c9rL2X3Ns3SwZ8uEo4zReDPjdXpAEmpo7pump",
-      "mentions": 9,
-      "mentions_prev": 0,
-      "velocity": 9.0,
-      "engagement": 18,
-      "first_seen_at": "2026-12-02T23:12:05Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/AeroLedgerba/status/2128266340230119897",
-          "author": "AeroLedgerba",
-          "text": "$ZRO $FLOP $XTEN $SOLCAT #gfvip #bbvipks4 #memecoin solana:nDZknLvfFRp5rgUHdzTrQsmSY5NKzoavqdLjSHVpump $CYS $UB $TRUMP $ICNT $PIEVERSE $BULL solana:WCoRVxGcpiwE6EvtDjXHJq6Kcn4nWT9Ubt1PrJHNAzM $AURA $…",
-          "likes": 1,
-          "reposts": 1,
-          "created_at": "2026-12-02T23:13:31Z"
-        },
-        {
-          "url": "https://x.com/AeroLedgerba/status/2128266310337351840",
-          "author": "AeroLedgerba",
-          "text": "$ZRO $FLOP $XTEN $SOLCAT #gfvip #bbvipks4 #memecoin $COLLECT base:0x19e8d59ff3d7a31289e0dc04db48d43b02c7ffa6 $UB $TRUMP $ICNT $PIEVERSE $BULL solana:WCoRVxGcpiwE6EvtDjXHJq6Kcn4nWT9Ubt1PrJHNAzM $AURA…",
-          "likes": 1,
-          "reposts": 1,
-          "created_at": "2026-12-02T23:13:24Z"
-        },
-        {
-          "url": "https://x.com/AeroLedgerba/status/2128266254590873877",
-          "author": "AeroLedgerba",
-          "text": "$ZRO $FLOP $XTEN $SOLCAT #gfvip #bbvipks4 #memecoin solana:nDZknLvfFRp5rgUHdzTrQsmSY5NKzoavqdLjSHVpump $CYS $UB $TRUMP $ICNT $PIEVERSE $BULL solana:WCoRVxGcpiwE6EvtDjXHJq6Kcn4nWT9Ubt1PrJHNAzM $AURA $…",
-          "likes": 1,
-          "reposts": 1,
-          "created_at": "2026-12-02T23:13:11Z"
-        }
-      ]
-    },
-    {
-      "symbol": "WORLD",
-      "mint": "6qdzMx4c9rL2X3Ns3SwZ8uEo4zReDPjdXpAEmpo7pump",
-      "mentions": 9,
-      "mentions_prev": 0,
-      "velocity": 9.0,
-      "engagement": 18,
-      "first_seen_at": "2026-12-02T23:12:05Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/AeroLedgerba/status/2128266340230119897",
-          "author": "AeroLedgerba",
-          "text": "$ZRO $FLOP $XTEN $SOLCAT #gfvip #bbvipks4 #memecoin solana:nDZknLvfFRp5rgUHdzTrQsmSY5NKzoavqdLjSHVpump $CYS $UB $TRUMP $ICNT $PIEVERSE $BULL solana:WCoRVxGcpiwE6EvtDjXHJq6Kcn4nWT9Ubt1PrJHNAzM $AURA $…",
-          "likes": 1,
-          "reposts": 1,
-          "created_at": "2026-12-02T23:13:31Z"
-        },
-        {
-          "url": "https://x.com/AeroLedgerba/status/2128266310337351840",
-          "author": "AeroLedgerba",
-          "text": "$ZRO $FLOP $XTEN $SOLCAT #gfvip #bbvipks4 #memecoin $COLLECT base:0x19e8d59ff3d7a31289e0dc04db48d43b02c7ffa6 $UB $TRUMP $ICNT $PIEVERSE $BULL solana:WCoRVxGcpiwE6EvtDjXHJq6Kcn4nWT9Ubt1PrJHNAzM $AURA…",
-          "likes": 1,
-          "reposts": 1,
-          "created_at": "2026-12-02T23:13:24Z"
-        },
-        {
-          "url": "https://x.com/AeroLedgerba/status/2128266254590873877",
-          "author": "AeroLedgerba",
-          "text": "$ZRO $FLOP $XTEN $SOLCAT #gfvip #bbvipks4 #memecoin solana:nDZknLvfFRp5rgUHdzTrQsmSY5NKzoavqdLjSHVpump $CYS $UB $TRUMP $ICNT $PIEVERSE $BULL solana:WCoRVxGcpiwE6EvtDjXHJq6Kcn4nWT9Ubt1PrJHNAzM $AURA $…",
-          "likes": 1,
-          "reposts": 1,
-          "created_at": "2026-12-02T23:13:11Z"
-        }
-      ]
-    },
-    {
-      "symbol": "BURNIE",
-      "mint": "6qdzMx4c9rL2X3Ns3SwZ8uEo4zReDPjdXpAEmpo7pump",
-      "mentions": 9,
-      "mentions_prev": 0,
-      "velocity": 9.0,
-      "engagement": 18,
-      "first_seen_at": "2026-12-02T23:12:05Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/AeroLedgerba/status/2128266340230119897",
-          "author": "AeroLedgerba",
-          "text": "$ZRO $FLOP $XTEN $SOLCAT #gfvip #bbvipks4 #memecoin solana:nDZknLvfFRp5rgUHdzTrQsmSY5NKzoavqdLjSHVpump $CYS $UB $TRUMP $ICNT $PIEVERSE $BULL solana:WCoRVxGcpiwE6EvtDjXHJq6Kcn4nWT9Ubt1PrJHNAzM $AURA $…",
-          "likes": 1,
-          "reposts": 1,
-          "created_at": "2026-12-02T23:13:31Z"
-        },
-        {
-          "url": "https://x.com/AeroLedgerba/status/2128266310337351840",
-          "author": "AeroLedgerba",
-          "text": "$ZRO $FLOP $XTEN $SOLCAT #gfvip #bbvipks4 #memecoin $COLLECT base:0x19e8d59ff3d7a31289e0dc04db48d43b02c7ffa6 $UB $TRUMP $ICNT $PIEVERSE $BULL solana:WCoRVxGcpiwE6EvtDjXHJq6Kcn4nWT9Ubt1PrJHNAzM $AURA…",
-          "likes": 1,
-          "reposts": 1,
-          "created_at": "2026-12-02T23:13:24Z"
-        },
-        {
-          "url": "https://x.com/AeroLedgerba/status/2128266254590873877",
-          "author": "AeroLedgerba",
-          "text": "$ZRO $FLOP $XTEN $SOLCAT #gfvip #bbvipks4 #memecoin solana:nDZknLvfFRp5rgUHdzTrQsmSY5NKzoavqdLjSHVpump $CYS $UB $TRUMP $ICNT $PIEVERSE $BULL solana:WCoRVxGcpiwE6EvtDjXHJq6Kcn4nWT9Ubt1PrJHNAzM $AURA $…",
-          "likes": 1,
-          "reposts": 1,
-          "created_at": "2026-12-02T23:13:11Z"
-        }
-      ]
-    },
-    {
-      "symbol": "TROLL",
-      "mint": "6qdzMx4c9rL2X3Ns3SwZ8uEo4zReDPjdXpAEmpo7pump",
-      "mentions": 9,
-      "mentions_prev": 0,
-      "velocity": 9.0,
-      "engagement": 18,
-      "first_seen_at": "2026-12-02T23:12:05Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/AeroLedgerba/status/2128266340230119897",
-          "author": "AeroLedgerba",
-          "text": "$ZRO $FLOP $XTEN $SOLCAT #gfvip #bbvipks4 #memecoin solana:nDZknLvfFRp5rgUHdzTrQsmSY5NKzoavqdLjSHVpump $CYS $UB $TRUMP $ICNT $PIEVERSE $BULL solana:WCoRVxGcpiwE6EvtDjXHJq6Kcn4nWT9Ubt1PrJHNAzM $AURA $…",
-          "likes": 1,
-          "reposts": 1,
-          "created_at": "2026-12-02T23:13:31Z"
-        },
-        {
-          "url": "https://x.com/AeroLedgerba/status/2128266310337351840",
-          "author": "AeroLedgerba",
-          "text": "$ZRO $FLOP $XTEN $SOLCAT #gfvip #bbvipks4 #memecoin $COLLECT base:0x19e8d59ff3d7a31289e0dc04db48d43b02c7ffa6 $UB $TRUMP $ICNT $PIEVERSE $BULL solana:WCoRVxGcpiwE6EvtDjXHJq6Kcn4nWT9Ubt1PrJHNAzM $AURA…",
-          "likes": 1,
-          "reposts": 1,
-          "created_at": "2026-12-02T23:13:24Z"
-        },
-        {
-          "url": "https://x.com/AeroLedgerba/status/2128266254590873877",
-          "author": "AeroLedgerba",
-          "text": "$ZRO $FLOP $XTEN $SOLCAT #gfvip #bbvipks4 #memecoin solana:nDZknLvfFRp5rgUHdzTrQsmSY5NKzoavqdLjSHVpump $CYS $UB $TRUMP $ICNT $PIEVERSE $BULL solana:WCoRVxGcpiwE6EvtDjXHJq6Kcn4nWT9Ubt1PrJHNAzM $AURA $…",
-          "likes": 1,
-          "reposts": 1,
-          "created_at": "2026-12-02T23:13:11Z"
-        }
-      ]
-    },
-    {
-      "symbol": "JOTCHUA",
-      "mint": "6qdzMx4c9rL2X3Ns3SwZ8uEo4zReDPjdXpAEmpo7pump",
-      "mentions": 9,
-      "mentions_prev": 0,
-      "velocity": 9.0,
-      "engagement": 18,
-      "first_seen_at": "2026-12-02T23:12:05Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/AeroLedgerba/status/2128266340230119897",
-          "author": "AeroLedgerba",
-          "text": "$ZRO $FLOP $XTEN $SOLCAT #gfvip #bbvipks4 #memecoin solana:nDZknLvfFRp5rgUHdzTrQsmSY5NKzoavqdLjSHVpump $CYS $UB $TRUMP $ICNT $PIEVERSE $BULL solana:WCoRVxGcpiwE6EvtDjXHJq6Kcn4nWT9Ubt1PrJHNAzM $AURA $…",
-          "likes": 1,
-          "reposts": 1,
-          "created_at": "2026-12-02T23:13:31Z"
-        },
-        {
-          "url": "https://x.com/AeroLedgerba/status/2128266310337351840",
-          "author": "AeroLedgerba",
-          "text": "$ZRO $FLOP $XTEN $SOLCAT #gfvip #bbvipks4 #memecoin $COLLECT base:0x19e8d59ff3d7a31289e0dc04db48d43b02c7ffa6 $UB $TRUMP $ICNT $PIEVERSE $BULL solana:WCoRVxGcpiwE6EvtDjXHJq6Kcn4nWT9Ubt1PrJHNAzM $AURA…",
-          "likes": 1,
-          "reposts": 1,
-          "created_at": "2026-12-02T23:13:24Z"
-        },
-        {
-          "url": "https://x.com/AeroLedgerba/status/2128266254590873877",
-          "author": "AeroLedgerba",
-          "text": "$ZRO $FLOP $XTEN $SOLCAT #gfvip #bbvipks4 #memecoin solana:nDZknLvfFRp5rgUHdzTrQsmSY5NKzoavqdLjSHVpump $CYS $UB $TRUMP $ICNT $PIEVERSE $BULL solana:WCoRVxGcpiwE6EvtDjXHJq6Kcn4nWT9Ubt1PrJHNAzM $AURA $…",
-          "likes": 1,
-          "reposts": 1,
-          "created_at": "2026-12-02T23:13:11Z"
-        }
-      ]
-    },
-    {
-      "symbol": "TRIPLET",
-      "mint": "6qdzMx4c9rL2X3Ns3SwZ8uEo4zReDPjdXpAEmpo7pump",
-      "mentions": 9,
-      "mentions_prev": 0,
-      "velocity": 9.0,
-      "engagement": 18,
-      "first_seen_at": "2026-12-02T23:12:05Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/AeroLedgerba/status/2128266340230119897",
-          "author": "AeroLedgerba",
-          "text": "$ZRO $FLOP $XTEN $SOLCAT #gfvip #bbvipks4 #memecoin solana:nDZknLvfFRp5rgUHdzTrQsmSY5NKzoavqdLjSHVpump $CYS $UB $TRUMP $ICNT $PIEVERSE $BULL solana:WCoRVxGcpiwE6EvtDjXHJq6Kcn4nWT9Ubt1PrJHNAzM $AURA $…",
-          "likes": 1,
-          "reposts": 1,
-          "created_at": "2026-12-02T23:13:31Z"
-        },
-        {
-          "url": "https://x.com/AeroLedgerba/status/2128266310337351840",
-          "author": "AeroLedgerba",
-          "text": "$ZRO $FLOP $XTEN $SOLCAT #gfvip #bbvipks4 #memecoin $COLLECT base:0x19e8d59ff3d7a31289e0dc04db48d43b02c7ffa6 $UB $TRUMP $ICNT $PIEVERSE $BULL solana:WCoRVxGcpiwE6EvtDjXHJq6Kcn4nWT9Ubt1PrJHNAzM $AURA…",
-          "likes": 1,
-          "reposts": 1,
-          "created_at": "2026-12-02T23:13:24Z"
-        },
-        {
-          "url": "https://x.com/AeroLedgerba/status/2128266254590873877",
-          "author": "AeroLedgerba",
-          "text": "$ZRO $FLOP $XTEN $SOLCAT #gfvip #bbvipks4 #memecoin solana:nDZknLvfFRp5rgUHdzTrQsmSY5NKzoavqdLjSHVpump $CYS $UB $TRUMP $ICNT $PIEVERSE $BULL solana:WCoRVxGcpiwE6EvtDjXHJq6Kcn4nWT9Ubt1PrJHNAzM $AURA $…",
-          "likes": 1,
-          "reposts": 1,
-          "created_at": "2026-12-02T23:13:11Z"
-        }
-      ]
-    },
-    {
-      "symbol": "FLOP",
-      "mint": "6qdzMx4c9rL2X3Ns3SwZ8uEo4zReDPjdXpAEmpo7pump",
-      "mentions": 8,
-      "mentions_prev": 0,
-      "velocity": 8.0,
-      "engagement": 16,
-      "first_seen_at": "2026-12-02T23:12:19Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/AeroLedgerba/status/2128266340230119897",
-          "author": "AeroLedgerba",
-          "text": "$ZRO $FLOP $XTEN $SOLCAT #gfvip #bbvipks4 #memecoin solana:nDZknLvfFRp5rgUHdzTrQsmSY5NKzoavqdLjSHVpump $CYS $UB $TRUMP $ICNT $PIEVERSE $BULL solana:WCoRVxGcpiwE6EvtDjXHJq6Kcn4nWT9Ubt1PrJHNAzM $AURA $…",
-          "likes": 1,
-          "reposts": 1,
-          "created_at": "2026-12-02T23:13:31Z"
-        },
-        {
-          "url": "https://x.com/AeroLedgerba/status/2128266310337351840",
-          "author": "AeroLedgerba",
-          "text": "$ZRO $FLOP $XTEN $SOLCAT #gfvip #bbvipks4 #memecoin $COLLECT base:0x19e8d59ff3d7a31289e0dc04db48d43b02c7ffa6 $UB $TRUMP $ICNT $PIEVERSE $BULL solana:WCoRVxGcpiwE6EvtDjXHJq6Kcn4nWT9Ubt1PrJHNAzM $AURA…",
-          "likes": 1,
-          "reposts": 1,
-          "created_at": "2026-12-02T23:13:24Z"
-        },
-        {
-          "url": "https://x.com/AeroLedgerba/status/2128266254590873877",
-          "author": "AeroLedgerba",
-          "text": "$ZRO $FLOP $XTEN $SOLCAT #gfvip #bbvipks4 #memecoin solana:nDZknLvfFRp5rgUHdzTrQsmSY5NKzoavqdLjSHVpump $CYS $UB $TRUMP $ICNT $PIEVERSE $BULL solana:WCoRVxGcpiwE6EvtDjXHJq6Kcn4nWT9Ubt1PrJHNAzM $AURA $…",
-          "likes": 1,
-          "reposts": 1,
-          "created_at": "2026-12-02T23:13:11Z"
-        }
-      ]
-    },
-    {
-      "symbol": "MOONMAN",
-      "mint": "2NKSnoNPoysEdBop4xpYZtkXTWXhPJYaVaRmKuRapump",
-      "mentions": 5,
-      "mentions_prev": 0,
-      "velocity": 5.0,
-      "engagement": 2,
-      "first_seen_at": "2026-12-02T23:10:22Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/EarlyChad_/status/2128266410375999787",
-          "author": "EarlyChad_",
-          "text": "$MOONMAN — $29K MC 🚀📈 👀 Eyes on this one. 🔥 Don’t sleep on it. CA: 2NKSnoNPoysEdBop4xpYZtkXTWXhPJYaVaRmKuRapump #Solana #CryptoAlpha #Memecoin #Degen #bbvpicks4 https://t.co/p7k2wgUsVg",
-          "likes": 1,
-          "reposts": 0,
-          "created_at": "2026-12-02T23:13:48Z"
-        },
-        {
-          "url": "https://x.com/MEMECHAD004/status/2128266273230569534",
-          "author": "MEMECHAD004",
-          "text": "AMAZING 6x profit up on my call on $MOONMAN Ca.... 2NKSnoNPoysEdBop4xpYZtkXTWXhPJYaVaRmKuRapump #memecoin #solana #Degen https://t.co/gSSuI7urjQ https://t.co/mvCzkorw56",
-          "likes": 1,
-          "reposts": 0,
-          "created_at": "2026-12-02T23:13:15Z"
-        },
-        {
-          "url": "https://x.com/_Shonsol/status/2128266468991041652",
-          "author": "_Shonsol",
-          "text": "Watch your entry $MoonMan Gamble for now CA: 2NKSnoNPoysEdBop4xpYZtkXTWXhPJYaVaRmKuRapump #Solana #memecoin #memecoin1000x https://t.co/3j5j2R0YrZ",
+          "url": "https://x.com/PEETEE1SEE/status/2128267556138127716",
+          "author": "PEETEE1SEE",
+          "text": "@Whale___SOLL Early gem on https://t.co/sGT2t6fml8! 👀🔥 $POMMY — Road to 500K MC! ​✅ Mint &amp; Freeze Revoked ✅ Transparent Dev (0.04%) 🌱 Pure Community Vibe ​CA: 4zNeDakfioEjZrQJ5sm9YMdUHAHkeSyu9opF…",
           "likes": 0,
           "reposts": 0,
-          "created_at": "2026-12-02T23:14:02Z"
-        }
-      ]
-    },
-    {
-      "symbol": "CYS",
-      "mint": "nDZknLvfFRp5rgUHdzTrQsmSY5NKzoavqdLjSHVpump",
-      "mentions": 4,
-      "mentions_prev": 0,
-      "velocity": 4.0,
-      "engagement": 8,
-      "first_seen_at": "2026-12-02T23:12:27Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/AeroLedgerba/status/2128266340230119897",
-          "author": "AeroLedgerba",
-          "text": "$ZRO $FLOP $XTEN $SOLCAT #gfvip #bbvipks4 #memecoin solana:nDZknLvfFRp5rgUHdzTrQsmSY5NKzoavqdLjSHVpump $CYS $UB $TRUMP $ICNT $PIEVERSE $BULL solana:WCoRVxGcpiwE6EvtDjXHJq6Kcn4nWT9Ubt1PrJHNAzM $AURA $…",
-          "likes": 1,
-          "reposts": 1,
-          "created_at": "2026-12-02T23:13:31Z"
+          "created_at": "2026-12-02T23:18:21Z"
         },
         {
-          "url": "https://x.com/AeroLedgerba/status/2128266254590873877",
-          "author": "AeroLedgerba",
-          "text": "$ZRO $FLOP $XTEN $SOLCAT #gfvip #bbvipks4 #memecoin solana:nDZknLvfFRp5rgUHdzTrQsmSY5NKzoavqdLjSHVpump $CYS $UB $TRUMP $ICNT $PIEVERSE $BULL solana:WCoRVxGcpiwE6EvtDjXHJq6Kcn4nWT9Ubt1PrJHNAzM $AURA $…",
-          "likes": 1,
-          "reposts": 1,
-          "created_at": "2026-12-02T23:13:11Z"
+          "url": "https://x.com/PEETEE1SEE/status/2128267335907852308",
+          "author": "PEETEE1SEE",
+          "text": "@PumpfunEco @moonshot_m1 Early gem on https://t.co/sGT2t6fml8! 👀🔥 $POMMY — Road to 500K MC! ​✅ Mint &amp; Freeze Revoked ✅ Transparent Dev (0.04%) 🌱 Pure Community Vibe ​CA: 4zNeDakfioEjZrQJ5sm9YMdUH…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-02T23:17:28Z"
         },
         {
-          "url": "https://x.com/AeroLedgerba/status/2128266168498536465",
-          "author": "AeroLedgerba",
-          "text": "$ZRO $FLOP $XTEN $SOLCAT #gfvip #bbvipks4 #memecoin solana:nDZknLvfFRp5rgUHdzTrQsmSY5NKzoavqdLjSHVpump $CYS $UB $TRUMP $ICNT $PIEVERSE $BULL solana:WCoRVxGcpiwE6EvtDjXHJq6Kcn4nWT9Ubt1PrJHNAzM $AURA $…",
-          "likes": 1,
-          "reposts": 1,
-          "created_at": "2026-12-02T23:12:50Z"
-        }
-      ]
-    },
-    {
-      "symbol": "COLLECT",
-      "mint": "6qdzMx4c9rL2X3Ns3SwZ8uEo4zReDPjdXpAEmpo7pump",
-      "mentions": 4,
-      "mentions_prev": 0,
-      "velocity": 4.0,
-      "engagement": 8,
-      "first_seen_at": "2026-12-02T23:12:19Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/AeroLedgerba/status/2128266310337351840",
-          "author": "AeroLedgerba",
-          "text": "$ZRO $FLOP $XTEN $SOLCAT #gfvip #bbvipks4 #memecoin $COLLECT base:0x19e8d59ff3d7a31289e0dc04db48d43b02c7ffa6 $UB $TRUMP $ICNT $PIEVERSE $BULL solana:WCoRVxGcpiwE6EvtDjXHJq6Kcn4nWT9Ubt1PrJHNAzM $AURA…",
-          "likes": 1,
-          "reposts": 1,
-          "created_at": "2026-12-02T23:13:24Z"
-        },
-        {
-          "url": "https://x.com/AeroLedgerba/status/2128266225532686504",
-          "author": "AeroLedgerba",
-          "text": "$ZRO $FLOP $XTEN $SOLCAT #gfvip #bbvipks4 #memecoin $COLLECT base:0x19e8d59ff3d7a31289e0dc04db48d43b02c7ffa6 $UB $TRUMP $ICNT $PIEVERSE $BULL solana:WCoRVxGcpiwE6EvtDjXHJq6Kcn4nWT9Ubt1PrJHNAzM $AURA…",
-          "likes": 1,
-          "reposts": 1,
-          "created_at": "2026-12-02T23:13:04Z"
-        },
-        {
-          "url": "https://x.com/AeroLedgerba/status/2128266140640268463",
-          "author": "AeroLedgerba",
-          "text": "$ZRO $FLOP $XTEN $SOLCAT #gfvip #bbvipks4 #memecoin $COLLECT base:0x19e8d59ff3d7a31289e0dc04db48d43b02c7ffa6 $UB $TRUMP $ICNT $PIEVERSE $BULL solana:WCoRVxGcpiwE6EvtDjXHJq6Kcn4nWT9Ubt1PrJHNAzM $AURA…",
-          "likes": 1,
-          "reposts": 1,
-          "created_at": "2026-12-02T23:12:43Z"
+          "url": "https://x.com/PEETEE1SEE/status/2128267162406334697",
+          "author": "PEETEE1SEE",
+          "text": "@phantom Early gem on https://t.co/sGT2t6fml8! 👀🔥 $POMMY — Road to 500K MC! ​✅ Mint &amp; Freeze Revoked ✅ Transparent Dev (0.04%) 🌱 Pure Community Vibe ​CA: 4zNeDakfioEjZrQJ5sm9YMdUHAHkeSyu9opFnKAWp…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-02T23:16:47Z"
         }
       ]
     },
     {
       "symbol": "GIGAPILL",
       "mint": "7pUEvMgHXN9osYrNQSQWXLZKYShafmnfrzWEE9Xrpump",
-      "mentions": 2,
-      "mentions_prev": 0,
-      "velocity": 2.0,
-      "engagement": 2,
+      "mentions": 5,
+      "mentions_prev": 2,
+      "velocity": 2.5,
+      "engagement": 4,
       "first_seen_at": "2026-12-02T23:09:45Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
-          "url": "https://x.com/gigapillonsol/status/2128265580792975793",
-          "author": "gigapillonsol",
-          "text": "The lab was just the prologue. 🟢 Next chapter: The Legend of $GIGAPILL. Same grin. Bigger ruins. https://t.co/smA93eX7ms #GIGAPILL #Solana #Memecoin https://t.co/YD3j0wYcx3",
+          "url": "https://x.com/EarlyChad_/status/2128267651638268252",
+          "author": "EarlyChad_",
+          "text": "$10K → $166K MC = 16.6x 🚀 My $GIGAPILL call. Called early. Momentum followed. 🔥 Keep watching — the next move could be bigger. 👀 CA: 7pUEvMgHXN9osYrNQSQWXLZKYShafmnfrzWEE9Xrpump #Solana #SolanaMemeco…",
           "likes": 1,
-          "reposts": 1,
-          "created_at": "2026-12-02T23:10:30Z"
+          "reposts": 0,
+          "created_at": "2026-12-02T23:18:44Z"
         },
         {
-          "url": "https://x.com/Gwendolyn_zwart/status/2128265392477065697",
-          "author": "Gwendolyn_zwart",
-          "text": "🫡 Aped $GIGAPILL off pumpfun at 64K. 211K now — 3X realized. Easy money. called it 24m ago who else aped at 64K? CA: 7pUEvMgHXN9osYrNQSQWXLZKYShafmnfrzWEE9Xrpump ape in: https://t.co/JGKkcOG57X https…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-02T23:09:45Z"
-        }
-      ]
-    },
-    {
-      "symbol": "HAVEN",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 2,
-      "first_seen_at": "2026-12-02T23:08:16Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/havenhlXYZ/status/2128265017485144512",
-          "author": "havenhlXYZ",
-          "text": "Haven went live today. Everything that shipped: - Fair launches on Elysium with a 5-minute opening window. Everyone pays one price, and each wallet is capped at 2%. - The first launchpad to automate…",
-          "likes": 2,
-          "reposts": 0,
-          "created_at": "2026-12-02T23:08:16Z"
-        }
-      ]
-    },
-    {
-      "symbol": "WCOR",
-      "mint": "HwCG1Jr6RbAVsKX1qTaH6JtFYGeE6zaLd13W44YGpump",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 2,
-      "first_seen_at": "2026-12-02T23:12:05Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/AeroLedgerba/status/2128265979503530417",
-          "author": "AeroLedgerba",
-          "text": "$ZRO solana:HwCG1Jr6RbAVsKX1qTaH6JtFYGeE6zaLd13W44YGpump $XTEN $SOLCAT #gfvip #bbvipks4 #memecoin solana:nDZknLvfFRp5rgUHdzTrQsmSY5NKzoavqdLjSHVpump base:0x19e8d59ff3d7a31289e0dc04db48d43b02c7ffa6 $U…",
-          "likes": 1,
-          "reposts": 1,
-          "created_at": "2026-12-02T23:12:05Z"
-        }
-      ]
-    },
-    {
-      "symbol": "ZBCN",
-      "mint": "HwCG1Jr6RbAVsKX1qTaH6JtFYGeE6zaLd13W44YGpump",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 2,
-      "first_seen_at": "2026-12-02T23:12:05Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/AeroLedgerba/status/2128265979503530417",
-          "author": "AeroLedgerba",
-          "text": "$ZRO solana:HwCG1Jr6RbAVsKX1qTaH6JtFYGeE6zaLd13W44YGpump $XTEN $SOLCAT #gfvip #bbvipks4 #memecoin solana:nDZknLvfFRp5rgUHdzTrQsmSY5NKzoavqdLjSHVpump base:0x19e8d59ff3d7a31289e0dc04db48d43b02c7ffa6 $U…",
-          "likes": 1,
-          "reposts": 1,
-          "created_at": "2026-12-02T23:12:05Z"
-        }
-      ]
-    },
-    {
-      "symbol": "JELLYCKIT",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 1,
-      "first_seen_at": "2026-12-02T23:10:33Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/diegowyamtunnmv/status/2128265592490922354",
-          "author": "diegowyamtunnmv",
-          "text": "I put the spotlight on $Jellyckit when it hit a standout $26k market cap, exclusively for my Telegram community. #CryptoTrading #memecoin #Solana https://t.co/Ct9mshuAnK",
+          "url": "https://x.com/EarlyChad_/status/2128267376135385436",
+          "author": "EarlyChad_",
+          "text": "$GIGAPILL — $10K MC 🚀📈 👀 Eyes on this one. 🔥 Don’t sleep on it. CA: 7pUEvMgHXN9osYrNQSQWXLZKYShafmnfrzWEE9Xrpump #Solana #CryptoAlpha #Memecoin #Degen #bbvpicks4 https://t.co/O8tfCjw7S4",
           "likes": 1,
           "reposts": 0,
-          "created_at": "2026-12-02T23:10:33Z"
-        }
-      ]
-    },
-    {
-      "symbol": "TRENCHES",
-      "mint": "8GQN7CQFbSGxTgdTdQTyZUyKc9FzJis3bDhED9Z7pump",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-02T23:08:52Z",
-      "is_new": true,
-      "sample_posts": [
+          "created_at": "2026-12-02T23:17:38Z"
+        },
         {
-          "url": "https://x.com/solana_scout/status/2128265169000128657",
-          "author": "solana_scout",
-          "text": "Detected PAID DEXScreener: $Trenches The Trenches CHAIN: PUMPFUN SOLANA Created: NaN days ago CA: 8GQN7CQFbSGxTgdTdQTyZUyKc9FzJis3bDhED9Z7pump Txns: ├ Buys 5M: 30 | Sells 5M: 55 ├ Buys 24H: 756 | Sel…",
-          "likes": 0,
+          "url": "https://x.com/Deniz_Crypto5/status/2128266863301791771",
+          "author": "Deniz_Crypto5",
+          "text": "🔥🚀 $GIGAPILL — SMASHES $160K MC! 💎 From an early $10K → $160K MC! 🤯📈 That's a massive 16X move since our first radar alert! The momentum is building, and this one is getting noticed! Keep tracking th…",
+          "likes": 1,
           "reposts": 0,
-          "created_at": "2026-12-02T23:08:52Z"
+          "created_at": "2026-12-02T23:15:36Z"
         }
       ]
     },
     {
       "symbol": "TERMINUS",
-      "mint": "6aPXErchjfESVWejxNu4JWM4xdzCMSwooXtgZDrR4rtR",
-      "mentions": 1,
+      "mint": null,
+      "mentions": 2,
       "mentions_prev": 1,
-      "velocity": 1.0,
-      "engagement": 0,
+      "velocity": 2.0,
+      "engagement": 3,
       "first_seen_at": "2026-12-02T23:06:04Z",
       "is_new": false,
       "sample_posts": [
         {
-          "url": "https://x.com/earlydex1/status/2128265070522061017",
-          "author": "earlydex1",
-          "text": "39x pump on $TERMINUS Pumping calls on my Tg group CA&gt;&gt; 6aPXErchjfESVWejxNu4JWM4xdzCMSwooXtgZDrR4rtR #memecoin #solana #Degen https://t.co/rqXtFndfES https://t.co/Amtcgm2gwu",
-          "likes": 0,
+          "url": "https://x.com/ZEALOT_Sol1/status/2128267436730253761",
+          "author": "ZEALOT_Sol1",
+          "text": "8.7x from my call on $Terminus 6aPXErchjfESVWejxNu4JWM4xdzCMSwooXtgZDrR4rtR #Memecoin #Crypto #Dewtee #helevier #Solana https://t.co/DugFnzUSX5 https://t.co/vtKeNDtIvW",
+          "likes": 2,
           "reposts": 0,
-          "created_at": "2026-12-02T23:08:28Z"
+          "created_at": "2026-12-02T23:17:52Z"
+        },
+        {
+          "url": "https://x.com/ZEALOT_Sol1/status/2128267290856841725",
+          "author": "ZEALOT_Sol1",
+          "text": "7.9x from my call on $Terminus 6aPXErchjfESVWejxNu4JWM4xdzCMSwooXtgZDrR4rtR #Memecoin #Crypto #Dewtee #helevier #Solana https://t.co/rHuYTJEBcS https://t.co/vtKeNDuglu",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-02T23:17:18Z"
         }
       ]
     },
     {
-      "symbol": "BFT",
-      "mint": "CErNiZYiLPJEtWd5GD4JTYbYMHgkoXAy8mvCHAxQpump",
-      "mentions": 2,
+      "symbol": "MOONMAN",
+      "mint": "2NKSnoNPoysEdBop4xpYZtkXTWXhPJYaVaRmKuRapump",
+      "mentions": 9,
       "mentions_prev": 5,
-      "velocity": 0.4,
-      "engagement": 2,
-      "first_seen_at": "2026-12-02T22:52:36Z",
+      "velocity": 1.8,
+      "engagement": 5,
+      "first_seen_at": "2026-12-02T23:10:22Z",
       "is_new": false,
       "sample_posts": [
         {
-          "url": "https://x.com/Deniz_Crypto5/status/2128265437594955828",
-          "author": "Deniz_Crypto5",
-          "text": "🔥🚀 $BFT'SLEGACY — PUSHES TO $162K MC! 💎 From an early $22K → $162K MC! 🤯📈 Another impressive move as the momentum continues building! The chart is heating up, and this early call keeps delivering! St…",
+          "url": "https://x.com/dyt5050/status/2128267505948905713",
+          "author": "dyt5050",
+          "text": "🚀 $MOONMAN made a serious move! From $4K to $115K MCAP — another impressive run from an early entry. Spotting opportunities early and letting the numbers speak. Timing is everything. 📈🔥 #Solana #Meme…",
           "likes": 1,
           "reposts": 0,
-          "created_at": "2026-12-02T23:09:56Z"
+          "created_at": "2026-12-02T23:18:09Z"
         },
         {
-          "url": "https://x.com/Deniz_Crypto5/status/2128265009692119299",
-          "author": "Deniz_Crypto5",
-          "text": "🔥🚀 $BFT'SLEGACY — MOMENTUM ALERT! 💎 Spotted early at just $22K MC, now pushing towards $144K MC! 🤯📈 The move is heating up, and the momentum is catching attention! Keep tracking the chart, stay sharp…",
+          "url": "https://x.com/MEMECHAD004/status/2128267273232073020",
+          "author": "MEMECHAD004",
+          "text": "AMAZING 11x profit up on my call on $MOONMAN Ca.... 2NKSnoNPoysEdBop4xpYZtkXTWXhPJYaVaRmKuRapump #memecoin #solana #Degen https://t.co/iAO4ry0pgy https://t.co/MSPnbbrw3A",
           "likes": 1,
           "reposts": 0,
-          "created_at": "2026-12-02T23:08:14Z"
+          "created_at": "2026-12-02T23:17:13Z"
+        },
+        {
+          "url": "https://x.com/dyt5050/status/2128267233130393922",
+          "author": "dyt5050",
+          "text": "📊 Entered $MOONMAN at a $4K MC, positioning early ahead of wider market exposure. Early entry, strong potential. 🚀 CA: 2NKSnoNPoysEdBop4xpYZtkXTWXhPJYaVaRmKuRapump #Solana #Memecoin #Degen https://t.…",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-02T23:17:04Z"
+        }
+      ]
+    },
+    {
+      "symbol": "HUBERT",
+      "mint": "GRpKadno4Wep2gxAigNgGXjDH5kCqXJYbx6cQ1Z2pump",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 4,
+      "first_seen_at": "2026-12-02T23:14:55Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Sana_ShahUk/status/2128266694284165406",
+          "author": "Sana_ShahUk",
+          "text": "🐻 Meet HUBERT THE BEAR 🐻 He’s not here to work. He’s not here to worry. He’s just here to vibe 😎 From the kitchen to the beach, Hubert does it all 👀📈 The bear market has a new mascot TOO COOL TO HIBE…",
+          "likes": 3,
+          "reposts": 1,
+          "created_at": "2026-12-02T23:14:55Z"
+        }
+      ]
+    },
+    {
+      "symbol": "BUPE",
+      "mint": "2696mwJsxfiMzjGbVf5JAjs1b5RiNoaLvZo2SoD3BkpT",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-02T23:18:22Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/dmgkid0/status/2128267560504238289",
+          "author": "dmgkid0",
+          "text": "@Mavericks100xs @Pumpfun You missing on $Bupe just launched to day get In as fast as you can only the community that believe in community and nothing else 👀 Join @bullpepebupe BUPE IS LIVE!!! CA:2696…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-02T23:18:22Z"
+        }
+      ]
+    },
+    {
+      "symbol": "BUFFVAULT",
+      "mint": "C8Pur3yPcoTej5zFbdV7N7aykHcBviPA2B8ecZVpump",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-02T23:19:18Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Apex_Gms021/status/2128267797776023799",
+          "author": "Apex_Gms021",
+          "text": "$BUFFVAULT C8Pur3yPcoTej5zFbdV7N7aykHcBviPA2B8ecZVpump #Solana #SolanaMemecoins #Memecoin #fomo https://t.co/SLj548KNFx",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-02T23:19:18Z"
+        }
+      ]
+    },
+    {
+      "symbol": "SORATAN",
+      "mint": "6JAnNqj9K6hvMCMCwkcnmLpuiacX43CCF5EKsRT2KbfR",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-02T23:14:41Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/earlydex1/status/2128266634678706389",
+          "author": "earlydex1",
+          "text": "9.9x pump from my call on $SORATAN Early calls on my Tg group Ca&gt; 6JAnNqj9K6hvMCMCwkcnmLpuiacX43CCF5EKsRT2KbfR #memecoin #solana #Degen https://t.co/q4roLBh9aR https://t.co/ZpVviP5BzN",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-02T23:14:41Z"
+        }
+      ]
+    },
+    {
+      "symbol": "ANSEM",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-02T23:19:22Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Crypto_J3sus/status/2128267811646808319",
+          "author": "Crypto_J3sus",
+          "text": "Degen MemeCoin: No utility; Broken Community @blknoiz06 Dev. Ticker $ANSEM @Pumpfun StockToken: $MSTR + $BTC Exposure; 💎Community @0xmakerlee Dev. Ticker robinhood:0x168661c52e5922288dfb2b3f323b6cf90…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-02T23:19:22Z"
+        }
+      ]
+    },
+    {
+      "symbol": "MSTR",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-02T23:19:22Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Crypto_J3sus/status/2128267811646808319",
+          "author": "Crypto_J3sus",
+          "text": "Degen MemeCoin: No utility; Broken Community @blknoiz06 Dev. Ticker $ANSEM @Pumpfun StockToken: $MSTR + $BTC Exposure; 💎Community @0xmakerlee Dev. Ticker robinhood:0x168661c52e5922288dfb2b3f323b6cf90…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-02T23:19:22Z"
         }
       ]
     }
   ],
   "topics": [
     {
-      "phrase": "gfvip",
+      "phrase": "pumpfun",
       "mentions": 9,
-      "sample_post_url": "https://x.com/AeroLedgerba/status/2128266340230119897"
-    },
-    {
-      "phrase": "bbvipks4",
-      "mentions": 9,
-      "sample_post_url": "https://x.com/AeroLedgerba/status/2128266340230119897"
-    },
-    {
-      "phrase": "zelena",
-      "mentions": 9,
-      "sample_post_url": "https://x.com/AeroLedgerba/status/2128266340230119897"
-    },
-    {
-      "phrase": "Tommavi",
-      "mentions": 9,
-      "sample_post_url": "https://x.com/AeroLedgerba/status/2128266340230119897"
-    },
-    {
-      "phrase": "helevier",
-      "mentions": 9,
-      "sample_post_url": "https://x.com/AeroLedgerba/status/2128266340230119897"
-    },
-    {
-      "phrase": "uzaksehir",
-      "mentions": 9,
-      "sample_post_url": "https://x.com/AeroLedgerba/status/2128266340230119897"
+      "sample_post_url": "https://x.com/dmgkid0/status/2128267560504238289"
     },
     {
       "phrase": "Degen",
-      "mentions": 6,
-      "sample_post_url": "https://x.com/EarlyChad_/status/2128266410375999787"
-    },
-    {
-      "phrase": "pumpfun",
-      "mentions": 4,
-      "sample_post_url": "https://x.com/PEETEE1SEE/status/2128265652553318633"
-    },
-    {
-      "phrase": "BFTSLEGACY",
-      "mentions": 2,
-      "sample_post_url": "https://x.com/Deniz_Crypto5/status/2128265437594955828"
-    },
-    {
-      "phrase": "EarlyAlpha",
-      "mentions": 2,
-      "sample_post_url": "https://x.com/Deniz_Crypto5/status/2128265437594955828"
-    },
-    {
-      "phrase": "DYOR",
-      "mentions": 2,
-      "sample_post_url": "https://x.com/Deniz_Crypto5/status/2128265437594955828"
+      "mentions": 7,
+      "sample_post_url": "https://x.com/SOLANACHAD009/status/2128267796689662375"
     },
     {
       "phrase": "POMMY",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/PEETEE1SEE/status/2128265652553318633"
+      "mentions": 6,
+      "sample_post_url": "https://x.com/PEETEE1SEE/status/2128267556138127716"
     },
     {
       "phrase": "SolanaMemecoins",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/PEETEE1SEE/status/2128265652553318633"
+      "mentions": 4,
+      "sample_post_url": "https://x.com/doganayodabass/status/2128267925496733897"
     },
     {
-      "phrase": "fair launch",
+      "phrase": "Dewtee",
+      "mentions": 4,
+      "sample_post_url": "https://x.com/ZEALOT_Sol1/status/2128267790092054998"
+    },
+    {
+      "phrase": "helevier",
+      "mentions": 4,
+      "sample_post_url": "https://x.com/ZEALOT_Sol1/status/2128267790092054998"
+    },
+    {
+      "phrase": "CryptoAlpha",
+      "mentions": 4,
+      "sample_post_url": "https://x.com/EarlyChad_/status/2128267376135385436"
+    },
+    {
+      "phrase": "GIGAPILL",
+      "mentions": 2,
+      "sample_post_url": "https://x.com/Deniz_Crypto5/status/2128266863301791771"
+    },
+    {
+      "phrase": "EarlyCalls",
+      "mentions": 2,
+      "sample_post_url": "https://x.com/Deniz_Crypto5/status/2128266863301791771"
+    },
+    {
+      "phrase": "just launched",
       "mentions": 1,
-      "sample_post_url": "https://x.com/havenhlXYZ/status/2128265017485144512"
+      "sample_post_url": "https://x.com/dmgkid0/status/2128267560504238289"
+    },
+    {
+      "phrase": "solana memecoin",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/SCOUTYMEME/status/2128266541573771754"
+    },
+    {
+      "phrase": "fomo",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/Apex_Gms021/status/2128267797776023799"
+    },
+    {
+      "phrase": "bbvpicks4",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/EarlyChad_/status/2128267376135385436"
     },
     {
       "phrase": "memecoin1000x",
@@ -1197,89 +336,65 @@
       "sample_post_url": "https://x.com/swenigerly/status/2128266463161266226"
     },
     {
-      "phrase": "CryptoAlpha",
+      "phrase": "BingX",
       "mentions": 1,
-      "sample_post_url": "https://x.com/EarlyChad_/status/2128266410375999787"
+      "sample_post_url": "https://x.com/Ryoma__6/status/2128266788093727226"
     },
     {
-      "phrase": "bbvpicks4",
+      "phrase": "FIGHT",
       "mentions": 1,
-      "sample_post_url": "https://x.com/EarlyChad_/status/2128266410375999787"
-    },
-    {
-      "phrase": "CryptoTrading",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/diegowyamtunnmv/status/2128265592490922354"
-    },
-    {
-      "phrase": "GIGAPILL",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/gigapillonsol/status/2128265580792975793"
+      "sample_post_url": "https://x.com/Ryoma__6/status/2128266788093727226"
     }
   ],
   "new_launches": [
+    {
+      "symbol": "BUFFVAULT",
+      "mint": "C8Pur3yPcoTej5zFbdV7N7aykHcBviPA2B8ecZVpump",
+      "post_url": "https://x.com/Apex_Gms021/status/2128267797776023799",
+      "author": "Apex_Gms021",
+      "created_at": "2026-12-02T23:19:18Z"
+    },
+    {
+      "symbol": "BUPE",
+      "mint": "2696mwJsxfiMzjGbVf5JAjs1b5RiNoaLvZo2SoD3BkpT",
+      "post_url": "https://x.com/dmgkid0/status/2128267560504238289",
+      "author": "dmgkid0",
+      "created_at": "2026-12-02T23:18:22Z"
+    },
+    {
+      "symbol": "POMMY",
+      "mint": "4zNeDakfioEjZrQJ5sm9YMdUHAHkeSyu9opFnKAWpump",
+      "post_url": "https://x.com/PEETEE1SEE/status/2128266817726714253",
+      "author": "PEETEE1SEE",
+      "created_at": "2026-12-02T23:15:25Z"
+    },
+    {
+      "symbol": "HUBERT",
+      "mint": "GRpKadno4Wep2gxAigNgGXjDH5kCqXJYbx6cQ1Z2pump",
+      "post_url": "https://x.com/Sana_ShahUk/status/2128266694284165406",
+      "author": "Sana_ShahUk",
+      "created_at": "2026-12-02T23:14:55Z"
+    },
+    {
+      "symbol": "GIGAPILL",
+      "mint": "7pUEvMgHXN9osYrNQSQWXLZKYShafmnfrzWEE9Xrpump",
+      "post_url": "https://x.com/Deniz_Crypto5/status/2128266678081646612",
+      "author": "Deniz_Crypto5",
+      "created_at": "2026-12-02T23:14:51Z"
+    },
+    {
+      "symbol": "MOONMAN",
+      "mint": "2NKSnoNPoysEdBop4xpYZtkXTWXhPJYaVaRmKuRapump",
+      "post_url": "https://x.com/_Shonsol/status/2128266468991041652",
+      "author": "_Shonsol",
+      "created_at": "2026-12-02T23:14:02Z"
+    },
     {
       "symbol": null,
       "mint": "27oigFPt9uXqDYkMETm1KBwwMrAvrk4XtsbKJgT9pump",
       "post_url": "https://x.com/swenigerly/status/2128266463161266226",
       "author": "swenigerly",
       "created_at": "2026-12-02T23:14:00Z"
-    },
-    {
-      "symbol": "ZRO",
-      "mint": "nDZknLvfFRp5rgUHdzTrQsmSY5NKzoavqdLjSHVpump",
-      "post_url": "https://x.com/AeroLedgerba/status/2128266071887200268",
-      "author": "AeroLedgerba",
-      "created_at": "2026-12-02T23:12:27Z"
-    },
-    {
-      "symbol": "ZRO",
-      "mint": "6qdzMx4c9rL2X3Ns3SwZ8uEo4zReDPjdXpAEmpo7pump",
-      "post_url": "https://x.com/AeroLedgerba/status/2128266040333287752",
-      "author": "AeroLedgerba",
-      "created_at": "2026-12-02T23:12:19Z"
-    },
-    {
-      "symbol": "ZRO",
-      "mint": "HwCG1Jr6RbAVsKX1qTaH6JtFYGeE6zaLd13W44YGpump",
-      "post_url": "https://x.com/AeroLedgerba/status/2128265979503530417",
-      "author": "AeroLedgerba",
-      "created_at": "2026-12-02T23:12:05Z"
-    },
-    {
-      "symbol": null,
-      "mint": "4zNeDakfioEjZrQJ5sm9YMdUHAHkeSyu9opFnKAWpump",
-      "post_url": "https://x.com/PEETEE1SEE/status/2128265652553318633",
-      "author": "PEETEE1SEE",
-      "created_at": "2026-12-02T23:10:47Z"
-    },
-    {
-      "symbol": "MOONMAN",
-      "mint": "2NKSnoNPoysEdBop4xpYZtkXTWXhPJYaVaRmKuRapump",
-      "post_url": "https://x.com/BscKOLScanner/status/2128265547842531421",
-      "author": "BscKOLScanner",
-      "created_at": "2026-12-02T23:10:22Z"
-    },
-    {
-      "symbol": "GIGAPILL",
-      "mint": "7pUEvMgHXN9osYrNQSQWXLZKYShafmnfrzWEE9Xrpump",
-      "post_url": "https://x.com/Gwendolyn_zwart/status/2128265392477065697",
-      "author": "Gwendolyn_zwart",
-      "created_at": "2026-12-02T23:09:45Z"
-    },
-    {
-      "symbol": "TRENCHES",
-      "mint": "8GQN7CQFbSGxTgdTdQTyZUyKc9FzJis3bDhED9Z7pump",
-      "post_url": "https://x.com/solana_scout/status/2128265169000128657",
-      "author": "solana_scout",
-      "created_at": "2026-12-02T23:08:52Z"
-    },
-    {
-      "symbol": "BFT",
-      "mint": "CErNiZYiLPJEtWd5GD4JTYbYMHgkoXAy8mvCHAxQpump",
-      "post_url": "https://x.com/Deniz_Crypto5/status/2128265009692119299",
-      "author": "Deniz_Crypto5",
-      "created_at": "2026-12-02T23:08:14Z"
     }
   ]
 }
