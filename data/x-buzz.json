@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-03T01:06:02Z",
+  "updated_at": "2026-12-03T01:07:13Z",
   "window_minutes": 5,
   "tickers": [
     {
       "symbol": "JIMMY",
       "mint": "CteV3x5jJHzaU3Yq9pwsnQ2b25GwaRUF5BYRitzrpump",
       "mentions": 5,
-      "mentions_prev": 1,
-      "velocity": 5.0,
+      "mentions_prev": 5,
+      "velocity": 1.0,
       "engagement": 6,
       "first_seen_at": "2026-12-03T00:55:41Z",
       "is_new": false,
@@ -42,8 +42,8 @@
       "symbol": "OMNI",
       "mint": null,
       "mentions": 4,
-      "mentions_prev": 1,
-      "velocity": 4.0,
+      "mentions_prev": 4,
+      "velocity": 1.0,
       "engagement": 3,
       "first_seen_at": "2026-12-03T00:43:24Z",
       "is_new": false,
@@ -75,11 +75,47 @@
       ]
     },
     {
+      "symbol": "GROKIA",
+      "mint": "Cm4jZ64kZLWUShpaG6aJfMSqPDQr56vxQQ8eGtPzpump",
+      "mentions": 3,
+      "mentions_prev": 3,
+      "velocity": 1.0,
+      "engagement": 2,
+      "first_seen_at": "2026-12-03T00:45:54Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/CipherEdgeCalls/status/2128294228136480826",
+          "author": "CipherEdgeCalls",
+          "text": "$GROKIA called around $7K MC 🚀🔥 Early entry shared with the community while it was still at an early market cap 👀 CA: Cm4jZ64kZLWUShpaG6aJfMSqPDQr56vxQQ8eGtPzpump #GROKIA #memecoin #Solana #crypto ht…",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-03T01:04:20Z"
+        },
+        {
+          "url": "https://x.com/DegenFlow_/status/2128293469193973903",
+          "author": "DegenFlow_",
+          "text": "31.29X 🚀🔥 from my $GROKIA call. Called early. Momentum went CRAZY. 📈💰 CA: Cm4jZ64kZLWUShpaG6aJfMSqPDQr56vxQQ8eGtPzpump #Solana #SolanaMemecoins #Memecoin https://t.co/899Mq7pl5i https://t.co/0IdI9J1U…",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-03T01:01:19Z"
+        },
+        {
+          "url": "https://x.com/THEDUKEOFBre/status/2128294006320685388",
+          "author": "THEDUKEOFBre",
+          "text": "The crowd buys late. My TG buys early. 🚀 $GROKIA 📈 $28K → $218K MC 💎 7.7× move 🔥 Join my private alpha group for early Solana meme coins 📩 DM to get started. #solana #memecoin #cryptoTrading https://…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-03T01:03:27Z"
+        }
+      ]
+    },
+    {
       "symbol": "KOTA",
       "mint": "5eLRxKKf6hC2udXW7xoKrxtNfEQqxy2Ho9tgDYePrfRX",
       "mentions": 3,
-      "mentions_prev": 1,
-      "velocity": 3.0,
+      "mentions_prev": 3,
+      "velocity": 1.0,
       "engagement": 1,
       "first_seen_at": "2026-12-03T00:58:21Z",
       "is_new": false,
@@ -114,11 +150,11 @@
       "symbol": "CCP",
       "mint": "8s5ptVcHGZZTqjr6JM4wTtdFtEnewzdLpqBpLuXNEyuu",
       "mentions": 2,
-      "mentions_prev": 0,
-      "velocity": 2.0,
+      "mentions_prev": 2,
+      "velocity": 1.0,
       "engagement": 2,
       "first_seen_at": "2026-12-03T01:04:47Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/DegenFlow_/status/2128294481309184119",
@@ -142,11 +178,11 @@
       "symbol": "DOXXED",
       "mint": "7o7rvSETpdDpVwPEPLUAUseS1pzMZL92yCe39JMppump",
       "mentions": 2,
-      "mentions_prev": 0,
-      "velocity": 2.0,
+      "mentions_prev": 2,
+      "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-03T01:01:40Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/SOLANACHAD009/status/2128293726665556190",
@@ -170,11 +206,11 @@
       "symbol": "WEENIE",
       "mint": null,
       "mentions": 2,
-      "mentions_prev": 0,
-      "velocity": 2.0,
+      "mentions_prev": 2,
+      "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-03T01:01:54Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/Sammwolff_/status/2128293786518274404",
@@ -198,11 +234,11 @@
       "symbol": "BRO",
       "mint": null,
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 3,
       "first_seen_at": "2026-12-03T01:02:31Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/Sopranos_off/status/2128293770060005666",
@@ -215,67 +251,11 @@
       ]
     },
     {
-      "symbol": "AGENC",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-03T01:03:43Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/avturkisaa/status/2128294072318333060",
-          "author": "avturkisaa",
-          "text": "@a_g_e_n_c @myceliumfinance Token check: tasks pay in SOL, not $AGENC. Mint 5yC9…pump, ~999.9M supply, no mint/freeze authority — but the docs describe no utility at all. $AGENC sits in the @mycelium…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-03T01:03:43Z"
-        }
-      ]
-    },
-    {
-      "symbol": "GROKIA",
-      "mint": "Cm4jZ64kZLWUShpaG6aJfMSqPDQr56vxQQ8eGtPzpump",
-      "mentions": 3,
-      "mentions_prev": 4,
-      "velocity": 0.75,
-      "engagement": 2,
-      "first_seen_at": "2026-12-03T00:45:54Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/CipherEdgeCalls/status/2128294228136480826",
-          "author": "CipherEdgeCalls",
-          "text": "$GROKIA called around $7K MC 🚀🔥 Early entry shared with the community while it was still at an early market cap 👀 CA: Cm4jZ64kZLWUShpaG6aJfMSqPDQr56vxQQ8eGtPzpump #GROKIA #memecoin #Solana #crypto ht…",
-          "likes": 1,
-          "reposts": 0,
-          "created_at": "2026-12-03T01:04:20Z"
-        },
-        {
-          "url": "https://x.com/DegenFlow_/status/2128293469193973903",
-          "author": "DegenFlow_",
-          "text": "31.29X 🚀🔥 from my $GROKIA call. Called early. Momentum went CRAZY. 📈💰 CA: Cm4jZ64kZLWUShpaG6aJfMSqPDQr56vxQQ8eGtPzpump #Solana #SolanaMemecoins #Memecoin https://t.co/899Mq7pl5i https://t.co/0IdI9J1U…",
-          "likes": 1,
-          "reposts": 0,
-          "created_at": "2026-12-03T01:01:19Z"
-        },
-        {
-          "url": "https://x.com/THEDUKEOFBre/status/2128294006320685388",
-          "author": "THEDUKEOFBre",
-          "text": "The crowd buys late. My TG buys early. 🚀 $GROKIA 📈 $28K → $218K MC 💎 7.7× move 🔥 Join my private alpha group for early Solana meme coins 📩 DM to get started. #solana #memecoin #cryptoTrading https://…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-03T01:03:27Z"
-        }
-      ]
-    },
-    {
       "symbol": "SIE",
       "mint": "FiZoArfghnSgPHbzbTSFtBJnn9nWEYZc4uJAp8vmpump",
       "mentions": 1,
-      "mentions_prev": 2,
-      "velocity": 0.5,
+      "mentions_prev": 1,
+      "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-03T00:59:05Z",
       "is_new": false,
@@ -287,6 +267,126 @@
           "likes": 0,
           "reposts": 0,
           "created_at": "2026-12-03T01:01:22Z"
+        }
+      ]
+    },
+    {
+      "symbol": "NEON",
+      "mint": "AgnAmtYN7pvGQ5mrNpjbkaXrN3huarXnimy61rDgpump",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-03T01:06:18Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/PeepRadars/status/2128294725169877030",
+          "author": "PeepRadars",
+          "text": "🟢 $NEON ·pump — Neon Client 💰 5 smart wallets just bought · Solana 🐟 Top trader · +$2K 30d 🩸 Arbitrager · −$337 30d ❔ Smart Money +2 more 📊 MCap $4K · Price $4.02e-6 📈 24h +50% · Vol $8K 🚀 launched o…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-03T01:06:18Z"
+        }
+      ]
+    },
+    {
+      "symbol": "CHARITY",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-03T01:06:34Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/kureenbtc/status/2128294788973879500",
+          "author": "kureenbtc",
+          "text": "🔎 Hasil screening AI Kureen — 2 Des 6 call pump 5x+: $charity 9.7x ($19.2K→$186.3K) $BUFFETTCOIN 7.8x ($9.6K→$75.1K) $NAIWA 6.3x ($6.4K→$40.2K) $PC 6.1x ($4.5K→$27.0K) +11 call lain pump 2x+ Tiap har…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-03T01:06:34Z"
+        }
+      ]
+    },
+    {
+      "symbol": "BUFFETTCOIN",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-03T01:06:34Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/kureenbtc/status/2128294788973879500",
+          "author": "kureenbtc",
+          "text": "🔎 Hasil screening AI Kureen — 2 Des 6 call pump 5x+: $charity 9.7x ($19.2K→$186.3K) $BUFFETTCOIN 7.8x ($9.6K→$75.1K) $NAIWA 6.3x ($6.4K→$40.2K) $PC 6.1x ($4.5K→$27.0K) +11 call lain pump 2x+ Tiap har…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-03T01:06:34Z"
+        }
+      ]
+    },
+    {
+      "symbol": "NAIWA",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-03T01:06:34Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/kureenbtc/status/2128294788973879500",
+          "author": "kureenbtc",
+          "text": "🔎 Hasil screening AI Kureen — 2 Des 6 call pump 5x+: $charity 9.7x ($19.2K→$186.3K) $BUFFETTCOIN 7.8x ($9.6K→$75.1K) $NAIWA 6.3x ($6.4K→$40.2K) $PC 6.1x ($4.5K→$27.0K) +11 call lain pump 2x+ Tiap har…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-03T01:06:34Z"
+        }
+      ]
+    },
+    {
+      "symbol": "PC",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-03T01:06:34Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/kureenbtc/status/2128294788973879500",
+          "author": "kureenbtc",
+          "text": "🔎 Hasil screening AI Kureen — 2 Des 6 call pump 5x+: $charity 9.7x ($19.2K→$186.3K) $BUFFETTCOIN 7.8x ($9.6K→$75.1K) $NAIWA 6.3x ($6.4K→$40.2K) $PC 6.1x ($4.5K→$27.0K) +11 call lain pump 2x+ Tiap har…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-03T01:06:34Z"
+        }
+      ]
+    },
+    {
+      "symbol": "AGENC",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 1,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-03T01:03:43Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/avturkisaa/status/2128294072318333060",
+          "author": "avturkisaa",
+          "text": "@a_g_e_n_c @myceliumfinance Token check: tasks pay in SOL, not $AGENC. Mint 5yC9…pump, ~999.9M supply, no mint/freeze authority — but the docs describe no utility at all. $AGENC sits in the @mycelium…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-03T01:03:43Z"
         }
       ]
     }
@@ -303,6 +403,11 @@
       "sample_post_url": "https://x.com/apx_gmso2l/status/2128293964151480582"
     },
     {
+      "phrase": "pumpfun",
+      "mentions": 5,
+      "sample_post_url": "https://x.com/dex_kolwatcher/status/2128294648288522361"
+    },
+    {
       "phrase": "Degen",
       "mentions": 3,
       "sample_post_url": "https://x.com/DegenFlow_/status/2128294343530418488"
@@ -311,11 +416,6 @@
       "phrase": "cryptoTrading",
       "mentions": 3,
       "sample_post_url": "https://x.com/THEDUKEOFBre/status/2128294006320685388"
-    },
-    {
-      "phrase": "pumpfun",
-      "mentions": 2,
-      "sample_post_url": "https://x.com/solme_bot/status/2128293556385116349"
     },
     {
       "phrase": "Memecoin1000x",
@@ -354,6 +454,27 @@
     }
   ],
   "new_launches": [
+    {
+      "symbol": "NEON",
+      "mint": "AgnAmtYN7pvGQ5mrNpjbkaXrN3huarXnimy61rDgpump",
+      "post_url": "https://x.com/PeepRadars/status/2128294725169877030",
+      "author": "PeepRadars",
+      "created_at": "2026-12-03T01:06:18Z"
+    },
+    {
+      "symbol": null,
+      "mint": "7APXGvH2h6poikT93z6suH9wnVhVc54W4JAeyF6pump",
+      "post_url": "https://x.com/VolumeOnMEMES/status/2128294657406701868",
+      "author": "VolumeOnMEMES",
+      "created_at": "2026-12-03T01:06:02Z"
+    },
+    {
+      "symbol": null,
+      "mint": "45cu1NtoBLZ2kiFB2aQ1wAFZHRAx81EAWMQQuKf6pump",
+      "post_url": "https://x.com/dex_kolwatcher/status/2128294648288522361",
+      "author": "dex_kolwatcher",
+      "created_at": "2026-12-03T01:06:00Z"
+    },
     {
       "symbol": "DOXXED",
       "mint": "7o7rvSETpdDpVwPEPLUAUseS1pzMZL92yCe39JMppump",
