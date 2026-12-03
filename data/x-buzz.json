@@ -1,16 +1,64 @@
 {
-  "updated_at": "2026-12-03T02:50:08Z",
+  "updated_at": "2026-12-03T02:52:47Z",
   "window_minutes": 5,
   "tickers": [
     {
-      "symbol": "PEGE",
+      "symbol": "POOCH",
+      "mint": "GMis4xYZsar56c9cpVnExcFyGRj9XpS5bCjwwiDepump",
+      "mentions": 2,
+      "mentions_prev": 0,
+      "velocity": 2.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-03T02:50:58Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/DegenPhantvae/status/2128321156356669652",
+          "author": "DegenPhantvae",
+          "text": "$POOCH 2.79x+ 🚀🔥 Called around $29K MC → touched $81K MC+ Nearly 2.8x market-cap growth from an early entry! 👀🔥 🔥 Want to catch calls like this before they take off? Join the VIP group NOW for exclus…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-03T02:51:20Z"
+        },
+        {
+          "url": "https://x.com/DegenPhantvae/status/2128321063486418953",
+          "author": "DegenPhantvae",
+          "text": "$POOCH called around $29K MC 🚀🔥 Early entry shared with the community while it was still at an early market cap 👀 CA: GMis4xYZsar56c9cpVnExcFyGRj9XpS5bCjwwiDepump #POOCH #memecoin #Solana #crypto htt…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-03T02:50:58Z"
+        }
+      ]
+    },
+    {
+      "symbol": "TERMINUS",
       "mint": null,
       "mentions": 1,
       "mentions_prev": 0,
       "velocity": 1.0,
       "engagement": 0,
-      "first_seen_at": "2026-12-03T02:48:50Z",
+      "first_seen_at": "2026-12-03T02:51:36Z",
       "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Jakee_cryptt/status/2128321221880094775",
+          "author": "Jakee_cryptt",
+          "text": "10X profit on $TERMINUS 💥🚀🚀 6aPXErchjfESVWejxNu4JWM4xdzCMSwooXtgZDrR4rtR #bbvipks5 #memecoin1000x #Solana #memecoin #Eth https://t.co/0bAeOSyZf1 https://t.co/bH1UC7Noth",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-03T02:51:36Z"
+        }
+      ]
+    },
+    {
+      "symbol": "PEGE",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 1,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-03T02:48:50Z",
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/ai_wealth_atlas/status/2128320527571825039",
@@ -26,11 +74,11 @@
       "symbol": "LMSM",
       "mint": null,
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-03T02:48:50Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/ai_wealth_atlas/status/2128320527571825039",
@@ -46,11 +94,11 @@
       "symbol": "PORK",
       "mint": null,
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-03T02:48:50Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/ai_wealth_atlas/status/2128320527571825039",
@@ -66,23 +114,23 @@
   "topics": [
     {
       "phrase": "pumpfun",
-      "mentions": 6,
+      "mentions": 4,
       "sample_post_url": "https://x.com/autocat_ai/status/2128320346222899371"
     },
     {
       "phrase": "bbvipks5",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/fred_alph/status/2128319802842169594"
+      "mentions": 2,
+      "sample_post_url": "https://x.com/Jakee_cryptt/status/2128321221880094775"
     },
     {
       "phrase": "memecoin1000x",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/fred_alph/status/2128319802842169594"
+      "mentions": 2,
+      "sample_post_url": "https://x.com/Jakee_cryptt/status/2128321221880094775"
     },
     {
-      "phrase": "solana memecoin",
+      "phrase": "POOCH",
       "mentions": 1,
-      "sample_post_url": "https://x.com/SCOUTYMEME/status/2128319152071078106"
+      "sample_post_url": "https://x.com/DegenPhantvae/status/2128321063486418953"
     },
     {
       "phrase": "Samsung",
@@ -95,5 +143,13 @@
       "sample_post_url": "https://x.com/azgog/status/2128320258721058818"
     }
   ],
-  "new_launches": []
+  "new_launches": [
+    {
+      "symbol": "POOCH",
+      "mint": "GMis4xYZsar56c9cpVnExcFyGRj9XpS5bCjwwiDepump",
+      "post_url": "https://x.com/DegenPhantvae/status/2128321063486418953",
+      "author": "DegenPhantvae",
+      "created_at": "2026-12-03T02:50:58Z"
+    }
+  ]
 }
