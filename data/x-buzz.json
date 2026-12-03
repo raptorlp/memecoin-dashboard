@@ -1,7 +1,248 @@
 {
-  "updated_at": "2026-12-03T03:48:53Z",
+  "updated_at": "2026-12-03T03:51:30Z",
   "window_minutes": 5,
-  "tickers": [],
-  "topics": [],
-  "new_launches": []
+  "tickers": [
+    {
+      "symbol": "LIBSOL",
+      "mint": "CMWLpk6KXNiAcrrnEtb7zVr4hAx2pzgso7sEbrdSpump",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 1,
+      "first_seen_at": "2026-12-03T03:49:54Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/apx_gmso21/status/2128335894478569668",
+          "author": "apx_gmso21",
+          "text": "26x from my call $LIBSOL CMWLpk6KXNiAcrrnEtb7zVr4hAx2pzgso7sEbrdSpump #Solana #Memecoin #fomo https://t.co/NUpLM0HVNH https://t.co/a0Ze2aySZm",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-03T03:49:54Z"
+        }
+      ]
+    },
+    {
+      "symbol": "TWIN",
+      "mint": "G5qsRcW6wXui5gj1SRYZ7JsTTzfb4pjCEVuFbsnDpump",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 1,
+      "first_seen_at": "2026-12-03T03:47:21Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/iantradesonsol/status/2128335252984648061",
+          "author": "iantradesonsol",
+          "text": "5.1x profit up on my call on $twin G5qsRcW6wXui5gj1SRYZ7JsTTzfb4pjCEVuFbsnDpump #memecoin #solana #Degen https://t.co/17dPTTCzmg https://t.co/ROrSeBzdFz",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-03T03:47:21Z"
+        }
+      ]
+    },
+    {
+      "symbol": "SORATAN",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 1,
+      "first_seen_at": "2026-12-03T03:45:31Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/apx_gmso21/status/2128334791678267504",
+          "author": "apx_gmso21",
+          "text": "$Soratan 6JAnNqj9K6hvMCMCwkcnmLpuiacX43CCF5EKsRT2KbfR #Solana #Memecoin #fomo https://t.co/1MBFfeKKCJ",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-03T03:45:31Z"
+        }
+      ]
+    },
+    {
+      "symbol": "GOONBERG",
+      "mint": "DitosWZWPwMmWCQahxThPRRc75E3MGw6n4Fe45Cmpump",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 1,
+      "first_seen_at": "2026-12-03T03:44:52Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/iantradesonsol/status/2128334628763140344",
+          "author": "iantradesonsol",
+          "text": "5.6x profit up on my call on $goonberg DitosWZWPwMmWCQahxThPRRc75E3MGw6n4Fe45Cmpump #memecoin #solana #Degen https://t.co/zZK09o5uzi https://t.co/mOH05NMxut",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-03T03:44:52Z"
+        }
+      ]
+    },
+    {
+      "symbol": "EMISKG",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-03T03:50:33Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Robifybotrades/status/2128336056592310296",
+          "author": "Robifybotrades",
+          "text": "🤖 Robfiy Trading Bot ❌ LOSS $EMisKg -8% (-0.002 SOL), trade, held 1m. Exit: leader sold -12%. Learned: logged it; rules tighten if it repeats. Next time: pickier on coins like this. #memecoin #solana",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-03T03:50:33Z"
+        }
+      ]
+    },
+    {
+      "symbol": "TERMINUS",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-03T03:45:43Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/caller_fredd9/status/2128334842567806989",
+          "author": "caller_fredd9",
+          "text": "7.1x on my TG call $TERMINUS Early ca always on TG Join our VIP group to get early alpha calls on trending memecoins before they take off 0x4ffedee20946db3888216dfa24570db2dacd7777 Dm now let's get y…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-03T03:45:43Z"
+        }
+      ]
+    },
+    {
+      "symbol": "AI",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-03T03:44:47Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/caller_fredd9/status/2128334606491390408",
+          "author": "caller_fredd9",
+          "text": "5.8x on my TG call on $AI Early ca always on TG Join our VIP group to get early alpha calls on trending memecoins before they take off ckwRoLEdVfFPXNNcKDHvQExg4cfJao9hnTDoFFwzwzJ Dm now let's get you…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-03T03:44:47Z"
+        }
+      ]
+    },
+    {
+      "symbol": "ORGI",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-03T03:50:25Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/GemChaserSOL/status/2128336022995939742",
+          "author": "GemChaserSOL",
+          "text": "🚨 PUMP AMM BREAKOUT 🚨 🔥 Token: organic ($ORGI) 📍 Launch: pump_mayhem → Pump AMM 📈 PERFORMANCE & CAPACITY: • All-Time High MC: $18.0K • Total Liquidity: $1.72K • Current Holders: 20 🛡 SECURITY SNAPSHO…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-03T03:50:25Z"
+        }
+      ]
+    },
+    {
+      "symbol": "WARREN",
+      "mint": "51DeQHkRTepAcxaXSkGeg97oNUJ9CY5AgTMTxbDhpump",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-03T03:45:23Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/solana_scout/status/2128334758484558078",
+          "author": "solana_scout",
+          "text": "Another fresh Pump migration worth watching 👀 $WARREN — Warren Currency ATH $31.5K • Liq $10.1K • 151 holders Top10 51.3% • Dev 41.1% • Rug 0% CA: 51DeQHkRTepAcxaXSkGeg97oNUJ9CY5AgTMTxbDhpump 🚀 Trade…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-03T03:45:23Z"
+        }
+      ]
+    }
+  ],
+  "topics": [
+    {
+      "phrase": "Degen",
+      "mentions": 5,
+      "sample_post_url": "https://x.com/iantradesonsol/status/2128335252984648061"
+    },
+    {
+      "phrase": "fomo",
+      "mentions": 4,
+      "sample_post_url": "https://x.com/apx_gmso21/status/2128335894478569668"
+    },
+    {
+      "phrase": "pumpfun",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/mayuugscapital/status/2128335941400220081"
+    },
+    {
+      "phrase": "ELOMAR",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/EL0MARS/status/2128334873685594597"
+    },
+    {
+      "phrase": "gamefi",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/makegamefigreat/status/2128335865512648915"
+    },
+    {
+      "phrase": "dailygamefi",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/makegamefigreat/status/2128335865512648915"
+    }
+  ],
+  "new_launches": [
+    {
+      "symbol": "LIBSOL",
+      "mint": "CMWLpk6KXNiAcrrnEtb7zVr4hAx2pzgso7sEbrdSpump",
+      "post_url": "https://x.com/apx_gmso21/status/2128335894478569668",
+      "author": "apx_gmso21",
+      "created_at": "2026-12-03T03:49:54Z"
+    },
+    {
+      "symbol": "TWIN",
+      "mint": "G5qsRcW6wXui5gj1SRYZ7JsTTzfb4pjCEVuFbsnDpump",
+      "post_url": "https://x.com/iantradesonsol/status/2128335252984648061",
+      "author": "iantradesonsol",
+      "created_at": "2026-12-03T03:47:21Z"
+    },
+    {
+      "symbol": "WARREN",
+      "mint": "51DeQHkRTepAcxaXSkGeg97oNUJ9CY5AgTMTxbDhpump",
+      "post_url": "https://x.com/solana_scout/status/2128334758484558078",
+      "author": "solana_scout",
+      "created_at": "2026-12-03T03:45:23Z"
+    },
+    {
+      "symbol": "GOONBERG",
+      "mint": "DitosWZWPwMmWCQahxThPRRc75E3MGw6n4Fe45Cmpump",
+      "post_url": "https://x.com/iantradesonsol/status/2128334628763140344",
+      "author": "iantradesonsol",
+      "created_at": "2026-12-03T03:44:52Z"
+    }
+  ]
 }
