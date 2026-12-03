@@ -1,17 +1,125 @@
 {
-  "updated_at": "2026-12-03T17:00:21Z",
+  "updated_at": "2026-12-03T17:03:27Z",
   "window_minutes": 5,
   "tickers": [
+    {
+      "symbol": "HOGE",
+      "mint": "FVzqGqRmr4UH1Fif6dewmwbJ1p4YUZCu8dcw4Efopump",
+      "mentions": 3,
+      "mentions_prev": 0,
+      "velocity": 3.0,
+      "engagement": 9,
+      "first_seen_at": "2026-12-03T17:02:33Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/jullianalino_/status/2128535372548501996",
+          "author": "jullianalino_",
+          "text": "🪂 Explore Hogecoin $HOGE, a Solana crypto memecoin, coin and token. Discover airdrop and check it out! CA=FVzqGqRmr4UH1Fif6dewmwbJ1p4YUZCu8dcw4Efopump https://t.co/azWxkWIHjr",
+          "likes": 1,
+          "reposts": 3,
+          "created_at": "2026-12-03T17:02:33Z"
+        },
+        {
+          "url": "https://x.com/cherylhall5/status/2128535529457332678",
+          "author": "cherylhall5",
+          "text": "🪂 Explore Hogecoin $HOGE, a Solana crypto memecoin, coin and token. Discover airdrop and check it out! CA=FVzqGqRmr4UH1Fif6dewmwbJ1p4YUZCu8dcw4Efopump https://t.co/nRfcumKx59",
+          "likes": 0,
+          "reposts": 3,
+          "created_at": "2026-12-03T17:03:11Z"
+        },
+        {
+          "url": "https://x.com/cherylhall5/status/2128535512713474559",
+          "author": "cherylhall5",
+          "text": "🪂 Explore Hogecoin $HOGE, a Solana crypto memecoin, coin and token. Discover airdrop and check it out! CA=FVzqGqRmr4UH1Fif6dewmwbJ1p4YUZCu8dcw4Efopump https://t.co/nRfcumJZfB",
+          "likes": 0,
+          "reposts": 2,
+          "created_at": "2026-12-03T17:03:07Z"
+        }
+      ]
+    },
+    {
+      "symbol": "USEFUL",
+      "mint": "GWTP6M5bxhaJ1k2Kxvf8hhYaHE6jZMhh4cKzFuCpnc83",
+      "mentions": 2,
+      "mentions_prev": 0,
+      "velocity": 2.0,
+      "engagement": 2,
+      "first_seen_at": "2026-12-03T17:01:50Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/DJ_LoFoSho/status/2128535191782109641",
+          "author": "DJ_LoFoSho",
+          "text": "🌟 USEFUL COIN $USEFUL brings a new Solana memecoin coin to crypto token fans. Discover airdrop, then check the details! CA=GWTP6M5bxhaJ1k2Kxvf8hhYaHE6jZMhh4cKzFuCpnc83 https://t.co/GNrdZnmYUy",
+          "likes": 0,
+          "reposts": 2,
+          "created_at": "2026-12-03T17:01:50Z"
+        },
+        {
+          "url": "https://x.com/cherylhall5/status/2128535523035599022",
+          "author": "cherylhall5",
+          "text": "🌟 USEFUL COIN $USEFUL brings a new Solana memecoin coin to crypto token fans. Discover airdrop, then check the details! CA=GWTP6M5bxhaJ1k2Kxvf8hhYaHE6jZMhh4cKzFuCpnc83 https://t.co/cF0Xb9mvAy",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-03T17:03:09Z"
+        }
+      ]
+    },
+    {
+      "symbol": "PQC",
+      "mint": "225gTJWEszEgPQPLdaD6AQxfkbNitixWs35Ae3Umpump",
+      "mentions": 2,
+      "mentions_prev": 1,
+      "velocity": 2.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-03T16:51:30Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/firepump_house/status/2128535450021466398",
+          "author": "firepump_house",
+          "text": "Another call played out beautifully on $PQC Panic 🚀 Patience + preparation + execution. ♦️♦️ DM to join my Private Group #PQC Panic #Memecoin #Solana #Bitcoin #Crypto #Pumpswap #Binance https://t.co/…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-03T17:02:52Z"
+        },
+        {
+          "url": "https://x.com/ElSica_/status/2128535393788207256",
+          "author": "ElSica_",
+          "text": "🚀 $23K → $150K! $PQC PANIC is making moves! $PQC PANIC | $150K MARKET CAP From $23K to $150K — that's approximately 6.5X. This one is definitely turning heads. 👀 Want to follow the action? DM me thro…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-03T17:02:38Z"
+        }
+      ]
+    },
     {
       "symbol": "SQL",
       "mint": "BjDzsLSgw61PPEFWpqHCxDVEHEcCctcgnLNQjYSEpump",
       "mentions": 3,
-      "mentions_prev": 0,
-      "velocity": 3.0,
+      "mentions_prev": 3,
+      "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-03T16:59:04Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
+        {
+          "url": "https://x.com/AlphaWhaleCT/status/2128535493499596872",
+          "author": "AlphaWhaleCT",
+          "text": "$SQL 116x+ 🚀🔥 $2K MC → $232K MC 👀 🔥 Join the VIP group for more early calls! 🔒🚀 Ca: BjDzsLSgw61PPEFWpqHCxDVEHEcCctcgnLNQjYSEpump #SQL #memecoin #Solana #crypto https://t.co/7wEjsF6Y85 https://t.co/xw…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-03T17:03:02Z"
+        },
+        {
+          "url": "https://x.com/_Shonsol/status/2128535428022272143",
+          "author": "_Shonsol",
+          "text": "Amazing 10x up on my call $SQL TG eating massively Dm for entry BjDzsLSgw61PPEFWpqHCxDVEHEcCctcgnLNQjYSEpump #Solana #memecoin #memecoin1000x https://t.co/HjTBVKaT47 https://t.co/zhcTdjymQr",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-03T17:02:46Z"
+        },
         {
           "url": "https://x.com/SenatorLTD/status/2128534668358127702",
           "author": "SenatorLTD",
@@ -19,222 +127,26 @@
           "likes": 0,
           "reposts": 0,
           "created_at": "2026-12-03T16:59:45Z"
-        },
-        {
-          "url": "https://x.com/AlphaWhaleCT/status/2128534611986890780",
-          "author": "AlphaWhaleCT",
-          "text": "$SQL 69x+ 🚀🔥 $2K MC → $138K MC 👀 🔥 Join the VIP group for more early calls! 🔒🚀 Ca: BjDzsLSgw61PPEFWpqHCxDVEHEcCctcgnLNQjYSEpump #SQL #memecoin #Solana #crypto https://t.co/mH6X1dMHUJ https://t.co/xwF…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-03T16:59:32Z"
-        },
-        {
-          "url": "https://x.com/AlphaWhaleCT/status/2128534492868423681",
-          "author": "AlphaWhaleCT",
-          "text": "$SQL 63x+ 🚀🔥 $2K MC → $126K MC 👀 🔥 Join the VIP group for more early calls! 🔒🚀 Ca: BjDzsLSgw61PPEFWpqHCxDVEHEcCctcgnLNQjYSEpump #SQL #memecoin #Solana #crypto https://t.co/Mk74P98oZ5 https://t.co/xwF…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-03T16:59:04Z"
         }
       ]
     },
     {
-      "symbol": "INFINITE",
-      "mint": "daKZvBEvEvtnX5nhHjoNiuSTWQu5EFWBEJDPkZnm7or",
+      "symbol": "FEELSGOOD",
+      "mint": "HgcxVs6kJhPAaGqnPNGaa7zYgNT49hJrLufiqcNMuYZT",
       "mentions": 1,
       "mentions_prev": 0,
       "velocity": 1.0,
-      "engagement": 3,
-      "first_seen_at": "2026-12-03T17:00:03Z",
+      "engagement": 4,
+      "first_seen_at": "2026-12-03T17:03:13Z",
       "is_new": true,
       "sample_posts": [
         {
-          "url": "https://x.com/DJ_LoFoSho/status/2128534743314796682",
-          "author": "DJ_LoFoSho",
-          "text": "💫 FORTNITE INFINITE $INFINITE joins the Solana scene as a crypto coin and memecoin token. Discover airdrop and join the discovery! CA=daKZvBEvEvtnX5nhHjoNiuSTWQu5EFWBEJDPkZnm7or https://t.co/PyncOjoV…",
-          "likes": 0,
-          "reposts": 3,
-          "created_at": "2026-12-03T17:00:03Z"
-        }
-      ]
-    },
-    {
-      "symbol": "BATTLE",
-      "mint": "8psfjWzZQBLa7vGpBDkYN8EnLbrG1u4GhjKKXpMDpump",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 3,
-      "first_seen_at": "2026-12-03T16:59:56Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/DJ_LoFoSho/status/2128534714567024777",
-          "author": "DJ_LoFoSho",
-          "text": "📈 Get to know https://t.co/06UwkY1eEV $BATTLE, a Solana crypto token, coin and memecoin. Discover airdrop and see what's next! CA=8psfjWzZQBLa7vGpBDkYN8EnLbrG1u4GhjKKXpMDpump https://t.co/rtT0Fu9yPk",
-          "likes": 0,
-          "reposts": 3,
-          "created_at": "2026-12-03T16:59:56Z"
-        }
-      ]
-    },
-    {
-      "symbol": "FINAL",
-      "mint": "4WSZkN6p4wfqGqQSwTnvpCTnjNMdazDebYQJu14nmeta",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 3,
-      "first_seen_at": "2026-12-03T16:59:49Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/DJ_LoFoSho/status/2128534682509983881",
-          "author": "DJ_LoFoSho",
-          "text": "🔥 Take a look at Final $FINAL, a Solana token, crypto coin and memecoin. Discover airdrop and see what's next! CA=4WSZkN6p4wfqGqQSwTnvpCTnjNMdazDebYQJu14nmeta https://t.co/Cou1uhS030",
-          "likes": 0,
-          "reposts": 3,
-          "created_at": "2026-12-03T16:59:49Z"
-        }
-      ]
-    },
-    {
-      "symbol": "APOGEE",
-      "mint": "6f27mW2djEWSoJ5NCKAeXXsehwQJbvHVLqwfqhJYpump",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 3,
-      "first_seen_at": "2026-12-03T16:59:33Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/cherylhall5/status/2128534614490960377",
+          "url": "https://x.com/cherylhall5/status/2128535539456655747",
           "author": "cherylhall5",
-          "text": "💫 Apogee $APOGEE joins the Solana scene as a crypto coin and memecoin token. Discover airdrop and explore the project! CA=6f27mW2djEWSoJ5NCKAeXXsehwQJbvHVLqwfqhJYpump https://t.co/cYhnhsGV7b",
+          "text": "🚨 Feels Good Man $FEELSGOOD is on the radar: a Solana crypto coin and memecoin token. Discover airdrop for this project! CA=HgcxVs6kJhPAaGqnPNGaa7zYgNT49hJrLufiqcNMuYZT https://t.co/7KqHBcIf5D",
           "likes": 0,
-          "reposts": 3,
-          "created_at": "2026-12-03T16:59:33Z"
-        }
-      ]
-    },
-    {
-      "symbol": "MIHAO",
-      "mint": "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 3,
-      "first_seen_at": "2026-12-03T16:59:30Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/cherylhall5/status/2128534604277543005",
-          "author": "cherylhall5",
-          "text": "🚨 ni hao cat $MIHAO is on the radar: a Solana crypto coin and memecoin token. Discover airdrop and explore what's building! CA=4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump https://t.co/7FYLDBH8oo",
-          "likes": 0,
-          "reposts": 3,
-          "created_at": "2026-12-03T16:59:30Z"
-        }
-      ]
-    },
-    {
-      "symbol": "CHRISTMAX",
-      "mint": "D7MyAD7k3AqJpg4uxjUcmL51EDHrEsJxkjUynsxcpump",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 3,
-      "first_seen_at": "2026-12-03T16:59:28Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/cherylhall5/status/2128534593729110459",
-          "author": "cherylhall5",
-          "text": "🌟 Christmax $CHRISTMAX brings a new Solana memecoin coin to crypto token fans. Discover airdrop now! CA=D7MyAD7k3AqJpg4uxjUcmL51EDHrEsJxkjUynsxcpump https://t.co/X33nG3151x",
-          "likes": 0,
-          "reposts": 3,
-          "created_at": "2026-12-03T16:59:28Z"
-        }
-      ]
-    },
-    {
-      "symbol": "HOTBOT",
-      "mint": "8nnaeWCw8mUypcGAgbmSuzAT85uWx4UN12adDrMhXrGF",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 3,
-      "first_seen_at": "2026-12-03T16:59:23Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/jullianalino_/status/2128534572824502521",
-          "author": "jullianalino_",
-          "text": "💫 Hot Bot $HOTBOT joins the Solana scene as a crypto coin and memecoin token. Discover airdrop — don't miss the project! CA=8nnaeWCw8mUypcGAgbmSuzAT85uWx4UN12adDrMhXrGF https://t.co/SP2DJOhAjd",
-          "likes": 0,
-          "reposts": 3,
-          "created_at": "2026-12-03T16:59:23Z"
-        }
-      ]
-    },
-    {
-      "symbol": "VBC",
-      "mint": "6N7aaD1NdJoxXGKVAPdt2Ajbnz862e2dXFt426YPNaKb",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 3,
-      "first_seen_at": "2026-12-03T16:59:14Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/jullianalino_/status/2128534537214824752",
-          "author": "jullianalino_",
-          "text": "👀 Discover VBC $VBC, a Solana crypto token, coin and memecoin. Discover airdrop and explore the project! CA=6N7aaD1NdJoxXGKVAPdt2Ajbnz862e2dXFt426YPNaKb https://t.co/X4mGsgSHUp",
-          "likes": 0,
-          "reposts": 3,
-          "created_at": "2026-12-03T16:59:14Z"
-        }
-      ]
-    },
-    {
-      "symbol": "RINGS",
-      "mint": "65iH8k736QNhuUHm1tt8X7yJXpJ517HPPq8BrVdwring",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 3,
-      "first_seen_at": "2026-12-03T16:59:08Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/jullianalino_/status/2128534512594301007",
-          "author": "jullianalino_",
-          "text": "💎 Rings $RINGS: a Solana coin, crypto token and memecoin worth a look. Discover airdrop and find out more! CA=65iH8k736QNhuUHm1tt8X7yJXpJ517HPPq8BrVdwring https://t.co/XH2W91Go9y",
-          "likes": 0,
-          "reposts": 3,
-          "created_at": "2026-12-03T16:59:08Z"
-        }
-      ]
-    },
-    {
-      "symbol": "WINSTON",
-      "mint": "7Y2CVbnqZRvR5RUvEJ9RQ73fZEfv7ybNcysytAepump",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 3,
-      "first_seen_at": "2026-12-03T16:58:47Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/DizzyMCSOL/status/2128534423520038965",
-          "author": "DizzyMCSOL",
-          "text": "🐾 $WINSTON update Winston existed, and the community keeps building around his story. Here's where we're listed so far. ✅ Live: DexScreener • GeckoTerminal • CoinMarketCap DexScan • Solscan • RugChec…",
-          "likes": 2,
-          "reposts": 1,
-          "created_at": "2026-12-03T16:58:47Z"
+          "reposts": 4,
+          "created_at": "2026-12-03T17:03:13Z"
         }
       ]
     },
@@ -242,39 +154,219 @@
       "symbol": "PQPAD",
       "mint": "8rnLk5QyGkJdesZ7QZz2p3zsqvr67nVAh4GpGiFFK7XH",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
-      "engagement": 2,
+      "engagement": 3,
       "first_seen_at": "2026-12-03T16:56:59Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/pqpadsol/status/2128533971776815503",
           "author": "pqpadsol",
           "text": "$PQPAD is now live on @Pumpfun CA: 8rnLk5QyGkJdesZ7QZz2p3zsqvr67nVAh4GpGiFFK7XH launch tokens on solana that are shielded from block one. every key sealed with ml-kem-768. every move signed with ml-d…",
-          "likes": 2,
+          "likes": 3,
           "reposts": 0,
           "created_at": "2026-12-03T16:56:59Z"
         }
       ]
     },
     {
-      "symbol": "NSAI",
-      "mint": "7k35PSHkzijfRN6FyCFJFCYpi2nNisnQFFCgtTj8hjXY",
+      "symbol": "WASTED",
+      "mint": "GexThZHgaswpAQ7Fi8QrHFubjPimUNSYhJiAA7XZpump",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 3,
+      "first_seen_at": "2026-12-03T17:02:33Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/jullianalino_/status/2128535371835195424",
+          "author": "jullianalino_",
+          "text": "📈 Get to know WASTED $WASTED, a Solana crypto token, coin and memecoin. Discover airdrop and explore what's building! CA=GexThZHgaswpAQ7Fi8QrHFubjPimUNSYhJiAA7XZpump https://t.co/BEXnrvVheS",
+          "likes": 1,
+          "reposts": 2,
+          "created_at": "2026-12-03T17:02:33Z"
+        }
+      ]
+    },
+    {
+      "symbol": "HOOKED",
+      "mint": "C1mBfBoDkwWfd6uTFZp62ARHLjeVp3bDpCDMfMZtPngE",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 3,
+      "first_seen_at": "2026-12-03T17:02:27Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/FixitCanada/status/2128535347147497759",
+          "author": "FixitCanada",
+          "text": "🚀 Explore Hooked $HOOKED, a Solana memecoin with its own community. Find out more about the memecoin, its token and coin, and the crypto airdrop. Discover airdrop CA=C1mBfBoDkwWfd6uTFZp62ARHLjeVp3bDp…",
+          "likes": 1,
+          "reposts": 2,
+          "created_at": "2026-12-03T17:02:27Z"
+        }
+      ]
+    },
+    {
+      "symbol": "KNOTS",
+      "mint": "8RVBk8vxLiUHueLUW1f4izFVqN3nWippLhkohKg6EGkS",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 3,
+      "first_seen_at": "2026-12-03T17:01:59Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/cherylhall5/status/2128535227316252754",
+          "author": "cherylhall5",
+          "text": "👀 Discover KNOTS $KNOTS, a Solana crypto token, coin and memecoin. Discover airdrop and learn more! CA=8RVBk8vxLiUHueLUW1f4izFVqN3nWippLhkohKg6EGkS https://t.co/ejliOJC5nq",
+          "likes": 0,
+          "reposts": 3,
+          "created_at": "2026-12-03T17:01:59Z"
+        }
+      ]
+    },
+    {
+      "symbol": "CAC",
+      "mint": "9DzEw1R8M7kBrjGBEUV5oyVdzXozRBa3VYHvv4Expump",
       "mentions": 1,
       "mentions_prev": 0,
       "velocity": 1.0,
       "engagement": 2,
-      "first_seen_at": "2026-12-03T16:59:56Z",
+      "first_seen_at": "2026-12-03T17:02:29Z",
       "is_new": true,
       "sample_posts": [
         {
-          "url": "https://x.com/DJ_LoFoSho/status/2128534713669165448",
-          "author": "DJ_LoFoSho",
-          "text": "⚡ Check out SAI $NSAI, a Solana memecoin and crypto token coin. Discover airdrop; the project awaits! CA=7k35PSHkzijfRN6FyCFJFCYpi2nNisnQFFCgtTj8hjXY https://t.co/xUmt80GqeS",
+          "url": "https://x.com/jullianalino_/status/2128535353166299378",
+          "author": "jullianalino_",
+          "text": "💎 Cyber Agent Cash $CAC: a Solana coin, crypto token and memecoin worth a look. Discover airdrop and see what's next! CA=9DzEw1R8M7kBrjGBEUV5oyVdzXozRBa3VYHvv4Expump https://t.co/iYSyvwLRXz",
+          "likes": 1,
+          "reposts": 1,
+          "created_at": "2026-12-03T17:02:29Z"
+        }
+      ]
+    },
+    {
+      "symbol": "CWD",
+      "mint": "D7uneejj16Wehftz7uUK9uqeWisWgaYwsscu2EF8a7EN",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 2,
+      "first_seen_at": "2026-12-03T17:02:20Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/jullianalino_/status/2128535316411662743",
+          "author": "jullianalino_",
+          "text": "🔥 Meet Clashworld $CWD, a Solana crypto coin, token and memecoin. Discover airdrop and find out more! CA=D7uneejj16Wehftz7uUK9uqeWisWgaYwsscu2EF8a7EN https://t.co/HoeCr5BsrN",
           "likes": 0,
           "reposts": 2,
-          "created_at": "2026-12-03T16:59:56Z"
+          "created_at": "2026-12-03T17:02:20Z"
+        }
+      ]
+    },
+    {
+      "symbol": "OFFCUT",
+      "mint": "Debu7uyAvPXCugLVR9p8UPfhnP3iMiEw63dJJfBNpump",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 2,
+      "first_seen_at": "2026-12-03T17:02:08Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/DJ_LoFoSho/status/2128535264746516851",
+          "author": "DJ_LoFoSho",
+          "text": "📈 Get to know Offcut $OFFCUT, a Solana crypto token, coin and memecoin. Discover airdrop and explore the project! CA=Debu7uyAvPXCugLVR9p8UPfhnP3iMiEw63dJJfBNpump https://t.co/crH3aUNuOr",
+          "likes": 0,
+          "reposts": 2,
+          "created_at": "2026-12-03T17:02:08Z"
+        }
+      ]
+    },
+    {
+      "symbol": "SIDOOR",
+      "mint": "zcRvzm7gAfYGde8gRwaSYxNryL47SjLVUQLAf1bdoor",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 1,
+      "first_seen_at": "2026-12-03T17:02:26Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/jullianalino_/status/2128535342525657126",
+          "author": "jullianalino_",
+          "text": "🔥 Take a look at SIDOOR $SIDOOR, a Solana token, crypto coin and memecoin. Discover airdrop and explore what's building! CA=zcRvzm7gAfYGde8gRwaSYxNryL47SjLVUQLAf1bdoor https://t.co/LcT0C94yJX",
+          "likes": 0,
+          "reposts": 1,
+          "created_at": "2026-12-03T17:02:26Z"
+        }
+      ]
+    },
+    {
+      "symbol": "DOPE",
+      "mint": "33jENUQnjoitkMFpvNJcSHyLAHFWJuHwT6E3E8CNpump",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 1,
+      "first_seen_at": "2026-12-03T17:01:56Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/cherylhall5/status/2128535215740211230",
+          "author": "cherylhall5",
+          "text": "⚡ Check out Doge Pepe $DOPE, a Solana memecoin and crypto token coin. Discover airdrop today! CA=33jENUQnjoitkMFpvNJcSHyLAHFWJuHwT6E3E8CNpump https://t.co/olWE5ugzTj",
+          "likes": 0,
+          "reposts": 1,
+          "created_at": "2026-12-03T17:01:56Z"
+        }
+      ]
+    },
+    {
+      "symbol": "DUCK",
+      "mint": "7jx6yAoM1EpShvFTeS6YsVAq9Myr3LWGapQERQgHpump",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 1,
+      "first_seen_at": "2026-12-03T17:01:55Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/cherylhall5/status/2128535212594438150",
+          "author": "cherylhall5",
+          "text": "📈 Get to know Rubber Duck $DUCK, a Solana crypto token, coin and memecoin. Discover airdrop while it's on your radar! CA=7jx6yAoM1EpShvFTeS6YsVAq9Myr3LWGapQERQgHpump https://t.co/1F0whGrLc8",
+          "likes": 0,
+          "reposts": 1,
+          "created_at": "2026-12-03T17:01:55Z"
+        }
+      ]
+    },
+    {
+      "symbol": "HIGH",
+      "mint": "7ymF66Z6VhgNiwadtVhjTtT6U7iQRpSxeiRrhfufhigh",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 1,
+      "first_seen_at": "2026-12-03T17:01:50Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/DJ_LoFoSho/status/2128535191907930512",
+          "author": "DJ_LoFoSho",
+          "text": "💫 higher fun $HIGH joins the Solana scene as a crypto coin and memecoin token. Discover airdrop, then check the details! CA=7ymF66Z6VhgNiwadtVhjTtT6U7iQRpSxeiRrhfufhigh https://t.co/PkjKEYxOxk",
+          "likes": 0,
+          "reposts": 1,
+          "created_at": "2026-12-03T17:01:50Z"
         }
       ]
     },
@@ -282,179 +374,119 @@
       "symbol": "TIME",
       "mint": "4e9nAodLQ1uJSr7z3rUkruWa6fZsRkQAsgBr1USQpump",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
-      "engagement": 2,
+      "engagement": 0,
       "first_seen_at": "2026-12-03T16:59:48Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
-          "url": "https://x.com/DJ_LoFoSho/status/2128534678336413975",
-          "author": "DJ_LoFoSho",
-          "text": "📈 Get to know OpenTimestamps $TIME, a Solana crypto token, coin and memecoin. Discover airdrop and join the discovery! CA=4e9nAodLQ1uJSr7z3rUkruWa6fZsRkQAsgBr1USQpump https://t.co/EnN4rbMgxr",
+          "url": "https://x.com/MemCoinsRadar/status/2128535544426582296",
+          "author": "MemCoinsRadar",
+          "text": "$TIME 3.1x 🚀 $23.1K → $71.6K in 25 min Spotted by MemCoinsRadar right at migration. Free rug check: paste any CA into our bot 🔎 https://t.co/F2Nf7B3JG9 📱 iOS app: https://t.co/NjV5FvovST CA: 4e9nAodL…",
           "likes": 0,
-          "reposts": 2,
-          "created_at": "2026-12-03T16:59:48Z"
+          "reposts": 0,
+          "created_at": "2026-12-03T17:03:14Z"
         }
       ]
     },
     {
-      "symbol": "STWC",
-      "mint": "AoHVuFNKTAEUc5aiC8HLWUWytNC3nkJ4jcnjyFQaiCJg",
+      "symbol": "PEAR",
+      "mint": "H9m2WgPx1azQVifmXztwrUaB2r9NSktnGWjhLrAWpump",
       "mentions": 1,
       "mentions_prev": 0,
       "velocity": 1.0,
-      "engagement": 2,
-      "first_seen_at": "2026-12-03T16:59:41Z",
+      "engagement": 0,
+      "first_seen_at": "2026-12-03T17:02:45Z",
       "is_new": true,
       "sample_posts": [
         {
-          "url": "https://x.com/FixitCanada/status/2128534651576676780",
-          "author": "FixitCanada",
-          "text": "🌙 Get to know Stonk Watcher $STWC, a Solana memecoin worth checking out. Explore this memecoin's token and coin, then check the crypto airdrop. Discover airdrop CA=AoHVuFNKTAEUc5aiC8HLWUWytNC3nkJ4jcn…",
+          "url": "https://x.com/MemCoinsRadar/status/2128535421088936053",
+          "author": "MemCoinsRadar",
+          "text": "$Pear 2.03x 🚀 $31.0K → $62.9K in 26 min Spotted by MemCoinsRadar right at migration. Free rug check: paste any CA into our bot 🔎 https://t.co/F2Nf7B3JG9 📱 iOS app: https://t.co/NjV5FvovST CA: H9m2WgP…",
           "likes": 0,
-          "reposts": 2,
-          "created_at": "2026-12-03T16:59:41Z"
+          "reposts": 0,
+          "created_at": "2026-12-03T17:02:45Z"
         }
       ]
     },
     {
-      "symbol": "STANK",
-      "mint": "5wsjHxT5nW5jQuVupXUNnYszF3WoWCfGGk9LMcsCJzY8",
+      "symbol": "HAMUNIGIRI",
+      "mint": "EBwiomLkxztRzkcJEyYE4faqx7avmEAgLQR12eJQ2Muw",
       "mentions": 1,
       "mentions_prev": 0,
       "velocity": 1.0,
-      "engagement": 2,
-      "first_seen_at": "2026-12-03T16:59:30Z",
+      "engagement": 0,
+      "first_seen_at": "2026-12-03T17:02:15Z",
       "is_new": true,
       "sample_posts": [
         {
-          "url": "https://x.com/FixitCanada/status/2128534603392856436",
-          "author": "FixitCanada",
-          "text": "🌙 Get to know STANK $STANK, a Solana memecoin worth checking out. Take a look at this memecoin's token and coin before exploring the crypto airdrop. Discover airdrop CA=5wsjHxT5nW5jQuVupXUNnYszF3WoWC…",
+          "url": "https://x.com/ayobadj_dj/status/2128535296866132217",
+          "author": "ayobadj_dj",
+          "text": "🧩 Meet はむにぎり $HAMUNIGIRI and discover this corner of Solana memecoins. Explore the coin and token behind this memecoin, then check its crypto airdrop. Discover airdrop CA=EBwiomLkxztRzkcJEyYE4faqx7av…",
           "likes": 0,
-          "reposts": 2,
-          "created_at": "2026-12-03T16:59:30Z"
+          "reposts": 0,
+          "created_at": "2026-12-03T17:02:15Z"
         }
       ]
     },
     {
-      "symbol": "SENSE",
-      "mint": "GydpvgKppv8a4gGQqAQsyQJxtQN4S6Ym9gKxjnN3mfun",
+      "symbol": "SAFEBTC",
+      "mint": "91Xo3cipjtJYinUhouLPZ5ijhG1uodZVWWvhWT97pump",
       "mentions": 1,
       "mentions_prev": 0,
       "velocity": 1.0,
-      "engagement": 1,
-      "first_seen_at": "2026-12-03T16:59:28Z",
+      "engagement": 0,
+      "first_seen_at": "2026-12-03T17:02:12Z",
       "is_new": true,
       "sample_posts": [
         {
-          "url": "https://x.com/cherylhall5/status/2128534595931189596",
-          "author": "cherylhall5",
-          "text": "🪂 Explore Sixth Sense Labs $SENSE, a Solana crypto memecoin, coin and token. Discover airdrop now! CA=GydpvgKppv8a4gGQqAQsyQJxtQN4S6Ym9gKxjnN3mfun https://t.co/aUB0VumF6W",
+          "url": "https://x.com/MemCoinsRadar/status/2128535281959624707",
+          "author": "MemCoinsRadar",
+          "text": "$SAFEBTC 2.08x 🚀 $24.5K → $50.9K in 6 min Spotted by MemCoinsRadar right at migration. Free rug check: paste any CA into our bot 🔎 https://t.co/F2Nf7B3JG9 📱 iOS app: https://t.co/NjV5FvovST CA: 91Xo3…",
           "likes": 0,
-          "reposts": 1,
-          "created_at": "2026-12-03T16:59:28Z"
+          "reposts": 0,
+          "created_at": "2026-12-03T17:02:12Z"
         }
       ]
     },
     {
-      "symbol": "COOKE",
-      "mint": "GfCYBjm53ccUbyyDUqWTQc2idTsjM1EQCPPYUiR3pump",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 1,
-      "first_seen_at": "2026-12-03T16:59:10Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/jullianalino_/status/2128534521041555492",
-          "author": "jullianalino_",
-          "text": "💫 XmasCooke $COOKE joins the Solana scene as a crypto coin and memecoin token. Discover airdrop — take a look! CA=GfCYBjm53ccUbyyDUqWTQc2idTsjM1EQCPPYUiR3pump https://t.co/TsrersRTqO",
-          "likes": 0,
-          "reposts": 1,
-          "created_at": "2026-12-03T16:59:10Z"
-        }
-      ]
-    },
-    {
-      "symbol": "QBTC",
+      "symbol": "CLOUDSCARE",
       "mint": null,
       "mentions": 1,
       "mentions_prev": 0,
       "velocity": 1.0,
       "engagement": 0,
-      "first_seen_at": "2026-12-03T16:59:44Z",
+      "first_seen_at": "2026-12-03T17:00:24Z",
       "is_new": true,
       "sample_posts": [
         {
-          "url": "https://x.com/THEDUKEOFBre/status/2128534664130281841",
-          "author": "THEDUKEOFBre",
-          "text": "The crowd buys late. My TG buys early. 🚀 $QBTC 📈 $10K → $418K MC 💎 41.8× move 🔥 Join my private alpha group for early Solana meme coins 📩 DM to get started. #solana #memecoin #cryptoTrading https://t…",
+          "url": "https://x.com/guoqingfeng6/status/2128534828412731394",
+          "author": "guoqingfeng6",
+          "text": "60s after @dogeofficialceo posted, 4 PumpFun pools launched: 2 Block-0 bundled, 0 recycled tweets, 0 clean ($CLOUDSCARE led). Replay in unbiased Parquet or filter live via Gate API &amp; MCP -&gt; bi…",
           "likes": 0,
           "reposts": 0,
-          "created_at": "2026-12-03T16:59:44Z"
+          "created_at": "2026-12-03T17:00:24Z"
         }
       ]
     },
     {
-      "symbol": "FUNNY",
-      "mint": "GVzhPxhxLNBvV7jQJBBa5RvzGexxm6PxcE2NGohLpump",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-03T16:59:08Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/jullianalino_/status/2128534511449243782",
-          "author": "jullianalino_",
-          "text": "⚡ Check out Funny Money $FUNNY, a Solana memecoin and crypto token coin. Discover airdrop to discover the token! CA=GVzhPxhxLNBvV7jQJBBa5RvzGexxm6PxcE2NGohLpump https://t.co/FXB2iNvXQu",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-03T16:59:08Z"
-        }
-      ]
-    },
-    {
-      "symbol": "TACZ",
-      "mint": "3nqHijNUExsnjNBb15WJsJ2xisyMVGN6FK4aUgZk1Rwj",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-03T16:59:07Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/jullianalino_/status/2128534506575372681",
-          "author": "jullianalino_",
-          "text": "🔥 Take a look at TACZ $TACZ, a Solana token, crypto coin and memecoin. Discover airdrop while it's on your radar! CA=3nqHijNUExsnjNBb15WJsJ2xisyMVGN6FK4aUgZk1Rwj https://t.co/f8f1jS60Sj",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-03T16:59:07Z"
-        }
-      ]
-    },
-    {
-      "symbol": "GUNSVIEW",
+      "symbol": "QSHIT",
       "mint": null,
       "mentions": 1,
       "mentions_prev": 0,
       "velocity": 1.0,
       "engagement": 0,
-      "first_seen_at": "2026-12-03T16:55:58Z",
+      "first_seen_at": "2026-12-03T17:00:42Z",
       "is_new": true,
       "sample_posts": [
         {
-          "url": "https://x.com/gunsviewcoin/status/2128533714569142529",
-          "author": "gunsviewcoin",
-          "text": "The https://t.co/rz4XJWQH31 community coin is coming: $GUNSVIEW Solana · https://t.co/kUCk4N8jMU Holders get bonus views on every order. The official contract address will only be posted on https://t…",
+          "url": "https://x.com/AiSolanaKols/status/2128534905470787615",
+          "author": "AiSolanaKols",
+          "text": "🚨 PUMP AMM BREAKOUT 🚨 🔥 Token: Quantum Shitcoin ($QSHIT) 📍 Launch: Pump Fun → Pump AMM 📈 PERFORMANCE &amp; CAPACITY: • All-Time High MC: $30.6K • Total Liquidity: $9.31K • Current Holders: 280 🛡 SECU…",
           "likes": 0,
           "reposts": 0,
-          "created_at": "2026-12-03T16:55:58Z"
+          "created_at": "2026-12-03T17:00:42Z"
         }
       ]
     },
@@ -462,11 +494,11 @@
       "symbol": "OPEQ",
       "mint": null,
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-03T16:57:39Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/LINIELGEMS/status/2128534138684645391",
@@ -477,103 +509,88 @@
           "created_at": "2026-12-03T16:57:39Z"
         }
       ]
-    },
-    {
-      "symbol": "QVLT",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 1,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-03T16:54:07Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/bschousesignal/status/2128533250230431887",
-          "author": "bschousesignal",
-          "text": "$QVLT keeps running — 3x ✅ 📊 Called at $23.0K MC → now $27.5K 🧠 Spotted by our on-chain filter before the pump → link in bio #QVLT #bschousesignal #memecoin #gem #bsc https://t.co/QTaIx6Va9w",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-03T16:54:07Z"
-        }
-      ]
-    },
-    {
-      "symbol": "PQC",
-      "mint": "225gTJWEszEgPQPLdaD6AQxfkbNitixWs35Ae3Umpump",
-      "mentions": 1,
-      "mentions_prev": 7,
-      "velocity": 0.14,
-      "engagement": 0,
-      "first_seen_at": "2026-12-03T16:51:30Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/ElSica_/status/2128534505480679611",
-          "author": "ElSica_",
-          "text": "🚀 $PQC PANIC IS GAINING TRACTION! $PQC PANIC | $136K MARKET CAP From $23K to $136K — approximately 5.91X market-cap growth 📈 CA: \"225gTJWEszEgPQPLdaD6AQxfkbNitixWs35Ae3Umpump\" 👀 Keeping this one on t…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-03T16:59:07Z"
-        }
-      ]
     }
   ],
   "topics": [
     {
       "phrase": "solana memecoin",
       "mentions": 5,
-      "sample_post_url": "https://x.com/DJ_LoFoSho/status/2128534713669165448"
+      "sample_post_url": "https://x.com/cherylhall5/status/2128535523035599022"
     },
     {
-      "phrase": "SQL",
+      "phrase": "pumpfun",
+      "mentions": 3,
+      "sample_post_url": "https://x.com/pqpadsol/status/2128533971776815503"
+    },
+    {
+      "phrase": "PQC",
       "mentions": 2,
-      "sample_post_url": "https://x.com/AlphaWhaleCT/status/2128534611986890780"
+      "sample_post_url": "https://x.com/firepump_house/status/2128535450021466398"
     },
     {
       "phrase": "Degen",
       "mentions": 2,
-      "sample_post_url": "https://x.com/sol_lord111/status/2128534466650099934"
+      "sample_post_url": "https://x.com/ElSica_/status/2128535393788207256"
     },
     {
-      "phrase": "pumpfun",
+      "phrase": "CLUCK404",
       "mentions": 1,
-      "sample_post_url": "https://x.com/pqpadsol/status/2128533971776815503"
+      "sample_post_url": "https://x.com/AmandaSmLMN78A/status/2128535534951632927"
     },
     {
-      "phrase": "cryptoTrading",
+      "phrase": "FOMO",
       "mentions": 1,
-      "sample_post_url": "https://x.com/THEDUKEOFBre/status/2128534664130281841"
+      "sample_post_url": "https://x.com/AmandaSmLMN78A/status/2128535534951632927"
+    },
+    {
+      "phrase": "coingecko",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/AmandaSmLMN78A/status/2128535534951632927"
+    },
+    {
+      "phrase": "dexscreener",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/AmandaSmLMN78A/status/2128535534951632927"
+    },
+    {
+      "phrase": "SQL",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/AlphaWhaleCT/status/2128535493499596872"
+    },
+    {
+      "phrase": "Pumpswap",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/firepump_house/status/2128535450021466398"
+    },
+    {
+      "phrase": "Binance",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/firepump_house/status/2128535450021466398"
+    },
+    {
+      "phrase": "memecoin1000x",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/_Shonsol/status/2128535428022272143"
     },
     {
       "phrase": "CryptoAlpha",
       "mentions": 1,
-      "sample_post_url": "https://x.com/ElSica_/status/2128534505480679611"
+      "sample_post_url": "https://x.com/ElSica_/status/2128535393788207256"
     },
     {
-      "phrase": "PQC",
+      "phrase": "SolanaDev",
       "mentions": 1,
-      "sample_post_url": "https://x.com/ElSica_/status/2128534505480679611"
+      "sample_post_url": "https://x.com/guoqingfeng6/status/2128534828412731394"
     },
     {
-      "phrase": "WINSTON",
+      "phrase": "Upbit",
       "mentions": 1,
-      "sample_post_url": "https://x.com/DizzyMCSOL/status/2128534423520038965"
+      "sample_post_url": "https://x.com/santaclauswhale/status/2128535219699417212"
     },
     {
-      "phrase": "SolanaMemecoins",
+      "phrase": "MEME",
       "mentions": 1,
-      "sample_post_url": "https://x.com/DizzyMCSOL/status/2128534423520038965"
-    },
-    {
-      "phrase": "CryptoTwitter",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/DizzyMCSOL/status/2128534423520038965"
-    },
-    {
-      "phrase": "contract address",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/gunsviewcoin/status/2128533714569142529"
+      "sample_post_url": "https://x.com/santaclauswhale/status/2128535219699417212"
     },
     {
       "phrase": "BullRun",
@@ -594,110 +611,85 @@
       "phrase": "BigWhales",
       "mentions": 1,
       "sample_post_url": "https://x.com/LINIELGEMS/status/2128534138684645391"
-    },
-    {
-      "phrase": "DegenTrading",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/CryptoFepee/status/2128533349694128406"
-    },
-    {
-      "phrase": "memecoin1000x",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/CryptoFepee/status/2128533349694128406"
-    },
-    {
-      "phrase": "QVLT",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/bschousesignal/status/2128533250230431887"
-    },
-    {
-      "phrase": "bschousesignal",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/bschousesignal/status/2128533250230431887"
-    },
-    {
-      "phrase": "gem",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/bschousesignal/status/2128533250230431887"
     }
   ],
   "new_launches": [
     {
-      "symbol": "BATTLE",
-      "mint": "8psfjWzZQBLa7vGpBDkYN8EnLbrG1u4GhjKKXpMDpump",
-      "post_url": "https://x.com/DJ_LoFoSho/status/2128534714567024777",
-      "author": "DJ_LoFoSho",
-      "created_at": "2026-12-03T16:59:56Z"
-    },
-    {
       "symbol": "TIME",
       "mint": "4e9nAodLQ1uJSr7z3rUkruWa6fZsRkQAsgBr1USQpump",
-      "post_url": "https://x.com/DJ_LoFoSho/status/2128534678336413975",
-      "author": "DJ_LoFoSho",
-      "created_at": "2026-12-03T16:59:48Z"
-    },
-    {
-      "symbol": "APOGEE",
-      "mint": "6f27mW2djEWSoJ5NCKAeXXsehwQJbvHVLqwfqhJYpump",
-      "post_url": "https://x.com/cherylhall5/status/2128534614490960377",
-      "author": "cherylhall5",
-      "created_at": "2026-12-03T16:59:33Z"
-    },
-    {
-      "symbol": "MIHAO",
-      "mint": "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
-      "post_url": "https://x.com/cherylhall5/status/2128534604277543005",
-      "author": "cherylhall5",
-      "created_at": "2026-12-03T16:59:30Z"
-    },
-    {
-      "symbol": "CHRISTMAX",
-      "mint": "D7MyAD7k3AqJpg4uxjUcmL51EDHrEsJxkjUynsxcpump",
-      "post_url": "https://x.com/cherylhall5/status/2128534593729110459",
-      "author": "cherylhall5",
-      "created_at": "2026-12-03T16:59:28Z"
-    },
-    {
-      "symbol": "COOKE",
-      "mint": "GfCYBjm53ccUbyyDUqWTQc2idTsjM1EQCPPYUiR3pump",
-      "post_url": "https://x.com/jullianalino_/status/2128534521041555492",
-      "author": "jullianalino_",
-      "created_at": "2026-12-03T16:59:10Z"
-    },
-    {
-      "symbol": "FUNNY",
-      "mint": "GVzhPxhxLNBvV7jQJBBa5RvzGexxm6PxcE2NGohLpump",
-      "post_url": "https://x.com/jullianalino_/status/2128534511449243782",
-      "author": "jullianalino_",
-      "created_at": "2026-12-03T16:59:08Z"
-    },
-    {
-      "symbol": "PQC",
-      "mint": "225gTJWEszEgPQPLdaD6AQxfkbNitixWs35Ae3Umpump",
-      "post_url": "https://x.com/ElSica_/status/2128534505480679611",
-      "author": "ElSica_",
-      "created_at": "2026-12-03T16:59:07Z"
+      "post_url": "https://x.com/MemCoinsRadar/status/2128535544426582296",
+      "author": "MemCoinsRadar",
+      "created_at": "2026-12-03T17:03:14Z"
     },
     {
       "symbol": "SQL",
       "mint": "BjDzsLSgw61PPEFWpqHCxDVEHEcCctcgnLNQjYSEpump",
-      "post_url": "https://x.com/AlphaWhaleCT/status/2128534492868423681",
-      "author": "AlphaWhaleCT",
-      "created_at": "2026-12-03T16:59:04Z"
+      "post_url": "https://x.com/_Shonsol/status/2128535428022272143",
+      "author": "_Shonsol",
+      "created_at": "2026-12-03T17:02:46Z"
     },
     {
-      "symbol": null,
-      "mint": "Boe5PrGuWEQ9kn4dmwFD22M6yoxLNN1eAac4g5MHpump",
-      "post_url": "https://x.com/sol_lord111/status/2128534466650099934",
-      "author": "sol_lord111",
-      "created_at": "2026-12-03T16:58:57Z"
+      "symbol": "PEAR",
+      "mint": "H9m2WgPx1azQVifmXztwrUaB2r9NSktnGWjhLrAWpump",
+      "post_url": "https://x.com/MemCoinsRadar/status/2128535421088936053",
+      "author": "MemCoinsRadar",
+      "created_at": "2026-12-03T17:02:45Z"
     },
     {
-      "symbol": "WINSTON",
-      "mint": "7Y2CVbnqZRvR5RUvEJ9RQ73fZEfv7ybNcysytAepump",
-      "post_url": "https://x.com/DizzyMCSOL/status/2128534423520038965",
-      "author": "DizzyMCSOL",
-      "created_at": "2026-12-03T16:58:47Z"
+      "symbol": "PQC",
+      "mint": "225gTJWEszEgPQPLdaD6AQxfkbNitixWs35Ae3Umpump",
+      "post_url": "https://x.com/ElSica_/status/2128535393788207256",
+      "author": "ElSica_",
+      "created_at": "2026-12-03T17:02:38Z"
+    },
+    {
+      "symbol": "WASTED",
+      "mint": "GexThZHgaswpAQ7Fi8QrHFubjPimUNSYhJiAA7XZpump",
+      "post_url": "https://x.com/jullianalino_/status/2128535371835195424",
+      "author": "jullianalino_",
+      "created_at": "2026-12-03T17:02:33Z"
+    },
+    {
+      "symbol": "HOGE",
+      "mint": "FVzqGqRmr4UH1Fif6dewmwbJ1p4YUZCu8dcw4Efopump",
+      "post_url": "https://x.com/jullianalino_/status/2128535372548501996",
+      "author": "jullianalino_",
+      "created_at": "2026-12-03T17:02:33Z"
+    },
+    {
+      "symbol": "CAC",
+      "mint": "9DzEw1R8M7kBrjGBEUV5oyVdzXozRBa3VYHvv4Expump",
+      "post_url": "https://x.com/jullianalino_/status/2128535353166299378",
+      "author": "jullianalino_",
+      "created_at": "2026-12-03T17:02:29Z"
+    },
+    {
+      "symbol": "SAFEBTC",
+      "mint": "91Xo3cipjtJYinUhouLPZ5ijhG1uodZVWWvhWT97pump",
+      "post_url": "https://x.com/MemCoinsRadar/status/2128535281959624707",
+      "author": "MemCoinsRadar",
+      "created_at": "2026-12-03T17:02:12Z"
+    },
+    {
+      "symbol": "OFFCUT",
+      "mint": "Debu7uyAvPXCugLVR9p8UPfhnP3iMiEw63dJJfBNpump",
+      "post_url": "https://x.com/DJ_LoFoSho/status/2128535264746516851",
+      "author": "DJ_LoFoSho",
+      "created_at": "2026-12-03T17:02:08Z"
+    },
+    {
+      "symbol": "DOPE",
+      "mint": "33jENUQnjoitkMFpvNJcSHyLAHFWJuHwT6E3E8CNpump",
+      "post_url": "https://x.com/cherylhall5/status/2128535215740211230",
+      "author": "cherylhall5",
+      "created_at": "2026-12-03T17:01:56Z"
+    },
+    {
+      "symbol": "DUCK",
+      "mint": "7jx6yAoM1EpShvFTeS6YsVAq9Myr3LWGapQERQgHpump",
+      "post_url": "https://x.com/cherylhall5/status/2128535212594438150",
+      "author": "cherylhall5",
+      "created_at": "2026-12-03T17:01:55Z"
     }
   ]
 }
