@@ -1,16 +1,44 @@
 {
-  "updated_at": "2026-12-03T07:40:21Z",
+  "updated_at": "2026-12-03T07:43:13Z",
   "window_minutes": 5,
   "tickers": [
+    {
+      "symbol": "PQC",
+      "mint": "kQ7vLoHAyf8PMdBY92uZMdnHyioD9kHPj66hJGz9CBD",
+      "mentions": 2,
+      "mentions_prev": 1,
+      "velocity": 2.0,
+      "engagement": 1,
+      "first_seen_at": "2026-12-03T07:11:27Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/MemeRaider67a/status/2128393288667263168",
+          "author": "MemeRaider67a",
+          "text": "🚀 $PQC — $4K → $164K+ MC = 41X! 🔥 💰 Another massive move from our early call! 🎯 Called around $4K MC. Watched it run to $164K+ MC! 📈 41X market-cap growth — early entries matter! 👀 Want to catch oppo…",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-03T07:37:58Z"
+        },
+        {
+          "url": "https://x.com/firepump_house/status/2128394199943041405",
+          "author": "firepump_house",
+          "text": "I bagged $7k on $PQC 💸 Let’s gooo 🚀 #Pqc #Memecoin #Solana #Bitcoin #Crypto #Pumpswap #Binance https://t.co/deQ8ODbRMM https://t.co/VTrCAY4Sif",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-03T07:41:35Z"
+        }
+      ]
+    },
     {
       "symbol": "QLM",
       "mint": null,
       "mentions": 3,
-      "mentions_prev": 0,
-      "velocity": 3.0,
+      "mentions_prev": 3,
+      "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-03T07:37:44Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/MoonSniper__/status/2128393656130298301",
@@ -39,58 +67,22 @@
       ]
     },
     {
-      "symbol": "ZOTH",
-      "mint": "GzC16dzQu4gPf6AcJcJWJkrATAhFqU5ZevshmLU767qX",
-      "mentions": 2,
+      "symbol": "OMNI",
+      "mint": null,
+      "mentions": 1,
       "mentions_prev": 0,
-      "velocity": 2.0,
-      "engagement": 2,
-      "first_seen_at": "2026-12-03T07:33:29Z",
+      "velocity": 1.0,
+      "engagement": 8,
+      "first_seen_at": "2026-12-03T07:40:56Z",
       "is_new": true,
       "sample_posts": [
         {
-          "url": "https://x.com/Vance_Trades/status/2128392689330671865",
-          "author": "Vance_Trades",
-          "text": "$ZOTH at $393K MC! $364k MC 💎 Early eyes on this one. Stay alert for the move!📉 CA\\GzC16dzQu4gPf6AcJcJWJkrATAhFqU5ZevshmLU767qX #Solana #Memecoin #Crypto https://t.co/6Qf6BfUB37 https://t.co/gLHGdW6k…",
-          "likes": 1,
-          "reposts": 0,
-          "created_at": "2026-12-03T07:35:35Z"
-        },
-        {
-          "url": "https://x.com/Vance_Trades/status/2128392162270175279",
-          "author": "Vance_Trades",
-          "text": "$ZOTH 📉 CA\\GzC16dzQu4gPf6AcJcJWJkrATAhFqU5ZevshmLU767qX #Solana #Memecoin #Crypto https://t.co/uZvqzt0Qzs",
-          "likes": 1,
-          "reposts": 0,
-          "created_at": "2026-12-03T07:33:29Z"
-        }
-      ]
-    },
-    {
-      "symbol": "ATLAS",
-      "mint": "7pcwi2RrqsAWuYT8EeaPZg8us9ScDvEgrFsNZwJspump",
-      "mentions": 2,
-      "mentions_prev": 0,
-      "velocity": 2.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-03T07:34:39Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/Brujo_SA/status/2128392978968224184",
-          "author": "Brujo_SA",
-          "text": "Yes, this post shows **multiple classic red flags associated with crypto scams (rug pulls or pump-and-dump schemes)**. I strongly recommend **not interacting with or buying this token** for the follo…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-03T07:36:44Z"
-        },
-        {
-          "url": "https://x.com/Brujo_SA/status/2128392454332109219",
-          "author": "Brujo_SA",
-          "text": "Yes, this post shows **multiple classic red flags associated with crypto scams (rug pulls or pump-and-dump schemes)**. I strongly recommend **not interacting with or buying this token** for the follo…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-03T07:34:39Z"
+          "url": "https://x.com/VileHaxor/status/2128394035241140525",
+          "author": "VileHaxor",
+          "text": "@solana That's why $OMNI is built for. A Quantum proof infra tech projects launched recently by @omnizec https://t.co/AFaK8G8qHw",
+          "likes": 5,
+          "reposts": 3,
+          "created_at": "2026-12-03T07:40:56Z"
         }
       ]
     },
@@ -98,159 +90,39 @@
       "symbol": "PLRAGE",
       "mint": "EjNtmYYwW7aKekTcaoBn8bRRfQG8WDc68yFHKvfpump",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
-      "engagement": 1,
+      "engagement": 2,
       "first_seen_at": "2026-12-03T07:38:59Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/PlatyRage/status/2128393544314544438",
           "author": "PlatyRage",
           "text": "$PLRAGE is LIVE on @PumpFun! 🚀 Unleash the gains and join the pack as we race to the moon together! 🌕 🤝 CA: EjNtmYYwW7aKekTcaoBn8bRRfQG8WDc68yFHKvfpump https://t.co/FwVZraknhO #PumpFun #Solana #PLRAG…",
-          "likes": 1,
+          "likes": 2,
           "reposts": 0,
           "created_at": "2026-12-03T07:38:59Z"
         }
       ]
     },
     {
-      "symbol": "HYPE",
-      "mint": null,
+      "symbol": "SAFE",
+      "mint": "5vLhmAiCxPK9wfvoMxiRr3MVwra1rd8BdfCRRSappump",
       "mentions": 1,
       "mentions_prev": 0,
       "velocity": 1.0,
-      "engagement": 1,
-      "first_seen_at": "2026-12-03T07:34:21Z",
+      "engagement": 0,
+      "first_seen_at": "2026-12-03T07:42:07Z",
       "is_new": true,
       "sample_posts": [
         {
-          "url": "https://x.com/HypedLaunches/status/2128392379652579745",
-          "author": "HypedLaunches",
-          "text": "Hyperliquid is dominating crypto holder revenue. Over the past 12 months, as of December 2, 2026: • $HYPE — $685.8M • $TRX — $327.1M • $PUMP — $282.8M • $UNI — $67.8M • $LINK — $58.7M • $SKY — $58.1M…",
-          "likes": 1,
+          "url": "https://x.com/ASTRAsol4/status/2128394332319150355",
+          "author": "ASTRAsol4",
+          "text": "10.7x Profit on $SAFE 5vLhmAiCxPK9wfvoMxiRr3MVwra1rd8BdfCRRSappump #Solana #CryptoAlpha #Memecoin #Degen #SAFE https://t.co/R2KxU053Dy https://t.co/elky6F8xsq",
+          "likes": 0,
           "reposts": 0,
-          "created_at": "2026-12-03T07:34:21Z"
-        }
-      ]
-    },
-    {
-      "symbol": "TRX",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 1,
-      "first_seen_at": "2026-12-03T07:34:21Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/HypedLaunches/status/2128392379652579745",
-          "author": "HypedLaunches",
-          "text": "Hyperliquid is dominating crypto holder revenue. Over the past 12 months, as of December 2, 2026: • $HYPE — $685.8M • $TRX — $327.1M • $PUMP — $282.8M • $UNI — $67.8M • $LINK — $58.7M • $SKY — $58.1M…",
-          "likes": 1,
-          "reposts": 0,
-          "created_at": "2026-12-03T07:34:21Z"
-        }
-      ]
-    },
-    {
-      "symbol": "PUMP",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 1,
-      "first_seen_at": "2026-12-03T07:34:21Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/HypedLaunches/status/2128392379652579745",
-          "author": "HypedLaunches",
-          "text": "Hyperliquid is dominating crypto holder revenue. Over the past 12 months, as of December 2, 2026: • $HYPE — $685.8M • $TRX — $327.1M • $PUMP — $282.8M • $UNI — $67.8M • $LINK — $58.7M • $SKY — $58.1M…",
-          "likes": 1,
-          "reposts": 0,
-          "created_at": "2026-12-03T07:34:21Z"
-        }
-      ]
-    },
-    {
-      "symbol": "UNI",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 1,
-      "first_seen_at": "2026-12-03T07:34:21Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/HypedLaunches/status/2128392379652579745",
-          "author": "HypedLaunches",
-          "text": "Hyperliquid is dominating crypto holder revenue. Over the past 12 months, as of December 2, 2026: • $HYPE — $685.8M • $TRX — $327.1M • $PUMP — $282.8M • $UNI — $67.8M • $LINK — $58.7M • $SKY — $58.1M…",
-          "likes": 1,
-          "reposts": 0,
-          "created_at": "2026-12-03T07:34:21Z"
-        }
-      ]
-    },
-    {
-      "symbol": "LINK",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 1,
-      "first_seen_at": "2026-12-03T07:34:21Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/HypedLaunches/status/2128392379652579745",
-          "author": "HypedLaunches",
-          "text": "Hyperliquid is dominating crypto holder revenue. Over the past 12 months, as of December 2, 2026: • $HYPE — $685.8M • $TRX — $327.1M • $PUMP — $282.8M • $UNI — $67.8M • $LINK — $58.7M • $SKY — $58.1M…",
-          "likes": 1,
-          "reposts": 0,
-          "created_at": "2026-12-03T07:34:21Z"
-        }
-      ]
-    },
-    {
-      "symbol": "SKY",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 1,
-      "first_seen_at": "2026-12-03T07:34:21Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/HypedLaunches/status/2128392379652579745",
-          "author": "HypedLaunches",
-          "text": "Hyperliquid is dominating crypto holder revenue. Over the past 12 months, as of December 2, 2026: • $HYPE — $685.8M • $TRX — $327.1M • $PUMP — $282.8M • $UNI — $67.8M • $LINK — $58.7M • $SKY — $58.1M…",
-          "likes": 1,
-          "reposts": 0,
-          "created_at": "2026-12-03T07:34:21Z"
-        }
-      ]
-    },
-    {
-      "symbol": "PQC",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 3,
-      "velocity": 0.33,
-      "engagement": 1,
-      "first_seen_at": "2026-12-03T07:11:27Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/MemeRaider67a/status/2128393288667263168",
-          "author": "MemeRaider67a",
-          "text": "🚀 $PQC — $4K → $164K+ MC = 41X! 🔥 💰 Another massive move from our early call! 🎯 Called around $4K MC. Watched it run to $164K+ MC! 📈 41X market-cap growth — early entries matter! 👀 Want to catch oppo…",
-          "likes": 1,
-          "reposts": 0,
-          "created_at": "2026-12-03T07:37:58Z"
+          "created_at": "2026-12-03T07:42:07Z"
         }
       ]
     },
@@ -258,8 +130,8 @@
       "symbol": "QI",
       "mint": null,
       "mentions": 1,
-      "mentions_prev": 3,
-      "velocity": 0.33,
+      "mentions_prev": 1,
+      "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-03T07:24:06Z",
       "is_new": false,
@@ -277,9 +149,24 @@
   ],
   "topics": [
     {
+      "phrase": "pumpfun",
+      "mentions": 4,
+      "sample_post_url": "https://x.com/SuperIeconomy/status/2128394313940049939"
+    },
+    {
       "phrase": "cryptoTrading",
       "mentions": 3,
       "sample_post_url": "https://x.com/MoonSniper__/status/2128393656130298301"
+    },
+    {
+      "phrase": "CryptoAlpha",
+      "mentions": 2,
+      "sample_post_url": "https://x.com/ASTRAsol4/status/2128394332319150355"
+    },
+    {
+      "phrase": "Pqc",
+      "mentions": 2,
+      "sample_post_url": "https://x.com/firepump_house/status/2128394199943041405"
     },
     {
       "phrase": "PLRAGE",
@@ -287,9 +174,24 @@
       "sample_post_url": "https://x.com/PlatyRage/status/2128393544314544438"
     },
     {
-      "phrase": "pumpfun",
+      "phrase": "Degen",
       "mentions": 1,
-      "sample_post_url": "https://x.com/PlatyRage/status/2128393544314544438"
+      "sample_post_url": "https://x.com/ASTRAsol4/status/2128394332319150355"
+    },
+    {
+      "phrase": "SAFE",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/ASTRAsol4/status/2128394332319150355"
+    },
+    {
+      "phrase": "Pumpswap",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/firepump_house/status/2128394199943041405"
+    },
+    {
+      "phrase": "Binance",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/firepump_house/status/2128394199943041405"
     },
     {
       "phrase": "SolanaMemecoins",
@@ -302,40 +204,25 @@
       "sample_post_url": "https://x.com/Apex_Gms021/status/2128393758899351584"
     },
     {
-      "phrase": "Hyperliquid",
+      "phrase": "CryptoEurope",
       "mentions": 1,
-      "sample_post_url": "https://x.com/HypedLaunches/status/2128392379652579745"
-    },
-    {
-      "phrase": "HYPE",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/HypedLaunches/status/2128392379652579745"
-    },
-    {
-      "phrase": "HyperEVM",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/HypedLaunches/status/2128392379652579745"
-    },
-    {
-      "phrase": "DeFi",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/HypedLaunches/status/2128392379652579745"
+      "sample_post_url": "https://x.com/MemeRaider67a/status/2128393288667263168"
     }
   ],
   "new_launches": [
+    {
+      "symbol": "SAFE",
+      "mint": "5vLhmAiCxPK9wfvoMxiRr3MVwra1rd8BdfCRRSappump",
+      "post_url": "https://x.com/ASTRAsol4/status/2128394332319150355",
+      "author": "ASTRAsol4",
+      "created_at": "2026-12-03T07:42:07Z"
+    },
     {
       "symbol": "PLRAGE",
       "mint": "EjNtmYYwW7aKekTcaoBn8bRRfQG8WDc68yFHKvfpump",
       "post_url": "https://x.com/PlatyRage/status/2128393544314544438",
       "author": "PlatyRage",
       "created_at": "2026-12-03T07:38:59Z"
-    },
-    {
-      "symbol": "ATLAS",
-      "mint": "7pcwi2RrqsAWuYT8EeaPZg8us9ScDvEgrFsNZwJspump",
-      "post_url": "https://x.com/Brujo_SA/status/2128392454332109219",
-      "author": "Brujo_SA",
-      "created_at": "2026-12-03T07:34:39Z"
     }
   ]
 }
