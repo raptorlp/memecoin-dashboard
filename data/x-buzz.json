@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-04T23:40:38Z",
+  "updated_at": "2026-12-04T23:42:05Z",
   "window_minutes": 5,
   "tickers": [
     {
       "symbol": "DUVAL",
       "mint": "2EvfXnokViE3LpUcUEX2Wn94hevSbX371vvKR8Md2S4u",
       "mentions": 2,
-      "mentions_prev": 0,
-      "velocity": 2.0,
+      "mentions_prev": 2,
+      "velocity": 1.0,
       "engagement": 1,
       "first_seen_at": "2026-12-04T23:38:18Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/itsmeflow18/status/2128997352967148021",
@@ -34,11 +34,11 @@
       "symbol": "SWAN",
       "mint": "8mG9RLPCf4xVwQrAe4RZ9Wu3uiCDcS6BGZiXRaKzpump",
       "mentions": 2,
-      "mentions_prev": 0,
-      "velocity": 2.0,
+      "mentions_prev": 2,
+      "velocity": 1.0,
       "engagement": 1,
       "first_seen_at": "2026-12-04T23:35:22Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/iantradesonsol/status/2128997350039290281",
@@ -62,11 +62,11 @@
       "symbol": "BBAGE",
       "mint": null,
       "mentions": 2,
-      "mentions_prev": 0,
-      "velocity": 2.0,
+      "mentions_prev": 2,
+      "velocity": 1.0,
       "engagement": 1,
       "first_seen_at": "2026-12-04T23:36:50Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/ApePunchX/status/2128997160926498857",
@@ -90,11 +90,11 @@
       "symbol": "TOM",
       "mint": null,
       "mentions": 2,
-      "mentions_prev": 0,
-      "velocity": 2.0,
+      "mentions_prev": 2,
+      "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-04T23:36:13Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/ASTRAsol4/status/2128997602993570188",
@@ -118,11 +118,11 @@
       "symbol": "SHELLY",
       "mint": "7dnVH3aC95d55BMr1pH29bAz4Qi4FYu3Nc6pQsEqpump",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 1,
       "first_seen_at": "2026-12-04T23:35:31Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/shellytoken/status/2128996651255595355",
@@ -135,14 +135,34 @@
       ]
     },
     {
+      "symbol": "ILY",
+      "mint": "7upzJENDw6YrreBwvzUpmWXjYufhz4SNbM3Lqz6dpump",
+      "mentions": 1,
+      "mentions_prev": 1,
+      "velocity": 1.0,
+      "engagement": 1,
+      "first_seen_at": "2026-12-04T23:39:17Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/SolTokenScan/status/2128997601936593216",
+          "author": "SolTokenScan",
+          "text": "📊 PUMP MIGRATION INTEL | $ILY THERE IS NO BOTTOM CA: 7upzJENDw6YrreBwvzUpmWXjYufhz4SNbM3Lqz6dpump 🚀 Launch: Pump Fun → Pump AMM CTO: ❌ | DEX Updated: ❌ 💧 Liq: $7.87K | Holders: 450 Migration MC: 410.…",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-04T23:39:17Z"
+        }
+      ]
+    },
+    {
       "symbol": "ORION3",
       "mint": null,
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-04T23:36:59Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/projetosorion/status/2128997022036357166",
@@ -155,14 +175,34 @@
       ]
     },
     {
-      "symbol": "OPCAT",
-      "mint": "BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH",
+      "symbol": "STC",
+      "mint": null,
       "mentions": 1,
       "mentions_prev": 0,
       "velocity": 1.0,
       "engagement": 0,
-      "first_seen_at": "2026-12-04T23:38:03Z",
+      "first_seen_at": "2026-12-04T23:41:35Z",
       "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/h4lleng5f/status/2128998179542605843",
+          "author": "h4lleng5f",
+          "text": "💎 Small cap, fresh opportunity to catch attention! $STC is entering the radar at just $2K MC. It's early, and the next chapter is still unwritten. Keep it on your watchlist and follow the activity! 👀…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-04T23:41:35Z"
+        }
+      ]
+    },
+    {
+      "symbol": "OPCAT",
+      "mint": "BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH",
+      "mentions": 1,
+      "mentions_prev": 1,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-04T23:38:03Z",
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/MEMECHAD004/status/2128997291260592534",
@@ -178,16 +218,16 @@
       "symbol": "MRBEAST",
       "mint": "EfbtDw2YgavLoXRqCKjF8Z5Hj5kGxg3Vb79bBTgDpump",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-04T23:37:45Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/SenatorLTD/status/2128997213380452663",
           "author": "SenatorLTD",
-          "text": "⏰Early TOP calls https://t.co/0WEwtiBhzr 🚀This coin has already reached 2X. 🔗 TRADING AUTOMATION https://t.co/J904IgGtge 🚨 NEW MEMECOIN FOUND 🪙 MrBeast ($MrBeast) 📄 Contract Address: EfbtDw2YgavLoXRq…",
+          "text": "⏰Early TOP calls https://t.co/WQRKlp1Rge 🚀This coin has already reached 2X. 🔗 TRADING AUTOMATION https://t.co/rk4p3Wwlh8 🚨 NEW MEMECOIN FOUND 🪙 MrBeast ($MrBeast) 📄 Contract Address: EfbtDw2YgavLoXRq…",
           "likes": 0,
           "reposts": 0,
           "created_at": "2026-12-04T23:37:45Z"
@@ -198,11 +238,11 @@
       "symbol": "BROKE",
       "mint": null,
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-04T23:36:09Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/BROKEKIDCOIN/status/2128996811453182333",
@@ -213,52 +253,12 @@
           "created_at": "2026-12-04T23:36:09Z"
         }
       ]
-    },
-    {
-      "symbol": "QI",
-      "mint": "HSxYYPh3gdRFSRbb8eHT2SSuF8VTgkKEtvaHkCWZpump",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-04T23:34:48Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/MEMECHAD004/status/2128996471081144645",
-          "author": "MEMECHAD004",
-          "text": "SWEET 3x Profit up on my call on $QI Ca..... HSxYYPh3gdRFSRbb8eHT2SSuF8VTgkKEtvaHkCWZpump #memecoin #solana #Degen https://t.co/q7sHrYKSKT",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-04T23:34:48Z"
-        }
-      ]
-    },
-    {
-      "symbol": "ILY",
-      "mint": "7upzJENDw6YrreBwvzUpmWXjYufhz4SNbM3Lqz6dpump",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-04T23:39:17Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/SolTokenScan/status/2128997601936593216",
-          "author": "SolTokenScan",
-          "text": "📊 PUMP MIGRATION INTEL | $ILY THERE IS NO BOTTOM CA: 7upzJENDw6YrreBwvzUpmWXjYufhz4SNbM3Lqz6dpump 🚀 Launch: Pump Fun → Pump AMM CTO: ❌ | DEX Updated: ❌ 💧 Liq: $7.87K | Holders: 450 Migration MC: 410.…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-04T23:39:17Z"
-        }
-      ]
     }
   ],
   "topics": [
     {
       "phrase": "Degen",
-      "mentions": 6,
+      "mentions": 5,
       "sample_post_url": "https://x.com/ASTRAsol4/status/2128997602993570188"
     },
     {
@@ -337,24 +337,24 @@
       "sample_post_url": "https://x.com/itsmeflow18/status/2128997557598556328"
     },
     {
-      "phrase": "memecoin1000x",
+      "phrase": "BROKE",
       "mentions": 1,
-      "sample_post_url": "https://x.com/MINIMEMECOIN/status/2128997400258007171"
+      "sample_post_url": "https://x.com/BROKEKIDCOIN/status/2128996811453182333"
     },
     {
-      "phrase": "Coinbase",
+      "phrase": "Swan",
       "mentions": 1,
-      "sample_post_url": "https://x.com/MINIMEMECOIN/status/2128997400258007171"
+      "sample_post_url": "https://x.com/SolDegen_/status/2128996615772127372"
     },
     {
-      "phrase": "Altcoins",
+      "phrase": "Pumpswap",
       "mentions": 1,
-      "sample_post_url": "https://x.com/MINIMEMECOIN/status/2128997400258007171"
+      "sample_post_url": "https://x.com/SolDegen_/status/2128996615772127372"
     },
     {
-      "phrase": "TrustTheProcess",
+      "phrase": "CryptoGems",
       "mentions": 1,
-      "sample_post_url": "https://x.com/MINIMEMECOIN/status/2128997400258007171"
+      "sample_post_url": "https://x.com/ApePunchX/status/2128997160926498857"
     }
   ],
   "new_launches": [
@@ -385,13 +385,6 @@
       "post_url": "https://x.com/SolDegen_/status/2128996615772127372",
       "author": "SolDegen_",
       "created_at": "2026-12-04T23:35:22Z"
-    },
-    {
-      "symbol": "QI",
-      "mint": "HSxYYPh3gdRFSRbb8eHT2SSuF8VTgkKEtvaHkCWZpump",
-      "post_url": "https://x.com/MEMECHAD004/status/2128996471081144645",
-      "author": "MEMECHAD004",
-      "created_at": "2026-12-04T23:34:48Z"
     }
   ]
 }
