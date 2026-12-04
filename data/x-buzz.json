@@ -1,844 +1,897 @@
 {
-  "updated_at": "2026-12-04T15:24:08Z",
+  "updated_at": "2026-12-04T15:30:51Z",
   "window_minutes": 5,
   "tickers": [
     {
-      "symbol": "JOHN",
-      "mint": "FkURxE9Pmfy3qNe8bxi2b38Y4QiFVwVuuQhLEZbjpump",
-      "mentions": 5,
+      "symbol": "OPCAT",
+      "mint": null,
+      "mentions": 3,
       "mentions_prev": 1,
-      "velocity": 5.0,
-      "engagement": 1,
-      "first_seen_at": "2026-12-04T15:13:15Z",
+      "velocity": 3.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-04T15:21:05Z",
       "is_new": false,
       "sample_posts": [
         {
-          "url": "https://x.com/Great_Meme02/status/2128872252657619296",
-          "author": "Great_Meme02",
-          "text": "2x up from my call on $JOHN CA&gt;&gt; FkURxE9Pmfy3qNe8bxi2b38Y4QiFVwVuuQhLEZbjpump #degen #memecoin #solana https://t.co/sUTDx0odOt https://t.co/uMf5Rf4S6J",
+          "url": "https://x.com/solCallermike_/status/2128874607641829783",
+          "author": "solCallermike_",
+          "text": "32X up on my call $OPCAT #Solana #SolanaMemecoins #Memecoin #fomo https://t.co/mMWQ2ECcBy https://t.co/1LV4GxME6G",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-04T15:30:33Z"
+        },
+        {
+          "url": "https://x.com/solCallermike_/status/2128874335351734600",
+          "author": "solCallermike_",
+          "text": "23X up on my call $OPCAT #Solana #SolanaMemecoins #Memecoin #fomo https://t.co/GBZBtmKuSr https://t.co/1LV4GxME6G",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-04T15:29:28Z"
+        },
+        {
+          "url": "https://x.com/solCallermike_/status/2128874209820414008",
+          "author": "solCallermike_",
+          "text": "5X up on my call $OPCAT #Solana #SolanaMemecoins #Memecoin #fomo https://t.co/heiBrxKi4A https://t.co/1LV4GxME6G",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-04T15:28:58Z"
+        }
+      ]
+    },
+    {
+      "symbol": "SWAN",
+      "mint": "2ep7xnDcxQ59zoFtdYKZ8GBjnjo8SxqubYetYSn7pump",
+      "mentions": 2,
+      "mentions_prev": 1,
+      "velocity": 2.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-04T14:59:56Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/AlphaCaIIs/status/2128874627350905331",
+          "author": "AlphaCaIIs",
+          "text": "I Highlighted $Swan at just $18K💸 Mcap 📍 Via my Private 📩 TG Contract Address: 2ep7xnDcxQ59zoFtdYKZ8GBjnjo8SxqubYetYSn7pump #SOLANA #SOL #SWAN #MEMECOINS #CryptoAlpha https://t.co/upZvJNkQtG",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-04T15:30:38Z"
+        },
+        {
+          "url": "https://x.com/callerfiona11/status/2128874144691372483",
+          "author": "callerfiona11",
+          "text": "7x up on my call $Swan 2ep7xnDcxQ59zoFtdYKZ8GBjnjo8SxqubYetYSn7pump #solana #memecoin #Memecoin1000x https://t.co/d5pIu5FTO4 https://t.co/qPpZwO5yZy",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-04T15:28:43Z"
+        }
+      ]
+    },
+    {
+      "symbol": "GEEL",
+      "mint": null,
+      "mentions": 2,
+      "mentions_prev": 0,
+      "velocity": 2.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-04T15:24:12Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/GeelInuSol/status/2128873439566135717",
+          "author": "GeelInuSol",
+          "text": "Geela waa xoolaha lamadegaanka boqorkooda 🐪 Biyo la'aan buu socdaa, kolkaasuu dayaxa gaadhaa. Ku soo biir beerta $GEEL ee X! #Soomaali #GEEL #Solana #memecoin",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-04T15:25:55Z"
+        },
+        {
+          "url": "https://x.com/GeelInuSol/status/2128873009842979220",
+          "author": "GeelInuSol",
+          "text": "Why did the dog cross the desert? To chase the camel. Why didn't it catch him? 🐪💨 $GEEL doesn't sprint, it persists. Slow steps, big dunes. #Solana #memecoin #GEEL",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-04T15:24:12Z"
+        }
+      ]
+    },
+    {
+      "symbol": "SUZY",
+      "mint": "HLXa8TgMpY2Q3FCHDRHuYteAgF12H2aeSeweSr72pump",
+      "mentions": 5,
+      "mentions_prev": 3,
+      "velocity": 1.67,
+      "engagement": 3,
+      "first_seen_at": "2026-12-04T15:19:21Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/EarlyChad_/status/2128874466948350401",
+          "author": "EarlyChad_",
+          "text": "$19K → $335K MC = 17.63x 🚀 My $SUZY call. Called early. Momentum followed. 🔥 Keep watching — the next move could be bigger. 👀 CA: HLXa8TgMpY2Q3FCHDRHuYteAgF12H2aeSeweSr72pump #Solana #SolanaMemecoins…",
           "likes": 1,
           "reposts": 0,
-          "created_at": "2026-12-04T15:21:12Z"
+          "created_at": "2026-12-04T15:30:00Z"
         },
         {
-          "url": "https://x.com/Sol_95X/status/2128872667776205156",
-          "author": "Sol_95X",
-          "text": "2x profit from my call on $JOHN Entry 15.4k mc💱 FkURxE9Pmfy3qNe8bxi2b38Y4QiFVwVuuQhLEZbjpump #solana #memecoin #memecoin1000x #eth #fomo https://t.co/T3vz4vJ4nl https://t.co/IlhbKEbBop",
-          "likes": 0,
+          "url": "https://x.com/EarlyChad_/status/2128874106498220543",
+          "author": "EarlyChad_",
+          "text": "$SUZY — $19K MC 🚀📈 👀 Eyes on this one. 🔥 Don’t sleep on it. CA: HLXa8TgMpY2Q3FCHDRHuYteAgF12H2aeSeweSr72pump #Solana #CryptoAlpha #Memecoin #Degen #bbvpicks4 https://t.co/3vqOO6I0l3",
+          "likes": 1,
           "reposts": 0,
-          "created_at": "2026-12-04T15:22:51Z"
+          "created_at": "2026-12-04T15:28:34Z"
         },
         {
-          "url": "https://x.com/Sol_95X/status/2128872429204250845",
-          "author": "Sol_95X",
-          "text": "$JOHN Entry 15.4k mc💱 FkURxE9Pmfy3qNe8bxi2b38Y4QiFVwVuuQhLEZbjpump #solana #memecoin #memecoin1000x #eth #fomo https://t.co/qvcrH3X7Km",
+          "url": "https://x.com/xdjuuuna/status/2128873357655543955",
+          "author": "xdjuuuna",
+          "text": "$Suzy delivered a strong run! 📈 Entry MCAP: $19K Peak MCAP: $450K No early buy, no TG play. Saw early momentum, took a position with defined risk, and took partial profits on the move. Ca: HLXa8TgMpY…",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-04T15:25:35Z"
+        }
+      ]
+    },
+    {
+      "symbol": "FLOKI",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 1,
+      "first_seen_at": "2026-12-04T15:28:30Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Cryptosulli01/status/2128874090526322801",
+          "author": "Cryptosulli01",
+          "text": "🔥 THE BIGGEST MEMECOIN DEBATE: WHICH YEAR HAD THE MOST LEGENDARY MEMECOINS? 🐸 2021 — The OG Era $DOGE $SHIB $FLOKI $ELON $SAMO $BABYDOGE $SAFEMOON $AKITA $KISHU $HOGE 2022 — The Next Wave $BONK $TSUK…",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-04T15:28:30Z"
+        }
+      ]
+    },
+    {
+      "symbol": "ELON",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 1,
+      "first_seen_at": "2026-12-04T15:28:30Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Cryptosulli01/status/2128874090526322801",
+          "author": "Cryptosulli01",
+          "text": "🔥 THE BIGGEST MEMECOIN DEBATE: WHICH YEAR HAD THE MOST LEGENDARY MEMECOINS? 🐸 2021 — The OG Era $DOGE $SHIB $FLOKI $ELON $SAMO $BABYDOGE $SAFEMOON $AKITA $KISHU $HOGE 2022 — The Next Wave $BONK $TSUK…",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-04T15:28:30Z"
+        }
+      ]
+    },
+    {
+      "symbol": "SAMO",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 1,
+      "first_seen_at": "2026-12-04T15:28:30Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Cryptosulli01/status/2128874090526322801",
+          "author": "Cryptosulli01",
+          "text": "🔥 THE BIGGEST MEMECOIN DEBATE: WHICH YEAR HAD THE MOST LEGENDARY MEMECOINS? 🐸 2021 — The OG Era $DOGE $SHIB $FLOKI $ELON $SAMO $BABYDOGE $SAFEMOON $AKITA $KISHU $HOGE 2022 — The Next Wave $BONK $TSUK…",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-04T15:28:30Z"
+        }
+      ]
+    },
+    {
+      "symbol": "BABYDOGE",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 1,
+      "first_seen_at": "2026-12-04T15:28:30Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Cryptosulli01/status/2128874090526322801",
+          "author": "Cryptosulli01",
+          "text": "🔥 THE BIGGEST MEMECOIN DEBATE: WHICH YEAR HAD THE MOST LEGENDARY MEMECOINS? 🐸 2021 — The OG Era $DOGE $SHIB $FLOKI $ELON $SAMO $BABYDOGE $SAFEMOON $AKITA $KISHU $HOGE 2022 — The Next Wave $BONK $TSUK…",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-04T15:28:30Z"
+        }
+      ]
+    },
+    {
+      "symbol": "SAFEMOON",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 1,
+      "first_seen_at": "2026-12-04T15:28:30Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Cryptosulli01/status/2128874090526322801",
+          "author": "Cryptosulli01",
+          "text": "🔥 THE BIGGEST MEMECOIN DEBATE: WHICH YEAR HAD THE MOST LEGENDARY MEMECOINS? 🐸 2021 — The OG Era $DOGE $SHIB $FLOKI $ELON $SAMO $BABYDOGE $SAFEMOON $AKITA $KISHU $HOGE 2022 — The Next Wave $BONK $TSUK…",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-04T15:28:30Z"
+        }
+      ]
+    },
+    {
+      "symbol": "AKITA",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 1,
+      "first_seen_at": "2026-12-04T15:28:30Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Cryptosulli01/status/2128874090526322801",
+          "author": "Cryptosulli01",
+          "text": "🔥 THE BIGGEST MEMECOIN DEBATE: WHICH YEAR HAD THE MOST LEGENDARY MEMECOINS? 🐸 2021 — The OG Era $DOGE $SHIB $FLOKI $ELON $SAMO $BABYDOGE $SAFEMOON $AKITA $KISHU $HOGE 2022 — The Next Wave $BONK $TSUK…",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-04T15:28:30Z"
+        }
+      ]
+    },
+    {
+      "symbol": "KISHU",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 1,
+      "first_seen_at": "2026-12-04T15:28:30Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Cryptosulli01/status/2128874090526322801",
+          "author": "Cryptosulli01",
+          "text": "🔥 THE BIGGEST MEMECOIN DEBATE: WHICH YEAR HAD THE MOST LEGENDARY MEMECOINS? 🐸 2021 — The OG Era $DOGE $SHIB $FLOKI $ELON $SAMO $BABYDOGE $SAFEMOON $AKITA $KISHU $HOGE 2022 — The Next Wave $BONK $TSUK…",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-04T15:28:30Z"
+        }
+      ]
+    },
+    {
+      "symbol": "HOGE",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 1,
+      "first_seen_at": "2026-12-04T15:28:30Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Cryptosulli01/status/2128874090526322801",
+          "author": "Cryptosulli01",
+          "text": "🔥 THE BIGGEST MEMECOIN DEBATE: WHICH YEAR HAD THE MOST LEGENDARY MEMECOINS? 🐸 2021 — The OG Era $DOGE $SHIB $FLOKI $ELON $SAMO $BABYDOGE $SAFEMOON $AKITA $KISHU $HOGE 2022 — The Next Wave $BONK $TSUK…",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-04T15:28:30Z"
+        }
+      ]
+    },
+    {
+      "symbol": "BONK",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 1,
+      "first_seen_at": "2026-12-04T15:28:30Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Cryptosulli01/status/2128874090526322801",
+          "author": "Cryptosulli01",
+          "text": "🔥 THE BIGGEST MEMECOIN DEBATE: WHICH YEAR HAD THE MOST LEGENDARY MEMECOINS? 🐸 2021 — The OG Era $DOGE $SHIB $FLOKI $ELON $SAMO $BABYDOGE $SAFEMOON $AKITA $KISHU $HOGE 2022 — The Next Wave $BONK $TSUK…",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-04T15:28:30Z"
+        }
+      ]
+    },
+    {
+      "symbol": "TSUKA",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 1,
+      "first_seen_at": "2026-12-04T15:28:30Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Cryptosulli01/status/2128874090526322801",
+          "author": "Cryptosulli01",
+          "text": "🔥 THE BIGGEST MEMECOIN DEBATE: WHICH YEAR HAD THE MOST LEGENDARY MEMECOINS? 🐸 2021 — The OG Era $DOGE $SHIB $FLOKI $ELON $SAMO $BABYDOGE $SAFEMOON $AKITA $KISHU $HOGE 2022 — The Next Wave $BONK $TSUK…",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-04T15:28:30Z"
+        }
+      ]
+    },
+    {
+      "symbol": "VOLT",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 1,
+      "first_seen_at": "2026-12-04T15:28:30Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Cryptosulli01/status/2128874090526322801",
+          "author": "Cryptosulli01",
+          "text": "🔥 THE BIGGEST MEMECOIN DEBATE: WHICH YEAR HAD THE MOST LEGENDARY MEMECOINS? 🐸 2021 — The OG Era $DOGE $SHIB $FLOKI $ELON $SAMO $BABYDOGE $SAFEMOON $AKITA $KISHU $HOGE 2022 — The Next Wave $BONK $TSUK…",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-04T15:28:30Z"
+        }
+      ]
+    },
+    {
+      "symbol": "PEPE",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 1,
+      "first_seen_at": "2026-12-04T15:28:30Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Cryptosulli01/status/2128874090526322801",
+          "author": "Cryptosulli01",
+          "text": "🔥 THE BIGGEST MEMECOIN DEBATE: WHICH YEAR HAD THE MOST LEGENDARY MEMECOINS? 🐸 2021 — The OG Era $DOGE $SHIB $FLOKI $ELON $SAMO $BABYDOGE $SAFEMOON $AKITA $KISHU $HOGE 2022 — The Next Wave $BONK $TSUK…",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-04T15:28:30Z"
+        }
+      ]
+    },
+    {
+      "symbol": "WOJAK",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 1,
+      "first_seen_at": "2026-12-04T15:28:30Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Cryptosulli01/status/2128874090526322801",
+          "author": "Cryptosulli01",
+          "text": "🔥 THE BIGGEST MEMECOIN DEBATE: WHICH YEAR HAD THE MOST LEGENDARY MEMECOINS? 🐸 2021 — The OG Era $DOGE $SHIB $FLOKI $ELON $SAMO $BABYDOGE $SAFEMOON $AKITA $KISHU $HOGE 2022 — The Next Wave $BONK $TSUK…",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-04T15:28:30Z"
+        }
+      ]
+    },
+    {
+      "symbol": "TURBO",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 1,
+      "first_seen_at": "2026-12-04T15:28:30Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Cryptosulli01/status/2128874090526322801",
+          "author": "Cryptosulli01",
+          "text": "🔥 THE BIGGEST MEMECOIN DEBATE: WHICH YEAR HAD THE MOST LEGENDARY MEMECOINS? 🐸 2021 — The OG Era $DOGE $SHIB $FLOKI $ELON $SAMO $BABYDOGE $SAFEMOON $AKITA $KISHU $HOGE 2022 — The Next Wave $BONK $TSUK…",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-04T15:28:30Z"
+        }
+      ]
+    },
+    {
+      "symbol": "BOB",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 1,
+      "first_seen_at": "2026-12-04T15:28:30Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Cryptosulli01/status/2128874090526322801",
+          "author": "Cryptosulli01",
+          "text": "🔥 THE BIGGEST MEMECOIN DEBATE: WHICH YEAR HAD THE MOST LEGENDARY MEMECOINS? 🐸 2021 — The OG Era $DOGE $SHIB $FLOKI $ELON $SAMO $BABYDOGE $SAFEMOON $AKITA $KISHU $HOGE 2022 — The Next Wave $BONK $TSUK…",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-04T15:28:30Z"
+        }
+      ]
+    },
+    {
+      "symbol": "LADYS",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 1,
+      "first_seen_at": "2026-12-04T15:28:30Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Cryptosulli01/status/2128874090526322801",
+          "author": "Cryptosulli01",
+          "text": "🔥 THE BIGGEST MEMECOIN DEBATE: WHICH YEAR HAD THE MOST LEGENDARY MEMECOINS? 🐸 2021 — The OG Era $DOGE $SHIB $FLOKI $ELON $SAMO $BABYDOGE $SAFEMOON $AKITA $KISHU $HOGE 2022 — The Next Wave $BONK $TSUK…",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-04T15:28:30Z"
+        }
+      ]
+    },
+    {
+      "symbol": "MONG",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 1,
+      "first_seen_at": "2026-12-04T15:28:30Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Cryptosulli01/status/2128874090526322801",
+          "author": "Cryptosulli01",
+          "text": "🔥 THE BIGGEST MEMECOIN DEBATE: WHICH YEAR HAD THE MOST LEGENDARY MEMECOINS? 🐸 2021 — The OG Era $DOGE $SHIB $FLOKI $ELON $SAMO $BABYDOGE $SAFEMOON $AKITA $KISHU $HOGE 2022 — The Next Wave $BONK $TSUK…",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-04T15:28:30Z"
+        }
+      ]
+    },
+    {
+      "symbol": "AIDOGE",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 1,
+      "first_seen_at": "2026-12-04T15:28:30Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Cryptosulli01/status/2128874090526322801",
+          "author": "Cryptosulli01",
+          "text": "🔥 THE BIGGEST MEMECOIN DEBATE: WHICH YEAR HAD THE MOST LEGENDARY MEMECOINS? 🐸 2021 — The OG Era $DOGE $SHIB $FLOKI $ELON $SAMO $BABYDOGE $SAFEMOON $AKITA $KISHU $HOGE 2022 — The Next Wave $BONK $TSUK…",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-04T15:28:30Z"
+        }
+      ]
+    },
+    {
+      "symbol": "ASETER",
+      "mint": "6FVMR6o4TQPfeHV2Uk5mPZC4cDHYomRvJSvMhfe8pump",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 1,
+      "first_seen_at": "2026-12-04T15:27:19Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Moonkey_gem/status/2128873795045765219",
+          "author": "Moonkey_gem",
+          "text": "Entry $Aseter Ca; 6FVMR6o4TQPfeHV2Uk5mPZC4cDHYomRvJSvMhfe8pump #memecoin #Solana #crypto https://t.co/RcvoGPmMOI",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-04T15:27:19Z"
+        }
+      ]
+    },
+    {
+      "symbol": "SEATER",
+      "mint": "6FVMR6o4TQPfeHV2Uk5mPZC4cDHYomRvJSvMhfe8pump",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 1,
+      "first_seen_at": "2026-12-04T15:26:35Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/sol_lord111/status/2128873607740723316",
+          "author": "sol_lord111",
+          "text": "Decent 5x profits from my call on $Seater CA&gt;&gt; 6FVMR6o4TQPfeHV2Uk5mPZC4cDHYomRvJSvMhfe8pump #Memecoin #Solana #Degen https://t.co/rMVFShoVgr https://t.co/Rr0ODSrAJX",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-04T15:26:35Z"
+        }
+      ]
+    },
+    {
+      "symbol": "SANTA",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-04T15:29:13Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/MemeBooste72w/status/2128874271715754079",
+          "author": "MemeBooste72w",
+          "text": "🎅🔥 $SANTA IS READY TO FLY! 🚀 Join the movement and don’t miss the holiday wave! 🎄 TG: https://t.co/7eZk0NGlWd #SANTA #Solana #Memecoin #Crypto #CryptoTwitter #MemeCoins https://t.co/zOVfJL9Ifk",
           "likes": 0,
           "reposts": 0,
-          "created_at": "2026-12-04T15:21:54Z"
+          "created_at": "2026-12-04T15:29:13Z"
+        }
+      ]
+    },
+    {
+      "symbol": "DOGEMAS",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-04T15:30:14Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/PeepRadars/status/2128874527195107518",
+          "author": "PeepRadars",
+          "text": "🟢 $dogemas ·AtiA — dogemas 💰 8 smart wallets just bought · Solana 🐬 Smart Money · +$13K 30d 🐬 Smart Money · +$7K 30d ❔ Top trader (MOG +$851 realized) +5 more 📊 MCap $16K · Price $1.62e-5 📈 24h +223%…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-04T15:30:14Z"
+        }
+      ]
+    },
+    {
+      "symbol": "STONK",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 1,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-04T15:18:40Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/GiyeCrypto/status/2128874452838498735",
+          "author": "GiyeCrypto",
+          "text": "If someone went back through my old posts, they’d find several bullish ones on $STONK when it was sitting between $2M–$5M market cap, right after the KOLs had already dumped hard. With the same long…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-04T15:29:56Z"
+        }
+      ]
+    },
+    {
+      "symbol": "MONTRA",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-04T15:29:56Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/GiyeCrypto/status/2128874452838498735",
+          "author": "GiyeCrypto",
+          "text": "If someone went back through my old posts, they’d find several bullish ones on $STONK when it was sitting between $2M–$5M market cap, right after the KOLs had already dumped hard. With the same long…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-04T15:29:56Z"
+        }
+      ]
+    },
+    {
+      "symbol": "KNTQ",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-04T15:29:56Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/GiyeCrypto/status/2128874452838498735",
+          "author": "GiyeCrypto",
+          "text": "If someone went back through my old posts, they’d find several bullish ones on $STONK when it was sitting between $2M–$5M market cap, right after the KOLs had already dumped hard. With the same long…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-04T15:29:56Z"
+        }
+      ]
+    },
+    {
+      "symbol": "PUFF",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-04T15:28:42Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/VolumeOnMEMES/status/2128874142799667618",
+          "author": "VolumeOnMEMES",
+          "text": "🚨 PUMP AMM BREAKOUT 🚨 🔥 Token: Puffcoin (ethereum:0x31b6100f5f4466e6daeb1edb2f2ce6e548cf8938) 📍 Launch: Pump Fun → Pump AMM 📈 PERFORMANCE & CAPACITY: • All-Time High MC: $46.4K • Total Liquidity: $14…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-04T15:28:42Z"
+        }
+      ]
+    },
+    {
+      "symbol": "COOKED",
+      "mint": "75Mtu4uCR6D8NaugjgUNewqJwSoVUUfg7PoiBkwopump",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-04T15:24:01Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/SolanaTren59241/status/2128872963802095982",
+          "author": "SolanaTren59241",
+          "text": "⚡️ CTO ALPHA BREAKOUT ⚡️ 🔥 Token: cooked (solana:75Mtu4uCR6D8NaugjgUNewqJwSoVUUfg7PoiBkwopump) 📍 Venue: Pump Fun (pump_amm) 📊 MARKET METRICS: • Peak MC: $103.3K • Liquidity: $21.4K • Total Holders: 3…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-04T15:24:01Z"
         }
       ]
     },
     {
       "symbol": "SETER",
       "mint": "6FVMR6o4TQPfeHV2Uk5mPZC4cDHYomRvJSvMhfe8pump",
-      "mentions": 4,
-      "mentions_prev": 0,
-      "velocity": 4.0,
-      "engagement": 0,
+      "mentions": 3,
+      "mentions_prev": 4,
+      "velocity": 0.75,
+      "engagement": 1,
       "first_seen_at": "2026-12-04T15:19:01Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
-          "url": "https://x.com/XERO_RUG/status/2128872745220087981",
-          "author": "XERO_RUG",
-          "text": "4.4x $SETER 6FVMR6o4TQPfeHV2Uk5mPZC4cDHYomRvJSvMhfe8pump #Solana #SolanaMemecoins #Memecoin https://t.co/guLCCtQLD4",
-          "likes": 0,
+          "url": "https://x.com/Moonkey_gem/status/2128874205215182948",
+          "author": "Moonkey_gem",
+          "text": "4.5x from my call on $SETER Ca; 6FVMR6o4TQPfeHV2Uk5mPZC4cDHYomRvJSvMhfe8pump #memecoin #Solana #crypto https://t.co/fMgNcWghXq https://t.co/JYAVtxVHTA",
+          "likes": 1,
           "reposts": 0,
-          "created_at": "2026-12-04T15:23:09Z"
+          "created_at": "2026-12-04T15:28:57Z"
         },
         {
-          "url": "https://x.com/Sol_95X/status/2128871863216730367",
+          "url": "https://x.com/Sol_95X/status/2128873822870745353",
           "author": "Sol_95X",
-          "text": "2x profit from my call on $SETER Entry 17.5k mc 💱 6FVMR6o4TQPfeHV2Uk5mPZC4cDHYomRvJSvMhfe8pump #solana #memecoin #memecoin1000x #eth #fomo https://t.co/AOqTsnF7Rc https://t.co/iv1qnoA3wY",
+          "text": "4x profit from my call on $SETER Entry 17.5k mc 💱 6FVMR6o4TQPfeHV2Uk5mPZC4cDHYomRvJSvMhfe8pump #solana #memecoin #memecoin1000x #eth #fomo https://t.co/pYtSwU1myz https://t.co/iv1qnozvHq",
           "likes": 0,
           "reposts": 0,
-          "created_at": "2026-12-04T15:19:39Z"
+          "created_at": "2026-12-04T15:27:26Z"
         },
         {
-          "url": "https://x.com/Sol_Kinetix/status/2128871776058806778",
-          "author": "Sol_Kinetix",
-          "text": "$SETER CA; 6FVMR6o4TQPfeHV2Uk5mPZC4cDHYomRvJSvMhfe8pump #memecoin #Dewtee #helevier #Solana #memecoin1000x #Eth #crypto #LEAN https://t.co/cnXhRm3HNN",
+          "url": "https://x.com/Sol_95X/status/2128873771796766806",
+          "author": "Sol_95X",
+          "text": "3x profit from my call on $SETER Entry 17.5k mc 💱 6FVMR6o4TQPfeHV2Uk5mPZC4cDHYomRvJSvMhfe8pump #solana #memecoin #memecoin1000x #eth #fomo https://t.co/WXUr5tZpaO https://t.co/iv1qnozvHq",
           "likes": 0,
           "reposts": 0,
-          "created_at": "2026-12-04T15:19:18Z"
+          "created_at": "2026-12-04T15:27:14Z"
+        }
+      ]
+    },
+    {
+      "symbol": "JOHN",
+      "mint": "FkURxE9Pmfy3qNe8bxi2b38Y4QiFVwVuuQhLEZbjpump",
+      "mentions": 2,
+      "mentions_prev": 5,
+      "velocity": 0.4,
+      "engagement": 2,
+      "first_seen_at": "2026-12-04T15:13:15Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Moonkey_gem/status/2128873501918454259",
+          "author": "Moonkey_gem",
+          "text": "2.2x from my call $JOHN CA; FkURxE9Pmfy3qNe8bxi2b38Y4QiFVwVuuQhLEZbjpump #memecoin #Solana #crypto https://t.co/ZsVnbe0lnW https://t.co/GhjE4gTamS",
+          "likes": 2,
+          "reposts": 0,
+          "created_at": "2026-12-04T15:26:10Z"
+        },
+        {
+          "url": "https://x.com/XERO_RUG/status/2128873176310628537",
+          "author": "XERO_RUG",
+          "text": "2.6x $JOHN FkURxE9Pmfy3qNe8bxi2b38Y4QiFVwVuuQhLEZbjpump #Solana #SolanaMemecoins #Memecoin https://t.co/l2YgmXqths",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-04T15:24:52Z"
         }
       ]
     },
     {
       "symbol": "OPTIMUS",
       "mint": "E1Psv49Y1uHGUdUybkGaCmSb3VMYuztyvaFgR35Tn1ax",
-      "mentions": 3,
-      "mentions_prev": 0,
-      "velocity": 3.0,
+      "mentions": 1,
+      "mentions_prev": 3,
+      "velocity": 0.33,
       "engagement": 2,
       "first_seen_at": "2026-12-04T15:17:43Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
-          "url": "https://x.com/DegenFlow_/status/2128872257539768588",
-          "author": "DegenFlow_",
-          "text": "5.63X 🚀🔥 from my $OPTIMUS call. Called early. Momentum went CRAZY. 📈💰 CA: E1Psv49Y1uHGUdUybkGaCmSb3VMYuztyvaFgR35Tn1ax #Solana #SolanaMemecoins #Memecoin https://t.co/ftTp5QAg75 https://t.co/h7Rcm3Ec…",
-          "likes": 1,
+          "url": "https://x.com/THE_ECHELON1/status/2128873401888477207",
+          "author": "THE_ECHELON1",
+          "text": "👀 $OPTIMUS Called in my private Alpha group at just $8K MC. CA: E1Psv49Y1uHGUdUybkGaCmSb3VMYuztyvaFgR35Tn1ax #Optimus #Memecoin #Solana #Crypto https://t.co/ELjsCqMGBy",
+          "likes": 2,
           "reposts": 0,
-          "created_at": "2026-12-04T15:21:13Z"
-        },
-        {
-          "url": "https://x.com/DegenFlow_/status/2128872190594699600",
-          "author": "DegenFlow_",
-          "text": "8k to $OPTIMUS 🚀📈 CA: E1Psv49Y1uHGUdUybkGaCmSb3VMYuztyvaFgR35Tn1ax Keeping an eye on this one.👀 #Solana #CryptoAlpha #Memecoin #Degen https://t.co/VOcpscUrsx",
-          "likes": 1,
-          "reposts": 0,
-          "created_at": "2026-12-04T15:20:57Z"
-        },
-        {
-          "url": "https://x.com/AiSolanaKols/status/2128871377390494191",
-          "author": "AiSolanaKols",
-          "text": "⚡️ CTO ALPHA BREAKOUT ⚡️ 🔥 Token: Optimus ($OPTIMUS) 📍 Venue: Pump Fun (pump_amm) 📊 MARKET METRICS: • Peak MC: $48.6K • Liquidity: $14.8K • Total Holders: 105 🔒 RISK METRIC SUMMARY: • Team Allocation…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-04T15:17:43Z"
-        }
-      ]
-    },
-    {
-      "symbol": "SUZY",
-      "mint": "CeoEJB5sfBY8MSygKPAGWoKCrUMiB2CW9iSaxBgXjTAu",
-      "mentions": 3,
-      "mentions_prev": 0,
-      "velocity": 3.0,
-      "engagement": 1,
-      "first_seen_at": "2026-12-04T15:19:21Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/DegenFlow_/status/2128871787543031972",
-          "author": "DegenFlow_",
-          "text": "19k to $Suzy 🚀📈 CA: CeoEJB5sfBY8MSygKPAGWoKCrUMiB2CW9iSaxBgXjTAu Keeping an eye on this one.👀 #Solana #CryptoAlpha #Memecoin #Degen https://t.co/DpwHSSRIlV",
-          "likes": 1,
-          "reposts": 0,
-          "created_at": "2026-12-04T15:19:21Z"
-        },
-        {
-          "url": "https://x.com/COSBYOFCRYPTO/status/2128872067474788416",
-          "author": "COSBYOFCRYPTO",
-          "text": "If you missed $Suzy from $8.7k Mcap to $458k Mcap, don’t blame me. We made a clean 52.6x profit It was dropped early on my TG. X saw it late — as usual. 📩 DM now ✅ Follow and don’t miss the next one.…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-04T15:20:28Z"
-        },
-        {
-          "url": "https://x.com/DegenFlow_/status/2128871898583052505",
-          "author": "DegenFlow_",
-          "text": "18.05X 🚀🔥 from my $Suzy call. Called early. Momentum went CRAZY. 📈💰 CA: CeoEJB5sfBY8MSygKPAGWoKCrUMiB2CW9iSaxBgXjTAu #Solana #SolanaMemecoins #Memecoin https://t.co/wKLRbQFA63 https://t.co/5GJc87xQYF",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-04T15:19:47Z"
+          "created_at": "2026-12-04T15:25:46Z"
         }
       ]
     },
     {
       "symbol": "SHIB",
-      "mint": "9NrYqxtu8iunrtYABoKnYvqX3zxKziVrkBquCmm8pump",
-      "mentions": 3,
-      "mentions_prev": 0,
-      "velocity": 3.0,
-      "engagement": 0,
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 3,
+      "velocity": 0.33,
+      "engagement": 1,
       "first_seen_at": "2026-12-04T15:20:13Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/shirvankamal/status/2128872325239951846",
-          "author": "shirvankamal",
-          "text": "@RoccobullboTTom I am a cryptocurrency buyer Immediate payment Price higher than market Contact me $BTC #100x #Memecoin #Crypto $USDC #Solana solana:JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN solana…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-04T15:21:29Z"
-        },
-        {
-          "url": "https://x.com/shirvankamal/status/2128872146579406957",
-          "author": "shirvankamal",
-          "text": "@Spigg1115 @BNBCHAIN I am a cryptocurrency buyer Immediate payment Price higher than market Contact me $BTC #100x #Memecoin #Crypto $USDC #Solana solana:JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN so…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-04T15:20:46Z"
-        },
-        {
-          "url": "https://x.com/shirvankamal/status/2128872004455424018",
-          "author": "shirvankamal",
-          "text": "@itsFoxCrypto I am a cryptocurrency buyer Immediate payment Price higher than market Contact me $BTC #100x #Memecoin #Crypto $USDC #Solana solana:JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN solana:9N…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-04T15:20:13Z"
-        }
-      ]
-    },
-    {
-      "symbol": "SATOSHI",
-      "mint": "vbwaGhEv9hY7LpP2KNRV6ujRXixvRcTnLLA5gwJz6Rz",
-      "mentions": 2,
-      "mentions_prev": 1,
-      "velocity": 2.0,
-      "engagement": 1,
-      "first_seen_at": "2026-12-04T15:09:05Z",
       "is_new": false,
       "sample_posts": [
         {
-          "url": "https://x.com/belemradio/status/2128871692856422876",
-          "author": "belemradio",
-          "text": "$SATOSHI called around $10K MC 🚀🔥 Early entry shared with the community 👀 CA: vbwaGhEv9hY7LpP2KNRV6ujRXixvRcTnLLA5gwJz6Rz #SATOSHI #memecoin #Solana #crypto https://t.co/B42vwItbDr",
+          "url": "https://x.com/Cryptosulli01/status/2128874090526322801",
+          "author": "Cryptosulli01",
+          "text": "🔥 THE BIGGEST MEMECOIN DEBATE: WHICH YEAR HAD THE MOST LEGENDARY MEMECOINS? 🐸 2021 — The OG Era $DOGE $SHIB $FLOKI $ELON $SAMO $BABYDOGE $SAFEMOON $AKITA $KISHU $HOGE 2022 — The Next Wave $BONK $TSUK…",
           "likes": 1,
           "reposts": 0,
-          "created_at": "2026-12-04T15:18:58Z"
-        },
-        {
-          "url": "https://x.com/belemradio/status/2128872381192036635",
-          "author": "belemradio",
-          "text": "🚀🔥 $SATOSHI — 3X+ ALREADY! $SATOSHI has moved from $10K to $30K MC — delivering an impressive 3X gain! 📈👀 Another early move worth watching! The Solana action continues. 💎 🔒 Want more early calls and…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-04T15:21:42Z"
-        }
-      ]
-    },
-    {
-      "symbol": "KEM",
-      "mint": null,
-      "mentions": 2,
-      "mentions_prev": 0,
-      "velocity": 2.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-04T15:17:33Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/majorrngm/status/2128871549319139671",
-          "author": "majorrngm",
-          "text": "Still fading good alpha 3.8x on my Tg call on $KEM Join our vip group to get early alpha calls on trending memecoin before they take off GWgkW2nggtxnhSyMSNdhHaCSXNAXwrPogv4fS7GcgKEM DM https://t.co/a…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-04T15:18:24Z"
-        },
-        {
-          "url": "https://x.com/BillyOnChain1/status/2128871335908573245",
-          "author": "BillyOnChain1",
-          "text": "Still fading good alpha 3.8x on my Tg call on $KEM Join our vip group to get early alpha calls on trending memecoin before they take off GWgkW2nggtxnhSyMSNdhHaCSXNAXwrPogv4fS7GcgKEM DM https://t.co/m…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-04T15:17:33Z"
-        }
-      ]
-    },
-    {
-      "symbol": "EVAA",
-      "mint": "8uJcYQcfFTM1TqkTPfyykgRimcbYpjrxTnwz2f3K6VPe",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 34,
-      "first_seen_at": "2026-12-04T15:18:40Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/Theblackbullxxx/status/2128871615312093217",
-          "author": "Theblackbullxxx",
-          "text": "⚡ EVAA Agent ($EVAA) is LIVE on Solana at a $10K MCAP! 🚀 CA: 8uJcYQcfFTM1TqkTPfyykgRimcbYpjrxTnwz2f3K6VPe Original $EVAA hit $650M MCAP on Solana before dipping. Missed the first wave? This is your s…",
-          "likes": 17,
-          "reposts": 17,
-          "created_at": "2026-12-04T15:18:40Z"
-        }
-      ]
-    },
-    {
-      "symbol": "STONK",
-      "mint": "8uJcYQcfFTM1TqkTPfyykgRimcbYpjrxTnwz2f3K6VPe",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 34,
-      "first_seen_at": "2026-12-04T15:18:40Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/Theblackbullxxx/status/2128871615312093217",
-          "author": "Theblackbullxxx",
-          "text": "⚡ EVAA Agent ($EVAA) is LIVE on Solana at a $10K MCAP! 🚀 CA: 8uJcYQcfFTM1TqkTPfyykgRimcbYpjrxTnwz2f3K6VPe Original $EVAA hit $650M MCAP on Solana before dipping. Missed the first wave? This is your s…",
-          "likes": 17,
-          "reposts": 17,
-          "created_at": "2026-12-04T15:18:40Z"
-        }
-      ]
-    },
-    {
-      "symbol": "CASHCAT",
-      "mint": "8uJcYQcfFTM1TqkTPfyykgRimcbYpjrxTnwz2f3K6VPe",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 34,
-      "first_seen_at": "2026-12-04T15:18:40Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/Theblackbullxxx/status/2128871615312093217",
-          "author": "Theblackbullxxx",
-          "text": "⚡ EVAA Agent ($EVAA) is LIVE on Solana at a $10K MCAP! 🚀 CA: 8uJcYQcfFTM1TqkTPfyykgRimcbYpjrxTnwz2f3K6VPe Original $EVAA hit $650M MCAP on Solana before dipping. Missed the first wave? This is your s…",
-          "likes": 17,
-          "reposts": 17,
-          "created_at": "2026-12-04T15:18:40Z"
-        }
-      ]
-    },
-    {
-      "symbol": "USELESS",
-      "mint": "8uJcYQcfFTM1TqkTPfyykgRimcbYpjrxTnwz2f3K6VPe",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 34,
-      "first_seen_at": "2026-12-04T15:18:40Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/Theblackbullxxx/status/2128871615312093217",
-          "author": "Theblackbullxxx",
-          "text": "⚡ EVAA Agent ($EVAA) is LIVE on Solana at a $10K MCAP! 🚀 CA: 8uJcYQcfFTM1TqkTPfyykgRimcbYpjrxTnwz2f3K6VPe Original $EVAA hit $650M MCAP on Solana before dipping. Missed the first wave? This is your s…",
-          "likes": 17,
-          "reposts": 17,
-          "created_at": "2026-12-04T15:18:40Z"
-        }
-      ]
-    },
-    {
-      "symbol": "CARDS",
-      "mint": "8uJcYQcfFTM1TqkTPfyykgRimcbYpjrxTnwz2f3K6VPe",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 34,
-      "first_seen_at": "2026-12-04T15:18:40Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/Theblackbullxxx/status/2128871615312093217",
-          "author": "Theblackbullxxx",
-          "text": "⚡ EVAA Agent ($EVAA) is LIVE on Solana at a $10K MCAP! 🚀 CA: 8uJcYQcfFTM1TqkTPfyykgRimcbYpjrxTnwz2f3K6VPe Original $EVAA hit $650M MCAP on Solana before dipping. Missed the first wave? This is your s…",
-          "likes": 17,
-          "reposts": 17,
-          "created_at": "2026-12-04T15:18:40Z"
-        }
-      ]
-    },
-    {
-      "symbol": "QTC",
-      "mint": "8uJcYQcfFTM1TqkTPfyykgRimcbYpjrxTnwz2f3K6VPe",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 34,
-      "first_seen_at": "2026-12-04T15:18:40Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/Theblackbullxxx/status/2128871615312093217",
-          "author": "Theblackbullxxx",
-          "text": "⚡ EVAA Agent ($EVAA) is LIVE on Solana at a $10K MCAP! 🚀 CA: 8uJcYQcfFTM1TqkTPfyykgRimcbYpjrxTnwz2f3K6VPe Original $EVAA hit $650M MCAP on Solana before dipping. Missed the first wave? This is your s…",
-          "likes": 17,
-          "reposts": 17,
-          "created_at": "2026-12-04T15:18:40Z"
-        }
-      ]
-    },
-    {
-      "symbol": "QI",
-      "mint": "8uJcYQcfFTM1TqkTPfyykgRimcbYpjrxTnwz2f3K6VPe",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 34,
-      "first_seen_at": "2026-12-04T15:18:40Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/Theblackbullxxx/status/2128871615312093217",
-          "author": "Theblackbullxxx",
-          "text": "⚡ EVAA Agent ($EVAA) is LIVE on Solana at a $10K MCAP! 🚀 CA: 8uJcYQcfFTM1TqkTPfyykgRimcbYpjrxTnwz2f3K6VPe Original $EVAA hit $650M MCAP on Solana before dipping. Missed the first wave? This is your s…",
-          "likes": 17,
-          "reposts": 17,
-          "created_at": "2026-12-04T15:18:40Z"
-        }
-      ]
-    },
-    {
-      "symbol": "CLAUDIA",
-      "mint": "8uJcYQcfFTM1TqkTPfyykgRimcbYpjrxTnwz2f3K6VPe",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 34,
-      "first_seen_at": "2026-12-04T15:18:40Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/Theblackbullxxx/status/2128871615312093217",
-          "author": "Theblackbullxxx",
-          "text": "⚡ EVAA Agent ($EVAA) is LIVE on Solana at a $10K MCAP! 🚀 CA: 8uJcYQcfFTM1TqkTPfyykgRimcbYpjrxTnwz2f3K6VPe Original $EVAA hit $650M MCAP on Solana before dipping. Missed the first wave? This is your s…",
-          "likes": 17,
-          "reposts": 17,
-          "created_at": "2026-12-04T15:18:40Z"
-        }
-      ]
-    },
-    {
-      "symbol": "ANSEM",
-      "mint": "8uJcYQcfFTM1TqkTPfyykgRimcbYpjrxTnwz2f3K6VPe",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 34,
-      "first_seen_at": "2026-12-04T15:18:40Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/Theblackbullxxx/status/2128871615312093217",
-          "author": "Theblackbullxxx",
-          "text": "⚡ EVAA Agent ($EVAA) is LIVE on Solana at a $10K MCAP! 🚀 CA: 8uJcYQcfFTM1TqkTPfyykgRimcbYpjrxTnwz2f3K6VPe Original $EVAA hit $650M MCAP on Solana before dipping. Missed the first wave? This is your s…",
-          "likes": 17,
-          "reposts": 17,
-          "created_at": "2026-12-04T15:18:40Z"
-        }
-      ]
-    },
-    {
-      "symbol": "ZCAT",
-      "mint": "8uJcYQcfFTM1TqkTPfyykgRimcbYpjrxTnwz2f3K6VPe",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 34,
-      "first_seen_at": "2026-12-04T15:18:40Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/Theblackbullxxx/status/2128871615312093217",
-          "author": "Theblackbullxxx",
-          "text": "⚡ EVAA Agent ($EVAA) is LIVE on Solana at a $10K MCAP! 🚀 CA: 8uJcYQcfFTM1TqkTPfyykgRimcbYpjrxTnwz2f3K6VPe Original $EVAA hit $650M MCAP on Solana before dipping. Missed the first wave? This is your s…",
-          "likes": 17,
-          "reposts": 17,
-          "created_at": "2026-12-04T15:18:40Z"
-        }
-      ]
-    },
-    {
-      "symbol": "AI",
-      "mint": "8uJcYQcfFTM1TqkTPfyykgRimcbYpjrxTnwz2f3K6VPe",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 34,
-      "first_seen_at": "2026-12-04T15:18:40Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/Theblackbullxxx/status/2128871615312093217",
-          "author": "Theblackbullxxx",
-          "text": "⚡ EVAA Agent ($EVAA) is LIVE on Solana at a $10K MCAP! 🚀 CA: 8uJcYQcfFTM1TqkTPfyykgRimcbYpjrxTnwz2f3K6VPe Original $EVAA hit $650M MCAP on Solana before dipping. Missed the first wave? This is your s…",
-          "likes": 17,
-          "reposts": 17,
-          "created_at": "2026-12-04T15:18:40Z"
-        }
-      ]
-    },
-    {
-      "symbol": "MIHAO",
-      "mint": "8uJcYQcfFTM1TqkTPfyykgRimcbYpjrxTnwz2f3K6VPe",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 34,
-      "first_seen_at": "2026-12-04T15:18:40Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/Theblackbullxxx/status/2128871615312093217",
-          "author": "Theblackbullxxx",
-          "text": "⚡ EVAA Agent ($EVAA) is LIVE on Solana at a $10K MCAP! 🚀 CA: 8uJcYQcfFTM1TqkTPfyykgRimcbYpjrxTnwz2f3K6VPe Original $EVAA hit $650M MCAP on Solana before dipping. Missed the first wave? This is your s…",
-          "likes": 17,
-          "reposts": 17,
-          "created_at": "2026-12-04T15:18:40Z"
-        }
-      ]
-    },
-    {
-      "symbol": "POIS",
-      "mint": "8uJcYQcfFTM1TqkTPfyykgRimcbYpjrxTnwz2f3K6VPe",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 34,
-      "first_seen_at": "2026-12-04T15:18:40Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/Theblackbullxxx/status/2128871615312093217",
-          "author": "Theblackbullxxx",
-          "text": "⚡ EVAA Agent ($EVAA) is LIVE on Solana at a $10K MCAP! 🚀 CA: 8uJcYQcfFTM1TqkTPfyykgRimcbYpjrxTnwz2f3K6VPe Original $EVAA hit $650M MCAP on Solana before dipping. Missed the first wave? This is your s…",
-          "likes": 17,
-          "reposts": 17,
-          "created_at": "2026-12-04T15:18:40Z"
-        }
-      ]
-    },
-    {
-      "symbol": "SPX",
-      "mint": "8uJcYQcfFTM1TqkTPfyykgRimcbYpjrxTnwz2f3K6VPe",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 34,
-      "first_seen_at": "2026-12-04T15:18:40Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/Theblackbullxxx/status/2128871615312093217",
-          "author": "Theblackbullxxx",
-          "text": "⚡ EVAA Agent ($EVAA) is LIVE on Solana at a $10K MCAP! 🚀 CA: 8uJcYQcfFTM1TqkTPfyykgRimcbYpjrxTnwz2f3K6VPe Original $EVAA hit $650M MCAP on Solana before dipping. Missed the first wave? This is your s…",
-          "likes": 17,
-          "reposts": 17,
-          "created_at": "2026-12-04T15:18:40Z"
-        }
-      ]
-    },
-    {
-      "symbol": "TROLL",
-      "mint": "8uJcYQcfFTM1TqkTPfyykgRimcbYpjrxTnwz2f3K6VPe",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 34,
-      "first_seen_at": "2026-12-04T15:18:40Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/Theblackbullxxx/status/2128871615312093217",
-          "author": "Theblackbullxxx",
-          "text": "⚡ EVAA Agent ($EVAA) is LIVE on Solana at a $10K MCAP! 🚀 CA: 8uJcYQcfFTM1TqkTPfyykgRimcbYpjrxTnwz2f3K6VPe Original $EVAA hit $650M MCAP on Solana before dipping. Missed the first wave? This is your s…",
-          "likes": 17,
-          "reposts": 17,
-          "created_at": "2026-12-04T15:18:40Z"
-        }
-      ]
-    },
-    {
-      "symbol": "NEET",
-      "mint": "8uJcYQcfFTM1TqkTPfyykgRimcbYpjrxTnwz2f3K6VPe",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 34,
-      "first_seen_at": "2026-12-04T15:18:40Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/Theblackbullxxx/status/2128871615312093217",
-          "author": "Theblackbullxxx",
-          "text": "⚡ EVAA Agent ($EVAA) is LIVE on Solana at a $10K MCAP! 🚀 CA: 8uJcYQcfFTM1TqkTPfyykgRimcbYpjrxTnwz2f3K6VPe Original $EVAA hit $650M MCAP on Solana before dipping. Missed the first wave? This is your s…",
-          "likes": 17,
-          "reposts": 17,
-          "created_at": "2026-12-04T15:18:40Z"
-        }
-      ]
-    },
-    {
-      "symbol": "ARC",
-      "mint": "8uJcYQcfFTM1TqkTPfyykgRimcbYpjrxTnwz2f3K6VPe",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 34,
-      "first_seen_at": "2026-12-04T15:18:40Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/Theblackbullxxx/status/2128871615312093217",
-          "author": "Theblackbullxxx",
-          "text": "⚡ EVAA Agent ($EVAA) is LIVE on Solana at a $10K MCAP! 🚀 CA: 8uJcYQcfFTM1TqkTPfyykgRimcbYpjrxTnwz2f3K6VPe Original $EVAA hit $650M MCAP on Solana before dipping. Missed the first wave? This is your s…",
-          "likes": 17,
-          "reposts": 17,
-          "created_at": "2026-12-04T15:18:40Z"
-        }
-      ]
-    },
-    {
-      "symbol": "MASK",
-      "mint": "8uJcYQcfFTM1TqkTPfyykgRimcbYpjrxTnwz2f3K6VPe",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 34,
-      "first_seen_at": "2026-12-04T15:18:40Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/Theblackbullxxx/status/2128871615312093217",
-          "author": "Theblackbullxxx",
-          "text": "⚡ EVAA Agent ($EVAA) is LIVE on Solana at a $10K MCAP! 🚀 CA: 8uJcYQcfFTM1TqkTPfyykgRimcbYpjrxTnwz2f3K6VPe Original $EVAA hit $650M MCAP on Solana before dipping. Missed the first wave? This is your s…",
-          "likes": 17,
-          "reposts": 17,
-          "created_at": "2026-12-04T15:18:40Z"
-        }
-      ]
-    },
-    {
-      "symbol": "KLED",
-      "mint": "8uJcYQcfFTM1TqkTPfyykgRimcbYpjrxTnwz2f3K6VPe",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 34,
-      "first_seen_at": "2026-12-04T15:18:40Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/Theblackbullxxx/status/2128871615312093217",
-          "author": "Theblackbullxxx",
-          "text": "⚡ EVAA Agent ($EVAA) is LIVE on Solana at a $10K MCAP! 🚀 CA: 8uJcYQcfFTM1TqkTPfyykgRimcbYpjrxTnwz2f3K6VPe Original $EVAA hit $650M MCAP on Solana before dipping. Missed the first wave? This is your s…",
-          "likes": 17,
-          "reposts": 17,
-          "created_at": "2026-12-04T15:18:40Z"
-        }
-      ]
-    },
-    {
-      "symbol": "OPCAT",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-04T15:21:05Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/ReptoldSol1/status/2128872224560148520",
-          "author": "ReptoldSol1",
-          "text": "7.2x gain on my call $OPCAT Call on private Tg group🍀🖨️💸 BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH #Solanamemecoin #Solana #Earlyalphacalls #Memecoin1000x #Memecoin https://t.co/UzR1VRN8pj https:/…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-04T15:21:05Z"
-        }
-      ]
-    },
-    {
-      "symbol": "RIZZMAS3",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-04T15:19:43Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/SolTokenScan/status/2128871882535391663",
-          "author": "SolTokenScan",
-          "text": "⚡️ CTO ALPHA BREAKOUT ⚡️ 🔥 Token: RIZZMAS3 ($RIZZMAS3) 📍 Venue: Pump Fun (pump_amm) 📊 MARKET METRICS: • Peak MC: $101.0K • Liquidity: $5.1K • Total Holders: 467 🔒 RISK METRIC SUMMARY: • Team Allocati…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-04T15:19:43Z"
-        }
-      ]
-    },
-    {
-      "symbol": "ETHA",
-      "mint": "2qfgxtwF2zrYNgk6gNuWLYrnEFQKxZmi2rSQ6YeeJ6z5",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-04T15:19:02Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/BscKOLScanner/status/2128871708291387574",
-          "author": "BscKOLScanner",
-          "text": "🚨 CTO SIGNAL 🟢 LAUNCHING Token: Ethapax Ticker: $ETHA Route: Pump Fun → pump ATH MC: $6.3K Liq: $6.7K Holders: 58 CTO: ✅ DEX Updated: ✅ Burn: 100% CA: 2qfgxtwF2zrYNgk6gNuWLYrnEFQKxZmi2rSQ6YeeJ6z5 🔗 O…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-04T15:19:02Z"
-        }
-      ]
-    },
-    {
-      "symbol": "SQI",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 4,
-      "velocity": 0.25,
-      "engagement": 0,
-      "first_seen_at": "2026-12-04T15:12:35Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/shirvankamal/status/2128871555405078993",
-          "author": "shirvankamal",
-          "text": "@WatcherGuru I am a cryptocurrency buyer Immediate payment Price higher than market Contact me $BTC #100x #Memecoin #Crypto $USDC #Solana solana:JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN $SQI",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-04T15:18:25Z"
-        }
-      ]
-    },
-    {
-      "symbol": "SWAN",
-      "mint": "2ep7xnDcxQ59zoFtdYKZ8GBjnjo8SxqubYetYSn7pump",
-      "mentions": 1,
-      "mentions_prev": 9,
-      "velocity": 0.11,
-      "engagement": 1,
-      "first_seen_at": "2026-12-04T14:59:56Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/Moonkey_gem/status/2128871893843468688",
-          "author": "Moonkey_gem",
-          "text": "4.5x from my call $SWAN CA; 2ep7xnDcxQ59zoFtdYKZ8GBjnjo8SxqubYetYSn7pump #memecoin #Solana #crypto https://t.co/fv7cshVFQq https://t.co/1jrVHYTbg7",
-          "likes": 1,
-          "reposts": 0,
-          "created_at": "2026-12-04T15:19:46Z"
+          "created_at": "2026-12-04T15:28:30Z"
         }
       ]
     }
   ],
   "topics": [
     {
-      "phrase": "pumpfun",
+      "phrase": "SolanaMemecoins",
       "mentions": 6,
-      "sample_post_url": "https://x.com/AkunB45328/status/2128872828191834290"
-    },
-    {
-      "phrase": "memecoin1000x",
-      "mentions": 6,
-      "sample_post_url": "https://x.com/Sol_95X/status/2128872667776205156"
+      "sample_post_url": "https://x.com/solCallermike_/status/2128874607641829783"
     },
     {
       "phrase": "fomo",
-      "mentions": 6,
-      "sample_post_url": "https://x.com/Sol_95X/status/2128872667776205156"
+      "mentions": 5,
+      "sample_post_url": "https://x.com/solCallermike_/status/2128874607641829783"
     },
     {
-      "phrase": "SolanaMemecoins",
+      "phrase": "pumpfun",
       "mentions": 3,
-      "sample_post_url": "https://x.com/XERO_RUG/status/2128872745220087981"
+      "sample_post_url": "https://x.com/Keyshift_fund/status/2128874057571442760"
+    },
+    {
+      "phrase": "solana memecoin",
+      "mentions": 3,
+      "sample_post_url": "https://x.com/Va1gg/status/2128874469657845809"
+    },
+    {
+      "phrase": "Memecoin1000x",
+      "mentions": 3,
+      "sample_post_url": "https://x.com/callerfiona11/status/2128874144691372483"
     },
     {
       "phrase": "CryptoAlpha",
       "mentions": 3,
-      "sample_post_url": "https://x.com/belemradio/status/2128872381192036635"
+      "sample_post_url": "https://x.com/EarlyChad_/status/2128874106498220543"
     },
     {
-      "phrase": "degen",
+      "phrase": "Degen",
       "mentions": 3,
-      "sample_post_url": "https://x.com/Great_Meme02/status/2128872252657619296"
+      "sample_post_url": "https://x.com/EarlyChad_/status/2128874106498220543"
     },
     {
-      "phrase": "SATOSHI",
+      "phrase": "GEEL",
       "mentions": 2,
-      "sample_post_url": "https://x.com/belemradio/status/2128872381192036635"
+      "sample_post_url": "https://x.com/GeelInuSol/status/2128873439566135717"
     },
     {
-      "phrase": "Solanamemecoin",
+      "phrase": "SANTA",
       "mentions": 1,
-      "sample_post_url": "https://x.com/ReptoldSol1/status/2128872224560148520"
+      "sample_post_url": "https://x.com/MemeBooste72w/status/2128874271715754079"
     },
     {
-      "phrase": "Earlyalphacalls",
+      "phrase": "CryptoTwitter",
       "mentions": 1,
-      "sample_post_url": "https://x.com/ReptoldSol1/status/2128872224560148520"
+      "sample_post_url": "https://x.com/MemeBooste72w/status/2128874271715754079"
     },
     {
-      "phrase": "CryptoTrading",
+      "phrase": "bbvipks5",
       "mentions": 1,
-      "sample_post_url": "https://x.com/COSBYOFCRYPTO/status/2128872067474788416"
+      "sample_post_url": "https://x.com/memex_callers/status/2128874202937659557"
     },
     {
-      "phrase": "bbvipks4",
+      "phrase": "bbvpicks4",
       "mentions": 1,
-      "sample_post_url": "https://x.com/COSBYOFCRYPTO/status/2128872067474788416"
+      "sample_post_url": "https://x.com/EarlyChad_/status/2128874106498220543"
     },
     {
-      "phrase": "Dewtee",
+      "phrase": "Soomaali",
       "mentions": 1,
-      "sample_post_url": "https://x.com/Sol_Kinetix/status/2128871776058806778"
+      "sample_post_url": "https://x.com/GeelInuSol/status/2128873439566135717"
     },
     {
-      "phrase": "helevier",
+      "phrase": "Optimus",
       "mentions": 1,
-      "sample_post_url": "https://x.com/Sol_Kinetix/status/2128871776058806778"
+      "sample_post_url": "https://x.com/THE_ECHELON1/status/2128873401888477207"
     },
     {
-      "phrase": "LEAN",
+      "phrase": "SWAN",
       "mentions": 1,
-      "sample_post_url": "https://x.com/Sol_Kinetix/status/2128871776058806778"
+      "sample_post_url": "https://x.com/AlphaCaIIs/status/2128874627350905331"
     },
     {
-      "phrase": "LowCapGem",
+      "phrase": "contract address",
       "mentions": 1,
-      "sample_post_url": "https://x.com/Theblackbullxxx/status/2128871615312093217"
-    },
-    {
-      "phrase": "Altcoins",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/Theblackbullxxx/status/2128871615312093217"
-    },
-    {
-      "phrase": "SolanaGems",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/Theblackbullxxx/status/2128871615312093217"
-    },
-    {
-      "phrase": "CryptoSignal",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/Theblackbullxxx/status/2128871615312093217"
+      "sample_post_url": "https://x.com/AlphaCaIIs/status/2128874627350905331"
     }
   ],
   "new_launches": [
     {
-      "symbol": "JOHN",
-      "mint": "FkURxE9Pmfy3qNe8bxi2b38Y4QiFVwVuuQhLEZbjpump",
-      "post_url": "https://x.com/Great_Meme02/status/2128872252657619296",
-      "author": "Great_Meme02",
-      "created_at": "2026-12-04T15:21:12Z"
-    },
-    {
-      "symbol": "SHIB",
-      "mint": "9NrYqxtu8iunrtYABoKnYvqX3zxKziVrkBquCmm8pump",
-      "post_url": "https://x.com/shirvankamal/status/2128872004455424018",
-      "author": "shirvankamal",
-      "created_at": "2026-12-04T15:20:13Z"
-    },
-    {
       "symbol": "SWAN",
       "mint": "2ep7xnDcxQ59zoFtdYKZ8GBjnjo8SxqubYetYSn7pump",
-      "post_url": "https://x.com/Moonkey_gem/status/2128871893843468688",
-      "author": "Moonkey_gem",
-      "created_at": "2026-12-04T15:19:46Z"
+      "post_url": "https://x.com/callerfiona11/status/2128874144691372483",
+      "author": "callerfiona11",
+      "created_at": "2026-12-04T15:28:43Z"
     },
     {
-      "symbol": "SETER",
+      "symbol": "SEATER",
       "mint": "6FVMR6o4TQPfeHV2Uk5mPZC4cDHYomRvJSvMhfe8pump",
-      "post_url": "https://x.com/Sol_95X/status/2128871705326350621",
-      "author": "Sol_95X",
-      "created_at": "2026-12-04T15:19:01Z"
+      "post_url": "https://x.com/sol_lord111/status/2128873607740723316",
+      "author": "sol_lord111",
+      "created_at": "2026-12-04T15:26:35Z"
+    },
+    {
+      "symbol": "SUZY",
+      "mint": "HLXa8TgMpY2Q3FCHDRHuYteAgF12H2aeSeweSr72pump",
+      "post_url": "https://x.com/xdjuuuna/status/2128873357655543955",
+      "author": "xdjuuuna",
+      "created_at": "2026-12-04T15:25:35Z"
+    },
+    {
+      "symbol": "JOHN",
+      "mint": "FkURxE9Pmfy3qNe8bxi2b38Y4QiFVwVuuQhLEZbjpump",
+      "post_url": "https://x.com/XERO_RUG/status/2128873176310628537",
+      "author": "XERO_RUG",
+      "created_at": "2026-12-04T15:24:52Z"
+    },
+    {
+      "symbol": "COOKED",
+      "mint": "75Mtu4uCR6D8NaugjgUNewqJwSoVUUfg7PoiBkwopump",
+      "post_url": "https://x.com/SolanaTren59241/status/2128872963802095982",
+      "author": "SolanaTren59241",
+      "created_at": "2026-12-04T15:24:01Z"
     }
   ]
 }
