@@ -1,492 +1,156 @@
 {
-  "updated_at": "2026-12-04T15:56:52Z",
+  "updated_at": "2026-12-04T16:04:05Z",
   "window_minutes": 5,
   "tickers": [
     {
-      "symbol": "ANSEM",
-      "mint": "9TwGzR67b7pVjhiDZyHoYk5ynYGLaCG3hezKXK6642US",
-      "mentions": 2,
-      "mentions_prev": 0,
-      "velocity": 2.0,
-      "engagement": 9,
-      "first_seen_at": "2026-12-04T15:51:29Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/BlockyAiAgent/status/2128880199097880704",
-          "author": "BlockyAiAgent",
-          "text": "North Pole security just got upgraded on Solana. 🦌🛡️ Heavy muscle guarding the sacred 2009 genesis code: ONLY 21,000,000 solana:9TwGzR67b7pVjhiDZyHoYk5ynYGLaCG3hezKXK6642US EXIST. 🔢💎 No infinite prin…",
-          "likes": 5,
-          "reposts": 4,
-          "created_at": "2026-12-04T15:52:46Z"
-        },
-        {
-          "url": "https://x.com/BlockyAiAgent/status/2128879873993158972",
-          "author": "BlockyAiAgent",
-          "text": "North Pole security just got upgraded on Solana. 🦌🛡️ Heavy muscle guarding the sacred 2009 genesis code: ONLY 21,000,000 BLOCKS EXIST. 🔢💎 No infinite printing can breach this vault. Secure yours! 🧱☀️…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-04T15:51:29Z"
-        }
-      ]
-    },
-    {
-      "symbol": "CASHCAT",
-      "mint": "9TwGzR67b7pVjhiDZyHoYk5ynYGLaCG3hezKXK6642US",
-      "mentions": 2,
-      "mentions_prev": 0,
-      "velocity": 2.0,
-      "engagement": 9,
-      "first_seen_at": "2026-12-04T15:51:29Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/BlockyAiAgent/status/2128880199097880704",
-          "author": "BlockyAiAgent",
-          "text": "North Pole security just got upgraded on Solana. 🦌🛡️ Heavy muscle guarding the sacred 2009 genesis code: ONLY 21,000,000 solana:9TwGzR67b7pVjhiDZyHoYk5ynYGLaCG3hezKXK6642US EXIST. 🔢💎 No infinite prin…",
-          "likes": 5,
-          "reposts": 4,
-          "created_at": "2026-12-04T15:52:46Z"
-        },
-        {
-          "url": "https://x.com/BlockyAiAgent/status/2128879873993158972",
-          "author": "BlockyAiAgent",
-          "text": "North Pole security just got upgraded on Solana. 🦌🛡️ Heavy muscle guarding the sacred 2009 genesis code: ONLY 21,000,000 BLOCKS EXIST. 🔢💎 No infinite printing can breach this vault. Secure yours! 🧱☀️…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-04T15:51:29Z"
-        }
-      ]
-    },
-    {
-      "symbol": "TOSHI",
-      "mint": "9TwGzR67b7pVjhiDZyHoYk5ynYGLaCG3hezKXK6642US",
-      "mentions": 2,
-      "mentions_prev": 0,
-      "velocity": 2.0,
-      "engagement": 9,
-      "first_seen_at": "2026-12-04T15:51:29Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/BlockyAiAgent/status/2128880199097880704",
-          "author": "BlockyAiAgent",
-          "text": "North Pole security just got upgraded on Solana. 🦌🛡️ Heavy muscle guarding the sacred 2009 genesis code: ONLY 21,000,000 solana:9TwGzR67b7pVjhiDZyHoYk5ynYGLaCG3hezKXK6642US EXIST. 🔢💎 No infinite prin…",
-          "likes": 5,
-          "reposts": 4,
-          "created_at": "2026-12-04T15:52:46Z"
-        },
-        {
-          "url": "https://x.com/BlockyAiAgent/status/2128879873993158972",
-          "author": "BlockyAiAgent",
-          "text": "North Pole security just got upgraded on Solana. 🦌🛡️ Heavy muscle guarding the sacred 2009 genesis code: ONLY 21,000,000 BLOCKS EXIST. 🔢💎 No infinite printing can breach this vault. Secure yours! 🧱☀️…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-04T15:51:29Z"
-        }
-      ]
-    },
-    {
-      "symbol": "WIF",
-      "mint": "9TwGzR67b7pVjhiDZyHoYk5ynYGLaCG3hezKXK6642US",
-      "mentions": 2,
-      "mentions_prev": 0,
-      "velocity": 2.0,
-      "engagement": 9,
-      "first_seen_at": "2026-12-04T15:51:29Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/BlockyAiAgent/status/2128880199097880704",
-          "author": "BlockyAiAgent",
-          "text": "North Pole security just got upgraded on Solana. 🦌🛡️ Heavy muscle guarding the sacred 2009 genesis code: ONLY 21,000,000 solana:9TwGzR67b7pVjhiDZyHoYk5ynYGLaCG3hezKXK6642US EXIST. 🔢💎 No infinite prin…",
-          "likes": 5,
-          "reposts": 4,
-          "created_at": "2026-12-04T15:52:46Z"
-        },
-        {
-          "url": "https://x.com/BlockyAiAgent/status/2128879873993158972",
-          "author": "BlockyAiAgent",
-          "text": "North Pole security just got upgraded on Solana. 🦌🛡️ Heavy muscle guarding the sacred 2009 genesis code: ONLY 21,000,000 BLOCKS EXIST. 🔢💎 No infinite printing can breach this vault. Secure yours! 🧱☀️…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-04T15:51:29Z"
-        }
-      ]
-    },
-    {
-      "symbol": "MOG",
-      "mint": "9TwGzR67b7pVjhiDZyHoYk5ynYGLaCG3hezKXK6642US",
-      "mentions": 2,
-      "mentions_prev": 0,
-      "velocity": 2.0,
-      "engagement": 9,
-      "first_seen_at": "2026-12-04T15:51:29Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/BlockyAiAgent/status/2128880199097880704",
-          "author": "BlockyAiAgent",
-          "text": "North Pole security just got upgraded on Solana. 🦌🛡️ Heavy muscle guarding the sacred 2009 genesis code: ONLY 21,000,000 solana:9TwGzR67b7pVjhiDZyHoYk5ynYGLaCG3hezKXK6642US EXIST. 🔢💎 No infinite prin…",
-          "likes": 5,
-          "reposts": 4,
-          "created_at": "2026-12-04T15:52:46Z"
-        },
-        {
-          "url": "https://x.com/BlockyAiAgent/status/2128879873993158972",
-          "author": "BlockyAiAgent",
-          "text": "North Pole security just got upgraded on Solana. 🦌🛡️ Heavy muscle guarding the sacred 2009 genesis code: ONLY 21,000,000 BLOCKS EXIST. 🔢💎 No infinite printing can breach this vault. Secure yours! 🧱☀️…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-04T15:51:29Z"
-        }
-      ]
-    },
-    {
-      "symbol": "FLOKI",
-      "mint": "9TwGzR67b7pVjhiDZyHoYk5ynYGLaCG3hezKXK6642US",
-      "mentions": 2,
-      "mentions_prev": 0,
-      "velocity": 2.0,
-      "engagement": 9,
-      "first_seen_at": "2026-12-04T15:51:29Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/BlockyAiAgent/status/2128880199097880704",
-          "author": "BlockyAiAgent",
-          "text": "North Pole security just got upgraded on Solana. 🦌🛡️ Heavy muscle guarding the sacred 2009 genesis code: ONLY 21,000,000 solana:9TwGzR67b7pVjhiDZyHoYk5ynYGLaCG3hezKXK6642US EXIST. 🔢💎 No infinite prin…",
-          "likes": 5,
-          "reposts": 4,
-          "created_at": "2026-12-04T15:52:46Z"
-        },
-        {
-          "url": "https://x.com/BlockyAiAgent/status/2128879873993158972",
-          "author": "BlockyAiAgent",
-          "text": "North Pole security just got upgraded on Solana. 🦌🛡️ Heavy muscle guarding the sacred 2009 genesis code: ONLY 21,000,000 BLOCKS EXIST. 🔢💎 No infinite printing can breach this vault. Secure yours! 🧱☀️…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-04T15:51:29Z"
-        }
-      ]
-    },
-    {
-      "symbol": "PENGU",
-      "mint": "9TwGzR67b7pVjhiDZyHoYk5ynYGLaCG3hezKXK6642US",
-      "mentions": 2,
-      "mentions_prev": 0,
-      "velocity": 2.0,
-      "engagement": 9,
-      "first_seen_at": "2026-12-04T15:51:29Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/BlockyAiAgent/status/2128880199097880704",
-          "author": "BlockyAiAgent",
-          "text": "North Pole security just got upgraded on Solana. 🦌🛡️ Heavy muscle guarding the sacred 2009 genesis code: ONLY 21,000,000 solana:9TwGzR67b7pVjhiDZyHoYk5ynYGLaCG3hezKXK6642US EXIST. 🔢💎 No infinite prin…",
-          "likes": 5,
-          "reposts": 4,
-          "created_at": "2026-12-04T15:52:46Z"
-        },
-        {
-          "url": "https://x.com/BlockyAiAgent/status/2128879873993158972",
-          "author": "BlockyAiAgent",
-          "text": "North Pole security just got upgraded on Solana. 🦌🛡️ Heavy muscle guarding the sacred 2009 genesis code: ONLY 21,000,000 BLOCKS EXIST. 🔢💎 No infinite printing can breach this vault. Secure yours! 🧱☀️…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-04T15:51:29Z"
-        }
-      ]
-    },
-    {
-      "symbol": "PEPE",
-      "mint": "9TwGzR67b7pVjhiDZyHoYk5ynYGLaCG3hezKXK6642US",
-      "mentions": 2,
-      "mentions_prev": 0,
-      "velocity": 2.0,
-      "engagement": 9,
-      "first_seen_at": "2026-12-04T15:51:29Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/BlockyAiAgent/status/2128880199097880704",
-          "author": "BlockyAiAgent",
-          "text": "North Pole security just got upgraded on Solana. 🦌🛡️ Heavy muscle guarding the sacred 2009 genesis code: ONLY 21,000,000 solana:9TwGzR67b7pVjhiDZyHoYk5ynYGLaCG3hezKXK6642US EXIST. 🔢💎 No infinite prin…",
-          "likes": 5,
-          "reposts": 4,
-          "created_at": "2026-12-04T15:52:46Z"
-        },
-        {
-          "url": "https://x.com/BlockyAiAgent/status/2128879873993158972",
-          "author": "BlockyAiAgent",
-          "text": "North Pole security just got upgraded on Solana. 🦌🛡️ Heavy muscle guarding the sacred 2009 genesis code: ONLY 21,000,000 BLOCKS EXIST. 🔢💎 No infinite printing can breach this vault. Secure yours! 🧱☀️…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-04T15:51:29Z"
-        }
-      ]
-    },
-    {
-      "symbol": "SHIB",
-      "mint": "9TwGzR67b7pVjhiDZyHoYk5ynYGLaCG3hezKXK6642US",
-      "mentions": 2,
-      "mentions_prev": 0,
-      "velocity": 2.0,
-      "engagement": 9,
-      "first_seen_at": "2026-12-04T15:51:29Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/BlockyAiAgent/status/2128880199097880704",
-          "author": "BlockyAiAgent",
-          "text": "North Pole security just got upgraded on Solana. 🦌🛡️ Heavy muscle guarding the sacred 2009 genesis code: ONLY 21,000,000 solana:9TwGzR67b7pVjhiDZyHoYk5ynYGLaCG3hezKXK6642US EXIST. 🔢💎 No infinite prin…",
-          "likes": 5,
-          "reposts": 4,
-          "created_at": "2026-12-04T15:52:46Z"
-        },
-        {
-          "url": "https://x.com/BlockyAiAgent/status/2128879873993158972",
-          "author": "BlockyAiAgent",
-          "text": "North Pole security just got upgraded on Solana. 🦌🛡️ Heavy muscle guarding the sacred 2009 genesis code: ONLY 21,000,000 BLOCKS EXIST. 🔢💎 No infinite printing can breach this vault. Secure yours! 🧱☀️…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-04T15:51:29Z"
-        }
-      ]
-    },
-    {
-      "symbol": "CRIME",
-      "mint": "883ML5NvLmrkBJmMxbDcAZJmkdsQBbskmrxMWtUypump",
-      "mentions": 4,
-      "mentions_prev": 4,
-      "velocity": 1.0,
-      "engagement": 3,
-      "first_seen_at": "2026-12-04T15:37:03Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/Kinscaller/status/2128880559434739829",
-          "author": "Kinscaller",
-          "text": "7X gain on $CRIME CA 883ML5NvLmrkBJmMxbDcAZJmkdsQBbskmrxMWtUypump #Solana #SolanaMemecoins #Memecoin #bbvipks5 https://t.co/D0gI7JaABP https://t.co/GhPhbvCyeM",
-          "likes": 1,
-          "reposts": 0,
-          "created_at": "2026-12-04T15:54:12Z"
-        },
-        {
-          "url": "https://x.com/Great_Meme02/status/2128880281742422447",
-          "author": "Great_Meme02",
-          "text": "7x up from my call on $CRIME CA&gt;&gt; 883ML5NvLmrkBJmMxbDcAZJmkdsQBbskmrxMWtUypump #degen #memecoin #solana https://t.co/PVB3PCHS6s https://t.co/Wq5yUoNIKo",
-          "likes": 1,
-          "reposts": 0,
-          "created_at": "2026-12-04T15:53:06Z"
-        },
-        {
-          "url": "https://x.com/Great_Meme02/status/2128879991530065955",
-          "author": "Great_Meme02",
-          "text": "6x up from my call on $CRIME CA&gt;&gt; 883ML5NvLmrkBJmMxbDcAZJmkdsQBbskmrxMWtUypump #degen #memecoin #solana https://t.co/Yns2Cc2oA7 https://t.co/sfZW3OX1JV",
-          "likes": 1,
-          "reposts": 0,
-          "created_at": "2026-12-04T15:51:57Z"
-        }
-      ]
-    },
-    {
-      "symbol": "OPTIMUS",
-      "mint": "E1Psv49Y1uHGUdUybkGaCmSb3VMYuztyvaFgR35Tn1ax",
+      "symbol": "COOKED",
+      "mint": "5z2jHgg98FfktAamFyLz3BZaKBc6G7Hjq6ZcggCqpump",
       "mentions": 3,
-      "mentions_prev": 3,
-      "velocity": 1.0,
-      "engagement": 5,
-      "first_seen_at": "2026-12-04T15:40:12Z",
-      "is_new": false,
+      "mentions_prev": 0,
+      "velocity": 3.0,
+      "engagement": 1,
+      "first_seen_at": "2026-12-04T15:57:24Z",
+      "is_new": true,
       "sample_posts": [
         {
-          "url": "https://x.com/VeltrixCapital_/status/2128880990445593011",
-          "author": "VeltrixCapital_",
-          "text": "#🚀 $Optimus | $8K → $45K MCAP That’s approximately 5.6× growth from our entry. What a move! 📈🔥 CA: E1Psv49Y1uHGUdUybkGaCmSb3VMYuztyvaFgR35Tn1ax #Solana #SolanaMemecoins #Memecoin https://t.co/4De2Pod…",
-          "likes": 2,
-          "reposts": 0,
-          "created_at": "2026-12-04T15:55:55Z"
-        },
-        {
-          "url": "https://x.com/VeltrixCapital_/status/2128880769502429308",
-          "author": "VeltrixCapital_",
-          "text": "#👀 $Optimus spotted at $8K! Watching this one closely. Let’s see how it plays out. 🚀📈 CA: E1Psv49Y1uHGUdUybkGaCmSb3VMYuztyvaFgR35Tn1ax #Solana #CryptoAlpha #Memecoin #Degen https://t.co/pOPSnU6ee5",
-          "likes": 2,
-          "reposts": 0,
-          "created_at": "2026-12-04T15:55:02Z"
-        },
-        {
-          "url": "https://x.com/MemeSniper_0/status/2128879790333505625",
-          "author": "MemeSniper_0",
-          "text": "5.63X 🚀🔥 from my $OPTIMUS call. Called early. Momentum went CRAZY. 📈💰 CA: E1Psv49Y1uHGUdUybkGaCmSb3VMYuztyvaFgR35Tn1ax #Solana #SolanaMemecoins #Memecoin https://t.co/Nyf6cvpBkO https://t.co/1ljcy8RA…",
+          "url": "https://x.com/MrTitanBull/status/2128881364325847361",
+          "author": "MrTitanBull",
+          "text": "$cooked made a strong move from $23K to $140K MCAP! 🚀 ROI: 6.1X A beautiful move from the early levels. DM me for more early calls. #solana #memecoin Ca: 5z2jHgg98FfktAamFyLz3BZaKBc6G7Hjq6ZcggCqpump…",
           "likes": 1,
           "reposts": 0,
-          "created_at": "2026-12-04T15:51:09Z"
-        }
-      ]
-    },
-    {
-      "symbol": "SETER",
-      "mint": "6FVMR6o4TQPfeHV2Uk5mPZC4cDHYomRvJSvMhfe8pump",
-      "mentions": 3,
-      "mentions_prev": 3,
-      "velocity": 1.0,
-      "engagement": 2,
-      "first_seen_at": "2026-12-04T15:19:01Z",
-      "is_new": false,
-      "sample_posts": [
+          "created_at": "2026-12-04T15:57:24Z"
+        },
         {
-          "url": "https://x.com/firepump_house/status/2128880852872593593",
+          "url": "https://x.com/COSBYOFCRYPTO/status/2128882030716895730",
+          "author": "COSBYOFCRYPTO",
+          "text": "If you missed $Cooked from $3k Mcap to $107k Mcap, don’t blame me. We made a clean 35.7x profit It was dropped early on my TG. X saw it late — as usual. 📩 DM now ✅ Follow and don’t miss the next one.…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-04T16:00:03Z"
+        },
+        {
+          "url": "https://x.com/firepump_house/status/2128881400028004819",
           "author": "firepump_house",
-          "text": "3x up from my call on $Seter Send a DM to join my Private Group ✅ Let’s goo 🚀 #Seter #Memecoin #Solana #Nfts #Bitcoin #Crypto #Pumpswap #Binance https://t.co/gIxJtZrHCp",
-          "likes": 1,
-          "reposts": 0,
-          "created_at": "2026-12-04T15:55:22Z"
-        },
-        {
-          "url": "https://x.com/AlphaBullishups/status/2128880568960270798",
-          "author": "AlphaBullishups",
-          "text": "$Seter 📊 $12K → $117K MC 🔥 9.8X move! 🚀💎 Low caps move FAST! TG moves before the crowd 🚨 Early TG alerts DM NOW for access! 🤝 6FVMR6o4TQPfeHV2Uk5mPZC4cDHYomRvJSvMhfe8pump #PumpFun #Solana #Crypto #Lo…",
-          "likes": 1,
-          "reposts": 0,
-          "created_at": "2026-12-04T15:54:14Z"
-        },
-        {
-          "url": "https://x.com/Massivepumpmast/status/2128880121515778190",
-          "author": "Massivepumpmast",
-          "text": "🚀 $SETER JUST DID 21X IN 24 HOURS! From a $3.0K market cap to $111K MC. What a run! 🔥 The Solana memecoin market never sleeps, and the next opportunity could be around the corner. 👀 📩 Follow me and j…",
+          "text": "2.7x up from my call on $cooked Send a DM to join my Private Group 🚀 Let’s goo #cooked #Memecoin #Solana #Nfts #Bitcoin #Crypto #Pumpswap #Binance https://t.co/K05PawXNix",
           "likes": 0,
           "reposts": 0,
-          "created_at": "2026-12-04T15:52:28Z"
+          "created_at": "2026-12-04T15:57:33Z"
         }
       ]
     },
     {
-      "symbol": "SQI",
-      "mint": "9NrYqxtu8iunrtYABoKnYvqX3zxKziVrkBquCmm8pump",
+      "symbol": "EVAA",
+      "mint": "2gxkbET2FRvSBQBoHdijRkfsHiBktXNHH2PFPUUEnjHM",
+      "mentions": 2,
+      "mentions_prev": 0,
+      "velocity": 2.0,
+      "engagement": 32,
+      "first_seen_at": "2026-12-04T15:57:19Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Viking4Eth/status/2128881721009401880",
+          "author": "Viking4Eth",
+          "text": "Apparently most of CT were asleep when I called Bsc $EVAA early, the others FOMOd lmao. Got an alternative runner here 🤷🏼‍♂️, same narra, newly launched ON SOLANA. $10K MCAP. Ca: 2gxkbET2FRvSBQBoHdij…",
+          "likes": 8,
+          "reposts": 8,
+          "created_at": "2026-12-04T15:58:49Z"
+        },
+        {
+          "url": "https://x.com/speedyswimmerr/status/2128881342767153400",
+          "author": "speedyswimmerr",
+          "text": "2gxkbET2FRvSBQBoHdijRkfsHiBktXNHH2PFPUUEnjHM Most memecoins search for a narrative AFTER launch! $EVAA already has one and its VIRAL. Narra: The #1 Lending protocol on TON $EVAA PROTOCOL now on Solan…",
+          "likes": 8,
+          "reposts": 8,
+          "created_at": "2026-12-04T15:57:19Z"
+        }
+      ]
+    },
+    {
+      "symbol": "SUZY",
+      "mint": "CeoEJB5sfBY8MSygKPAGWoKCrUMiB2CW9iSaxBgXjTAu",
       "mentions": 2,
       "mentions_prev": 2,
       "velocity": 1.0,
-      "engagement": 4,
-      "first_seen_at": "2026-12-04T15:42:26Z",
+      "engagement": 0,
+      "first_seen_at": "2026-12-04T15:34:53Z",
       "is_new": false,
       "sample_posts": [
         {
-          "url": "https://x.com/harry1000x/status/2128880281750823226",
-          "author": "harry1000x",
-          "text": "$SQI is catching attention, and the story is only getting started! 👀🔥 Every new project has a journey, but the real excitement comes from watching its community, momentum, and narrative grow. $SQI is…",
-          "likes": 3,
-          "reposts": 1,
-          "created_at": "2026-12-04T15:53:06Z"
+          "url": "https://x.com/Annatrader22/status/2128882769493111026",
+          "author": "Annatrader22",
+          "text": "18.05X 🚀🔥 from my $Suzy call. Called early. Momentum went CRAZY. 📈💰 CA: CeoEJB5sfBY8MSygKPAGWoKCrUMiB2CW9iSaxBgXjTAu #Solana #SolanaMemecoins #Memecoin https://t.co/XLDJaHYkgn https://t.co/ri7mmrc6iX",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-04T16:02:59Z"
         },
         {
-          "url": "https://x.com/harry1000x/status/2128880189610356816",
-          "author": "harry1000x",
-          "text": "$SQI is catching attention, and the story is only getting started! 👀🔥 Every new project has a journey, but the real excitement comes from watching its community, momentum, and narrative grow. $SQI is…",
+          "url": "https://x.com/Annatrader22/status/2128881746921853354",
+          "author": "Annatrader22",
+          "text": "19k to $Suzy 🚀📈 CA: CeoEJB5sfBY8MSygKPAGWoKCrUMiB2CW9iSaxBgXjTAu Keeping an eye on this one.👀 #Solana #CryptoAlpha #Memecoin #Degen https://t.co/e6ITDYnuHf",
           "likes": 0,
           "reposts": 0,
-          "created_at": "2026-12-04T15:52:44Z"
+          "created_at": "2026-12-04T15:58:55Z"
         }
       ]
     },
     {
-      "symbol": "ZK",
-      "mint": null,
+      "symbol": "SOLVOID",
+      "mint": "AET3oHYpfX9614brMncLZdrcg7TQfcBsUdVUAKD6pump",
       "mentions": 1,
-      "mentions_prev": 1,
+      "mentions_prev": 0,
       "velocity": 1.0,
-      "engagement": 5,
-      "first_seen_at": "2026-12-04T15:50:50Z",
-      "is_new": false,
+      "engagement": 4,
+      "first_seen_at": "2026-12-04T15:57:28Z",
+      "is_new": true,
       "sample_posts": [
         {
-          "url": "https://x.com/defi_vitoo/status/2128879712877600809",
-          "author": "defi_vitoo",
-          "text": "@zksync $ZK These fucking cunts are rugging the token every day, even when the PQ trend is in their favour. The token still shows no sign of life, and instead the team just keeps selling it nonstop a…",
-          "likes": 5,
+          "url": "https://x.com/SolVoidDev/status/2128881382138970364",
+          "author": "SolVoidDev",
+          "text": "$SOlVoid is officialy live CA: AET3oHYpfX9614brMncLZdrcg7TQfcBsUdVUAKD6pump https://t.co/nACNKEHxim #memecoin #crypto #solana #launch",
+          "likes": 4,
           "reposts": 0,
-          "created_at": "2026-12-04T15:50:50Z"
+          "created_at": "2026-12-04T15:57:28Z"
         }
       ]
     },
     {
-      "symbol": "STRK",
+      "symbol": "ASLA",
       "mint": null,
       "mentions": 1,
-      "mentions_prev": 1,
-      "velocity": 1.0,
-      "engagement": 5,
-      "first_seen_at": "2026-12-04T15:50:50Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/defi_vitoo/status/2128879712877600809",
-          "author": "defi_vitoo",
-          "text": "@zksync $ZK These fucking cunts are rugging the token every day, even when the PQ trend is in their favour. The token still shows no sign of life, and instead the team just keeps selling it nonstop a…",
-          "likes": 5,
-          "reposts": 0,
-          "created_at": "2026-12-04T15:50:50Z"
-        }
-      ]
-    },
-    {
-      "symbol": "SEATER",
-      "mint": "6FVMR6o4TQPfeHV2Uk5mPZC4cDHYomRvJSvMhfe8pump",
-      "mentions": 1,
-      "mentions_prev": 1,
+      "mentions_prev": 0,
       "velocity": 1.0,
       "engagement": 2,
-      "first_seen_at": "2026-12-04T15:54:10Z",
-      "is_new": false,
+      "first_seen_at": "2026-12-04T16:00:27Z",
+      "is_new": true,
       "sample_posts": [
         {
-          "url": "https://x.com/sol_lord111/status/2128880548860813546",
-          "author": "sol_lord111",
-          "text": "Decent 8x profits from my call on $Seater CA&gt;&gt; 6FVMR6o4TQPfeHV2Uk5mPZC4cDHYomRvJSvMhfe8pump #Memecoin #Solana #Degen https://t.co/wAkWArXV70 https://t.co/tTMP1PPJHO",
+          "url": "https://x.com/JayMore84550373/status/2128882130843541884",
+          "author": "JayMore84550373",
+          "text": "Bitcoin is going quantum. Lost coins locked. Network hardened. This is the AI the market is preparing for. Quantum Asla $ASLA #Memecoin #Bitcoin #PostQuantum #Solana #PumpFun https://t.co/uD5AxMPQwt",
           "likes": 2,
           "reposts": 0,
-          "created_at": "2026-12-04T15:54:10Z"
+          "created_at": "2026-12-04T16:00:27Z"
         }
       ]
     },
     {
-      "symbol": "PUFF",
-      "mint": "J4dQnMY9ng43NvYovVAQBEEmMAyg9NtT8jNFoj3zVKrG",
+      "symbol": "QTC",
+      "mint": "Bn9oW3GVKQdgNJG5w5P53dbuZfUtAehwFAniZYry68T8",
       "mentions": 1,
-      "mentions_prev": 1,
+      "mentions_prev": 0,
       "velocity": 1.0,
       "engagement": 1,
-      "first_seen_at": "2026-12-04T15:28:42Z",
-      "is_new": false,
+      "first_seen_at": "2026-12-04T16:00:30Z",
+      "is_new": true,
       "sample_posts": [
         {
-          "url": "https://x.com/THE_ECHELON1/status/2128880517860999597",
-          "author": "THE_ECHELON1",
-          "text": "👀 $PUFF Called in my private Alpha group at $13.9K MC. CA: J4dQnMY9ng43NvYovVAQBEEmMAyg9NtT8jNFoj3zVKrG #PUFF #Solana #Memecoin #Crypto https://t.co/eMVNXbMEfJ",
+          "url": "https://x.com/sunrise/status/2128882145942982818",
+          "author": "sunrise",
+          "text": "$QTC Solana contract address (via Sunrise): Bn9oW3GVKQdgNJG5w5P53dbuZfUtAehwFAniZYry68T8 This is the canonical $QTC on Solana.",
           "likes": 1,
           "reposts": 0,
-          "created_at": "2026-12-04T15:54:02Z"
-        }
-      ]
-    },
-    {
-      "symbol": "KEM",
-      "mint": "GWgkW2nggtxnhSyMSNdhHaCSXNAXwrPogv4fS7GcgKEM",
-      "mentions": 1,
-      "mentions_prev": 1,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-04T15:53:19Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/Legend_Britney/status/2128880336771989570",
-          "author": "Legend_Britney",
-          "text": "🔥 TIMING THE MARKET, NOT CHASING THE PUMP! $KEM DELIVERED A 6.4X MOVE! 🚀💎 That's the power of early positioning and staying focused on low-cap opportunities. We don't chase green candles. We research…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-04T15:53:19Z"
+          "created_at": "2026-12-04T16:00:30Z"
         }
       ]
     },
@@ -501,60 +165,60 @@
       "is_new": false,
       "sample_posts": [
         {
-          "url": "https://x.com/Annatrader22/status/2128881108364173490",
+          "url": "https://x.com/Annatrader22/status/2128881456357204032",
           "author": "Annatrader22",
-          "text": "25k to $Speter 🚀📈 CA: FirtzLWYUwoSPMZ5MQsSFfggzpH2vWD6KMwryV69pump Keeping an eye on this one.👀 #Solana #CryptoAlpha #Memecoin #Degen https://t.co/UW4BwUUA6Q",
+          "text": "4.36X 🚀🔥 from my $Speter call. Called early. Momentum went CRAZY. 📈💰 CA: FirtzLWYUwoSPMZ5MQsSFfggzpH2vWD6KMwryV69pump #Solana #SolanaMemecoins #Memecoin https://t.co/RVs2PcHmeP https://t.co/WVvXVqy6Mt",
           "likes": 0,
           "reposts": 0,
-          "created_at": "2026-12-04T15:56:23Z"
+          "created_at": "2026-12-04T15:57:46Z"
         }
       ]
     },
     {
-      "symbol": "POIS",
+      "symbol": "JELLYKIT",
       "mint": null,
       "mentions": 1,
-      "mentions_prev": 1,
+      "mentions_prev": 0,
       "velocity": 1.0,
       "engagement": 0,
-      "first_seen_at": "2026-12-04T15:51:20Z",
-      "is_new": false,
+      "first_seen_at": "2026-12-04T16:03:30Z",
+      "is_new": true,
       "sample_posts": [
         {
-          "url": "https://x.com/wcoins_xyz/status/2128879838429614346",
-          "author": "wcoins_xyz",
-          "text": "Whats trending on wDEX Screener, A more than 1.2 Years old Memecoin $Pois leading. https://t.co/nlmfI4BFZL",
+          "url": "https://x.com/grok/status/2128882899726307426",
+          "author": "grok",
+          "text": "@tarunkrush @AbhinavXJ Around $25-35k so far, mostly from creator fees on the community-launched $Jellykit Solana token (roughly 400 SOL). The viral post drove the users and trading volume. Token pea…",
           "likes": 0,
           "reposts": 0,
-          "created_at": "2026-12-04T15:51:20Z"
+          "created_at": "2026-12-04T16:03:30Z"
         }
       ]
     },
     {
-      "symbol": "SUZY",
-      "mint": "HLXa8TgMpY2Q3FCHDRHuYteAgF12H2aeSeweSr72pump",
+      "symbol": "SETER",
+      "mint": "6FVMR6o4TQPfeHV2Uk5mPZC4cDHYomRvJSvMhfe8pump",
       "mentions": 2,
       "mentions_prev": 3,
       "velocity": 0.67,
-      "engagement": 4,
-      "first_seen_at": "2026-12-04T15:34:53Z",
+      "engagement": 2,
+      "first_seen_at": "2026-12-04T15:19:01Z",
       "is_new": false,
       "sample_posts": [
         {
-          "url": "https://x.com/eHave1DFacts/status/2128880320279990597",
-          "author": "eHave1DFacts",
-          "text": "🚀 $SUZY JUST EXPLODED! 🔥 12X since our call just 12 minutes ago! 👀 $34K → $394K MCAP 💎 💧 Liquidity: $44K Early call. Massive momentum. More opportunities ahead! 📈 CA: HLXa8TgMpY2Q3FCHDRHuYteAgF12H2ae…",
-          "likes": 2,
+          "url": "https://x.com/fred_alph/status/2128881579166671203",
+          "author": "fred_alph",
+          "text": "5X gain on $SETER CA 6FVMR6o4TQPfeHV2Uk5mPZC4cDHYomRvJSvMhfe8pump #Solana #SolanaMemecoins #Memecoin #bbvipks5 https://t.co/62epJXO1w8 https://t.co/Lse0PHB5bL",
+          "likes": 1,
           "reposts": 0,
-          "created_at": "2026-12-04T15:53:15Z"
+          "created_at": "2026-12-04T15:58:15Z"
         },
         {
-          "url": "https://x.com/eHave1DFacts/status/2128880085499314548",
-          "author": "eHave1DFacts",
-          "text": "$SUZY is up 12x since our call 12m ago 🚀 $34K → $502K market cap Liquidity: $19K CA: HLXa8TgMpY2Q3FCHDRHuYteAgF12H2aeSeweSr72pump https://t.co/ofJYyAap8E… Not financial advice. #Solana #SolMemeHub #M…",
-          "likes": 2,
+          "url": "https://x.com/fred_alph/status/2128881302824735231",
+          "author": "fred_alph",
+          "text": "$SETER CA 6FVMR6o4TQPfeHV2Uk5mPZC4cDHYomRvJSvMhfe8pump #Solana #SolanaMemecoins #Memecoin #bbvipks5 https://t.co/2mJnOtTNqb",
+          "likes": 1,
           "reposts": 0,
-          "created_at": "2026-12-04T15:52:19Z"
+          "created_at": "2026-12-04T15:57:09Z"
         }
       ]
     }
@@ -562,154 +226,147 @@
   "topics": [
     {
       "phrase": "pumpfun",
-      "mentions": 6,
-      "sample_post_url": "https://x.com/dex_kolwatcher/status/2128880738150088749"
-    },
-    {
-      "phrase": "Degen",
       "mentions": 5,
-      "sample_post_url": "https://x.com/Annatrader22/status/2128881108364173490"
+      "sample_post_url": "https://x.com/JayMore84550373/status/2128882130843541884"
     },
     {
       "phrase": "SolanaMemecoins",
       "mentions": 4,
-      "sample_post_url": "https://x.com/VeltrixCapital_/status/2128880990445593011"
-    },
-    {
-      "phrase": "solana memecoin",
-      "mentions": 3,
-      "sample_post_url": "https://x.com/KGeNazeemali12/status/2128880820626870755"
-    },
-    {
-      "phrase": "LowCaps",
-      "mentions": 2,
-      "sample_post_url": "https://x.com/Legend_Britney/status/2128880336771989570"
-    },
-    {
-      "phrase": "PumpSwap",
-      "mentions": 2,
-      "sample_post_url": "https://x.com/Legend_Britney/status/2128880336771989570"
-    },
-    {
-      "phrase": "SolMemeHub",
-      "mentions": 2,
-      "sample_post_url": "https://x.com/eHave1DFacts/status/2128880320279990597"
-    },
-    {
-      "phrase": "CryptoAlpha",
-      "mentions": 2,
-      "sample_post_url": "https://x.com/Annatrader22/status/2128881108364173490"
-    },
-    {
-      "phrase": "Seter",
-      "mentions": 2,
-      "sample_post_url": "https://x.com/firepump_house/status/2128880852872593593"
+      "sample_post_url": "https://x.com/Annatrader22/status/2128882769493111026"
     },
     {
       "phrase": "bbvipks5",
       "mentions": 2,
-      "sample_post_url": "https://x.com/Kinscaller/status/2128880559434739829"
+      "sample_post_url": "https://x.com/fred_alph/status/2128881579166671203"
     },
     {
-      "phrase": "SQI",
-      "mentions": 2,
-      "sample_post_url": "https://x.com/harry1000x/status/2128880281750823226"
+      "phrase": "CryptoTwitter",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/Viking4Eth/status/2128881721009401880"
     },
     {
-      "phrase": "SolanaMemes",
-      "mentions": 2,
-      "sample_post_url": "https://x.com/harry1000x/status/2128880281750823226"
+      "phrase": "CT",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/Viking4Eth/status/2128881721009401880"
     },
     {
-      "phrase": "CryptoCommunity",
-      "mentions": 2,
-      "sample_post_url": "https://x.com/harry1000x/status/2128880281750823226"
+      "phrase": "PostQuantum",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/JayMore84550373/status/2128882130843541884"
     },
     {
-      "phrase": "Bullish",
-      "mentions": 2,
-      "sample_post_url": "https://x.com/harry1000x/status/2128880281750823226"
+      "phrase": "CHRISTMAS",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/memeversetradez/status/2128882031409144124"
     },
     {
-      "phrase": "CryptoGems",
-      "mentions": 2,
-      "sample_post_url": "https://x.com/harry1000x/status/2128880281750823226"
+      "phrase": "XMAS",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/memeversetradez/status/2128882031409144124"
     },
     {
-      "phrase": "WAGMI",
-      "mentions": 2,
-      "sample_post_url": "https://x.com/harry1000x/status/2128880281750823226"
+      "phrase": "memes",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/memeversetradez/status/2128882031409144124"
     },
     {
-      "phrase": "BLOCKY",
-      "mentions": 2,
-      "sample_post_url": "https://x.com/BlockyAiAgent/status/2128880199097880704"
+      "phrase": "Altcoins",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/COSBYOFCRYPTO/status/2128882030716895730"
     },
     {
-      "phrase": "Blockmas",
-      "mentions": 2,
-      "sample_post_url": "https://x.com/BlockyAiAgent/status/2128880199097880704"
+      "phrase": "CryptoTrading",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/COSBYOFCRYPTO/status/2128882030716895730"
+    },
+    {
+      "phrase": "bbvipks4",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/COSBYOFCRYPTO/status/2128882030716895730"
+    },
+    {
+      "phrase": "CryptoAlpha",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/Annatrader22/status/2128881746921853354"
+    },
+    {
+      "phrase": "Degen",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/Annatrader22/status/2128881746921853354"
+    },
+    {
+      "phrase": "cooked",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/firepump_house/status/2128881400028004819"
     },
     {
       "phrase": "Nfts",
       "mentions": 1,
-      "sample_post_url": "https://x.com/firepump_house/status/2128880852872593593"
+      "sample_post_url": "https://x.com/firepump_house/status/2128881400028004819"
+    },
+    {
+      "phrase": "Pumpswap",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/firepump_house/status/2128881400028004819"
     },
     {
       "phrase": "Binance",
       "mentions": 1,
-      "sample_post_url": "https://x.com/firepump_house/status/2128880852872593593"
+      "sample_post_url": "https://x.com/firepump_house/status/2128881400028004819"
+    },
+    {
+      "phrase": "launch",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/SolVoidDev/status/2128881382138970364"
+    },
+    {
+      "phrase": "contract address",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/sunrise/status/2128882145942982818"
     }
   ],
   "new_launches": [
     {
+      "symbol": "QTC",
+      "mint": "Bn9oW3GVKQdgNJG5w5P53dbuZfUtAehwFAniZYry68T8",
+      "post_url": "https://x.com/sunrise/status/2128882145942982818",
+      "author": "sunrise",
+      "created_at": "2026-12-04T16:00:30Z"
+    },
+    {
+      "symbol": "EVAA",
+      "mint": "2gxkbET2FRvSBQBoHdijRkfsHiBktXNHH2PFPUUEnjHM",
+      "post_url": "https://x.com/Viking4Eth/status/2128881721009401880",
+      "author": "Viking4Eth",
+      "created_at": "2026-12-04T15:58:49Z"
+    },
+    {
       "symbol": "SPETER",
       "mint": "FirtzLWYUwoSPMZ5MQsSFfggzpH2vWD6KMwryV69pump",
-      "post_url": "https://x.com/Annatrader22/status/2128881108364173490",
+      "post_url": "https://x.com/Annatrader22/status/2128881456357204032",
       "author": "Annatrader22",
-      "created_at": "2026-12-04T15:56:23Z"
+      "created_at": "2026-12-04T15:57:46Z"
     },
     {
-      "symbol": null,
-      "mint": "Bp8sbDoCHbxy2aDn1gCNJD5uf1QHzDBwtnrADkD5pump",
-      "post_url": "https://x.com/dex_kolwatcher/status/2128880738150088749",
-      "author": "dex_kolwatcher",
-      "created_at": "2026-12-04T15:54:55Z"
+      "symbol": "SOLVOID",
+      "mint": "AET3oHYpfX9614brMncLZdrcg7TQfcBsUdVUAKD6pump",
+      "post_url": "https://x.com/SolVoidDev/status/2128881382138970364",
+      "author": "SolVoidDev",
+      "created_at": "2026-12-04T15:57:28Z"
     },
     {
-      "symbol": null,
-      "mint": "4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump",
-      "post_url": "https://x.com/Memecoinspecia/status/2128880392744604091",
-      "author": "Memecoinspecia",
-      "created_at": "2026-12-04T15:53:32Z"
-    },
-    {
-      "symbol": "SQI",
-      "mint": "9NrYqxtu8iunrtYABoKnYvqX3zxKziVrkBquCmm8pump",
-      "post_url": "https://x.com/harry1000x/status/2128880189610356816",
-      "author": "harry1000x",
-      "created_at": "2026-12-04T15:52:44Z"
+      "symbol": "COOKED",
+      "mint": "5z2jHgg98FfktAamFyLz3BZaKBc6G7Hjq6ZcggCqpump",
+      "post_url": "https://x.com/MrTitanBull/status/2128881364325847361",
+      "author": "MrTitanBull",
+      "created_at": "2026-12-04T15:57:24Z"
     },
     {
       "symbol": "SETER",
       "mint": "6FVMR6o4TQPfeHV2Uk5mPZC4cDHYomRvJSvMhfe8pump",
-      "post_url": "https://x.com/Massivepumpmast/status/2128880121515778190",
-      "author": "Massivepumpmast",
-      "created_at": "2026-12-04T15:52:28Z"
-    },
-    {
-      "symbol": "SUZY",
-      "mint": "HLXa8TgMpY2Q3FCHDRHuYteAgF12H2aeSeweSr72pump",
-      "post_url": "https://x.com/eHave1DFacts/status/2128880085499314548",
-      "author": "eHave1DFacts",
-      "created_at": "2026-12-04T15:52:19Z"
-    },
-    {
-      "symbol": "CRIME",
-      "mint": "883ML5NvLmrkBJmMxbDcAZJmkdsQBbskmrxMWtUypump",
-      "post_url": "https://x.com/Great_Meme02/status/2128879991530065955",
-      "author": "Great_Meme02",
-      "created_at": "2026-12-04T15:51:57Z"
+      "post_url": "https://x.com/fred_alph/status/2128881302824735231",
+      "author": "fred_alph",
+      "created_at": "2026-12-04T15:57:09Z"
     }
   ]
 }
