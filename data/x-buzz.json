@@ -1,7 +1,111 @@
 {
-  "updated_at": "2026-12-05T00:58:30Z",
+  "updated_at": "2026-12-05T01:04:11Z",
   "window_minutes": 5,
-  "tickers": [],
-  "topics": [],
-  "new_launches": []
+  "tickers": [
+    {
+      "symbol": "STONKERAGE",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-05T01:01:27Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/kureenbtc/status/2129018279243247726",
+          "author": "kureenbtc",
+          "text": "🔎 Hasil screening Kureen 4 Des 5 call pump 5x+: $STONKERAGE 8.6x ($25.0K→$215.7K) $BOOGIE 7x ($4.9K→$34.4K) $BIP360 6.9x ($20.5K→$141.9K) +12 call lain pump 2x+ Tiap hari AI nyaring ribuan token baru…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-05T01:01:27Z"
+        }
+      ]
+    },
+    {
+      "symbol": "BOOGIE",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-05T01:01:27Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/kureenbtc/status/2129018279243247726",
+          "author": "kureenbtc",
+          "text": "🔎 Hasil screening Kureen 4 Des 5 call pump 5x+: $STONKERAGE 8.6x ($25.0K→$215.7K) $BOOGIE 7x ($4.9K→$34.4K) $BIP360 6.9x ($20.5K→$141.9K) +12 call lain pump 2x+ Tiap hari AI nyaring ribuan token baru…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-05T01:01:27Z"
+        }
+      ]
+    },
+    {
+      "symbol": "BIP360",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-05T01:01:27Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/kureenbtc/status/2129018279243247726",
+          "author": "kureenbtc",
+          "text": "🔎 Hasil screening Kureen 4 Des 5 call pump 5x+: $STONKERAGE 8.6x ($25.0K→$215.7K) $BOOGIE 7x ($4.9K→$34.4K) $BIP360 6.9x ($20.5K→$141.9K) +12 call lain pump 2x+ Tiap hari AI nyaring ribuan token baru…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-05T01:01:27Z"
+        }
+      ]
+    }
+  ],
+  "topics": [
+    {
+      "phrase": "Degen",
+      "mentions": 10,
+      "sample_post_url": "https://x.com/sol_lord111/status/2129018886750134448"
+    },
+    {
+      "phrase": "pumpfun",
+      "mentions": 2,
+      "sample_post_url": "https://x.com/solana_scout/status/2129017689809064395"
+    },
+    {
+      "phrase": "ANSEM",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/PerfectTLong/status/2129018301846364447"
+    },
+    {
+      "phrase": "cryptonews",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/PerfectTLong/status/2129018301846364447"
+    }
+  ],
+  "new_launches": [
+    {
+      "symbol": null,
+      "mint": "AUuCEHQ7sm2i5GmaHrpE961voWcTY8U6mgrkhcV7pump",
+      "post_url": "https://x.com/PerfectTLong/status/2129018301846364447",
+      "author": "PerfectTLong",
+      "created_at": "2026-12-05T01:01:33Z"
+    },
+    {
+      "symbol": null,
+      "mint": "6NGeNXFn2pVv3SRGKnb6Y3eMnfSz2zJVEhAfMsy7pump",
+      "post_url": "https://x.com/SOLANACHAD009/status/2129017646901596181",
+      "author": "SOLANACHAD009",
+      "created_at": "2026-12-05T00:58:56Z"
+    },
+    {
+      "symbol": null,
+      "mint": "8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump",
+      "post_url": "https://x.com/SOLANACHAD009/status/2129017262677893233",
+      "author": "SOLANACHAD009",
+      "created_at": "2026-12-05T00:57:25Z"
+    }
+  ]
 }
