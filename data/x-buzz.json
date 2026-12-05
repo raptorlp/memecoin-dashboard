@@ -1,72 +1,16 @@
 {
-  "updated_at": "2026-12-05T16:25:11Z",
+  "updated_at": "2026-12-05T16:27:15Z",
   "window_minutes": 5,
   "tickers": [
-    {
-      "symbol": "FREEZE",
-      "mint": "8DAbHE6SJQRAz1TprmgQzjg6bHrtNJL7JPnSB7korzLw",
-      "mentions": 2,
-      "mentions_prev": 0,
-      "velocity": 2.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-05T16:23:00Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/FixitCanada/status/2129250325735653610",
-          "author": "FixitCanada",
-          "text": "🌟 Discover airdrop and explore Freeze $FREEZE, a Solana crypto token, coin and memecoin. CA=8DAbHE6SJQRAz1TprmgQzjg6bHrtNJL7JPnSB7korzLw https://t.co/mi8WOATuzC",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-05T16:23:31Z"
-        },
-        {
-          "url": "https://x.com/mr_lizzy6/status/2129250192406798361",
-          "author": "mr_lizzy6",
-          "text": "2.7x profit on $FREEZE CA&gt;&gt;&gt; 8sKPkcx4vhmyDzqPxbAn66tcJ73phXm2N5RJUmAZpump #memecoin #solana #degen #Crypto https://t.co/zj8yDYMS55",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-05T16:23:00Z"
-        }
-      ]
-    },
-    {
-      "symbol": "OPCAT",
-      "mint": null,
-      "mentions": 2,
-      "mentions_prev": 0,
-      "velocity": 2.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-05T16:22:44Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/firepump_house/status/2129250289521729885",
-          "author": "firepump_house",
-          "text": "Profitable exit from my call on $OPCAT 💸 Being early makes all the difference. 💎 Be part of my Private Group. 🚀 #Opcat #Memecoin #Solana #CryptoCanada https://t.co/oYbT6rwKuW https://t.co/W5NI22rlTj",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-05T16:23:23Z"
-        },
-        {
-          "url": "https://x.com/firepump_house/status/2129250128372658376",
-          "author": "firepump_house",
-          "text": "5.9x up from my call on $OPCAT 💸 Send a DM to join my Private Group 🚀 Let’s goo ✅ #Opcat #Memecoin #Solana #CryptoCanada https://t.co/20zAuxDiUm",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-05T16:22:44Z"
-        }
-      ]
-    },
     {
       "symbol": "HPAY",
       "mint": null,
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 8,
       "first_seen_at": "2026-12-05T16:21:53Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/xryptokat/status/2129249915184324651",
@@ -79,14 +23,74 @@
       ]
     },
     {
-      "symbol": "DACITY",
-      "mint": "nxPqZ4F7ux8Vph5NFu25rEP6Kx9Gr1U6Fmj36Rjpump",
+      "symbol": "ELON",
+      "mint": "7ZCm8WBN9aLa3o47SoYctU6iLdj7wkGG5SV2hE5CgtD5",
       "mentions": 1,
       "mentions_prev": 0,
       "velocity": 1.0,
       "engagement": 1,
-      "first_seen_at": "2026-12-05T16:24:39Z",
+      "first_seen_at": "2026-12-05T16:27:00Z",
       "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/enfermeria_y/status/2129251202357719277",
+          "author": "enfermeria_y",
+          "text": "🌟 Discover airdrop and explore Dogelon $ELON, a Solana crypto token, coin and memecoin. CA=7ZCm8WBN9aLa3o47SoYctU6iLdj7wkGG5SV2hE5CgtD5 https://t.co/gTtfpRUrPx",
+          "likes": 0,
+          "reposts": 1,
+          "created_at": "2026-12-05T16:27:00Z"
+        }
+      ]
+    },
+    {
+      "symbol": "HOGE",
+      "mint": "FVzqGqRmr4UH1Fif6dewmwbJ1p4YUZCu8dcw4Efopump",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 1,
+      "first_seen_at": "2026-12-05T16:26:23Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/FixitCanada/status/2129251044257398824",
+          "author": "FixitCanada",
+          "text": "🌟 Discover airdrop and explore Hogecoin $HOGE, a Solana crypto token, coin and memecoin. CA=FVzqGqRmr4UH1Fif6dewmwbJ1p4YUZCu8dcw4Efopump https://t.co/KyNy426Lgz",
+          "likes": 0,
+          "reposts": 1,
+          "created_at": "2026-12-05T16:26:23Z"
+        }
+      ]
+    },
+    {
+      "symbol": "ARMY",
+      "mint": "ARMYxiiNbzToMCrhH6dNE5rb5oq2v8iGZUx6uHfcopQh",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 1,
+      "first_seen_at": "2026-12-05T16:25:33Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/enfermeria_y/status/2129250834768966128",
+          "author": "enfermeria_y",
+          "text": "🌟 Discover airdrop and explore ARMY $ARMY, a Solana crypto token, coin and memecoin. CA=ARMYxiiNbzToMCrhH6dNE5rb5oq2v8iGZUx6uHfcopQh https://t.co/qOloOWNxgB",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-05T16:25:33Z"
+        }
+      ]
+    },
+    {
+      "symbol": "DACITY",
+      "mint": "nxPqZ4F7ux8Vph5NFu25rEP6Kx9Gr1U6Fmj36Rjpump",
+      "mentions": 1,
+      "mentions_prev": 1,
+      "velocity": 1.0,
+      "engagement": 1,
+      "first_seen_at": "2026-12-05T16:24:39Z",
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/enfermeria_y/status/2129250607722885585",
@@ -102,11 +106,11 @@
       "symbol": "TACZ",
       "mint": "3nqHijNUExsnjNBb15WJsJ2xisyMVGN6FK4aUgZk1Rwj",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 1,
       "first_seen_at": "2026-12-05T16:24:17Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/enfermeria_y/status/2129250518740636120",
@@ -122,11 +126,11 @@
       "symbol": "DELULU",
       "mint": "6RGaPtSQSHCaqmU7k9sQZCVfTDqE5yyuqiJoi6tapump",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 1,
       "first_seen_at": "2026-12-05T16:23:16Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/FixitCanada/status/2129250259566014652",
@@ -139,62 +143,22 @@
       ]
     },
     {
-      "symbol": "ALLINU",
-      "mint": "4MMQY9bwkxxTtsK3W227Q5ABT6yFY8Pmn9Ze7wmAXKY8",
+      "symbol": "GTAMAS",
+      "mint": "DewextJKhksofDFbfkQcvVmGx1F2kvPnY4ET3",
       "mentions": 1,
       "mentions_prev": 0,
       "velocity": 1.0,
       "engagement": 1,
-      "first_seen_at": "2026-12-05T16:21:24Z",
+      "first_seen_at": "2026-12-05T16:26:35Z",
       "is_new": true,
       "sample_posts": [
         {
-          "url": "https://x.com/enfermeria_y/status/2129249789476839711",
-          "author": "enfermeria_y",
-          "text": "🌟 Discover airdrop and explore ALLINU $ALLINU, a Solana crypto token, coin and memecoin. CA=4MMQY9bwkxxTtsK3W227Q5ABT6yFY8Pmn9Ze7wmAXKY8 https://t.co/ZBjHy1Mb6K",
-          "likes": 0,
-          "reposts": 1,
-          "created_at": "2026-12-05T16:21:24Z"
-        }
-      ]
-    },
-    {
-      "symbol": "CWD",
-      "mint": "D7uneejj16Wehftz7uUK9uqeWisWgaYwsscu2EF8a7EN",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 1,
-      "first_seen_at": "2026-12-05T16:20:40Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/FixitCanada/status/2129249607112909156",
-          "author": "FixitCanada",
-          "text": "🌟 Discover airdrop and explore Clashworld $CWD, a Solana crypto token, coin and memecoin. CA=D7uneejj16Wehftz7uUK9uqeWisWgaYwsscu2EF8a7EN https://t.co/xbSNOii0uZ",
-          "likes": 0,
-          "reposts": 1,
-          "created_at": "2026-12-05T16:20:40Z"
-        }
-      ]
-    },
-    {
-      "symbol": "SATOSHI",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 1,
-      "velocity": 1.0,
-      "engagement": 1,
-      "first_seen_at": "2026-12-05T16:12:20Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/ShreeShaina/status/2129248993213292658",
-          "author": "ShreeShaina",
-          "text": "@vainxyz Okay This Is A Very Easy Pick 😏 I Say $SATOSHI 😏🥇 🚨 IT’S COMING. 🚨 Now watch what happens when $SATOSHI wakes up💲💲💲 👀 ⚡ Paired with Bitcoin ₿ Rewards paid in BTC🪙 💎 Backed by the hardest ass…",
+          "url": "https://x.com/Opeyemi1157910/status/2129251097755672912",
+          "author": "Opeyemi1157910",
+          "text": "🚨 $GTAMAS IS NOW LIVE! 🎮🔥 The GTA Christmas narrative is officially here! For everyone looking to join the journey, here’s the official Contract Address (CA): DewextJKhksofDFbfkQcvVmGx1F2kvPnY4ET3 Ma…",
           "likes": 1,
           "reposts": 0,
-          "created_at": "2026-12-05T16:18:14Z"
+          "created_at": "2026-12-05T16:26:35Z"
         }
       ]
     },
@@ -202,11 +166,11 @@
       "symbol": "CHICKEN",
       "mint": "2iJhjFaWMUowjg8wS9Ux6WmqodBMkmskQPANsCFjpump",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-05T16:23:30Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/chickenxln7/status/2129250321142599875",
@@ -219,14 +183,154 @@
       ]
     },
     {
-      "symbol": "MASK",
-      "mint": "HuAXPyDWDaMYFKuwQHpqL1oPnj93zdzWmtvFGzCeCUa7",
+      "symbol": "SATOSHI",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 1,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-05T16:12:20Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/firepump_house/status/2129251160532115784",
+          "author": "firepump_house",
+          "text": "2.9x gain from my call on $Satoshi 💸 Send a DM to join my Telegram Group ✅ Let’s gooo 🚀 #Satoshi #Memecoin #Solana #CryptoCanada https://t.co/KqZr9Z9LGs",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-05T16:26:50Z"
+        }
+      ]
+    },
+    {
+      "symbol": "QBTC",
+      "mint": null,
       "mentions": 1,
       "mentions_prev": 0,
       "velocity": 1.0,
       "engagement": 0,
-      "first_seen_at": "2026-12-05T16:24:57Z",
+      "first_seen_at": "2026-12-05T16:26:21Z",
       "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Jaycvdickerson/status/2129251038930604157",
+          "author": "Jaycvdickerson",
+          "text": "If you missed $QBTC from $29k Mcap to $481k Mcap, don’t blame me. We made 16.5x profit 💰🤑 💰 It was dropped early on my TG. 💯🔥 X saw it late — as usual. 📩 DM now 🚀 ✅ Follow and don’t miss the next one…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-05T16:26:21Z"
+        }
+      ]
+    },
+    {
+      "symbol": "INFINITE",
+      "mint": "daKZvBEvEvtnX5nhHjoNiuSTWQu5EFWBEJDPkZnm7or",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-05T16:26:04Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/enfermeria_y/status/2129250964557144255",
+          "author": "enfermeria_y",
+          "text": "🌟 Discover airdrop and explore FORTNITE INFINITE $INFINITE, a Solana crypto token, coin and memecoin. CA=daKZvBEvEvtnX5nhHjoNiuSTWQu5EFWBEJDPkZnm7or https://t.co/E6RtSWhdzm",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-05T16:26:04Z"
+        }
+      ]
+    },
+    {
+      "symbol": "KFC",
+      "mint": "Fq73knP2tytBCicxN13jnsbKfBQhosEiy5U3V586pump",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-05T16:25:34Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/enfermeria_y/status/2129250840552874290",
+          "author": "enfermeria_y",
+          "text": "🌟 Discover airdrop and explore kfc $KFC, a Solana crypto token, coin and memecoin. CA=Fq73knP2tytBCicxN13jnsbKfBQhosEiy5U3V586pump https://t.co/96Auj8eWZT",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-05T16:25:34Z"
+        }
+      ]
+    },
+    {
+      "symbol": "SQI",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-05T16:25:27Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/firepump_house/status/2129250811205284051",
+          "author": "firepump_house",
+          "text": "Profitable exit from my call on $SQI 💸 Outside looking in? You know what to do. 🔥 Join my Private Group. #Sqi #Memecoin #Solana #CryptoCanada https://t.co/IAtyRsUoWw",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-05T16:25:27Z"
+        }
+      ]
+    },
+    {
+      "symbol": "SAFECOIN",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-05T16:25:25Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Jaycvdickerson/status/2129250804041396678",
+          "author": "Jaycvdickerson",
+          "text": "If you missed $safecoin from $8k Mcap to $55k Mcap, don’t blame me. We made 6.8x profit 💰🤑 💰 It was dropped early on my TG. 💯🔥 X saw it late — as usual. 📩 DM now 🚀 ✅ Follow and don’t miss the next on…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-05T16:25:25Z"
+        }
+      ]
+    },
+    {
+      "symbol": "SLOP",
+      "mint": "SKa94xktNx5V9gd6mURuutmSf9rK41vr6MXXqLKpump",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-05T16:25:08Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/FixitCanada/status/2129250732004061590",
+          "author": "FixitCanada",
+          "text": "🌟 Discover airdrop and explore SLOPAGANDA $SLOP, a Solana crypto token, coin and memecoin. CA=SKa94xktNx5V9gd6mURuutmSf9rK41vr6MXXqLKpump https://t.co/f82HOry3oP",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-05T16:25:08Z"
+        }
+      ]
+    },
+    {
+      "symbol": "MASK",
+      "mint": "HuAXPyDWDaMYFKuwQHpqL1oPnj93zdzWmtvFGzCeCUa7",
+      "mentions": 1,
+      "mentions_prev": 1,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-05T16:24:57Z",
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/FixitCanada/status/2129250685090922573",
@@ -242,11 +346,11 @@
       "symbol": "INU",
       "mint": "E28eQFoCPndfLUPnxYgEWHhbnEVqSpyNPgAacoAEpump",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-05T16:24:42Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/FixitCanada/status/2129250621589209216",
@@ -262,11 +366,11 @@
       "symbol": "ETCHY",
       "mint": null,
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-05T16:24:25Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/firepump_house/status/2129250550168408454",
@@ -282,11 +386,11 @@
       "symbol": "STC",
       "mint": null,
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-05T16:24:16Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/Jaycvdickerson/status/2129250513720074718",
@@ -322,11 +426,11 @@
       "symbol": "SOMETHING",
       "mint": "6kNNgyrdvjkRC8eRGQqx5sLfZG2jTmg3NCFmkX2hYP4j",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-05T16:23:13Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/enfermeria_y/status/2129250247998152715",
@@ -342,11 +446,11 @@
       "symbol": "QTC",
       "mint": null,
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-05T16:23:12Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/Jaycvdickerson/status/2129250246412632569",
@@ -359,134 +463,14 @@
       ]
     },
     {
-      "symbol": "PAID",
-      "mint": "98kfF7rmsg1QDUEoCqNE7g7M1FdrTt92TEp2CLzypump",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-05T16:22:06Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/FixitCanada/status/2129249965805302166",
-          "author": "FixitCanada",
-          "text": "🌟 Discover airdrop and explore Paid $PAID, a Solana crypto token, coin and memecoin. CA=98kfF7rmsg1QDUEoCqNE7g7M1FdrTt92TEp2CLzypump https://t.co/FaN0UkkcqQ",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-05T16:22:06Z"
-        }
-      ]
-    },
-    {
-      "symbol": "SHKRELI",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-05T16:22:04Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/Jaycvdickerson/status/2129249960872858010",
-          "author": "Jaycvdickerson",
-          "text": "If you missed $SHKRELI from $10k Mcap to $548k Mcap, don’t blame me. We made 54.8x profit 💰🤑 💰 It was dropped early on my TG. 💯🔥 X saw it late — as usual. 📩 DM now 🚀 ✅ Follow and don’t miss the next…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-05T16:22:04Z"
-        }
-      ]
-    },
-    {
-      "symbol": "SKYNET",
-      "mint": "2s9ycNwMgVCB4SWtXmTu14w1ospd88MVYZdHLVEHLdVC",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-05T16:21:32Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/enfermeria_y/status/2129249826759974950",
-          "author": "enfermeria_y",
-          "text": "🌟 Discover airdrop and explore Skynet $SKYNET, a Solana crypto token, coin and memecoin. CA=2s9ycNwMgVCB4SWtXmTu14w1ospd88MVYZdHLVEHLdVC https://t.co/oLfHjMjt9o",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-05T16:21:32Z"
-        }
-      ]
-    },
-    {
-      "symbol": "BRUH",
-      "mint": "PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-05T16:21:29Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/enfermeria_y/status/2129249811593609458",
-          "author": "enfermeria_y",
-          "text": "🌟 Discover airdrop and explore The Bruhvengers $BRUH, a Solana crypto token, coin and memecoin. CA=PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump https://t.co/KLuOHWRIOR",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-05T16:21:29Z"
-        }
-      ]
-    },
-    {
-      "symbol": "FEPE",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-05T16:21:20Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/firepump_house/status/2129249776348586119",
-          "author": "firepump_house",
-          "text": "Profitable exit from my call on $FEPE 💸 Don’t wait until everyone starts talking about it. 🚀 Join my Private Group. ✅ #Fepe #Memecoin #Solana #CryptoCanada https://t.co/5LKV0iXCYz https://t.co/8GnFyP…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-05T16:21:20Z"
-        }
-      ]
-    },
-    {
-      "symbol": "WORTH",
-      "mint": "7mH4PaR9BMxAid2i1QNDBmziAwxyXBsPNKSMiWySpump",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-05T16:21:04Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/FixitCanada/status/2129249709281694135",
-          "author": "FixitCanada",
-          "text": "🌟 Discover airdrop and explore one life, its worth an attempt $WORTH, a Solana crypto token, coin and memecoin. CA=7mH4PaR9BMxAid2i1QNDBmziAwxyXBsPNKSMiWySpump https://t.co/s9P0sJUJen",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-05T16:21:04Z"
-        }
-      ]
-    },
-    {
       "symbol": "HUGLOCK",
       "mint": null,
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-05T16:24:59Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/VolumeOnMEMES/status/2129250694678941725",
@@ -497,18 +481,58 @@
           "created_at": "2026-12-05T16:24:59Z"
         }
       ]
+    },
+    {
+      "symbol": "FREEZE",
+      "mint": "8DAbHE6SJQRAz1TprmgQzjg6bHrtNJL7JPnSB7korzLw",
+      "mentions": 1,
+      "mentions_prev": 2,
+      "velocity": 0.5,
+      "engagement": 0,
+      "first_seen_at": "2026-12-05T16:23:00Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/FixitCanada/status/2129250325735653610",
+          "author": "FixitCanada",
+          "text": "🌟 Discover airdrop and explore Freeze $FREEZE, a Solana crypto token, coin and memecoin. CA=8DAbHE6SJQRAz1TprmgQzjg6bHrtNJL7JPnSB7korzLw https://t.co/mi8WOATuzC",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-05T16:23:31Z"
+        }
+      ]
+    },
+    {
+      "symbol": "OPCAT",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 2,
+      "velocity": 0.5,
+      "engagement": 0,
+      "first_seen_at": "2026-12-05T16:22:44Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/firepump_house/status/2129250289521729885",
+          "author": "firepump_house",
+          "text": "Profitable exit from my call on $OPCAT 💸 Being early makes all the difference. 💎 Be part of my Private Group. 🚀 #Opcat #Memecoin #Solana #CryptoCanada https://t.co/oYbT6rwKuW https://t.co/W5NI22rlTj",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-05T16:23:23Z"
+        }
+      ]
     }
   ],
   "topics": [
     {
       "phrase": "CryptoCanada",
       "mentions": 4,
-      "sample_post_url": "https://x.com/firepump_house/status/2129250550168408454"
+      "sample_post_url": "https://x.com/firepump_house/status/2129251160532115784"
     },
     {
       "phrase": "CryptoTrading",
-      "mentions": 3,
-      "sample_post_url": "https://x.com/Jaycvdickerson/status/2129250513720074718"
+      "mentions": 4,
+      "sample_post_url": "https://x.com/Jaycvdickerson/status/2129251038930604157"
     },
     {
       "phrase": "pumpfun",
@@ -516,9 +540,14 @@
       "sample_post_url": "https://x.com/chickenxln7/status/2129250321142599875"
     },
     {
-      "phrase": "Opcat",
-      "mentions": 2,
-      "sample_post_url": "https://x.com/firepump_house/status/2129250289521729885"
+      "phrase": "Satoshi",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/firepump_house/status/2129251160532115784"
+    },
+    {
+      "phrase": "Sqi",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/firepump_house/status/2129250811205284051"
     },
     {
       "phrase": "Etchy",
@@ -531,17 +560,50 @@
       "sample_post_url": "https://x.com/CapyShiro27/status/2129250345536704558"
     },
     {
-      "phrase": "degen",
+      "phrase": "Opcat",
       "mentions": 1,
-      "sample_post_url": "https://x.com/mr_lizzy6/status/2129250192406798361"
+      "sample_post_url": "https://x.com/firepump_house/status/2129250289521729885"
     },
     {
-      "phrase": "Fepe",
+      "phrase": "GTAMAS",
       "mentions": 1,
-      "sample_post_url": "https://x.com/firepump_house/status/2129249776348586119"
+      "sample_post_url": "https://x.com/Opeyemi1157910/status/2129251097755672912"
+    },
+    {
+      "phrase": "contract address",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/Opeyemi1157910/status/2129251097755672912"
     }
   ],
   "new_launches": [
+    {
+      "symbol": "GTAMAS",
+      "mint": "DewextJKhksofDFbfkQcvVmGx1F2kvPnY4ET3",
+      "post_url": "https://x.com/Opeyemi1157910/status/2129251097755672912",
+      "author": "Opeyemi1157910",
+      "created_at": "2026-12-05T16:26:35Z"
+    },
+    {
+      "symbol": "HOGE",
+      "mint": "FVzqGqRmr4UH1Fif6dewmwbJ1p4YUZCu8dcw4Efopump",
+      "post_url": "https://x.com/FixitCanada/status/2129251044257398824",
+      "author": "FixitCanada",
+      "created_at": "2026-12-05T16:26:23Z"
+    },
+    {
+      "symbol": "KFC",
+      "mint": "Fq73knP2tytBCicxN13jnsbKfBQhosEiy5U3V586pump",
+      "post_url": "https://x.com/enfermeria_y/status/2129250840552874290",
+      "author": "enfermeria_y",
+      "created_at": "2026-12-05T16:25:34Z"
+    },
+    {
+      "symbol": "SLOP",
+      "mint": "SKa94xktNx5V9gd6mURuutmSf9rK41vr6MXXqLKpump",
+      "post_url": "https://x.com/FixitCanada/status/2129250732004061590",
+      "author": "FixitCanada",
+      "created_at": "2026-12-05T16:25:08Z"
+    },
     {
       "symbol": "INU",
       "mint": "E28eQFoCPndfLUPnxYgEWHhbnEVqSpyNPgAacoAEpump",
@@ -583,34 +645,6 @@
       "post_url": "https://x.com/FixitCanada/status/2129250259566014652",
       "author": "FixitCanada",
       "created_at": "2026-12-05T16:23:16Z"
-    },
-    {
-      "symbol": "FREEZE",
-      "mint": "8sKPkcx4vhmyDzqPxbAn66tcJ73phXm2N5RJUmAZpump",
-      "post_url": "https://x.com/mr_lizzy6/status/2129250192406798361",
-      "author": "mr_lizzy6",
-      "created_at": "2026-12-05T16:23:00Z"
-    },
-    {
-      "symbol": "PAID",
-      "mint": "98kfF7rmsg1QDUEoCqNE7g7M1FdrTt92TEp2CLzypump",
-      "post_url": "https://x.com/FixitCanada/status/2129249965805302166",
-      "author": "FixitCanada",
-      "created_at": "2026-12-05T16:22:06Z"
-    },
-    {
-      "symbol": "BRUH",
-      "mint": "PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump",
-      "post_url": "https://x.com/enfermeria_y/status/2129249811593609458",
-      "author": "enfermeria_y",
-      "created_at": "2026-12-05T16:21:29Z"
-    },
-    {
-      "symbol": "WORTH",
-      "mint": "7mH4PaR9BMxAid2i1QNDBmziAwxyXBsPNKSMiWySpump",
-      "post_url": "https://x.com/FixitCanada/status/2129249709281694135",
-      "author": "FixitCanada",
-      "created_at": "2026-12-05T16:21:04Z"
     }
   ]
 }
