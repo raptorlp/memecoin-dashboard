@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-05T22:20:09Z",
+  "updated_at": "2026-12-05T22:22:09Z",
   "window_minutes": 5,
   "tickers": [
     {
       "symbol": "OPSEC",
       "mint": "6sfNXZwd3CP3fB4tD1ezNYLuGAX3R7XyUfQkt3sdzSmb",
       "mentions": 6,
-      "mentions_prev": 3,
-      "velocity": 2.0,
+      "mentions_prev": 6,
+      "velocity": 1.0,
       "engagement": 7,
       "first_seen_at": "2026-12-05T22:05:52Z",
       "is_new": false,
@@ -39,14 +39,50 @@
       ]
     },
     {
+      "symbol": "EET",
+      "mint": "7KJsCRb37c3KagUw9tvRydXcKTXKpkQvPYgZEG51pump",
+      "mentions": 3,
+      "mentions_prev": 3,
+      "velocity": 1.0,
+      "engagement": 2,
+      "first_seen_at": "2026-12-05T21:51:21Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/VeltrixCapital_/status/2129339571993498006",
+          "author": "VeltrixCapital_",
+          "text": "#🚀 $EET | $6K → $173K MCAP That’s approximately 28.8× growth from our entry. What a move! 📈🔥 CA: 7KJsCRb37c3KagUw9tvRydXcKTXKpkQvPYgZEG51pump #Solana #SolanaMemecoins #Memecoin https://t.co/PUt1kIHX6…",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-05T22:18:09Z"
+        },
+        {
+          "url": "https://x.com/SOLANACHAD009/status/2129339122238255244",
+          "author": "SOLANACHAD009",
+          "text": "Amazing 4x Profit up on my call on $EET Ca..…. 7KJsCRb37c3KagUw9tvRydXcKTXKpkQvPYgZEG51pump #memecoin #solana #Degen https://t.co/UTmzp3QlXR https://t.co/eSNaZqcWug",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-05T22:16:22Z"
+        },
+        {
+          "url": "https://x.com/callerfiona11/status/2129339432285384918",
+          "author": "callerfiona11",
+          "text": "19x up on my call $EET 7KJsCRb37c3KagUw9tvRydXcKTXKpkQvPYgZEG51pump #solana #memecoin #Memecoin1000x https://t.co/pL3Fu9drMV https://t.co/Dckx75T6K5",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-05T22:17:36Z"
+        }
+      ]
+    },
+    {
       "symbol": "QLEP",
       "mint": "EAgxskLMC44SNXZFFbY4bsGhz8mN8tX3ABqQNBoxpump",
       "mentions": 2,
-      "mentions_prev": 0,
-      "velocity": 2.0,
+      "mentions_prev": 2,
+      "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-05T22:17:31Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/ShonSol74423/status/2129339569170686461",
@@ -87,14 +123,34 @@
       ]
     },
     {
-      "symbol": "QCHAN",
-      "mint": "BsdVq2Ycmk2qAYbazCJ29itaedRxkw6pvSqTTXfKpump",
+      "symbol": "QDOOM",
+      "mint": "96K4yFJiSQCZbj9Q6hXAQkw3ziHEM4b4CpfUEqiapump",
       "mentions": 1,
       "mentions_prev": 0,
       "velocity": 1.0,
       "engagement": 0,
-      "first_seen_at": "2026-12-05T22:18:02Z",
+      "first_seen_at": "2026-12-05T22:21:30Z",
       "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/QDOOM_SOL/status/2129340415015063984",
+          "author": "QDOOM_SOL",
+          "text": "🚀 Quantum Doom ($QDOOM) is officially LIVE on https://t.co/OKx3v1oTYL!. Get in early before graduation! 🔥 CA: 96K4yFJiSQCZbj9Q6hXAQkw3ziHEM4b4CpfUEqiapump 🔗 Trade here: https://t.co/7IDPFPZew7 #Solan…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-05T22:21:30Z"
+        }
+      ]
+    },
+    {
+      "symbol": "QCHAN",
+      "mint": "BsdVq2Ycmk2qAYbazCJ29itaedRxkw6pvSqTTXfKpump",
+      "mentions": 1,
+      "mentions_prev": 1,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-05T22:18:02Z",
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/11_theanalyst/status/2129339539827159328",
@@ -110,11 +166,11 @@
       "symbol": "HEDGEPAD",
       "mint": "9MQwUoRgW1UqVQQn8woeovx5VVtxU6GuYPaM4eW8YP5c",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-05T22:16:48Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/dex_kolwatcher/status/2129339232711999527",
@@ -130,11 +186,11 @@
       "symbol": "MEMESTONK",
       "mint": "CqsfiKuJmC3TFFgM4uN3frQ6cphP2TMP5yXUbHpipump",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-05T22:17:19Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/futuredoghunter/status/2129339359333941721",
@@ -150,11 +206,11 @@
       "symbol": "FRBT",
       "mint": null,
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-05T22:16:54Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/frostbiteFRBT/status/2129339256640524629",
@@ -170,11 +226,11 @@
       "symbol": "BTCX",
       "mint": "D4yiLBak9juvvZ1WJVvop22rBfCJhN79tcch1ULupump",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-05T22:16:45Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/callerfiona11/status/2129339217654509732",
@@ -187,34 +243,14 @@
       ]
     },
     {
-      "symbol": "SRIF",
-      "mint": "HeJUFDxfJSzYFUuHLxkMqCgytU31G6mjP4wKviwqpump",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-05T22:16:40Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/MemePortfolio1/status/2129339197496443350",
-          "author": "MemePortfolio1",
-          "text": "Would you give solana:97PVGU2DzFqsAWaYU17ZBqGvQFmkqtdMywYBNPAfy8vy and solana:HeJUFDxfJSzYFUuHLxkMqCgytU31G6mjP4wKviwqpump almost your entire portfolio? Today’s MemePortfolio recommendation: 🟣 solana…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-05T22:16:40Z"
-        }
-      ]
-    },
-    {
       "symbol": "UNKN",
       "mint": null,
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-05T22:16:28Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/ASTRAsol4/status/2129339146376274161",
@@ -227,14 +263,34 @@
       ]
     },
     {
+      "symbol": "QXM",
+      "mint": "HwmurLFF9M1YxjMKQPKpnQirvVKTZxgoh9Pdo7H9pump",
+      "mentions": 1,
+      "mentions_prev": 1,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-05T22:07:34Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/ShonSol74423/status/2129338879467561064",
+          "author": "ShonSol74423",
+          "text": "101x on my call $QXM Ca HwmurLFF9M1YxjMKQPKpnQirvVKTZxgoh9Pdo7H9pump #memecoin #Dewtee #helevier #Solana https://t.co/zM09IToayt https://t.co/BhaVy3oilv",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-05T22:15:24Z"
+        }
+      ]
+    },
+    {
       "symbol": "FOGGY",
       "mint": "7LRFKtp9S4AfREuzottgF5NBFsHWBhG55G9gV4Fhq9dF",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-05T22:18:16Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/ButItWasFoggy/status/2129339600581603353",
@@ -250,11 +306,11 @@
       "symbol": "TARDIGRADE",
       "mint": null,
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-05T22:16:20Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/PeepRadars/status/2129339115011297527",
@@ -263,62 +319,6 @@
           "likes": 0,
           "reposts": 0,
           "created_at": "2026-12-05T22:16:20Z"
-        }
-      ]
-    },
-    {
-      "symbol": "EET",
-      "mint": "7KJsCRb37c3KagUw9tvRydXcKTXKpkQvPYgZEG51pump",
-      "mentions": 3,
-      "mentions_prev": 4,
-      "velocity": 0.75,
-      "engagement": 2,
-      "first_seen_at": "2026-12-05T21:51:21Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/VeltrixCapital_/status/2129339571993498006",
-          "author": "VeltrixCapital_",
-          "text": "#🚀 $EET | $6K → $173K MCAP That’s approximately 28.8× growth from our entry. What a move! 📈🔥 CA: 7KJsCRb37c3KagUw9tvRydXcKTXKpkQvPYgZEG51pump #Solana #SolanaMemecoins #Memecoin https://t.co/PUt1kIHX6…",
-          "likes": 1,
-          "reposts": 0,
-          "created_at": "2026-12-05T22:18:09Z"
-        },
-        {
-          "url": "https://x.com/SOLANACHAD009/status/2129339122238255244",
-          "author": "SOLANACHAD009",
-          "text": "Amazing 4x Profit up on my call on $EET Ca..…. 7KJsCRb37c3KagUw9tvRydXcKTXKpkQvPYgZEG51pump #memecoin #solana #Degen https://t.co/UTmzp3QlXR https://t.co/eSNaZqcWug",
-          "likes": 1,
-          "reposts": 0,
-          "created_at": "2026-12-05T22:16:22Z"
-        },
-        {
-          "url": "https://x.com/callerfiona11/status/2129339432285384918",
-          "author": "callerfiona11",
-          "text": "19x up on my call $EET 7KJsCRb37c3KagUw9tvRydXcKTXKpkQvPYgZEG51pump #solana #memecoin #Memecoin1000x https://t.co/pL3Fu9drMV https://t.co/Dckx75T6K5",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-05T22:17:36Z"
-        }
-      ]
-    },
-    {
-      "symbol": "QXM",
-      "mint": "HwmurLFF9M1YxjMKQPKpnQirvVKTZxgoh9Pdo7H9pump",
-      "mentions": 1,
-      "mentions_prev": 3,
-      "velocity": 0.33,
-      "engagement": 0,
-      "first_seen_at": "2026-12-05T22:07:34Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/ShonSol74423/status/2129338879467561064",
-          "author": "ShonSol74423",
-          "text": "101x on my call $QXM Ca HwmurLFF9M1YxjMKQPKpnQirvVKTZxgoh9Pdo7H9pump #memecoin #Dewtee #helevier #Solana https://t.co/zM09IToayt https://t.co/BhaVy3oilv",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-05T22:15:24Z"
         }
       ]
     }
@@ -336,8 +336,8 @@
     },
     {
       "phrase": "pumpfun",
-      "mentions": 6,
-      "sample_post_url": "https://x.com/11_theanalyst/status/2129339539827159328"
+      "mentions": 7,
+      "sample_post_url": "https://x.com/QDOOM_SOL/status/2129340415015063984"
     },
     {
       "phrase": "Memecoin1000x",
@@ -355,6 +355,11 @@
       "sample_post_url": "https://x.com/Apex_Gms021/status/2129339836087906592"
     },
     {
+      "phrase": "QuantumDoom",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/QDOOM_SOL/status/2129340415015063984"
+    },
+    {
       "phrase": "LowCaps",
       "mentions": 1,
       "sample_post_url": "https://x.com/11_theanalyst/status/2129339539827159328"
@@ -368,16 +373,6 @@
       "phrase": "SHOVEL",
       "mentions": 1,
       "sample_post_url": "https://x.com/technicaliste/status/2129339359279317486"
-    },
-    {
-      "phrase": "MemePortfolio",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/MemePortfolio1/status/2129339197496443350"
-    },
-    {
-      "phrase": "solana memecoin",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/MemePortfolio1/status/2129339197496443350"
     },
     {
       "phrase": "robinhood",
@@ -396,6 +391,13 @@
     }
   ],
   "new_launches": [
+    {
+      "symbol": "QDOOM",
+      "mint": "96K4yFJiSQCZbj9Q6hXAQkw3ziHEM4b4CpfUEqiapump",
+      "post_url": "https://x.com/QDOOM_SOL/status/2129340415015063984",
+      "author": "QDOOM_SOL",
+      "created_at": "2026-12-05T22:21:30Z"
+    },
     {
       "symbol": "FOGGY",
       "mint": "7LRFKtp9S4AfREuzottgF5NBFsHWBhG55G9gV4Fhq9dF",
@@ -432,7 +434,7 @@
       "created_at": "2026-12-05T22:16:45Z"
     },
     {
-      "symbol": "SRIF",
+      "symbol": null,
       "mint": "HeJUFDxfJSzYFUuHLxkMqCgytU31G6mjP4wKviwqpump",
       "post_url": "https://x.com/MemePortfolio1/status/2129339197496443350",
       "author": "MemePortfolio1",
