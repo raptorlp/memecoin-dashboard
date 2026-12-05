@@ -1,16 +1,44 @@
 {
-  "updated_at": "2026-12-05T04:23:17Z",
+  "updated_at": "2026-12-05T04:26:28Z",
   "window_minutes": 5,
   "tickers": [
+    {
+      "symbol": "SAFECOIN",
+      "mint": null,
+      "mentions": 2,
+      "mentions_prev": 1,
+      "velocity": 2.0,
+      "engagement": 3,
+      "first_seen_at": "2026-12-05T04:22:15Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/erykdiamond/status/2129068812167151764",
+          "author": "erykdiamond",
+          "text": "$safecoin (Solana call) 6.6x From $17K to $115K · Diamond Black VIP call 💎 CYhqr7b3grdr69YtcEPJDZMcdGRMEqg7AiCdw5baSP6r 💎 FREE Solana calls · link in bio #SOL #SOLANA #MEMECOIN https://t.co/yEjotsaR3Q",
+          "likes": 2,
+          "reposts": 1,
+          "created_at": "2026-12-05T04:22:15Z"
+        },
+        {
+          "url": "https://x.com/erykdiamond/status/2129069752127459817",
+          "author": "erykdiamond",
+          "text": "🚀 LEGENDARY $safecoin (Solana call) 11x From $17K to $199K · Diamond Black VIP call 💎 CYhqr7b3grdr69YtcEPJDZMcdGRMEqg7AiCdw5baSP6r 💎 FREE Solana calls · link in bio #SOL #SOLANA #MEMECOIN https://t.c…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-05T04:25:59Z"
+        }
+      ]
+    },
     {
       "symbol": "FEPE",
       "mint": "5pw5jABqGauY2eM34yij1UxvX2r1HGtkqyWRuZF9pump",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 3,
       "first_seen_at": "2026-12-05T04:21:20Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/Leonardo_Calls/status/2129068580113449029",
@@ -23,22 +51,62 @@
       ]
     },
     {
-      "symbol": "SAFECOIN",
+      "symbol": "ARC",
+      "mint": "GURDk6ek4cTUfEqwaw1dxKc2LDRUW2VyNmpz1W9Ximgn",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 1,
+      "first_seen_at": "2026-12-05T04:24:36Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/solblender99/status/2129069404466163957",
+          "author": "solblender99",
+          "text": "$ARC 5X+ $6.8K MC $34K MC 👀💎 early Call in my private 📉 TG first before publishing on X. CA&gt; GURDk6ek4cTUfEqwaw1dxKc2LDRUW2VyNmpz1W9Ximgn #ARC #Memecoin #Solana #Crypto https://t.co/SKHN4QBj6W htt…",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-05T04:24:36Z"
+        }
+      ]
+    },
+    {
+      "symbol": "QAURA",
       "mint": null,
       "mentions": 1,
       "mentions_prev": 0,
       "velocity": 1.0,
-      "engagement": 2,
-      "first_seen_at": "2026-12-05T04:22:15Z",
+      "engagement": 0,
+      "first_seen_at": "2026-12-05T04:25:27Z",
       "is_new": true,
       "sample_posts": [
         {
-          "url": "https://x.com/erykdiamond/status/2129068812167151764",
-          "author": "erykdiamond",
-          "text": "$safecoin (Solana call) 6.6x From $17K to $115K · Diamond Black VIP call 💎 CYhqr7b3grdr69YtcEPJDZMcdGRMEqg7AiCdw5baSP6r 💎 FREE Solana calls · link in bio #SOL #SOLANA #MEMECOIN https://t.co/yEjotsaR3Q",
-          "likes": 1,
-          "reposts": 1,
-          "created_at": "2026-12-05T04:22:15Z"
+          "url": "https://x.com/COSBYOFCRYPTO/status/2129069617913958424",
+          "author": "COSBYOFCRYPTO",
+          "text": "If you missed $QAURA from $22k Mcap to $2.2M Mcap, don’t blame me. We made a clean 1,100x profit It was dropped early on my TG. X saw it late — as usual. 📩 DM now ✅ Follow and don’t miss the next one…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-05T04:25:27Z"
+        }
+      ]
+    },
+    {
+      "symbol": "GINGERBREAD",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-05T04:24:02Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Robifybotrades/status/2129069258193670621",
+          "author": "Robifybotrades",
+          "text": "🤖 Robfiy Trading Bot ❌ LOSS $Gingerbread -5% (-0.005 SOL), trade, held 1m. Exit: stop loss -10%. Learned: logged it; rules tighten if it repeats. Next time: pickier on coins like this. #memecoin #sol…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-05T04:24:02Z"
         }
       ]
     },
@@ -46,11 +114,11 @@
       "symbol": "XBT",
       "mint": "DMJv8awhYFE8HtofGBCvDHycMBHsa9EboQod8uPgpump",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-05T04:19:47Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/JohnCryptopeow/status/2129068191179526341",
@@ -70,19 +138,29 @@
       "sample_post_url": "https://x.com/LordoftheRaids/status/2129068313711915518"
     },
     {
-      "phrase": "Inu",
+      "phrase": "ARC",
       "mentions": 2,
-      "sample_post_url": "https://x.com/solblender99/status/2129068281424118030"
+      "sample_post_url": "https://x.com/solblender99/status/2129069404466163957"
+    },
+    {
+      "phrase": "Altcoins",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/COSBYOFCRYPTO/status/2129069617913958424"
+    },
+    {
+      "phrase": "CryptoTrading",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/COSBYOFCRYPTO/status/2129069617913958424"
+    },
+    {
+      "phrase": "bbvipks4",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/COSBYOFCRYPTO/status/2129069617913958424"
     },
     {
       "phrase": "solana memecoin",
       "mentions": 1,
       "sample_post_url": "https://x.com/asoyjeboy9/status/2129068996117033026"
-    },
-    {
-      "phrase": "ARC",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/solblender99/status/2129068926554259637"
     },
     {
       "phrase": "meme",
@@ -93,6 +171,11 @@
       "phrase": "pump",
       "mentions": 1,
       "sample_post_url": "https://x.com/ZYVOLUWORLD/status/2129068629211615676"
+    },
+    {
+      "phrase": "Inu",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/solblender99/status/2129068281424118030"
     }
   ],
   "new_launches": [
@@ -104,18 +187,18 @@
       "created_at": "2026-12-05T04:21:20Z"
     },
     {
+      "symbol": null,
+      "mint": "Eb5rocqi7uKpfyNckxxLSmSrknRJsBbBeL65Dht2pump",
+      "post_url": "https://x.com/solblender99/status/2129068281424118030",
+      "author": "solblender99",
+      "created_at": "2026-12-05T04:20:09Z"
+    },
+    {
       "symbol": "XBT",
       "mint": "DMJv8awhYFE8HtofGBCvDHycMBHsa9EboQod8uPgpump",
       "post_url": "https://x.com/JohnCryptopeow/status/2129068191179526341",
       "author": "JohnCryptopeow",
       "created_at": "2026-12-05T04:19:47Z"
-    },
-    {
-      "symbol": null,
-      "mint": "Eb5rocqi7uKpfyNckxxLSmSrknRJsBbBeL65Dht2pump",
-      "post_url": "https://x.com/solblender99/status/2129067584184332673",
-      "author": "solblender99",
-      "created_at": "2026-12-05T04:17:22Z"
     }
   ]
 }
