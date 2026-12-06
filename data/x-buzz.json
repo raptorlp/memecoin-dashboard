@@ -1,17 +1,25 @@
 {
-  "updated_at": "2026-12-06T20:20:40Z",
+  "updated_at": "2026-12-06T20:21:47Z",
   "window_minutes": 5,
   "tickers": [
     {
       "symbol": "USAID",
       "mint": "B43vdHnvtyB4b1jhBwFTAwCvG9apTM8QZtcwEufpump",
-      "mentions": 3,
-      "mentions_prev": 0,
-      "velocity": 3.0,
-      "engagement": 3,
+      "mentions": 6,
+      "mentions_prev": 3,
+      "velocity": 2.0,
+      "engagement": 4,
       "first_seen_at": "2026-12-06T20:17:26Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
+        {
+          "url": "https://x.com/EarlyChad_/status/2129672412543275351",
+          "author": "EarlyChad_",
+          "text": "$USAID — $25K MC 🚀📈 👀 Eyes on this one. 🔥 Don’t sleep on it. CA: B43vdHnvtyB4b1jhBwFTAwCvG9apTM8QZtcwEufpump #Solana #CryptoAlpha #Memecoin #Degen #bbvpicks4 https://t.co/FYMMQUi537",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-06T20:20:45Z"
+        },
         {
           "url": "https://x.com/DegenFlow_/status/2129671708001124765",
           "author": "DegenFlow_",
@@ -27,14 +35,90 @@
           "likes": 1,
           "reposts": 0,
           "created_at": "2026-12-06T20:17:27Z"
-        },
+        }
+      ]
+    },
+    {
+      "symbol": "SOLARK",
+      "mint": "AvBWpzKwfxkEuz8BZa8eGkE9EEZYGCEWfiKn4aoGpump",
+      "mentions": 2,
+      "mentions_prev": 1,
+      "velocity": 2.0,
+      "engagement": 1,
+      "first_seen_at": "2026-12-06T20:20:24Z",
+      "is_new": false,
+      "sample_posts": [
         {
-          "url": "https://x.com/Strong69107/status/2129671579638350297",
-          "author": "Strong69107",
-          "text": "Watching $USAID $25K MC Ca: B43vdHnvtyB4b1jhBwFTAwCvG9apTM8QZtcwEufpump #Solana #Memecoin https://t.co/YKRSWuelkS",
+          "url": "https://x.com/Kinscaller/status/2129672324194656262",
+          "author": "Kinscaller",
+          "text": "$SOLARK CA AvBWpzKwfxkEuz8BZa8eGkE9EEZYGCEWfiKn4aoGpump #Solana #SolanaMemecoins #Memecoin #bbvipks5 https://t.co/MU1fjeX8N9",
           "likes": 1,
           "reposts": 0,
-          "created_at": "2026-12-06T20:17:26Z"
+          "created_at": "2026-12-06T20:20:24Z"
+        },
+        {
+          "url": "https://x.com/Kinscaller/status/2129672427093287282",
+          "author": "Kinscaller",
+          "text": "4X gain on $SOLARK CA #Solana #SolanaMemecoins #Memecoin #bbvipks5 https://t.co/6NCnjELxAV https://t.co/k7Z7Jk7mZR",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-06T20:20:48Z"
+        }
+      ]
+    },
+    {
+      "symbol": "GIFT",
+      "mint": "D1JpHtxTj94iq1Qjhqdb7Fv44qQnSGyLJoruvjTapump",
+      "mentions": 2,
+      "mentions_prev": 1,
+      "velocity": 2.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-06T20:16:30Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/dex_kolwatcher/status/2129672480214442177",
+          "author": "dex_kolwatcher",
+          "text": "Detect PAID Ads DEXScreener: $GIFT 👇 PUMPFUN SOLANA CA: D1JpHtxTj94iq1Qjhqdb7Fv44qQnSGyLJoruvjTapump VolumeBuy 24H: $4,714 | VolumSell 24H: $3,486 Liquid: $0 | MC: $4,781 Check Chart Buy 👉",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-06T20:21:01Z"
+        },
+        {
+          "url": "https://x.com/dex_kolwatcher/status/2129671342211621321",
+          "author": "dex_kolwatcher",
+          "text": "Detect PAID DEXScreener: $GIFT 👇 PUMPFUN SOLANA CA: D1JpHtxTj94iq1Qjhqdb7Fv44qQnSGyLJoruvjTapump VolumeBuy 24H: $2,637 | VolumSell 24H: $1,470 Liquid: $0 | MC: $4,595 Check Chart Buy 👉",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-06T20:16:30Z"
+        }
+      ]
+    },
+    {
+      "symbol": "PQC",
+      "mint": null,
+      "mentions": 2,
+      "mentions_prev": 1,
+      "velocity": 2.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-06T20:20:09Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/AlphaPulsevw/status/2129672481225298189",
+          "author": "AlphaPulsevw",
+          "text": "🔥 $PQC NOW STANDS AT $250K MC! From its original $40K mention to $250K — that’s a 6.25X market-cap move! 🚀 Big progress for this Solana project! Want more researched finds and selected calls? Join th…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-06T20:21:01Z"
+        },
+        {
+          "url": "https://x.com/AlphaPulsevw/status/2129672261665710465",
+          "author": "AlphaPulsevw",
+          "text": "🚀 $PQC HAS RISEN TO $130K MC! 🔥 From $40K to $130K — that’s a 3.25X market-cap increase! 📈 A strong move since the initial mention. More Solana projects, selected calls, and market updates are shared…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-06T20:20:09Z"
         }
       ]
     },
@@ -42,11 +126,11 @@
       "symbol": "ZANARA",
       "mint": "E1euZXxmhJU67yQ1TkrDm4X3uSmwXJruqQWEgJZPpump",
       "mentions": 2,
-      "mentions_prev": 0,
-      "velocity": 2.0,
+      "mentions_prev": 2,
+      "velocity": 1.0,
       "engagement": 2,
       "first_seen_at": "2026-12-06T20:17:39Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/EarlyChad_/status/2129671805048938611",
@@ -67,82 +151,14 @@
       ]
     },
     {
-      "symbol": "PUMP",
-      "mint": "9svmTWeq31TGKC721oPzf8w7H1oosAhbiQumd2e1pump",
-      "mentions": 2,
-      "mentions_prev": 0,
-      "velocity": 2.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-06T20:16:23Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/1trade2dream/status/2129671870261940566",
-          "author": "1trade2dream",
-          "text": "ethereum:0xca14007eff0db1f8135f4c25b34de49ab0d42766 is showing the strongest growth of any blockchain token. If you, like me, believe we'll see a local bull run in spring 2027, this one is worth watc…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-06T20:18:35Z"
-        },
-        {
-          "url": "https://x.com/KaonelSol/status/2129671314487271574",
-          "author": "KaonelSol",
-          "text": "CATULA IS LIVE IN @Pumpfun $CATULA 9svmTWeq31TGKC721oPzf8w7H1oosAhbiQumd2e1pump #memecoin $pump https://t.co/mQkVfsOKPD",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-06T20:16:23Z"
-        }
-      ]
-    },
-    {
-      "symbol": "SANTA",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 2,
-      "first_seen_at": "2026-12-06T20:13:52Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/Santa_Christmax/status/2129670682208289192",
-          "author": "Santa_Christmax",
-          "text": "🎅 OVER 8 MILLION $SANTA TOKENS ACCUMULATED… AND STILL COUNTING! 🎁 The community is making moves, and Santa isn't slowing down! ⏳ Just 18 DAYS LEFT until the $SANTA launch on Solana. Every task counts…",
-          "likes": 1,
-          "reposts": 1,
-          "created_at": "2026-12-06T20:13:52Z"
-        }
-      ]
-    },
-    {
-      "symbol": "SOLARK",
-      "mint": "AvBWpzKwfxkEuz8BZa8eGkE9EEZYGCEWfiKn4aoGpump",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 1,
-      "first_seen_at": "2026-12-06T20:20:24Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/Kinscaller/status/2129672324194656262",
-          "author": "Kinscaller",
-          "text": "$SOLARK CA AvBWpzKwfxkEuz8BZa8eGkE9EEZYGCEWfiKn4aoGpump #Solana #SolanaMemecoins #Memecoin #bbvipks5 https://t.co/MU1fjeX8N9",
-          "likes": 1,
-          "reposts": 0,
-          "created_at": "2026-12-06T20:20:24Z"
-        }
-      ]
-    },
-    {
       "symbol": "LAURA",
       "mint": "3D4uB96U3ieoC6VcscDDSq1LmikkgsiRqujfNYvhpump",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 1,
       "first_seen_at": "2026-12-06T20:17:36Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/Alphamegaups/status/2129671619823927738",
@@ -155,54 +171,14 @@
       ]
     },
     {
-      "symbol": "GIFT",
-      "mint": "D1JpHtxTj94iq1Qjhqdb7Fv44qQnSGyLJoruvjTapump",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-06T20:16:30Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/dex_kolwatcher/status/2129671342211621321",
-          "author": "dex_kolwatcher",
-          "text": "Detect PAID DEXScreener: $GIFT 👇 PUMPFUN SOLANA CA: D1JpHtxTj94iq1Qjhqdb7Fv44qQnSGyLJoruvjTapump VolumeBuy 24H: $2,637 | VolumSell 24H: $1,470 Liquid: $0 | MC: $4,595 Check Chart Buy 👉",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-06T20:16:30Z"
-        }
-      ]
-    },
-    {
-      "symbol": "PQC",
-      "mint": "DoHoFUfQsY5tKdeiPQhbeLit64WXoxNsvmhcB4Ctpump",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-06T20:20:09Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/AlphaPulsevw/status/2129672261665710465",
-          "author": "AlphaPulsevw",
-          "text": "🚀 $PQC HAS RISEN TO $130K MC! 🔥 From $40K to $130K — that’s a 3.25X market-cap increase! 📈 A strong move since the initial mention. More Solana projects, selected calls, and market updates are shared…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-06T20:20:09Z"
-        }
-      ]
-    },
-    {
       "symbol": "ELEVENPAY",
       "mint": "5rQT1rty5qFFZuq5eUSY19kfbMtPYuDeAcM5QQU2pump",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-06T20:17:32Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/Sol_b33y/status/2129671603394957727",
@@ -218,11 +194,11 @@
       "symbol": "CLAVICULAR",
       "mint": "5cyqixAww7U2LUeYC7pwwbZtdNzxo14bNrTLGJsupump",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-06T20:17:23Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/addamsol_999/status/2129671566594109645",
@@ -238,11 +214,11 @@
       "symbol": "AI",
       "mint": "95bfX2adsrL1g3CXcr64Dgwm9oVMzJkZRKcMUf3rpump",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-06T20:16:14Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/DegenWar01/status/2129671277938176463",
@@ -255,134 +231,34 @@
       ]
     },
     {
-      "symbol": "QRBTC",
-      "mint": "DfXxGVgxPz2gLP4cya65bLNRVC2WSBXsGCeRYYiDpump",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-06T20:13:58Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/SOLANALYST01/status/2129670704803307878",
-          "author": "SOLANALYST01",
-          "text": "🔥 $QRBTC is putting on a serious show! $2.9K → $965K+ MCAP. That’s a staggering 332X move! 🚀💎 Another early opportunity spotted before the crowd arrived. Stay tuned for the next call! CA: DfXxGVgxPz2…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-06T20:13:58Z"
-        }
-      ]
-    },
-    {
-      "symbol": "UNKNOWN",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-06T20:13:43Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/kraven_calls/status/2129670644174565737",
-          "author": "kraven_calls",
-          "text": "Sharp 2x up on my call $UNKNOWN Best early entry only on TG Dm for entry 6ErKKH2FAwAuCddkAXayz9qyevh1V5Wni3QS3fZ9TNs4 #Solana #memecoin #memecoin1000x #Ethereum https://t.co/848vbDB2wE https://t.co/t…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-06T20:13:43Z"
-        }
-      ]
-    },
-    {
-      "symbol": "LAUNCHY",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-06T20:18:35Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/1trade2dream/status/2129671870261940566",
-          "author": "1trade2dream",
-          "text": "ethereum:0xca14007eff0db1f8135f4c25b34de49ab0d42766 is showing the strongest growth of any blockchain token. If you, like me, believe we'll see a local bull run in spring 2027, this one is worth watc…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-06T20:18:35Z"
-        }
-      ]
-    },
-    {
-      "symbol": "KNTQ",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-06T20:18:35Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/1trade2dream/status/2129671870261940566",
-          "author": "1trade2dream",
-          "text": "ethereum:0xca14007eff0db1f8135f4c25b34de49ab0d42766 is showing the strongest growth of any blockchain token. If you, like me, believe we'll see a local bull run in spring 2027, this one is worth watc…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-06T20:18:35Z"
-        }
-      ]
-    },
-    {
-      "symbol": "MONTRA",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-06T20:18:35Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/1trade2dream/status/2129671870261940566",
-          "author": "1trade2dream",
-          "text": "ethereum:0xca14007eff0db1f8135f4c25b34de49ab0d42766 is showing the strongest growth of any blockchain token. If you, like me, believe we'll see a local bull run in spring 2027, this one is worth watc…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-06T20:18:35Z"
-        }
-      ]
-    },
-    {
-      "symbol": "QI",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-06T20:18:35Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/1trade2dream/status/2129671870261940566",
-          "author": "1trade2dream",
-          "text": "ethereum:0xca14007eff0db1f8135f4c25b34de49ab0d42766 is showing the strongest growth of any blockchain token. If you, like me, believe we'll see a local bull run in spring 2027, this one is worth watc…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-06T20:18:35Z"
-        }
-      ]
-    },
-    {
       "symbol": "CATULA",
       "mint": "9svmTWeq31TGKC721oPzf8w7H1oosAhbiQumd2e1pump",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-06T20:16:23Z",
-      "is_new": true,
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/KaonelSol/status/2129671314487271574",
+          "author": "KaonelSol",
+          "text": "CATULA IS LIVE IN @Pumpfun $CATULA 9svmTWeq31TGKC721oPzf8w7H1oosAhbiQumd2e1pump #memecoin $pump https://t.co/mQkVfsOKPD",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-06T20:16:23Z"
+        }
+      ]
+    },
+    {
+      "symbol": "PUMP",
+      "mint": "9svmTWeq31TGKC721oPzf8w7H1oosAhbiQumd2e1pump",
+      "mentions": 1,
+      "mentions_prev": 2,
+      "velocity": 0.5,
+      "engagement": 0,
+      "first_seen_at": "2026-12-06T20:16:23Z",
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/KaonelSol/status/2129671314487271574",
@@ -397,44 +273,49 @@
   ],
   "topics": [
     {
-      "phrase": "SolanaMemecoins",
-      "mentions": 6,
-      "sample_post_url": "https://x.com/Kinscaller/status/2129672324194656262"
-    },
-    {
       "phrase": "pumpfun",
-      "mentions": 4,
-      "sample_post_url": "https://x.com/dex_kolwatcher/status/2129671342211621321"
+      "mentions": 7,
+      "sample_post_url": "https://x.com/dex_kolwatcher/status/2129672480214442177"
     },
     {
-      "phrase": "Memecoin1000x",
-      "mentions": 4,
-      "sample_post_url": "https://x.com/callerfiona11/status/2129672105717620840"
-    },
-    {
-      "phrase": "CryptoAlpha",
-      "mentions": 3,
-      "sample_post_url": "https://x.com/AlphaPulsevw/status/2129672261665710465"
+      "phrase": "SolanaMemecoins",
+      "mentions": 7,
+      "sample_post_url": "https://x.com/EarlyChad_/status/2129672624238428527"
     },
     {
       "phrase": "Degen",
-      "mentions": 3,
-      "sample_post_url": "https://x.com/EarlyChad_/status/2129671632952103200"
+      "mentions": 5,
+      "sample_post_url": "https://x.com/Shdow_Sol111/status/2129672598871249313"
     },
     {
-      "phrase": "meme",
+      "phrase": "CryptoAlpha",
+      "mentions": 4,
+      "sample_post_url": "https://x.com/Shdow_Sol111/status/2129672598871249313"
+    },
+    {
+      "phrase": "bbvpicks4",
+      "mentions": 3,
+      "sample_post_url": "https://x.com/Shdow_Sol111/status/2129672598871249313"
+    },
+    {
+      "phrase": "solana memecoin",
+      "mentions": 3,
+      "sample_post_url": "https://x.com/pelsolex/status/2129672413109481634"
+    },
+    {
+      "phrase": "LowCaps",
       "mentions": 2,
-      "sample_post_url": "https://x.com/Santa_Christmax/status/2129670682208289192"
+      "sample_post_url": "https://x.com/Alphamegaups/status/2129672607850992090"
     },
     {
       "phrase": "bbvipks5",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/Kinscaller/status/2129672324194656262"
+      "mentions": 2,
+      "sample_post_url": "https://x.com/Kinscaller/status/2129672427093287282"
     },
     {
-      "phrase": "PQC",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/AlphaPulsevw/status/2129672261665710465"
+      "phrase": "Memecoin1000x",
+      "mentions": 2,
+      "sample_post_url": "https://x.com/callerfiona11/status/2129672105717620840"
     },
     {
       "phrase": "blockchain",
@@ -447,24 +328,9 @@
       "sample_post_url": "https://x.com/mothsolpump/status/2129671781388542204"
     },
     {
-      "phrase": "bbvpicks4",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/EarlyChad_/status/2129671632952103200"
-    },
-    {
-      "phrase": "LowCaps",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/Alphamegaups/status/2129671619823927738"
-    },
-    {
       "phrase": "fomo",
       "mentions": 1,
       "sample_post_url": "https://x.com/addamsol_999/status/2129671566594109645"
-    },
-    {
-      "phrase": "solana memecoin",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/BigDira/status/2129671076481278095"
     },
     {
       "phrase": "BSTRD",
@@ -472,35 +338,25 @@
       "sample_post_url": "https://x.com/BastardSolana/status/2129670976514281809"
     },
     {
-      "phrase": "QRBTC",
+      "phrase": "contract address",
       "mentions": 1,
-      "sample_post_url": "https://x.com/SOLANALYST01/status/2129670704803307878"
-    },
-    {
-      "phrase": "SANTA",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/Santa_Christmax/status/2129670682208289192"
-    },
-    {
-      "phrase": "Memes",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/Santa_Christmax/status/2129670682208289192"
+      "sample_post_url": "https://x.com/Logan_Onchain/status/2129671382820925722"
     }
   ],
   "new_launches": [
+    {
+      "symbol": null,
+      "mint": "EW732qDnfToXmndZAjKSWKbF9XFoYHjPtvv5oahxpump",
+      "post_url": "https://x.com/Alphamegaups/status/2129672607850992090",
+      "author": "Alphamegaups",
+      "created_at": "2026-12-06T20:21:31Z"
+    },
     {
       "symbol": "SOLARK",
       "mint": "AvBWpzKwfxkEuz8BZa8eGkE9EEZYGCEWfiKn4aoGpump",
       "post_url": "https://x.com/Kinscaller/status/2129672324194656262",
       "author": "Kinscaller",
       "created_at": "2026-12-06T20:20:24Z"
-    },
-    {
-      "symbol": "PQC",
-      "mint": "DoHoFUfQsY5tKdeiPQhbeLit64WXoxNsvmhcB4Ctpump",
-      "post_url": "https://x.com/AlphaPulsevw/status/2129672261665710465",
-      "author": "AlphaPulsevw",
-      "created_at": "2026-12-06T20:20:09Z"
     },
     {
       "symbol": "ZANARA",
@@ -557,13 +413,6 @@
       "post_url": "https://x.com/DegenWar01/status/2129671277938176463",
       "author": "DegenWar01",
       "created_at": "2026-12-06T20:16:14Z"
-    },
-    {
-      "symbol": "QRBTC",
-      "mint": "DfXxGVgxPz2gLP4cya65bLNRVC2WSBXsGCeRYYiDpump",
-      "post_url": "https://x.com/SOLANALYST01/status/2129670704803307878",
-      "author": "SOLANALYST01",
-      "created_at": "2026-12-06T20:13:58Z"
     }
   ]
 }
