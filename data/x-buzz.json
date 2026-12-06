@@ -1,7 +1,382 @@
 {
-  "updated_at": "2026-12-06T07:35:03Z",
+  "updated_at": "2026-12-06T07:40:51Z",
   "window_minutes": 5,
-  "tickers": [],
-  "topics": [],
-  "new_launches": []
+  "tickers": [
+    {
+      "symbol": "SCUM",
+      "mint": "7od13gDtpgYsy81ixnTuXA8vhmhpMJDLZ9zLeZVfTwfq",
+      "mentions": 8,
+      "mentions_prev": 0,
+      "velocity": 8.0,
+      "engagement": 4,
+      "first_seen_at": "2026-12-06T07:36:14Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/apx_gmso2l/status/2129480759211970804",
+          "author": "apx_gmso2l",
+          "text": "8.9x from my call $SCUM 7od13gDtpgYsy81ixnTuXA8vhmhpMJDLZ9zLeZVfTwfq #Solana #SolanaMemecoins #Memecoin #fomo https://t.co/kXu9dYItr4 https://t.co/bvQ0BcNbb5",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-06T07:39:11Z"
+        },
+        {
+          "url": "https://x.com/apx_gmso2l/status/2129480696657809538",
+          "author": "apx_gmso2l",
+          "text": "7x from my call $SCUM 7od13gDtpgYsy81ixnTuXA8vhmhpMJDLZ9zLeZVfTwfq #Solana #SolanaMemecoins #Memecoin #fomo https://t.co/rmfpCtFLT9 https://t.co/5B1uBWOztu",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-06T07:38:56Z"
+        },
+        {
+          "url": "https://x.com/apx_gmso2l/status/2129480626591932478",
+          "author": "apx_gmso2l",
+          "text": "6x from my call $SCUM 7od13gDtpgYsy81ixnTuXA8vhmhpMJDLZ9zLeZVfTwfq #Solana #SolanaMemecoins #Memecoin #fomo https://t.co/ldx9bRzzUW https://t.co/rgvZhRlJXJ",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-06T07:38:39Z"
+        }
+      ]
+    },
+    {
+      "symbol": "POGE",
+      "mint": null,
+      "mentions": 3,
+      "mentions_prev": 0,
+      "velocity": 3.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-06T07:34:17Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/h4lleng5f/status/2129479830156501302",
+          "author": "h4lleng5f",
+          "text": "🚀 $POGE is making waves! Another milestone unlocked — $183K MC! From its $14K fresh start to this level, the move has definitely caught attention. 🔥 The journey continues! Don't miss the next early d…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-06T07:35:29Z"
+        },
+        {
+          "url": "https://x.com/h4lleng5f/status/2129479690922373485",
+          "author": "h4lleng5f",
+          "text": "🔥 $POGE just crossed the $100K milestone! Now at $101K MC from a fresh $14K start. The momentum has been impressive, and this one is getting harder to ignore! 👀🚀 Stay close to the next opportunities.…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-06T07:34:56Z"
+        },
+        {
+          "url": "https://x.com/h4lleng5f/status/2129479527508152414",
+          "author": "h4lleng5f",
+          "text": "📈 $POGE just made another serious move! Now sitting at $84K MC, up from its fresh $14K starting point. That's some movement! The community is watching closely — what's next? 👀🔥 More early calls and h…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-06T07:34:17Z"
+        }
+      ]
+    },
+    {
+      "symbol": "PINU",
+      "mint": null,
+      "mentions": 3,
+      "mentions_prev": 0,
+      "velocity": 3.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-06T07:39:08Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/mamabear4326/status/2129481108572213727",
+          "author": "mamabear4326",
+          "text": "@NobleLee_ 🚨🚨🚨Check out $Pinu on https://t.co/UOnod6X4Db app! https://t.co/w6Wy81LOY1 📈📈📈🚀🚀🚀🚀 #Memecoin #furry #sanfrecce #news #TrendingNow #crypto #Blueface #chrisean #moon #pepe #pinu #nyc #la #ch…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-06T07:40:34Z"
+        },
+        {
+          "url": "https://x.com/mamabear4326/status/2129481065685307572",
+          "author": "mamabear4326",
+          "text": "@elonmusk 🚨🚨🚨Check out $Pinu on https://t.co/UOnod6WwND app! https://t.co/w6Wy81Lh8t 📈📈📈🚀🚀🚀🚀 #Memecoin #furry #sanfrecce #news #TrendingNow #crypto #Blueface #chrisean #moon #pepe #pinu #nyc #la #cha…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-06T07:40:24Z"
+        },
+        {
+          "url": "https://x.com/mamabear4326/status/2129480746645782840",
+          "author": "mamabear4326",
+          "text": "🚨🚨🚨Check out $Pinu on https://t.co/UOnod6X4Db app! https://t.co/w6Wy81LOY1 📈📈📈🚀🚀🚀🚀 #Memecoin #furry #sanfrecce #news #TrendingNow #crypto #Blueface #chrisean #moon #pepe #pinu #nyc #la #charlotte #dc…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-06T07:39:08Z"
+        }
+      ]
+    },
+    {
+      "symbol": "SLINGOOR",
+      "mint": "ANvsL4A6tJKAXJsPg7XVSHQA7KYmFcpW42jPuhVtpump",
+      "mentions": 2,
+      "mentions_prev": 0,
+      "velocity": 2.0,
+      "engagement": 2,
+      "first_seen_at": "2026-12-06T07:35:46Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Braden_DeGen/status/2129480664848146861",
+          "author": "Braden_DeGen",
+          "text": "$SLINGOOR $19K $404K MC 🚀 Early call. Massive move 🔥 DM for VIP TG Access 👀 CA)ANvsL4A6tJKAXJsPg7XVSHQA7KYmFcpW42jPuhVtpump #Solana #Memecoin #Crypto https://t.co/hpr04p6JlE https://t.co/sywdpcdMYC",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-06T07:38:48Z"
+        },
+        {
+          "url": "https://x.com/Braden_DeGen/status/2129479898477584621",
+          "author": "Braden_DeGen",
+          "text": "$SLINGOOR $19K $291K MC 🚀 Another early call making moves 🔥 DM for VIP TG Access 👀 CA)ANvsL4A6tJKAXJsPg7XVSHQA7KYmFcpW42jPuhVtpump #Solana #Memecoin #Crypto https://t.co/wYnlVU5iJY https://t.co/sywdp…",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-06T07:35:46Z"
+        }
+      ]
+    },
+    {
+      "symbol": "ZEPE",
+      "mint": "64gWKBd5VDyaaHpFodACNE2KWAb3W2GuF2NLmmx1pump",
+      "mentions": 2,
+      "mentions_prev": 0,
+      "velocity": 2.0,
+      "engagement": 1,
+      "first_seen_at": "2026-12-06T07:36:06Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/apx_gmso2l/status/2129481053769175282",
+          "author": "apx_gmso2l",
+          "text": "$ZEPE 64gWKBd5VDyaaHpFodACNE2KWAb3W2GuF2NLmmx1pump #Solana #SolanaMemecoins #Memecoin #fomo https://t.co/TqfZY3xni7",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-06T07:40:21Z"
+        },
+        {
+          "url": "https://x.com/ReptoldSol1/status/2129479985299685610",
+          "author": "ReptoldSol1",
+          "text": "2.3x gain on my call $ZEPE 64gWKBd5VDyaaHpFodACNE2KWAb3W2GuF2NLmmx1pump #Solanamemecoin #Solana #Earlyalphacalls #Memecoin1000x #Memecoin https://t.co/M1YQpxU6ER https://t.co/mB4AxnWGym",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-06T07:36:06Z"
+        }
+      ]
+    },
+    {
+      "symbol": "CHIP",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 1,
+      "first_seen_at": "2026-12-06T07:36:11Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/chipnaut999/status/2129480004429926808",
+          "author": "chipnaut999",
+          "text": "Free mint Live on https://t.co/et7gCGag8b #NFT #ChipNaut #CHIP $CHIP #CryptoBoys #ChipArmy #Solana #PumpFun #Memecoin #NFTCollection #Cyberpunk #Hyperliquid #CRUMBO #MetaplexCore #NFTDrop #MemeCoinSe…",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-06T07:36:11Z"
+        }
+      ]
+    },
+    {
+      "symbol": "QXM",
+      "mint": "HwmurLFF9M1YxjMKQPKpnQirvVKTZxgoh9Pdo7H9pump",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 1,
+      "first_seen_at": "2026-12-06T07:34:58Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/AlphaWhaleCT/status/2129479696748249180",
+          "author": "AlphaWhaleCT",
+          "text": "$QXM 166x+ 🚀🔥 $2K MC → $332K MC 👀 🔥 Join the VIP group for more early calls! 🔒🚀 Ca: HwmurLFF9M1YxjMKQPKpnQirvVKTZxgoh9Pdo7H9pump #QXM #memecoin #Solana #crypto https://t.co/0eIzN5YfNt https://t.co/dU…",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-06T07:34:58Z"
+        }
+      ]
+    },
+    {
+      "symbol": "BUDDY",
+      "mint": "A7zgSMsvZsg7tzWdckmZaPf2Y3RhDPs4hzQoR76z5qDm",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-06T07:38:00Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Spyda_Snipes/status/2129480462368190591",
+          "author": "Spyda_Snipes",
+          "text": "$BUDDY 3.7x profit Ca: /pnl A7zgSMsvZsg7tzWdckmZaPf2Y3RhDPs4hzQoR76z5qDm #MemeCoins #Crypto #Solana #LowCaps #PumpFun https://t.co/Pzy4flfYfq https://t.co/Z5MOsvHHCo",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-06T07:38:00Z"
+        }
+      ]
+    },
+    {
+      "symbol": "FRYQUID",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-06T07:37:05Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/SolTokenScan/status/2129480230020485233",
+          "author": "SolTokenScan",
+          "text": "🚨 PUMP AMM BREAKOUT 🚨 🔥 Token: FRYQUID ($FRYQUID) 📍 Launch: Pump Fun → Pump AMM 📈 PERFORMANCE &amp; CAPACITY: • All-Time High MC: $25.5K • Total Liquidity: $7.82K • Current Holders: 53 🛡 SECURITY SNA…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-06T07:37:05Z"
+        }
+      ]
+    }
+  ],
+  "topics": [
+    {
+      "phrase": "pumpfun",
+      "mentions": 8,
+      "sample_post_url": "https://x.com/CookTheDungeon/status/2129481057645031920"
+    },
+    {
+      "phrase": "fomo",
+      "mentions": 7,
+      "sample_post_url": "https://x.com/apx_gmso2l/status/2129481053769175282"
+    },
+    {
+      "phrase": "SolanaMemecoins",
+      "mentions": 5,
+      "sample_post_url": "https://x.com/apx_gmso2l/status/2129481053769175282"
+    },
+    {
+      "phrase": "memecoin1000x",
+      "mentions": 5,
+      "sample_post_url": "https://x.com/_hillscaller/status/2129480670573367527"
+    },
+    {
+      "phrase": "Solanamemecoin",
+      "mentions": 3,
+      "sample_post_url": "https://x.com/ReptoldSol1/status/2129480336132145412"
+    },
+    {
+      "phrase": "Earlyalphacalls",
+      "mentions": 3,
+      "sample_post_url": "https://x.com/ReptoldSol1/status/2129480336132145412"
+    },
+    {
+      "phrase": "furry",
+      "mentions": 3,
+      "sample_post_url": "https://x.com/mamabear4326/status/2129481108572213727"
+    },
+    {
+      "phrase": "sanfrecce",
+      "mentions": 3,
+      "sample_post_url": "https://x.com/mamabear4326/status/2129481108572213727"
+    },
+    {
+      "phrase": "news",
+      "mentions": 3,
+      "sample_post_url": "https://x.com/mamabear4326/status/2129481108572213727"
+    },
+    {
+      "phrase": "TrendingNow",
+      "mentions": 3,
+      "sample_post_url": "https://x.com/mamabear4326/status/2129481108572213727"
+    },
+    {
+      "phrase": "Blueface",
+      "mentions": 3,
+      "sample_post_url": "https://x.com/mamabear4326/status/2129481108572213727"
+    },
+    {
+      "phrase": "chrisean",
+      "mentions": 3,
+      "sample_post_url": "https://x.com/mamabear4326/status/2129481108572213727"
+    },
+    {
+      "phrase": "moon",
+      "mentions": 3,
+      "sample_post_url": "https://x.com/mamabear4326/status/2129481108572213727"
+    },
+    {
+      "phrase": "pepe",
+      "mentions": 3,
+      "sample_post_url": "https://x.com/mamabear4326/status/2129481108572213727"
+    },
+    {
+      "phrase": "pinu",
+      "mentions": 3,
+      "sample_post_url": "https://x.com/mamabear4326/status/2129481108572213727"
+    },
+    {
+      "phrase": "nyc",
+      "mentions": 3,
+      "sample_post_url": "https://x.com/mamabear4326/status/2129481108572213727"
+    },
+    {
+      "phrase": "la",
+      "mentions": 3,
+      "sample_post_url": "https://x.com/mamabear4326/status/2129481108572213727"
+    },
+    {
+      "phrase": "charlotte",
+      "mentions": 3,
+      "sample_post_url": "https://x.com/mamabear4326/status/2129481108572213727"
+    },
+    {
+      "phrase": "dc",
+      "mentions": 3,
+      "sample_post_url": "https://x.com/mamabear4326/status/2129481108572213727"
+    },
+    {
+      "phrase": "whitehouse",
+      "mentions": 3,
+      "sample_post_url": "https://x.com/mamabear4326/status/2129481108572213727"
+    }
+  ],
+  "new_launches": [
+    {
+      "symbol": null,
+      "mint": "BCJ9GtvjZMRBctQ33jMkYRD6PHoM4LUrknAa7tuBDgMS",
+      "post_url": "https://x.com/TheGemSniper1/status/2129481111135023591",
+      "author": "TheGemSniper1",
+      "created_at": "2026-12-06T07:40:35Z"
+    },
+    {
+      "symbol": "ZEPE",
+      "mint": "64gWKBd5VDyaaHpFodACNE2KWAb3W2GuF2NLmmx1pump",
+      "post_url": "https://x.com/ReptoldSol1/status/2129479985299685610",
+      "author": "ReptoldSol1",
+      "created_at": "2026-12-06T07:36:06Z"
+    },
+    {
+      "symbol": "SLINGOOR",
+      "mint": "ANvsL4A6tJKAXJsPg7XVSHQA7KYmFcpW42jPuhVtpump",
+      "post_url": "https://x.com/Braden_DeGen/status/2129479898477584621",
+      "author": "Braden_DeGen",
+      "created_at": "2026-12-06T07:35:46Z"
+    },
+    {
+      "symbol": "QXM",
+      "mint": "HwmurLFF9M1YxjMKQPKpnQirvVKTZxgoh9Pdo7H9pump",
+      "post_url": "https://x.com/AlphaWhaleCT/status/2129479696748249180",
+      "author": "AlphaWhaleCT",
+      "created_at": "2026-12-06T07:34:58Z"
+    }
+  ]
 }
