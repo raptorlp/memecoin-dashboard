@@ -1,16 +1,44 @@
 {
-  "updated_at": "2026-12-06T15:05:50Z",
+  "updated_at": "2026-12-06T15:07:15Z",
   "window_minutes": 5,
   "tickers": [
+    {
+      "symbol": "PQSB",
+      "mint": "HgxcLkijvfGmUzinUiLUWLGKSF85zXmazztftC92pump",
+      "mentions": 2,
+      "mentions_prev": 1,
+      "velocity": 2.0,
+      "engagement": 1,
+      "first_seen_at": "2026-12-06T15:00:30Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/AlphaWhaleCT/status/2129593138645705081",
+          "author": "AlphaWhaleCT",
+          "text": "$PQSB called around $1K MC 🚀🔥 Early entry shared with the community 👀 CA: HgxcLkijvfGmUzinUiLUWLGKSF85zXmazztftC92pump #PQSB #memecoin #Solana #crypto https://t.co/dXkKhC9MQn",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-06T15:05:44Z"
+        },
+        {
+          "url": "https://x.com/AlphaWhaleCT/status/2129593379663049213",
+          "author": "AlphaWhaleCT",
+          "text": "$PQSB 49x+ 🚀🔥 $1K → $49K MC 👀 🔥 Join the VIP group for more early calls! 🔒🚀 Ca: HgxcLkijvfGmUzinUiLUWLGKSF85zXmazztftC92pump #PQSB #memecoin #Solana #crypto https://t.co/jVaootnCQl https://t.co/FM0Yb…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-06T15:06:42Z"
+        }
+      ]
+    },
     {
       "symbol": "BLIP",
       "mint": "2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump",
       "mentions": 9,
-      "mentions_prev": 0,
-      "velocity": 9.0,
+      "mentions_prev": 9,
+      "velocity": 1.0,
       "engagement": 7,
       "first_seen_at": "2026-12-06T15:00:46Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/dyt5050/status/2129592493574393899",
@@ -39,51 +67,23 @@
       ]
     },
     {
-      "symbol": "BNUT",
-      "mint": "8AhqLbqkZwTdk4FhDtc4hME1nSxT3waXC6bdnH7tpump",
-      "mentions": 4,
-      "mentions_prev": 0,
-      "velocity": 4.0,
-      "engagement": 1,
-      "first_seen_at": "2026-12-06T15:00:38Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/AlphaWhaleCT/status/2129591854182326619",
-          "author": "AlphaWhaleCT",
-          "text": "$BNUT called around $19K MC 🚀🔥 Early entry shared with the community 👀 CA: 8AhqLbqkZwTdk4FhDtc4hME1nSxT3waXC6bdnH7tpump #BNUT #memecoin #Solana #crypto https://t.co/FRZeC57u2m",
-          "likes": 1,
-          "reposts": 0,
-          "created_at": "2026-12-06T15:00:38Z"
-        },
-        {
-          "url": "https://x.com/AlphaWhaleCT/status/2129592468983177300",
-          "author": "AlphaWhaleCT",
-          "text": "$BNUT 4.37x+ 🚀🔥 $19K → $83K MC 👀 Ca: 8AhqLbqkZwTdk4FhDtc4hME1nSxT3waXC6bdnH7tpump #BNUT #memecoin #Solana #crypto https://t.co/U6Vkw2m4wO https://t.co/BvIHMIeosa",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-06T15:03:05Z"
-        },
-        {
-          "url": "https://x.com/11_theanalyst/status/2129592168209608980",
-          "author": "11_theanalyst",
-          "text": "$BNUT 📊 $23K → $53K MC 🔥 2.3X move! 🚀💎 Low caps move FAST! Don’t miss the next one! 👀 🚨 Early TG alerts DM NOW for access! 🤝 CA: 8AhqLbqkZwTdk4FhDtc4hME1nSxT3waXC6bdnH7tpump #PumpFun #Solana #Crypto…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-06T15:01:53Z"
-        }
-      ]
-    },
-    {
       "symbol": "NVIDIA",
       "mint": "C3wPXv8dBto4DuwPmPgWi3hveY9KHgwZSfJt33sMpump",
       "mentions": 2,
-      "mentions_prev": 0,
-      "velocity": 2.0,
-      "engagement": 1,
+      "mentions_prev": 2,
+      "velocity": 1.0,
+      "engagement": 2,
       "first_seen_at": "2026-12-06T15:04:33Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
+        {
+          "url": "https://x.com/itsmeflow18/status/2129592985067114675",
+          "author": "itsmeflow18",
+          "text": "$NVIDIA 3.55x+ 🚀🔥 $24.5K → $87K MC 👀 🔥 Join the VIP group for more early calls! 🔒🚀 Ca: C3wPXv8dBto4DuwPmPgWi3hveY9KHgwZSfJt33sMpump #NVIDIA #memecoin #Solana #crypto https://t.co/b4oCT0853t https://t…",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-06T15:05:08Z"
+        },
         {
           "url": "https://x.com/itsmeflow18/status/2129592837553762594",
           "author": "itsmeflow18",
@@ -91,14 +91,6 @@
           "likes": 1,
           "reposts": 0,
           "created_at": "2026-12-06T15:04:33Z"
-        },
-        {
-          "url": "https://x.com/itsmeflow18/status/2129592985067114675",
-          "author": "itsmeflow18",
-          "text": "$NVIDIA 3.55x+ 🚀🔥 $24.5K → $87K MC 👀 🔥 Join the VIP group for more early calls! 🔒🚀 Ca: C3wPXv8dBto4DuwPmPgWi3hveY9KHgwZSfJt33sMpump #NVIDIA #memecoin #Solana #crypto https://t.co/b4oCT0853t https://t…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-06T15:05:08Z"
         }
       ]
     },
@@ -106,11 +98,11 @@
       "symbol": "BANANA",
       "mint": null,
       "mentions": 2,
-      "mentions_prev": 0,
-      "velocity": 2.0,
+      "mentions_prev": 2,
+      "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-06T15:01:05Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/rockinrioARG/status/2129592709488808335",
@@ -134,11 +126,11 @@
       "symbol": "ORION",
       "mint": "J1pJaqLDdwZQgauEuRMagr97B4CGK4mqczcRN93PKR7q",
       "mentions": 2,
-      "mentions_prev": 0,
-      "velocity": 2.0,
+      "mentions_prev": 2,
+      "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-06T15:02:02Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/Moonkey_gem/status/2129592398372065670",
@@ -159,14 +151,54 @@
       ]
     },
     {
-      "symbol": "QXM",
+      "symbol": "PINU",
       "mint": null,
       "mentions": 1,
       "mentions_prev": 0,
       "velocity": 1.0,
+      "engagement": 2,
+      "first_seen_at": "2026-12-06T15:06:12Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/quantveil/status/2129593253032849858",
+          "author": "quantveil",
+          "text": "$19.60 → $176.14 on one solana memecoin btc -30% this week. fear & greed at 2. one fomo wallet still did 9x. all UTC, dec 6: > 05:00: Viktor0801 buys $Pinu. $19.60 at $6.39K mc > 05:02: sells half fo…",
+          "likes": 2,
+          "reposts": 0,
+          "created_at": "2026-12-06T15:06:12Z"
+        }
+      ]
+    },
+    {
+      "symbol": "PMC",
+      "mint": "GviMXQYgpdkTZJix1WDUxyhx8z8BoTMGfwWMis27pump",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 1,
+      "first_seen_at": "2026-12-06T15:06:52Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/dyt5050/status/2129593421664796844",
+          "author": "dyt5050",
+          "text": "📊 Entered $PMC at a $15K MC, positioning early ahead of wider market exposure. Early entry, strong potential. 🚀 CA: GviMXQYgpdkTZJix1WDUxyhx8z8BoTMGfwWMis27pump #Solana #Memecoin #Degen https://t.co/…",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-06T15:06:52Z"
+        }
+      ]
+    },
+    {
+      "symbol": "QXM",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 1,
+      "velocity": 1.0,
       "engagement": 1,
       "first_seen_at": "2026-12-06T15:04:46Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/dyt5050/status/2129592891958042758",
@@ -182,11 +214,11 @@
       "symbol": "VEXA",
       "mint": null,
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 1,
       "first_seen_at": "2026-12-06T15:02:01Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/an_ta7/status/2129592201768247605",
@@ -202,11 +234,11 @@
       "symbol": "GROKIA",
       "mint": null,
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 1,
       "first_seen_at": "2026-12-06T15:02:01Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/an_ta7/status/2129592201768247605",
@@ -222,11 +254,11 @@
       "symbol": "CLAUDIA",
       "mint": null,
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 1,
       "first_seen_at": "2026-12-06T15:02:01Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/an_ta7/status/2129592201768247605",
@@ -242,11 +274,11 @@
       "symbol": "OPCAT",
       "mint": null,
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 1,
       "first_seen_at": "2026-12-06T15:05:33Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/EtchydotFun/status/2129593090490904938",
@@ -262,11 +294,11 @@
       "symbol": "UNKN",
       "mint": "H2xZNz84xkWYzJFpijvdpcekT27B3j2rVBmcqmVTBAGS",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-06T15:05:36Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/stillmanpaidsol/status/2129593104584065056",
@@ -282,11 +314,11 @@
       "symbol": "POLYBEAR",
       "mint": "CFNunHXyEyAMn5VBHfgh4iUuePCdeuCc2rTG8Ppopump",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-06T15:04:34Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/Bruna_meme0/status/2129592841588334865",
@@ -299,62 +331,142 @@
       ]
     },
     {
-      "symbol": "ACR",
+      "symbol": "ETHEREUM",
       "mint": null,
       "mentions": 1,
       "mentions_prev": 0,
       "velocity": 1.0,
       "engagement": 0,
-      "first_seen_at": "2026-12-06T15:00:36Z",
+      "first_seen_at": "2026-12-06T15:03:37Z",
       "is_new": true,
       "sample_posts": [
         {
-          "url": "https://x.com/moonsniperid/status/2129591846976524371",
-          "author": "moonsniperid",
-          "text": "🚀 Top 24h gainer on MoonSniper: $ACR +2,523,360% ⛓ Solana · 🎯 Snipe Score 79/100 🔗 Link in bio #memecoin #Solana https://t.co/smr3oMyXsu",
+          "url": "https://x.com/HPOS10IHatchery/status/2129592605004403130",
+          "author": "HPOS10IHatchery",
+          "text": "Hatchery field report · Day 69 🥚 Two milestones this week. Hatchery holders have now been paid over half a million ethereum:0x72e4f9f808c49a2a61de9c5896298920dc4eeea9, and the Hatchery's biggest coin…",
           "likes": 0,
           "reposts": 0,
-          "created_at": "2026-12-06T15:00:36Z"
+          "created_at": "2026-12-06T15:03:37Z"
         }
       ]
     },
     {
-      "symbol": "PQSB",
-      "mint": "HgxcLkijvfGmUzinUiLUWLGKSF85zXmazztftC92pump",
+      "symbol": "BOCCA",
+      "mint": null,
       "mentions": 1,
       "mentions_prev": 0,
       "velocity": 1.0,
       "engagement": 0,
-      "first_seen_at": "2026-12-06T15:00:30Z",
+      "first_seen_at": "2026-12-06T15:03:37Z",
       "is_new": true,
       "sample_posts": [
         {
-          "url": "https://x.com/TwingoR2/status/2129591821525201225",
-          "author": "TwingoR2",
-          "text": "📊 $PQSB | $1K → $72K MC | 72X Momentum remains strong. $PQSB has pushed its market cap to $72K, up 72X from its $1K starting point. More Solana market opportunities in our VIP Telegram — link in bio.…",
+          "url": "https://x.com/HPOS10IHatchery/status/2129592605004403130",
+          "author": "HPOS10IHatchery",
+          "text": "Hatchery field report · Day 69 🥚 Two milestones this week. Hatchery holders have now been paid over half a million ethereum:0x72e4f9f808c49a2a61de9c5896298920dc4eeea9, and the Hatchery's biggest coin…",
           "likes": 0,
           "reposts": 0,
-          "created_at": "2026-12-06T15:00:30Z"
+          "created_at": "2026-12-06T15:03:37Z"
         }
       ]
     },
     {
-      "symbol": "MEMESTONK",
-      "mint": "CqsfiKuJmC3TFFgM4uN3frQ6cphP2TMP5yXUbHpipump",
+      "symbol": "PHIGHT",
+      "mint": null,
       "mentions": 1,
       "mentions_prev": 0,
       "velocity": 1.0,
       "engagement": 0,
-      "first_seen_at": "2026-12-06T15:00:24Z",
+      "first_seen_at": "2026-12-06T15:03:37Z",
       "is_new": true,
       "sample_posts": [
         {
-          "url": "https://x.com/JanoskianSwe1/status/2129591795617042798",
-          "author": "JanoskianSwe1",
-          "text": "$MEMESTONK delivered a strong run! 📈 Entry MCAP: $23K Peak MCAP: $4.3M 🚀 A great move from the early levels. DM for the next Alpha call. Ca: CqsfiKuJmC3TFFgM4uN3frQ6cphP2TMP5yXUbHpipump #solana #meme…",
+          "url": "https://x.com/HPOS10IHatchery/status/2129592605004403130",
+          "author": "HPOS10IHatchery",
+          "text": "Hatchery field report · Day 69 🥚 Two milestones this week. Hatchery holders have now been paid over half a million ethereum:0x72e4f9f808c49a2a61de9c5896298920dc4eeea9, and the Hatchery's biggest coin…",
           "likes": 0,
           "reposts": 0,
-          "created_at": "2026-12-06T15:00:24Z"
+          "created_at": "2026-12-06T15:03:37Z"
+        }
+      ]
+    },
+    {
+      "symbol": "RETAIN",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-06T15:03:37Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/HPOS10IHatchery/status/2129592605004403130",
+          "author": "HPOS10IHatchery",
+          "text": "Hatchery field report · Day 69 🥚 Two milestones this week. Hatchery holders have now been paid over half a million ethereum:0x72e4f9f808c49a2a61de9c5896298920dc4eeea9, and the Hatchery's biggest coin…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-06T15:03:37Z"
+        }
+      ]
+    },
+    {
+      "symbol": "FISHING",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-06T15:03:37Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/HPOS10IHatchery/status/2129592605004403130",
+          "author": "HPOS10IHatchery",
+          "text": "Hatchery field report · Day 69 🥚 Two milestones this week. Hatchery holders have now been paid over half a million ethereum:0x72e4f9f808c49a2a61de9c5896298920dc4eeea9, and the Hatchery's biggest coin…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-06T15:03:37Z"
+        }
+      ]
+    },
+    {
+      "symbol": "CARBONARA",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-06T15:03:37Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/HPOS10IHatchery/status/2129592605004403130",
+          "author": "HPOS10IHatchery",
+          "text": "Hatchery field report · Day 69 🥚 Two milestones this week. Hatchery holders have now been paid over half a million ethereum:0x72e4f9f808c49a2a61de9c5896298920dc4eeea9, and the Hatchery's biggest coin…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-06T15:03:37Z"
+        }
+      ]
+    },
+    {
+      "symbol": "PAINTPAD",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-06T15:03:37Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/HPOS10IHatchery/status/2129592605004403130",
+          "author": "HPOS10IHatchery",
+          "text": "Hatchery field report · Day 69 🥚 Two milestones this week. Hatchery holders have now been paid over half a million ethereum:0x72e4f9f808c49a2a61de9c5896298920dc4eeea9, and the Hatchery's biggest coin…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-06T15:03:37Z"
         }
       ]
     },
@@ -362,11 +474,11 @@
       "symbol": "CLAVICULAR",
       "mint": null,
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-06T15:01:03Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/PeepRadars/status/2129591956997124424",
@@ -377,23 +489,71 @@
           "created_at": "2026-12-06T15:01:03Z"
         }
       ]
+    },
+    {
+      "symbol": "TOWL",
+      "mint": "E3rsobwwG2KPNb2byVju4QFKmAJicCeCyLFECfrppump",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-06T15:06:02Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/SolanaMemesScan/status/2129593214470680706",
+          "author": "SolanaMemesScan",
+          "text": "🚨 CTO SIGNAL 🟢 MIGRATED Token: owlintowel Ticker: $TOWL Route: Pump Fun → pump_amm ATH MC: $31.3K Liq: $7.3K Holders: 316 CTO: ✅ DEX Updated: ✅ Burn: 100% CA: E3rsobwwG2KPNb2byVju4QFKmAJicCeCyLFECfrp…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-06T15:06:02Z"
+        }
+      ]
+    },
+    {
+      "symbol": "BNUT",
+      "mint": "8AhqLbqkZwTdk4FhDtc4hME1nSxT3waXC6bdnH7tpump",
+      "mentions": 2,
+      "mentions_prev": 4,
+      "velocity": 0.5,
+      "engagement": 0,
+      "first_seen_at": "2026-12-06T15:00:38Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/AlphaWhaleCT/status/2129592468983177300",
+          "author": "AlphaWhaleCT",
+          "text": "$BNUT 4.37x+ 🚀🔥 $19K → $83K MC 👀 Ca: 8AhqLbqkZwTdk4FhDtc4hME1nSxT3waXC6bdnH7tpump #BNUT #memecoin #Solana #crypto https://t.co/U6Vkw2m4wO https://t.co/BvIHMIeosa",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-06T15:03:05Z"
+        },
+        {
+          "url": "https://x.com/11_theanalyst/status/2129592168209608980",
+          "author": "11_theanalyst",
+          "text": "$BNUT 📊 $23K → $53K MC 🔥 2.3X move! 🚀💎 Low caps move FAST! Don’t miss the next one! 👀 🚨 Early TG alerts DM NOW for access! 🤝 CA: 8AhqLbqkZwTdk4FhDtc4hME1nSxT3waXC6bdnH7tpump #PumpFun #Solana #Crypto…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-06T15:01:53Z"
+        }
+      ]
     }
   ],
   "topics": [
     {
-      "phrase": "BLIP",
-      "mentions": 6,
-      "sample_post_url": "https://x.com/clebers1984/status/2129593044735238624"
+      "phrase": "Degen",
+      "mentions": 8,
+      "sample_post_url": "https://x.com/dyt5050/status/2129593421664796844"
     },
     {
-      "phrase": "Degen",
+      "phrase": "BLIP",
       "mentions": 6,
-      "sample_post_url": "https://x.com/clebers1984/status/2129593044735238624"
+      "sample_post_url": "https://x.com/clebers1984/status/2129593408620552232"
     },
     {
       "phrase": "CryptoAlpha",
       "mentions": 4,
-      "sample_post_url": "https://x.com/clebers1984/status/2129593044735238624"
+      "sample_post_url": "https://x.com/clebers1984/status/2129593408620552232"
     },
     {
       "phrase": "bbvipks5",
@@ -401,24 +561,19 @@
       "sample_post_url": "https://x.com/Bruna_meme0/status/2129592963520971079"
     },
     {
-      "phrase": "BNUT",
-      "mentions": 3,
-      "sample_post_url": "https://x.com/AlphaWhaleCT/status/2129592468983177300"
-    },
-    {
       "phrase": "pumpfun",
       "mentions": 2,
       "sample_post_url": "https://x.com/11_theanalyst/status/2129592168209608980"
     },
     {
+      "phrase": "PQSB",
+      "mentions": 2,
+      "sample_post_url": "https://x.com/AlphaWhaleCT/status/2129593379663049213"
+    },
+    {
       "phrase": "NVIDIA",
       "mentions": 2,
       "sample_post_url": "https://x.com/itsmeflow18/status/2129592985067114675"
-    },
-    {
-      "phrase": "TronEcoStar",
-      "mentions": 2,
-      "sample_post_url": "https://x.com/SlimMaxOnChain/status/2129591945672728752"
     },
     {
       "phrase": "LowCaps",
@@ -429,6 +584,21 @@
       "phrase": "memecoins1000x",
       "mentions": 1,
       "sample_post_url": "https://x.com/11_theanalyst/status/2129592168209608980"
+    },
+    {
+      "phrase": "MOTH",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/mothsolpump/status/2129593434537127991"
+    },
+    {
+      "phrase": "solana memecoin",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/quantveil/status/2129593253032849858"
+    },
+    {
+      "phrase": "BNUT",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/AlphaWhaleCT/status/2129592468983177300"
     },
     {
       "phrase": "Solanamemecoin",
@@ -451,17 +621,48 @@
       "sample_post_url": "https://x.com/an_ta7/status/2129592201768247605"
     },
     {
-      "phrase": "bbvpicks4",
+      "phrase": "HarryPotterObamaSonic10inu",
       "mentions": 1,
-      "sample_post_url": "https://x.com/clebers1984/status/2129591888495669387"
+      "sample_post_url": "https://x.com/HPOS10IHatchery/status/2129592605004403130"
     },
     {
-      "phrase": "Alpha",
+      "phrase": "bonding curve",
       "mentions": 1,
-      "sample_post_url": "https://x.com/TwingoR2/status/2129591821525201225"
+      "sample_post_url": "https://x.com/HPOS10IHatchery/status/2129592605004403130"
+    },
+    {
+      "phrase": "BlackMint",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/BlackMintApp/status/2129591895110135926"
+    },
+    {
+      "phrase": "AI",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/BlackMintApp/status/2129591895110135926"
     }
   ],
   "new_launches": [
+    {
+      "symbol": "PMC",
+      "mint": "GviMXQYgpdkTZJix1WDUxyhx8z8BoTMGfwWMis27pump",
+      "post_url": "https://x.com/dyt5050/status/2129593421664796844",
+      "author": "dyt5050",
+      "created_at": "2026-12-06T15:06:52Z"
+    },
+    {
+      "symbol": "TOWL",
+      "mint": "E3rsobwwG2KPNb2byVju4QFKmAJicCeCyLFECfrppump",
+      "post_url": "https://x.com/SolanaMemesScan/status/2129593214470680706",
+      "author": "SolanaMemesScan",
+      "created_at": "2026-12-06T15:06:02Z"
+    },
+    {
+      "symbol": "PQSB",
+      "mint": "HgxcLkijvfGmUzinUiLUWLGKSF85zXmazztftC92pump",
+      "post_url": "https://x.com/AlphaWhaleCT/status/2129593138645705081",
+      "author": "AlphaWhaleCT",
+      "created_at": "2026-12-06T15:05:44Z"
+    },
     {
       "symbol": "POLYBEAR",
       "mint": "CFNunHXyEyAMn5VBHfgh4iUuePCdeuCc2rTG8Ppopump",
@@ -493,23 +694,9 @@
     {
       "symbol": "BNUT",
       "mint": "8AhqLbqkZwTdk4FhDtc4hME1nSxT3waXC6bdnH7tpump",
-      "post_url": "https://x.com/AlphaWhaleCT/status/2129591854182326619",
-      "author": "AlphaWhaleCT",
-      "created_at": "2026-12-06T15:00:38Z"
-    },
-    {
-      "symbol": "PQSB",
-      "mint": "HgxcLkijvfGmUzinUiLUWLGKSF85zXmazztftC92pump",
-      "post_url": "https://x.com/TwingoR2/status/2129591821525201225",
-      "author": "TwingoR2",
-      "created_at": "2026-12-06T15:00:30Z"
-    },
-    {
-      "symbol": "MEMESTONK",
-      "mint": "CqsfiKuJmC3TFFgM4uN3frQ6cphP2TMP5yXUbHpipump",
-      "post_url": "https://x.com/JanoskianSwe1/status/2129591795617042798",
-      "author": "JanoskianSwe1",
-      "created_at": "2026-12-06T15:00:24Z"
+      "post_url": "https://x.com/11_theanalyst/status/2129592168209608980",
+      "author": "11_theanalyst",
+      "created_at": "2026-12-06T15:01:53Z"
     }
   ]
 }
