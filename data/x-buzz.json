@@ -1,7 +1,120 @@
 {
-  "updated_at": "2026-12-06T04:33:13Z",
+  "updated_at": "2026-12-06T04:40:07Z",
   "window_minutes": 5,
-  "tickers": [],
-  "topics": [],
-  "new_launches": []
+  "tickers": [
+    {
+      "symbol": "PMC",
+      "mint": "GviMXQYgpdkTZJix1WDUxyhx8z8BoTMGfwWMis27pump",
+      "mentions": 8,
+      "mentions_prev": 0,
+      "velocity": 8.0,
+      "engagement": 7,
+      "first_seen_at": "2026-12-06T04:34:20Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/CipherEdgeCalls/status/2129435203580125529",
+          "author": "CipherEdgeCalls",
+          "text": "$PMC 50x+ 🚀🔥 $24K MC → $1.2M MC 👀 🔥 Join the VIP group for more early calls! 🔒🚀 Ca: GviMXQYgpdkTZJix1WDUxyhx8z8BoTMGfwWMis27pump #PMC #memecoin #Solana #crypto https://t.co/VvJXNRBRf3 https://t.co/ah…",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-06T04:38:10Z"
+        },
+        {
+          "url": "https://x.com/CipherEdgeCalls/status/2129435108331360501",
+          "author": "CipherEdgeCalls",
+          "text": "$PMC 45.83x+ 🚀🔥 $24K MC → $1.1M MC 👀 🔥 Join the VIP group for more early calls! 🔒🚀 Ca: GviMXQYgpdkTZJix1WDUxyhx8z8BoTMGfwWMis27pump #PMC #memecoin #Solana #crypto https://t.co/u4F4eoecO4 https://t.co…",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-06T04:37:47Z"
+        },
+        {
+          "url": "https://x.com/CipherEdgeCalls/status/2129434906333737168",
+          "author": "CipherEdgeCalls",
+          "text": "$PMC 41.67x+ 🚀🔥 $24K MC → $1M MC 👀 🔥 Join the VIP group for more early calls! 🔒🚀 Ca: GviMXQYgpdkTZJix1WDUxyhx8z8BoTMGfwWMis27pump #PMC #memecoin #Solana #crypto https://t.co/XbNNLIdnTr https://t.co/a…",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-06T04:36:59Z"
+        }
+      ]
+    },
+    {
+      "symbol": "JESUS",
+      "mint": "C6TSRDSBkptF1hGWkW5ATbPMpLBn73BAChKiTzyKpump",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-06T04:38:05Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/solme_bot/status/2129435185624080548",
+          "author": "solme_bot",
+          "text": "🤝 CONSENSUS SIGNAL on #Solana Two Solme brains agree on this one 🪙 $JESUS · So Did Jesus ⭐ Solme score: 70/100 💰 Market cap: 27.9K 💧 Liquidity: 9.8K 📋 CA: C6TSRDSBkptF1hGWkW5ATbPMpLBn73BAChKiTzyKpump…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-06T04:38:05Z"
+        }
+      ]
+    },
+    {
+      "symbol": "BLEP",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-06T04:37:18Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/sol_prof1/status/2129434986298187796",
+          "author": "sol_prof1",
+          "text": "💰Token : $Blep 📊Entry: $13k 📈Peak: $241k 🔥Gain: 18.5x Profit No hype — just early calls, sharp entries, serious profits and solid insider info Dm for the invite link to my Alpha telegram Channel now…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-06T04:37:18Z"
+        }
+      ]
+    }
+  ],
+  "topics": [
+    {
+      "phrase": "PMC",
+      "mentions": 8,
+      "sample_post_url": "https://x.com/CipherEdgeCalls/status/2129435296068759866"
+    },
+    {
+      "phrase": "Jesus",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/solme_bot/status/2129435185624080548"
+    },
+    {
+      "phrase": "pumpfun",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/solme_bot/status/2129435185624080548"
+    },
+    {
+      "phrase": "cryptoTrading",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/sol_prof1/status/2129434986298187796"
+    }
+  ],
+  "new_launches": [
+    {
+      "symbol": "JESUS",
+      "mint": "C6TSRDSBkptF1hGWkW5ATbPMpLBn73BAChKiTzyKpump",
+      "post_url": "https://x.com/solme_bot/status/2129435185624080548",
+      "author": "solme_bot",
+      "created_at": "2026-12-06T04:38:05Z"
+    },
+    {
+      "symbol": "PMC",
+      "mint": "GviMXQYgpdkTZJix1WDUxyhx8z8BoTMGfwWMis27pump",
+      "post_url": "https://x.com/CipherEdgeCalls/status/2129434240714416180",
+      "author": "CipherEdgeCalls",
+      "created_at": "2026-12-06T04:34:20Z"
+    }
+  ]
 }
