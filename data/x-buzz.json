@@ -1,7 +1,147 @@
 {
-  "updated_at": "2026-12-07T01:35:59Z",
+  "updated_at": "2026-12-07T01:38:43Z",
   "window_minutes": 5,
-  "tickers": [],
-  "topics": [],
-  "new_launches": []
+  "tickers": [
+    {
+      "symbol": "PUMP",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 10,
+      "first_seen_at": "2026-12-07T01:35:08Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/ansem/status/2129751532040016046",
+          "author": "ansem",
+          "text": "@drewvento LIL $PUMP MEMECOIN HE KEEP CLAIMING THE FEES https://t.co/QB9uhH9G0f",
+          "likes": 8,
+          "reposts": 2,
+          "created_at": "2026-12-07T01:35:08Z"
+        }
+      ]
+    },
+    {
+      "symbol": "XMAS",
+      "mint": "7ACq9bgHPCT33TWC6yaxLX5CfNQBbFachy9xKD7Spump",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 1,
+      "first_seen_at": "2026-12-07T01:36:23Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/justdream/status/2129751846692499786",
+          "author": "justdream",
+          "text": "Did some digging 🔍 Since mid-November, roughly 670 Christmas tokens have launched on Solana. About 650 of them are already dead or stuck. 💀 Only about 18 are holding real market caps with real liquid…",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-07T01:36:23Z"
+        }
+      ]
+    },
+    {
+      "symbol": "RUDOLPH",
+      "mint": "7ACq9bgHPCT33TWC6yaxLX5CfNQBbFachy9xKD7Spump",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 1,
+      "first_seen_at": "2026-12-07T01:36:23Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/justdream/status/2129751846692499786",
+          "author": "justdream",
+          "text": "Did some digging 🔍 Since mid-November, roughly 670 Christmas tokens have launched on Solana. About 650 of them are already dead or stuck. 💀 Only about 18 are holding real market caps with real liquid…",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-07T01:36:23Z"
+        }
+      ]
+    },
+    {
+      "symbol": "SINGULARITY",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-07T01:33:33Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/popmemecoin/status/2129751134340349987",
+          "author": "popmemecoin",
+          "text": "🚨 Trending DEX Twitter Alpha Alert! $Singularity (@search) is surging on Robinhood with strong social momentum! CA: 0xBe47487792A49ea724De8c178757cf2AD30ca666 📈 24h Change: +2117.0% | Market Cap: $12…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-07T01:33:33Z"
+        }
+      ]
+    }
+  ],
+  "topics": [
+    {
+      "phrase": "pumpfun",
+      "mentions": 2,
+      "sample_post_url": "https://x.com/younweb3/status/2129751759216066878"
+    },
+    {
+      "phrase": "Robinhood",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/popmemecoin/status/2129751134340349987"
+    },
+    {
+      "phrase": "DexScreener",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/popmemecoin/status/2129751134340349987"
+    },
+    {
+      "phrase": "TwitterAlpha",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/popmemecoin/status/2129751134340349987"
+    },
+    {
+      "phrase": "InsidePredict",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/popmemecoin/status/2129751134340349987"
+    },
+    {
+      "phrase": "RWA",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/Revix_Analytics/status/2129751937075782017"
+    },
+    {
+      "phrase": "Tokenization",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/Revix_Analytics/status/2129751937075782017"
+    },
+    {
+      "phrase": "TokenizedStocks",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/Revix_Analytics/status/2129751937075782017"
+    },
+    {
+      "phrase": "NotFinancialAdvice",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/Revix_Analytics/status/2129751937075782017"
+    },
+    {
+      "phrase": "contract address",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/Revix_Analytics/status/2129751937075782017"
+    }
+  ],
+  "new_launches": [
+    {
+      "symbol": "XMAS",
+      "mint": "7ACq9bgHPCT33TWC6yaxLX5CfNQBbFachy9xKD7Spump",
+      "post_url": "https://x.com/justdream/status/2129751846692499786",
+      "author": "justdream",
+      "created_at": "2026-12-07T01:36:23Z"
+    }
+  ]
 }
