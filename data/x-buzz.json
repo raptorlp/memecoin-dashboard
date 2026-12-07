@@ -1,16 +1,100 @@
 {
-  "updated_at": "2026-12-07T00:43:46Z",
+  "updated_at": "2026-12-07T00:46:12Z",
   "window_minutes": 5,
   "tickers": [
+    {
+      "symbol": "QRBTC",
+      "mint": "DfXxGVgxPz2gLP4cya65bLNRVC2WSBXsGCeRYYiDpump",
+      "mentions": 2,
+      "mentions_prev": 1,
+      "velocity": 2.0,
+      "engagement": 1,
+      "first_seen_at": "2026-12-07T00:43:12Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/MemeRaider67a/status/2129738461842129155",
+          "author": "MemeRaider67a",
+          "text": "🚀 $qrBTC — $24K MC! $qrBTC was first introduced to my private TG community at just $24K market cap! 👀🔥 Another early Solana project on the radar. Keeping a close watch on how it develops. 📈 💎 Want ac…",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-07T00:43:12Z"
+        },
+        {
+          "url": "https://x.com/MemeRaider67a/status/2129738861781647464",
+          "author": "MemeRaider67a",
+          "text": "🚀 $qrBTC — 54.17X+ FROM MY EARLY CALL! 🔥 Called at just $24K MC, and $qrBTC delivered an incredible 54.17X move! 📈💰 Early entry. Massive momentum. Another standout Solana call! 👀 💎 Want more early op…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-07T00:44:47Z"
+        }
+      ]
+    },
+    {
+      "symbol": "NVIDIA",
+      "mint": "C3wPXv8dBto4DuwPmPgWi3hveY9KHgwZSfJt33sMpump",
+      "mentions": 2,
+      "mentions_prev": 1,
+      "velocity": 2.0,
+      "engagement": 1,
+      "first_seen_at": "2026-12-07T00:43:29Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/gio_bioo/status/2129738532704895406",
+          "author": "gio_bioo",
+          "text": "$NVIDIA called around $24.5K MC Early entry shared with the community CA: C3wPXv8dBto4DuwPmPgWi3hveY9KHgwZSfJt33sMpump #NVIDIA #memecoin #Solana #crypto https://t.co/ioqiS7MIWu",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-07T00:43:29Z"
+        },
+        {
+          "url": "https://x.com/gio_bioo/status/2129738834145608060",
+          "author": "gio_bioo",
+          "text": "$NVIDIA 3.55x+ $24.5K → $87K MC Join the VIP group for more early calls! Ca: C3wPXv8dBto4DuwPmPgWi3hveY9KHgwZSfJt33sMpump #NVIDIA #memecoin #Solana #crypto https://t.co/kE7fjESeCK https://t.co/TS0GIx…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-07T00:44:41Z"
+        }
+      ]
+    },
+    {
+      "symbol": "GNOCCHI",
+      "mint": "7yvWTmLJjV7UXqaAK3csGYVAwNJj3LrZBU86Qk1Wpump",
+      "mentions": 2,
+      "mentions_prev": 0,
+      "velocity": 2.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-07T00:45:26Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/gio_bioo/status/2129739153164361876",
+          "author": "gio_bioo",
+          "text": "$GNOCCHI 20x+ $3K → $60K MC Join the VIP group for more early calls! Ca: 7yvWTmLJjV7UXqaAK3csGYVAwNJj3LrZBU86Qk1Wpump #GNOCCHI #memecoin #Solana #crypto https://t.co/4VHsLbbtfL https://t.co/69mnIwAEd7",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-07T00:45:57Z"
+        },
+        {
+          "url": "https://x.com/gio_bioo/status/2129739024848064622",
+          "author": "gio_bioo",
+          "text": "$GNOCCHI called around $3K MC Early entry shared with the community CA: 7yvWTmLJjV7UXqaAK3csGYVAwNJj3LrZBU86Qk1Wpump #GNOCCHI #memecoin #Solana #crypto https://t.co/kelW1QGmzJ",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-07T00:45:26Z"
+        }
+      ]
+    },
     {
       "symbol": "ORION",
       "mint": "J1pJaqLDdwZQgauEuRMagr97B4CGK4mqczcRN93PKR7q",
       "mentions": 4,
-      "mentions_prev": 0,
-      "velocity": 4.0,
+      "mentions_prev": 4,
+      "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-07T00:39:47Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/gio_bioo/status/2129738004050673967",
@@ -39,55 +123,27 @@
       ]
     },
     {
-      "symbol": "NYSE",
-      "mint": "FZn8YubMe7q8GKQGB4SKr4gPxYczi2v7asu4sxnWpump",
-      "mentions": 2,
-      "mentions_prev": 0,
-      "velocity": 2.0,
-      "engagement": 1,
-      "first_seen_at": "2026-12-07T00:37:29Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/gio_bioo/status/2129737020973126140",
-          "author": "gio_bioo",
-          "text": "$NYSE 16.56x+ Join the VIP group for more early calls! Ca: FZn8YubMe7q8GKQGB4SKr4gPxYczi2v7asu4sxnWpump #NYSE #memecoin #Solana #crypto https://t.co/fF8ZKqxES9 https://t.co/e9ZUcFBAcm",
-          "likes": 1,
-          "reposts": 0,
-          "created_at": "2026-12-07T00:37:29Z"
-        },
-        {
-          "url": "https://x.com/gio_bioo/status/2129737329770209581",
-          "author": "gio_bioo",
-          "text": "$NYSE 19.33x+ Join the VIP group for more early calls! Ca: FZn8YubMe7q8GKQGB4SKr4gPxYczi2v7asu4sxnWpump #NYSE #memecoin #Solana #crypto https://t.co/ygPvgy89WN https://t.co/e9ZUcFB2mO",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-07T00:38:42Z"
-        }
-      ]
-    },
-    {
       "symbol": "JTT",
-      "mint": "88kfwf5w2v2t8wYhp62WBMFXEMvt2ozDfMUxCQqFpump",
+      "mint": null,
       "mentions": 2,
-      "mentions_prev": 0,
-      "velocity": 2.0,
-      "engagement": 0,
+      "mentions_prev": 2,
+      "velocity": 1.0,
+      "engagement": 2,
       "first_seen_at": "2026-12-07T00:41:05Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/crypticwhale0/status/2129737994282348551",
           "author": "crypticwhale0",
-          "text": "🚀 BIG NEWS! $JTT IS GETTING READY FOR THE NEXT LEVEL! 🚀🔥 💎 $JTT – Early Gem to Watch! 📊 Market Cap: Under $2K (as claimed) 🎯 Potential: High-risk, high-reward opportunity 📈 Listing Target: DEX & CEX…",
-          "likes": 0,
+          "text": "🚀 BIG NEWS! $JTT IS GETTING READY FOR THE NEXT LEVEL! 🚀🔥 💎 $JTT – Early Gem to Watch! 📊 Market Cap: Under $2K (as claimed) 🎯 Potential: High-risk, high-reward opportunity 📈 Listing Target: DEX &amp;…",
+          "likes": 2,
           "reposts": 0,
           "created_at": "2026-12-07T00:41:21Z"
         },
         {
           "url": "https://x.com/CryptoShillerX_/status/2129737928016535591",
           "author": "CryptoShillerX_",
-          "text": "🚀 BIG NEWS! $JTT IS GETTING READY FOR THE NEXT LEVEL! 🚀🔥 💎 $JTT – Early Gem to Watch! 📊 Market Cap: Under $2K (as claimed) 🎯 Potential: High-risk, high-reward opportunity 📈 Listing Target: DEX & CEX…",
+          "text": "🚀 BIG NEWS! $JTT IS GETTING READY FOR THE NEXT LEVEL! 🚀🔥 💎 $JTT – Early Gem to Watch! 📊 Market Cap: Under $2K (as claimed) 🎯 Potential: High-risk, high-reward opportunity 📈 Listing Target: DEX &amp;…",
           "likes": 0,
           "reposts": 0,
           "created_at": "2026-12-07T00:41:05Z"
@@ -95,331 +151,11 @@
       ]
     },
     {
-      "symbol": "PUMP",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 10,
-      "first_seen_at": "2026-12-07T00:37:46Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/ansem/status/2129737095149228033",
-          "author": "ansem",
-          "text": "@lilpump THE DUMP ON YOUR $PUMP COIN IS BECAUSE SAHIL 1 CLIPPED HIS 12% @LILPUMP DONT SOLD HIS BAG, IM NOT EVEN SURE THAT HE HAVE A BAG BUT ONE THING IS SURE, HE JUST CLAIMED THE FEES OF HIS $PUMP TO…",
-          "likes": 7,
-          "reposts": 3,
-          "created_at": "2026-12-07T00:37:46Z"
-        }
-      ]
-    },
-    {
-      "symbol": "FORTHOOD",
-      "mint": "45w2GAeCqsexaWgbjaCMAUe8mgRHTxnyyLUK6NEwpump",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 2,
-      "first_seen_at": "2026-12-07T00:39:32Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/WAVE_CALLS12/status/2129737538659033088",
-          "author": "WAVE_CALLS12",
-          "text": "2.2x profit up on my call on $forthood Ca&gt; 45w2GAeCqsexaWgbjaCMAUe8mgRHTxnyyLUK6NEwpump #memecoin #solana #Degen https://t.co/8pdSS13jmt https://t.co/bZxB2aTMb2",
-          "likes": 2,
-          "reposts": 0,
-          "created_at": "2026-12-07T00:39:32Z"
-        }
-      ]
-    },
-    {
-      "symbol": "ASS",
-      "mint": "F9ZDgrLkYuFPbb4XEj87VrtjdwZf5WNpNH3NG2zVpump",
-      "mentions": 1,
-      "mentions_prev": 1,
-      "velocity": 1.0,
-      "engagement": 1,
-      "first_seen_at": "2026-12-07T00:36:42Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/TwingoR2/status/2129737083035979778",
-          "author": "TwingoR2",
-          "text": "🚨 NEW SOLANA WATCHLIST ALERT: $ASS AT $9.4K! The hunt for overlooked micro-caps continues! 🔎🔥 $ASS has landed on our watchlist at a $9.4K MC, and we're paying attention to how this one develops. Smal…",
-          "likes": 1,
-          "reposts": 0,
-          "created_at": "2026-12-07T00:37:43Z"
-        }
-      ]
-    },
-    {
-      "symbol": "NVIDIA",
-      "mint": "C3wPXv8dBto4DuwPmPgWi3hveY9KHgwZSfJt33sMpump",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-07T00:43:29Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/gio_bioo/status/2129738532704895406",
-          "author": "gio_bioo",
-          "text": "$NVIDIA called around $24.5K MC Early entry shared with the community CA: C3wPXv8dBto4DuwPmPgWi3hveY9KHgwZSfJt33sMpump #NVIDIA #memecoin #Solana #crypto https://t.co/ioqiS7MIWu",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-07T00:43:29Z"
-        }
-      ]
-    },
-    {
-      "symbol": "QRBTC",
-      "mint": "DfXxGVgxPz2gLP4cya65bLNRVC2WSBXsGCeRYYiDpump",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-07T00:43:12Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/MemeRaider67a/status/2129738461842129155",
-          "author": "MemeRaider67a",
-          "text": "🚀 $qrBTC — $24K MC! $qrBTC was first introduced to my private TG community at just $24K market cap! 👀🔥 Another early Solana project on the radar. Keeping a close watch on how it develops. 📈 💎 Want ac…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-07T00:43:12Z"
-        }
-      ]
-    },
-    {
-      "symbol": "PONS",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-07T00:40:58Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/AssetArena/status/2129737899541442751",
-          "author": "AssetArena",
-          "text": "🔥 Top 10 Trending #AssetArena #Robinhood 🔥 🥇 $PONS @ponsdotfamily Main launchpad token on Robinhood Chain with strong volume and infrastructure. 🥈 $CASHCAT @cashcat_token Iconic memecoin named after…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-07T00:40:58Z"
-        }
-      ]
-    },
-    {
-      "symbol": "CASHCAT",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-07T00:40:58Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/AssetArena/status/2129737899541442751",
-          "author": "AssetArena",
-          "text": "🔥 Top 10 Trending #AssetArena #Robinhood 🔥 🥇 $PONS @ponsdotfamily Main launchpad token on Robinhood Chain with strong volume and infrastructure. 🥈 $CASHCAT @cashcat_token Iconic memecoin named after…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-07T00:40:58Z"
-        }
-      ]
-    },
-    {
-      "symbol": "ORBIO",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-07T00:40:58Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/AssetArena/status/2129737899541442751",
-          "author": "AssetArena",
-          "text": "🔥 Top 10 Trending #AssetArena #Robinhood 🔥 🥇 $PONS @ponsdotfamily Main launchpad token on Robinhood Chain with strong volume and infrastructure. 🥈 $CASHCAT @cashcat_token Iconic memecoin named after…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-07T00:40:58Z"
-        }
-      ]
-    },
-    {
-      "symbol": "HOOKR",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-07T00:40:58Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/AssetArena/status/2129737899541442751",
-          "author": "AssetArena",
-          "text": "🔥 Top 10 Trending #AssetArena #Robinhood 🔥 🥇 $PONS @ponsdotfamily Main launchpad token on Robinhood Chain with strong volume and infrastructure. 🥈 $CASHCAT @cashcat_token Iconic memecoin named after…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-07T00:40:58Z"
-        }
-      ]
-    },
-    {
-      "symbol": "STONKBROKER",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-07T00:40:58Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/AssetArena/status/2129737899541442751",
-          "author": "AssetArena",
-          "text": "🔥 Top 10 Trending #AssetArena #Robinhood 🔥 🥇 $PONS @ponsdotfamily Main launchpad token on Robinhood Chain with strong volume and infrastructure. 🥈 $CASHCAT @cashcat_token Iconic memecoin named after…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-07T00:40:58Z"
-        }
-      ]
-    },
-    {
-      "symbol": "MEME",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-07T00:40:58Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/AssetArena/status/2129737899541442751",
-          "author": "AssetArena",
-          "text": "🔥 Top 10 Trending #AssetArena #Robinhood 🔥 🥇 $PONS @ponsdotfamily Main launchpad token on Robinhood Chain with strong volume and infrastructure. 🥈 $CASHCAT @cashcat_token Iconic memecoin named after…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-07T00:40:58Z"
-        }
-      ]
-    },
-    {
-      "symbol": "INDEX",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-07T00:40:58Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/AssetArena/status/2129737899541442751",
-          "author": "AssetArena",
-          "text": "🔥 Top 10 Trending #AssetArena #Robinhood 🔥 🥇 $PONS @ponsdotfamily Main launchpad token on Robinhood Chain with strong volume and infrastructure. 🥈 $CASHCAT @cashcat_token Iconic memecoin named after…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-07T00:40:58Z"
-        }
-      ]
-    },
-    {
-      "symbol": "AI",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-07T00:40:58Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/AssetArena/status/2129737899541442751",
-          "author": "AssetArena",
-          "text": "🔥 Top 10 Trending #AssetArena #Robinhood 🔥 🥇 $PONS @ponsdotfamily Main launchpad token on Robinhood Chain with strong volume and infrastructure. 🥈 $CASHCAT @cashcat_token Iconic memecoin named after…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-07T00:40:58Z"
-        }
-      ]
-    },
-    {
-      "symbol": "HMM",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-07T00:40:58Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/AssetArena/status/2129737899541442751",
-          "author": "AssetArena",
-          "text": "🔥 Top 10 Trending #AssetArena #Robinhood 🔥 🥇 $PONS @ponsdotfamily Main launchpad token on Robinhood Chain with strong volume and infrastructure. 🥈 $CASHCAT @cashcat_token Iconic memecoin named after…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-07T00:40:58Z"
-        }
-      ]
-    },
-    {
-      "symbol": "POOLZ",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-07T00:40:58Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/AssetArena/status/2129737899541442751",
-          "author": "AssetArena",
-          "text": "🔥 Top 10 Trending #AssetArena #Robinhood 🔥 🥇 $PONS @ponsdotfamily Main launchpad token on Robinhood Chain with strong volume and infrastructure. 🥈 $CASHCAT @cashcat_token Iconic memecoin named after…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-07T00:40:58Z"
-        }
-      ]
-    },
-    {
-      "symbol": "FORT",
-      "mint": "45w2GAeCqsexaWgbjaCMAUe8mgRHTxnyyLUK6NEwpump",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-07T00:39:17Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/SOLANACHAD009/status/2129737474817831043",
-          "author": "SOLANACHAD009",
-          "text": "2x profits up from my call on $FORT HOOD Ca&gt;&gt; 45w2GAeCqsexaWgbjaCMAUe8mgRHTxnyyLUK6NEwpump #solana #memecoin #Degen https://t.co/r03DseSnCN https://t.co/kt7NIQlQ7T",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-07T00:39:17Z"
-        }
-      ]
-    },
-    {
       "symbol": "IRL",
       "mint": "mgR1XByapRb8ZYbru6K48EHpkhyb9qmeqtDsomnpump",
       "mentions": 2,
-      "mentions_prev": 10,
-      "velocity": 0.2,
+      "mentions_prev": 2,
+      "velocity": 1.0,
       "engagement": 1,
       "first_seen_at": "2026-12-06T23:53:46Z",
       "is_new": false,
@@ -441,28 +177,278 @@
           "created_at": "2026-12-07T00:41:24Z"
         }
       ]
+    },
+    {
+      "symbol": "FORTHOOD",
+      "mint": "45w2GAeCqsexaWgbjaCMAUe8mgRHTxnyyLUK6NEwpump",
+      "mentions": 1,
+      "mentions_prev": 1,
+      "velocity": 1.0,
+      "engagement": 3,
+      "first_seen_at": "2026-12-07T00:39:32Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/WAVE_CALLS12/status/2129737538659033088",
+          "author": "WAVE_CALLS12",
+          "text": "2.2x profit up on my call on $forthood Ca&gt; 45w2GAeCqsexaWgbjaCMAUe8mgRHTxnyyLUK6NEwpump #memecoin #solana #Degen https://t.co/8pdSS13jmt https://t.co/bZxB2aTMb2",
+          "likes": 3,
+          "reposts": 0,
+          "created_at": "2026-12-07T00:39:32Z"
+        }
+      ]
+    },
+    {
+      "symbol": "PONS",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 1,
+      "velocity": 1.0,
+      "engagement": 1,
+      "first_seen_at": "2026-12-07T00:40:58Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/AssetArena/status/2129737899541442751",
+          "author": "AssetArena",
+          "text": "🔥 Top 10 Trending #AssetArena #Robinhood 🔥 🥇 $PONS @ponsdotfamily Main launchpad token on Robinhood Chain with strong volume and infrastructure. 🥈 $CASHCAT @cashcat_token Iconic memecoin named after…",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-07T00:40:58Z"
+        }
+      ]
+    },
+    {
+      "symbol": "CASHCAT",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 1,
+      "velocity": 1.0,
+      "engagement": 1,
+      "first_seen_at": "2026-12-07T00:40:58Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/AssetArena/status/2129737899541442751",
+          "author": "AssetArena",
+          "text": "🔥 Top 10 Trending #AssetArena #Robinhood 🔥 🥇 $PONS @ponsdotfamily Main launchpad token on Robinhood Chain with strong volume and infrastructure. 🥈 $CASHCAT @cashcat_token Iconic memecoin named after…",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-07T00:40:58Z"
+        }
+      ]
+    },
+    {
+      "symbol": "ORBIO",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 1,
+      "velocity": 1.0,
+      "engagement": 1,
+      "first_seen_at": "2026-12-07T00:40:58Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/AssetArena/status/2129737899541442751",
+          "author": "AssetArena",
+          "text": "🔥 Top 10 Trending #AssetArena #Robinhood 🔥 🥇 $PONS @ponsdotfamily Main launchpad token on Robinhood Chain with strong volume and infrastructure. 🥈 $CASHCAT @cashcat_token Iconic memecoin named after…",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-07T00:40:58Z"
+        }
+      ]
+    },
+    {
+      "symbol": "HOOKR",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 1,
+      "velocity": 1.0,
+      "engagement": 1,
+      "first_seen_at": "2026-12-07T00:40:58Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/AssetArena/status/2129737899541442751",
+          "author": "AssetArena",
+          "text": "🔥 Top 10 Trending #AssetArena #Robinhood 🔥 🥇 $PONS @ponsdotfamily Main launchpad token on Robinhood Chain with strong volume and infrastructure. 🥈 $CASHCAT @cashcat_token Iconic memecoin named after…",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-07T00:40:58Z"
+        }
+      ]
+    },
+    {
+      "symbol": "STONKBROKER",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 1,
+      "velocity": 1.0,
+      "engagement": 1,
+      "first_seen_at": "2026-12-07T00:40:58Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/AssetArena/status/2129737899541442751",
+          "author": "AssetArena",
+          "text": "🔥 Top 10 Trending #AssetArena #Robinhood 🔥 🥇 $PONS @ponsdotfamily Main launchpad token on Robinhood Chain with strong volume and infrastructure. 🥈 $CASHCAT @cashcat_token Iconic memecoin named after…",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-07T00:40:58Z"
+        }
+      ]
+    },
+    {
+      "symbol": "MEME",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 1,
+      "velocity": 1.0,
+      "engagement": 1,
+      "first_seen_at": "2026-12-07T00:40:58Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/AssetArena/status/2129737899541442751",
+          "author": "AssetArena",
+          "text": "🔥 Top 10 Trending #AssetArena #Robinhood 🔥 🥇 $PONS @ponsdotfamily Main launchpad token on Robinhood Chain with strong volume and infrastructure. 🥈 $CASHCAT @cashcat_token Iconic memecoin named after…",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-07T00:40:58Z"
+        }
+      ]
+    },
+    {
+      "symbol": "INDEX",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 1,
+      "velocity": 1.0,
+      "engagement": 1,
+      "first_seen_at": "2026-12-07T00:40:58Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/AssetArena/status/2129737899541442751",
+          "author": "AssetArena",
+          "text": "🔥 Top 10 Trending #AssetArena #Robinhood 🔥 🥇 $PONS @ponsdotfamily Main launchpad token on Robinhood Chain with strong volume and infrastructure. 🥈 $CASHCAT @cashcat_token Iconic memecoin named after…",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-07T00:40:58Z"
+        }
+      ]
+    },
+    {
+      "symbol": "AI",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 1,
+      "velocity": 1.0,
+      "engagement": 1,
+      "first_seen_at": "2026-12-07T00:40:58Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/AssetArena/status/2129737899541442751",
+          "author": "AssetArena",
+          "text": "🔥 Top 10 Trending #AssetArena #Robinhood 🔥 🥇 $PONS @ponsdotfamily Main launchpad token on Robinhood Chain with strong volume and infrastructure. 🥈 $CASHCAT @cashcat_token Iconic memecoin named after…",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-07T00:40:58Z"
+        }
+      ]
+    },
+    {
+      "symbol": "HMM",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 1,
+      "velocity": 1.0,
+      "engagement": 1,
+      "first_seen_at": "2026-12-07T00:40:58Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/AssetArena/status/2129737899541442751",
+          "author": "AssetArena",
+          "text": "🔥 Top 10 Trending #AssetArena #Robinhood 🔥 🥇 $PONS @ponsdotfamily Main launchpad token on Robinhood Chain with strong volume and infrastructure. 🥈 $CASHCAT @cashcat_token Iconic memecoin named after…",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-07T00:40:58Z"
+        }
+      ]
+    },
+    {
+      "symbol": "POOLZ",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 1,
+      "velocity": 1.0,
+      "engagement": 1,
+      "first_seen_at": "2026-12-07T00:40:58Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/AssetArena/status/2129737899541442751",
+          "author": "AssetArena",
+          "text": "🔥 Top 10 Trending #AssetArena #Robinhood 🔥 🥇 $PONS @ponsdotfamily Main launchpad token on Robinhood Chain with strong volume and infrastructure. 🥈 $CASHCAT @cashcat_token Iconic memecoin named after…",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-07T00:40:58Z"
+        }
+      ]
+    },
+    {
+      "symbol": "CLAVICULAR",
+      "mint": "CXa1YCCaWf1MMpeA5xmfh7jXQxghzveoZZoFCDdGpump",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-07T00:45:06Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/gio_bioo/status/2129738940626166048",
+          "author": "gio_bioo",
+          "text": "$Clavicular called around $7K MC Early entry shared with the community CA: CXa1YCCaWf1MMpeA5xmfh7jXQxghzveoZZoFCDdGpump #Clavicular #memecoin #Solana #crypto https://t.co/4s7SWX9852",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-07T00:45:06Z"
+        }
+      ]
+    },
+    {
+      "symbol": "FORT",
+      "mint": "45w2GAeCqsexaWgbjaCMAUe8mgRHTxnyyLUK6NEwpump",
+      "mentions": 1,
+      "mentions_prev": 1,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-07T00:39:17Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/SOLANACHAD009/status/2129737474817831043",
+          "author": "SOLANACHAD009",
+          "text": "2x profits up from my call on $FORT HOOD Ca&gt;&gt; 45w2GAeCqsexaWgbjaCMAUe8mgRHTxnyyLUK6NEwpump #solana #memecoin #Degen https://t.co/r03DseSnCN https://t.co/kt7NIQlQ7T",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-07T00:39:17Z"
+        }
+      ]
     }
   ],
   "topics": [
     {
       "phrase": "Degen",
-      "mentions": 10,
+      "mentions": 8,
       "sample_post_url": "https://x.com/MemeRaider67a/status/2129738461842129155"
     },
     {
       "phrase": "CryptoAlpha",
-      "mentions": 5,
-      "sample_post_url": "https://x.com/MemeRaider67a/status/2129738461842129155"
-    },
-    {
-      "phrase": "CryptoCommunity",
-      "mentions": 4,
-      "sample_post_url": "https://x.com/crypticwhale0/status/2129737994282348551"
-    },
-    {
-      "phrase": "pumpfun",
-      "mentions": 4,
-      "sample_post_url": "https://x.com/crypticwhale0/status/2129737994282348551"
+      "mentions": 6,
+      "sample_post_url": "https://x.com/MemeRaider67a/status/2129738861781647464"
     },
     {
       "phrase": "Orion",
@@ -470,29 +456,19 @@
       "sample_post_url": "https://x.com/gio_bioo/status/2129738004050673967"
     },
     {
-      "phrase": "JTT",
+      "phrase": "GNOCCHI",
       "mentions": 2,
-      "sample_post_url": "https://x.com/crypticwhale0/status/2129737994282348551"
+      "sample_post_url": "https://x.com/gio_bioo/status/2129739153164361876"
     },
     {
-      "phrase": "CryptoGem",
+      "phrase": "qrBTC",
       "mentions": 2,
-      "sample_post_url": "https://x.com/crypticwhale0/status/2129737994282348551"
+      "sample_post_url": "https://x.com/MemeRaider67a/status/2129738861781647464"
     },
     {
-      "phrase": "CEX",
+      "phrase": "NVIDIA",
       "mentions": 2,
-      "sample_post_url": "https://x.com/crypticwhale0/status/2129737994282348551"
-    },
-    {
-      "phrase": "LowMC",
-      "mentions": 2,
-      "sample_post_url": "https://x.com/crypticwhale0/status/2129737994282348551"
-    },
-    {
-      "phrase": "contract address",
-      "mentions": 2,
-      "sample_post_url": "https://x.com/crypticwhale0/status/2129737994282348551"
+      "sample_post_url": "https://x.com/gio_bioo/status/2129738834145608060"
     },
     {
       "phrase": "IRL",
@@ -500,19 +476,19 @@
       "sample_post_url": "https://x.com/MemeRaider67a/status/2129738010551791938"
     },
     {
-      "phrase": "NYSE",
-      "mentions": 2,
-      "sample_post_url": "https://x.com/gio_bioo/status/2129737329770209581"
+      "phrase": "Clavicular",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/gio_bioo/status/2129738940626166048"
     },
     {
-      "phrase": "NVIDIA",
+      "phrase": "SolanaMemecoins",
       "mentions": 1,
-      "sample_post_url": "https://x.com/gio_bioo/status/2129738532704895406"
+      "sample_post_url": "https://x.com/MemeRaider67a/status/2129738861781647464"
     },
     {
-      "phrase": "qrBTC",
+      "phrase": "CryptoCommunity",
       "mentions": 1,
-      "sample_post_url": "https://x.com/MemeRaider67a/status/2129738461842129155"
+      "sample_post_url": "https://x.com/ElSica_/status/2129738169675554963"
     },
     {
       "phrase": "AssetArena",
@@ -530,17 +506,26 @@
       "sample_post_url": "https://x.com/ElSica_/status/2129737862514168199"
     },
     {
-      "phrase": "SolanaGems",
+      "phrase": "pumpfun",
       "mentions": 1,
-      "sample_post_url": "https://x.com/TwingoR2/status/2129737083035979778"
-    },
-    {
-      "phrase": "ASS",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/TwingoR2/status/2129737083035979778"
+      "sample_post_url": "https://x.com/realsolbro/status/2129737851990614398"
     }
   ],
   "new_launches": [
+    {
+      "symbol": "GNOCCHI",
+      "mint": "7yvWTmLJjV7UXqaAK3csGYVAwNJj3LrZBU86Qk1Wpump",
+      "post_url": "https://x.com/gio_bioo/status/2129739024848064622",
+      "author": "gio_bioo",
+      "created_at": "2026-12-07T00:45:26Z"
+    },
+    {
+      "symbol": "CLAVICULAR",
+      "mint": "CXa1YCCaWf1MMpeA5xmfh7jXQxghzveoZZoFCDdGpump",
+      "post_url": "https://x.com/gio_bioo/status/2129738940626166048",
+      "author": "gio_bioo",
+      "created_at": "2026-12-07T00:45:06Z"
+    },
     {
       "symbol": "NVIDIA",
       "mint": "C3wPXv8dBto4DuwPmPgWi3hveY9KHgwZSfJt33sMpump",
@@ -557,20 +542,6 @@
     },
     {
       "symbol": null,
-      "mint": "HRkM5uKdaAWgmS4cvWb5hficY5Pi7sSMzgiasf4Cpump",
-      "post_url": "https://x.com/_rise/status/2129738334369145098",
-      "author": "_rise",
-      "created_at": "2026-12-07T00:42:42Z"
-    },
-    {
-      "symbol": "JTT",
-      "mint": "88kfwf5w2v2t8wYhp62WBMFXEMvt2ozDfMUxCQqFpump",
-      "post_url": "https://x.com/CryptoShillerX_/status/2129737928016535591",
-      "author": "CryptoShillerX_",
-      "created_at": "2026-12-07T00:41:05Z"
-    },
-    {
-      "symbol": null,
       "mint": "DwG2ggYUAfjzct7cAJwZ2DszJF38btb9sHYf4bvWpump",
       "post_url": "https://x.com/ElSica_/status/2129737862514168199",
       "author": "ElSica_",
@@ -584,32 +555,11 @@
       "created_at": "2026-12-07T00:39:48Z"
     },
     {
-      "symbol": null,
+      "symbol": "FORT",
       "mint": "45w2GAeCqsexaWgbjaCMAUe8mgRHTxnyyLUK6NEwpump",
-      "post_url": "https://x.com/WAVE_CALLS12/status/2129737398976119149",
-      "author": "WAVE_CALLS12",
-      "created_at": "2026-12-07T00:38:59Z"
-    },
-    {
-      "symbol": null,
-      "mint": "CM65K38bqGePYkNQBjGRRDYMhyxgh9xTQg2HPQTFpump",
-      "post_url": "https://x.com/pois_dev/status/2129737216616222962",
-      "author": "pois_dev",
-      "created_at": "2026-12-07T00:38:15Z"
-    },
-    {
-      "symbol": "ASS",
-      "mint": "F9ZDgrLkYuFPbb4XEj87VrtjdwZf5WNpNH3NG2zVpump",
-      "post_url": "https://x.com/TwingoR2/status/2129737083035979778",
-      "author": "TwingoR2",
-      "created_at": "2026-12-07T00:37:43Z"
-    },
-    {
-      "symbol": "NYSE",
-      "mint": "FZn8YubMe7q8GKQGB4SKr4gPxYczi2v7asu4sxnWpump",
-      "post_url": "https://x.com/gio_bioo/status/2129737020973126140",
-      "author": "gio_bioo",
-      "created_at": "2026-12-07T00:37:29Z"
+      "post_url": "https://x.com/SOLANACHAD009/status/2129737474817831043",
+      "author": "SOLANACHAD009",
+      "created_at": "2026-12-07T00:39:17Z"
     }
   ]
 }
