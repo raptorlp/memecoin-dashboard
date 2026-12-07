@@ -1,52 +1,16 @@
 {
-  "updated_at": "2026-12-07T23:12:30Z",
+  "updated_at": "2026-12-07T23:16:50Z",
   "window_minutes": 5,
   "tickers": [
-    {
-      "symbol": "AXOLOTL",
-      "mint": null,
-      "mentions": 3,
-      "mentions_prev": 0,
-      "velocity": 3.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-07T23:08:33Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/21Huncho_sol/status/2130077205921140794",
-          "author": "21Huncho_sol",
-          "text": "$AXOLOTL is printing nicely on my Alpha TG Big congrats to Team Alpha #Solana #memecoin #CryptoTrading https://t.co/pTynSnGWrS https://t.co/aN5B5S8S0I",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-07T23:09:15Z"
-        },
-        {
-          "url": "https://x.com/Kinscaller/status/2130077173285621778",
-          "author": "Kinscaller",
-          "text": "3X on $AXOLOTL CA #Solana #SolanaMemecoins #Memecoin #bbvipks5 https://t.co/7BL1221q9K https://t.co/QD1R3Hmdck",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-07T23:09:07Z"
-        },
-        {
-          "url": "https://x.com/21Huncho_sol/status/2130077030335001059",
-          "author": "21Huncho_sol",
-          "text": "💎 Aped $AXOLOTL at $11k mcap → currently $57k mcap in my alpha TG That’s a solid 5.1x gain 🚀🚀 📩 DM if you want to join my alpha TG 🔥📉 ⛓️ #Solana #memecoin #CryptoTrading https://t.co/l0TL3l34V0",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-07T23:08:33Z"
-        }
-      ]
-    },
     {
       "symbol": "NOSTRA",
       "mint": null,
       "mentions": 2,
-      "mentions_prev": 0,
-      "velocity": 2.0,
+      "mentions_prev": 2,
+      "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-07T23:10:55Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/majorrngm/status/2130077858370359799",
@@ -67,55 +31,143 @@
       ]
     },
     {
-      "symbol": "QTC",
-      "mint": null,
+      "symbol": "PUMP",
+      "mint": "J2Zqriuz47uXd2uiCq9PvduwgfCJhujiiSujKLNipump",
       "mentions": 1,
-      "mentions_prev": 1,
+      "mentions_prev": 0,
       "velocity": 1.0,
       "engagement": 0,
-      "first_seen_at": "2026-12-07T23:07:09Z",
-      "is_new": false,
+      "first_seen_at": "2026-12-07T23:14:36Z",
+      "is_new": true,
       "sample_posts": [
         {
-          "url": "https://x.com/AlexWinfield13/status/2130076676717461989",
-          "author": "AlexWinfield13",
-          "text": "Quantum-safe money isn't a someday idea anymore. quantus:native is live. - It's live @QuantusNetwork mainnet launched Sept 9, 2026. QTC is the native coin, with a fixed 21M supply cap. It was built o…",
+          "url": "https://x.com/PumpDeckTabs/status/2130078553987535347",
+          "author": "PumpDeckTabs",
+          "text": "An agent for the pumpfun busywork. Sign in, edit profiles, follow, comment, post callouts, read fees. Buy, sell, launch and send are refused in code, so it never moves your funds. $PUMP CA: J2Zqriuz4…",
           "likes": 0,
           "reposts": 0,
-          "created_at": "2026-12-07T23:07:09Z"
+          "created_at": "2026-12-07T23:14:36Z"
         }
       ]
     },
     {
-      "symbol": "UHLUHL",
-      "mint": "Aqs9QNc6ic8412izXUjftVHxVGVeLUGJYwnQB4pnpump",
+      "symbol": "PAPERHAND",
+      "mint": "68cjoAuqGUMC7Kx8mPX9dwLVKG3oAFHzhRKenKFqpump",
       "mentions": 1,
-      "mentions_prev": 1,
+      "mentions_prev": 0,
       "velocity": 1.0,
       "engagement": 0,
-      "first_seen_at": "2026-12-07T23:07:22Z",
-      "is_new": false,
+      "first_seen_at": "2026-12-07T23:13:43Z",
+      "is_new": true,
       "sample_posts": [
         {
-          "url": "https://x.com/SolanaMemesScan/status/2130076732157739411",
-          "author": "SolanaMemesScan",
-          "text": "Pump migration: $UHLUHL (uhluhluhluhlyuhl) just hit the AMM. Sitting at $1.56K MC with $8.57 liquidity and 29 holders. Mint is renounced and LP shows locked. CA below if you're tracking it: Aqs9QNc6i…",
+          "url": "https://x.com/dex_kolwatcher/status/2130078329659359553",
+          "author": "dex_kolwatcher",
+          "text": "Detect PAID DEXScreener: $PAPERHAND 👇 PUMPFUN SOLANA CA: 68cjoAuqGUMC7Kx8mPX9dwLVKG3oAFHzhRKenKFqpump VolumeBuy 24H: $6,265 | VolumSell 24H: $4,239 Liquid: $0 | MC: $7,607 Check Chart Buy 👉 https://t…",
           "likes": 0,
           "reposts": 0,
-          "created_at": "2026-12-07T23:07:22Z"
+          "created_at": "2026-12-07T23:13:43Z"
+        }
+      ]
+    },
+    {
+      "symbol": "WAPILOT",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-07T23:16:38Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/soukithedog/status/2130079062601166974",
+          "author": "soukithedog",
+          "text": "Captain Souki has a bot problem 🐕✈️🤖 Prove you're human: write WAWAPILOT + today's date on paper and post it in our Telegram 📝 Real crew only for the drop 👉 https://t.co/wix4yTmpPQ $WAPILOT #Solana #…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-07T23:16:38Z"
+        }
+      ]
+    },
+    {
+      "symbol": "FUD",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-07T23:13:08Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/FUDtheDuck/status/2130078184586510388",
+          "author": "FUDtheDuck",
+          "text": "Napoleon had an army, I have a bunch of financially unstable ducks with baguettes and absolutely no supervision Europe should be concerned 🦆🥖 $FUD #Memecoin #Memecoins #Solana #PumpFun #Crypto https:…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-07T23:13:08Z"
+        }
+      ]
+    },
+    {
+      "symbol": "BITJESUS",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-07T23:14:00Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/PeepRadars/status/2130078400211505586",
+          "author": "PeepRadars",
+          "text": "🟢 $BitJesus ·j5dK — BitJesus 💰 5 smart wallets just bought · Solana 🩸 Smart Money · −$92 30d ❔ Smart Money ❔ Smart Money +2 more 📊 MCap $7K · Price $6.86e-6 📈 24h +101% · Vol $14K 👥 early buyers: 9 h…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-07T23:14:00Z"
+        }
+      ]
+    },
+    {
+      "symbol": "PFORGE",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-07T23:16:29Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/GenyaSol/status/2130079028459778349",
+          "author": "GenyaSol",
+          "text": "I don't like posting screenshots or conversations here on X, but I received this screenshot from another $PFORGE holder and I was very sad. Seriously, the @planet_forgecom team has been working hard…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-07T23:16:29Z"
         }
       ]
     },
     {
       "symbol": "WASHINGTON",
       "mint": "43vt1SjwiUQrcqCS7ypVx4Lysp7vtnVbHiNVECwppump",
-      "mentions": 7,
-      "mentions_prev": 8,
-      "velocity": 0.88,
-      "engagement": 3,
+      "mentions": 4,
+      "mentions_prev": 7,
+      "velocity": 0.57,
+      "engagement": 4,
       "first_seen_at": "2026-12-07T22:51:42Z",
       "is_new": false,
       "sample_posts": [
+        {
+          "url": "https://x.com/ElSica_/status/2130078963351343223",
+          "author": "ElSica_",
+          "text": "$WASHINGTON — $10K MC 🇺🇸🚀 A new Solana project to research, with potential worth investigating. Smart entries start with proper research, not blind chasing. Keep your risk management in check. Want a…",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-07T23:16:14Z"
+        },
         {
           "url": "https://x.com/solvexis_gems/status/2130077730662211656",
           "author": "solvexis_gems",
@@ -131,96 +183,82 @@
           "likes": 1,
           "reposts": 0,
           "created_at": "2026-12-07T23:10:53Z"
-        },
-        {
-          "url": "https://x.com/solvexis_gems/status/2130077506862457276",
-          "author": "solvexis_gems",
-          "text": "Entry on $Washington CA&gt; 43vt1SjwiUQrcqCS7ypVx4Lysp7vtnVbHiNVECwppump #bbvipks5 #memecoin #Solana #BTC https://t.co/qRZ0LSkz90",
-          "likes": 1,
-          "reposts": 0,
-          "created_at": "2026-12-07T23:10:27Z"
         }
       ]
     }
   ],
   "topics": [
     {
+      "phrase": "solana memecoin",
+      "mentions": 10,
+      "sample_post_url": "https://x.com/belemradio/status/2130078929071337938"
+    },
+    {
+      "phrase": "CryptoAlpha",
+      "mentions": 9,
+      "sample_post_url": "https://x.com/ElSica_/status/2130078963351343223"
+    },
+    {
       "phrase": "pumpfun",
       "mentions": 7,
-      "sample_post_url": "https://x.com/besiktaspokemon/status/2130077771330171097"
+      "sample_post_url": "https://x.com/PumpDeckTabs/status/2130078553987535347"
     },
     {
       "phrase": "contract address",
       "mentions": 6,
-      "sample_post_url": "https://x.com/MemeSniper_0/status/2130077954084319439"
-    },
-    {
-      "phrase": "solana memecoin",
-      "mentions": 5,
-      "sample_post_url": "https://x.com/MemeSniper_0/status/2130077954084319439"
+      "sample_post_url": "https://x.com/clebers1984/status/2130078891595252191"
     },
     {
       "phrase": "bbvipks5",
       "mentions": 5,
-      "sample_post_url": "https://x.com/solvexis_gems/status/2130077730662211656"
+      "sample_post_url": "https://x.com/soldex_crypt0/status/2130078506809696608"
     },
     {
-      "phrase": "fomo",
+      "phrase": "Degen",
       "mentions": 4,
-      "sample_post_url": "https://x.com/majorrngm/status/2130077858370359799"
+      "sample_post_url": "https://x.com/ElSica_/status/2130078963351343223"
     },
     {
       "phrase": "SolanaMemecoins",
-      "mentions": 4,
-      "sample_post_url": "https://x.com/apx_gmso2l/status/2130077409005453621"
+      "mentions": 3,
+      "sample_post_url": "https://x.com/belemradio/status/2130078929071337938"
     },
     {
-      "phrase": "CryptoAlpha",
+      "phrase": "fomo",
       "mentions": 2,
-      "sample_post_url": "https://x.com/AlphaPulsevw/status/2130077484959858957"
+      "sample_post_url": "https://x.com/majorrngm/status/2130077858370359799"
     },
     {
-      "phrase": "CryptoTrading",
-      "mentions": 2,
-      "sample_post_url": "https://x.com/21Huncho_sol/status/2130077205921140794"
-    },
-    {
-      "phrase": "LowCaps",
+      "phrase": "bbvpicks4",
       "mentions": 1,
-      "sample_post_url": "https://x.com/JHOANKARLLOS/status/2130076870372983236"
+      "sample_post_url": "https://x.com/ElSica_/status/2130078963351343223"
     },
     {
-      "phrase": "memecoins1000x",
+      "phrase": "memecoin1000x",
       "mentions": 1,
-      "sample_post_url": "https://x.com/JHOANKARLLOS/status/2130076870372983236"
+      "sample_post_url": "https://x.com/soldex_crypt0/status/2130078506809696608"
     },
     {
       "phrase": "BTCm",
       "mentions": 1,
       "sample_post_url": "https://x.com/solvexis_gems/status/2130077730662211656"
-    },
-    {
-      "phrase": "Degen",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/apx_gmso2l/status/2130077181229371532"
-    },
-    {
-      "phrase": "bbvpicks4",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/apx_gmso2l/status/2130077181229371532"
-    },
-    {
-      "phrase": "alpha",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/Alph_gems/status/2130077073469272203"
-    },
-    {
-      "phrase": "memecoin1000x",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/Alph_gems/status/2130077073469272203"
     }
   ],
   "new_launches": [
+    {
+      "symbol": "PUMP",
+      "mint": "J2Zqriuz47uXd2uiCq9PvduwgfCJhujiiSujKLNipump",
+      "post_url": "https://x.com/PumpDeckTabs/status/2130078553987535347",
+      "author": "PumpDeckTabs",
+      "created_at": "2026-12-07T23:14:36Z"
+    },
+    {
+      "symbol": "PAPERHAND",
+      "mint": "68cjoAuqGUMC7Kx8mPX9dwLVKG3oAFHzhRKenKFqpump",
+      "post_url": "https://x.com/dex_kolwatcher/status/2130078329659359553",
+      "author": "dex_kolwatcher",
+      "created_at": "2026-12-07T23:13:43Z"
+    },
     {
       "symbol": "WASHINGTON",
       "mint": "43vt1SjwiUQrcqCS7ypVx4Lysp7vtnVbHiNVECwppump",
@@ -231,16 +269,9 @@
     {
       "symbol": null,
       "mint": "3Ct2shiQ5qBrvN2ufhzCdbaKDtA8Yo6Q9DkghUj8pump",
-      "post_url": "https://x.com/apx_gmso2l/status/2130077181229371532",
+      "post_url": "https://x.com/apx_gmso2l/status/2130077409005453621",
       "author": "apx_gmso2l",
-      "created_at": "2026-12-07T23:09:09Z"
-    },
-    {
-      "symbol": "UHLUHL",
-      "mint": "Aqs9QNc6ic8412izXUjftVHxVGVeLUGJYwnQB4pnpump",
-      "post_url": "https://x.com/SolanaMemesScan/status/2130076732157739411",
-      "author": "SolanaMemesScan",
-      "created_at": "2026-12-07T23:07:22Z"
+      "created_at": "2026-12-07T23:10:03Z"
     }
   ]
 }
