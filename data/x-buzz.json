@@ -1,16 +1,460 @@
 {
-  "updated_at": "2026-12-08T20:45:07Z",
+  "updated_at": "2026-12-08T20:47:09Z",
   "window_minutes": 5,
   "tickers": [
     {
+      "symbol": "JIM",
+      "mint": "seih88PkJUA1mi1KbqJpzKujmaDPsmomBDW5iqr4udn",
+      "mentions": 2,
+      "mentions_prev": 1,
+      "velocity": 2.0,
+      "engagement": 2,
+      "first_seen_at": "2026-12-08T20:08:01Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Sol_masteri/status/2130403394988728416",
+          "author": "Sol_masteri",
+          "text": "🚀 $JIM | 28.5X EXPLOSION! $13K → $371K MC 🔥 JIM has surged from $13K to $371K market cap — a massive 28.5X move from the initial call! 📲 Follow for fresh alpha, calls & MC updates. Join TG — LINK IN…",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-08T20:45:25Z"
+        },
+        {
+          "url": "https://x.com/Sol_masteri/status/2130403236771168395",
+          "author": "Sol_masteri",
+          "text": "⚡ $JIM | FRESH CALL! 🎯 Starting at $13K MC — adding this one to the watchlist. Let's see what the next move brings! 📲 Follow for fresh alpha, calls &amp; MC updates. Join TG — LINK IN BIO! CA: \"seih8…",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-08T20:44:47Z"
+        }
+      ]
+    },
+    {
+      "symbol": "SATS",
+      "mint": "DZmXWwSuzxfCw7WFVT4V2WqUYeFogYnbnYKiru7JETCH",
+      "mentions": 6,
+      "mentions_prev": 4,
+      "velocity": 1.5,
+      "engagement": 4,
+      "first_seen_at": "2026-12-08T20:33:54Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Strong69107/status/2130403552527024273",
+          "author": "Strong69107",
+          "text": "🔥 $SATS — $88K MC 👀 From $40K → $88K MC on the early call. 🚀📈 Momentum is building, and I’m keeping a close eye on the next moves. 📩 DM “JOIN” FOR VIP ACCESS 🔗 TG: https://t.co/6KlAQ5M4KK CA: DZmXWwS…",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-08T20:46:02Z"
+        },
+        {
+          "url": "https://x.com/Strong69107/status/2130403344267239673",
+          "author": "Strong69107",
+          "text": "Watch your entry on $Sats $40k MC Ca&gt; DZmXWwSuzxfCw7WFVT4V2WqUYeFogYnbnYKiru7JETCH #Solana #Memecoin https://t.co/lCUEjSUGlT",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-08T20:45:12Z"
+        },
+        {
+          "url": "https://x.com/Kinscaller/status/2130403112984756621",
+          "author": "Kinscaller",
+          "text": "8X on $SATS CA DZmXWwSuzxfCw7WFVT4V2WqUYeFogYnbnYKiru7JETCH #Solana #SolanaMemecoins #Memecoin #bbvipks5 https://t.co/CmBzX04dNF https://t.co/UI5NVJus7a",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-08T20:44:17Z"
+        }
+      ]
+    },
+    {
+      "symbol": "SATINU",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 5,
+      "first_seen_at": "2026-12-08T20:44:59Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/_bolivian/status/2130403287933575387",
+          "author": "_bolivian",
+          "text": "Trench recap: Monday, Dec 7 Clavicular went after Coinbase, a server host tied to a big slice of Solana stake went dark amid hack reports, and one https://t.co/ngTzUIxsHF runner vanished in 15 minute…",
+          "likes": 5,
+          "reposts": 0,
+          "created_at": "2026-12-08T20:44:59Z"
+        }
+      ]
+    },
+    {
+      "symbol": "POPPY",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 5,
+      "first_seen_at": "2026-12-08T20:44:59Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/_bolivian/status/2130403287933575387",
+          "author": "_bolivian",
+          "text": "Trench recap: Monday, Dec 7 Clavicular went after Coinbase, a server host tied to a big slice of Solana stake went dark amid hack reports, and one https://t.co/ngTzUIxsHF runner vanished in 15 minute…",
+          "likes": 5,
+          "reposts": 0,
+          "created_at": "2026-12-08T20:44:59Z"
+        }
+      ]
+    },
+    {
+      "symbol": "SANTAHAT",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 5,
+      "first_seen_at": "2026-12-08T20:44:59Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/_bolivian/status/2130403287933575387",
+          "author": "_bolivian",
+          "text": "Trench recap: Monday, Dec 7 Clavicular went after Coinbase, a server host tied to a big slice of Solana stake went dark amid hack reports, and one https://t.co/ngTzUIxsHF runner vanished in 15 minute…",
+          "likes": 5,
+          "reposts": 0,
+          "created_at": "2026-12-08T20:44:59Z"
+        }
+      ]
+    },
+    {
+      "symbol": "MIM",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 5,
+      "first_seen_at": "2026-12-08T20:44:59Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/_bolivian/status/2130403287933575387",
+          "author": "_bolivian",
+          "text": "Trench recap: Monday, Dec 7 Clavicular went after Coinbase, a server host tied to a big slice of Solana stake went dark amid hack reports, and one https://t.co/ngTzUIxsHF runner vanished in 15 minute…",
+          "likes": 5,
+          "reposts": 0,
+          "created_at": "2026-12-08T20:44:59Z"
+        }
+      ]
+    },
+    {
+      "symbol": "STRK",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 5,
+      "first_seen_at": "2026-12-08T20:44:59Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/_bolivian/status/2130403287933575387",
+          "author": "_bolivian",
+          "text": "Trench recap: Monday, Dec 7 Clavicular went after Coinbase, a server host tied to a big slice of Solana stake went dark amid hack reports, and one https://t.co/ngTzUIxsHF runner vanished in 15 minute…",
+          "likes": 5,
+          "reposts": 0,
+          "created_at": "2026-12-08T20:44:59Z"
+        }
+      ]
+    },
+    {
+      "symbol": "GFRAPPE",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 1,
+      "velocity": 1.0,
+      "engagement": 4,
+      "first_seen_at": "2026-12-08T20:43:13Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/GreekFrappeSOL/status/2130402845295886827",
+          "author": "GreekFrappeSOL",
+          "text": "https://t.co/xJJ6NMISa4 TAKE NOTES, GUYS! 📝☕ This is how you make a proper Greek frappe! 🇬🇷 Even Zeus approves. ⚡ Join Olympus: https://t.co/ripILTlSFX NO STRESS. JUST FRAPPE. $GFRAPPE #GreekFrappe #…",
+          "likes": 2,
+          "reposts": 2,
+          "created_at": "2026-12-08T20:43:13Z"
+        }
+      ]
+    },
+    {
+      "symbol": "ANSEM",
+      "mint": "9PR7nCP9DpcUotnDPVLUBUZKu5WAYkwrCUx9wDnSpump",
+      "mentions": 1,
+      "mentions_prev": 1,
+      "velocity": 1.0,
+      "engagement": 1,
+      "first_seen_at": "2026-12-08T20:43:30Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/WhisprNews/status/2130402912991936931",
+          "author": "WhisprNews",
+          "text": "📈 Ganadores de hoy en la categoría #memecoins (08-12-2026) Comedian solana:9PR7nCP9DpcUotnDPVLUBUZKu5WAYkwrCUx9wDnSpump +24.25% (@ban_comedian) The Black Bull $ANSEM +22.88% (@BlackBullSol) ApeCoin $…",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-08T20:43:30Z"
+        }
+      ]
+    },
+    {
+      "symbol": "APE",
+      "mint": "9PR7nCP9DpcUotnDPVLUBUZKu5WAYkwrCUx9wDnSpump",
+      "mentions": 1,
+      "mentions_prev": 1,
+      "velocity": 1.0,
+      "engagement": 1,
+      "first_seen_at": "2026-12-08T20:43:30Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/WhisprNews/status/2130402912991936931",
+          "author": "WhisprNews",
+          "text": "📈 Ganadores de hoy en la categoría #memecoins (08-12-2026) Comedian solana:9PR7nCP9DpcUotnDPVLUBUZKu5WAYkwrCUx9wDnSpump +24.25% (@ban_comedian) The Black Bull $ANSEM +22.88% (@BlackBullSol) ApeCoin $…",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-08T20:43:30Z"
+        }
+      ]
+    },
+    {
+      "symbol": "ACT",
+      "mint": "9PR7nCP9DpcUotnDPVLUBUZKu5WAYkwrCUx9wDnSpump",
+      "mentions": 1,
+      "mentions_prev": 1,
+      "velocity": 1.0,
+      "engagement": 1,
+      "first_seen_at": "2026-12-08T20:43:30Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/WhisprNews/status/2130402912991936931",
+          "author": "WhisprNews",
+          "text": "📈 Ganadores de hoy en la categoría #memecoins (08-12-2026) Comedian solana:9PR7nCP9DpcUotnDPVLUBUZKu5WAYkwrCUx9wDnSpump +24.25% (@ban_comedian) The Black Bull $ANSEM +22.88% (@BlackBullSol) ApeCoin $…",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-08T20:43:30Z"
+        }
+      ]
+    },
+    {
+      "symbol": "MARSCOIN",
+      "mint": "9PR7nCP9DpcUotnDPVLUBUZKu5WAYkwrCUx9wDnSpump",
+      "mentions": 1,
+      "mentions_prev": 1,
+      "velocity": 1.0,
+      "engagement": 1,
+      "first_seen_at": "2026-12-08T20:43:30Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/WhisprNews/status/2130402912991936931",
+          "author": "WhisprNews",
+          "text": "📈 Ganadores de hoy en la categoría #memecoins (08-12-2026) Comedian solana:9PR7nCP9DpcUotnDPVLUBUZKu5WAYkwrCUx9wDnSpump +24.25% (@ban_comedian) The Black Bull $ANSEM +22.88% (@BlackBullSol) ApeCoin $…",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-08T20:43:30Z"
+        }
+      ]
+    },
+    {
+      "symbol": "MEME",
+      "mint": "9PR7nCP9DpcUotnDPVLUBUZKu5WAYkwrCUx9wDnSpump",
+      "mentions": 1,
+      "mentions_prev": 1,
+      "velocity": 1.0,
+      "engagement": 1,
+      "first_seen_at": "2026-12-08T20:43:30Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/WhisprNews/status/2130402912991936931",
+          "author": "WhisprNews",
+          "text": "📈 Ganadores de hoy en la categoría #memecoins (08-12-2026) Comedian solana:9PR7nCP9DpcUotnDPVLUBUZKu5WAYkwrCUx9wDnSpump +24.25% (@ban_comedian) The Black Bull $ANSEM +22.88% (@BlackBullSol) ApeCoin $…",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-08T20:43:30Z"
+        }
+      ]
+    },
+    {
+      "symbol": "ANSEMCAT",
+      "mint": "9PR7nCP9DpcUotnDPVLUBUZKu5WAYkwrCUx9wDnSpump",
+      "mentions": 1,
+      "mentions_prev": 1,
+      "velocity": 1.0,
+      "engagement": 1,
+      "first_seen_at": "2026-12-08T20:43:30Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/WhisprNews/status/2130402912991936931",
+          "author": "WhisprNews",
+          "text": "📈 Ganadores de hoy en la categoría #memecoins (08-12-2026) Comedian solana:9PR7nCP9DpcUotnDPVLUBUZKu5WAYkwrCUx9wDnSpump +24.25% (@ban_comedian) The Black Bull $ANSEM +22.88% (@BlackBullSol) ApeCoin $…",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-08T20:43:30Z"
+        }
+      ]
+    },
+    {
+      "symbol": "PEP",
+      "mint": "9PR7nCP9DpcUotnDPVLUBUZKu5WAYkwrCUx9wDnSpump",
+      "mentions": 1,
+      "mentions_prev": 1,
+      "velocity": 1.0,
+      "engagement": 1,
+      "first_seen_at": "2026-12-08T20:43:30Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/WhisprNews/status/2130402912991936931",
+          "author": "WhisprNews",
+          "text": "📈 Ganadores de hoy en la categoría #memecoins (08-12-2026) Comedian solana:9PR7nCP9DpcUotnDPVLUBUZKu5WAYkwrCUx9wDnSpump +24.25% (@ban_comedian) The Black Bull $ANSEM +22.88% (@BlackBullSol) ApeCoin $…",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-08T20:43:30Z"
+        }
+      ]
+    },
+    {
+      "symbol": "STARKA",
+      "mint": "4BnHuLWf31ZfdhDp1zR3RTkrbeVQfLg6Qbud9tCqpump",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-08T20:46:37Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Starkavault/status/2130403700728349148",
+          "author": "Starkavault",
+          "text": "$STARKA is live on @Pumpfun! CA: 4BnHuLWf31ZfdhDp1zR3RTkrbeVQfLg6Qbud9tCqpump Introducing private vaults for @solana traders using @Starknet https://t.co/ajiVzxkXRk",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-08T20:46:37Z"
+        }
+      ]
+    },
+    {
+      "symbol": "CLAUDIA",
+      "mint": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
+      "mentions": 1,
+      "mentions_prev": 1,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-08T20:42:08Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Solwhale1000X/status/2130403777802899512",
+          "author": "Solwhale1000X",
+          "text": "2,800X 🚀🔥 from my $CLAUDIA call. Called early. Momentum went CRAZY. 📈💰 CA: 2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM #Solana #SolanaMemecoins #Memecoin https://t.co/fI7iFq7bVT https://t.co/goRWCwe…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-08T20:46:56Z"
+        }
+      ]
+    },
+    {
+      "symbol": "SMASH",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-08T20:46:07Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/SMASH_Cash_/status/2130403573640966526",
+          "author": "SMASH_Cash_",
+          "text": "🔨 BREAK GLASS IN CASE OF RED CANDLES. SOL at $200? We remember. One hammer. One chart. One last chance to smash it. $SMASH — COMING SOON ON SOLANA. #SMASH #Solana #PumpFun #Memecoin",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-08T20:46:07Z"
+        }
+      ]
+    },
+    {
+      "symbol": "CATGANG",
+      "mint": "aHhXCJ4dUzmjPE8kMPh3XoMXsmfYyEoMiDtvYogpump",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-08T20:46:04Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Rocafonda30/status/2130403561087304066",
+          "author": "Rocafonda30",
+          "text": "$CATGANG is LIVE 🐱🔥 Cat Gang is here. The most tired cats after work. Mirror selfies, then sleep. No promises. Just memes. CA: aHhXCJ4dUzmjPE8kMPh3XoMXsmfYyEoMiDtvYogpump Join the Gang. 💤 #CATGANG #M…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-08T20:46:04Z"
+        }
+      ]
+    },
+    {
+      "symbol": "HOE",
+      "mint": "EW6X7dogGbMphoWAGRBm9G6DXoAbpTaVp68MqbYipump",
+      "mentions": 1,
+      "mentions_prev": 1,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-08T20:35:22Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/stillmanpaidsol/status/2130403105145577758",
+          "author": "stillmanpaidsol",
+          "text": "$HOE $8.0K ➜ $211K MC. 🚀 While the crowd chased, my members were already positioned. Early access makes the difference. Follow + DM for TG &amp; Discord. 🔥 Ca: EW6X7dogGbMphoWAGRBm9G6DXoAbpTaVp68MqbY…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-08T20:44:15Z"
+        }
+      ]
+    },
+    {
+      "symbol": "NEWDIP",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 1,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-08T20:40:51Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/NEWDIP_/status/2130402247267987958",
+          "author": "NEWDIP_",
+          "text": "🍎 NEWTON DISCOVERED GRAVITY. WE DISCOVERED THE DIP. One falling Bitcoin. One brilliant idea. And a whole new theory. $NEWDIP — COMING SOON ON SOLANA. What goes down must go... somewhere. #NEWDIP #Sol…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-08T20:40:51Z"
+        }
+      ]
+    },
+    {
       "symbol": "TAMTRY",
       "mint": "jEmmHvxtPyp8RxSxuXKenZH5dGqFVB3piotA84ipump",
-      "mentions": 6,
-      "mentions_prev": 0,
-      "velocity": 6.0,
+      "mentions": 5,
+      "mentions_prev": 6,
+      "velocity": 0.83,
       "engagement": 1,
       "first_seen_at": "2026-12-08T20:39:48Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/Strong69107/status/2130402818045751439",
@@ -21,29 +465,29 @@
           "created_at": "2026-12-08T20:43:07Z"
         },
         {
+          "url": "https://x.com/addamsol_999/status/2130403542015873397",
+          "author": "addamsol_999",
+          "text": "Nice 5x up on my call $TAMTRY TG eating massively 🎉 Dm for entry🍀 jEmmHvxtPyp8RxSxuXKenZH5dGqFVB3piotA84ipump #solana #memecoin #memecoin1000x https://t.co/0pS6dKWGSo https://t.co/3jgDeQ4x2r",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-08T20:46:00Z"
+        },
+        {
           "url": "https://x.com/sol_lord111/status/2130403018940326009",
           "author": "sol_lord111",
           "text": "4x up from my call on $Tamtry Ca&gt;&gt; jEmmHvxtPyp8RxSxuXKenZH5dGqFVB3piotA84ipump #solana #memecoin #Degen https://t.co/4oxudrKyXj https://t.co/JElwxDHmf6",
           "likes": 0,
           "reposts": 0,
           "created_at": "2026-12-08T20:43:55Z"
-        },
-        {
-          "url": "https://x.com/Sol_b33y/status/2130402978272104753",
-          "author": "Sol_b33y",
-          "text": "Watching $Tamtry Ca::; jEmmHvxtPyp8RxSxuXKenZH5dGqFVB3piotA84ipump #solana #memecoin #memecoin1000x https://t.co/qgrAy4sTgw",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-08T20:43:45Z"
         }
       ]
     },
     {
       "symbol": "TREEHORSE",
       "mint": "ZYq1ZfVmXN27fcUD2bprFG5DTLcfYVQUnDBUToGpump",
-      "mentions": 5,
-      "mentions_prev": 2,
-      "velocity": 2.5,
+      "mentions": 3,
+      "mentions_prev": 5,
+      "velocity": 0.6,
       "engagement": 0,
       "first_seen_at": "2026-12-08T20:01:31Z",
       "is_new": false,
@@ -75,50 +519,14 @@
       ]
     },
     {
-      "symbol": "SATS",
-      "mint": "DZmXWwSuzxfCw7WFVT4V2WqUYeFogYnbnYKiru7JETCH",
-      "mentions": 4,
-      "mentions_prev": 2,
-      "velocity": 2.0,
-      "engagement": 1,
-      "first_seen_at": "2026-12-08T20:33:54Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/MrTitanBull/status/2130403033498493072",
-          "author": "MrTitanBull",
-          "text": "$SATS From $15K to $244K MCAP! That's a clean 16.2X move. The attention is growing, and the chart speaks for itself. DM for the next alpha call. 🚀 Ca→ DZmXWwSuzxfCw7WFVT4V2WqUYeFogYnbnYKiru7JETCH #cr…",
-          "likes": 1,
-          "reposts": 0,
-          "created_at": "2026-12-08T20:43:58Z"
-        },
-        {
-          "url": "https://x.com/ReptoldSol1/status/2130403119158948272",
-          "author": "ReptoldSol1",
-          "text": "17x gain 🆙 on my call $SATS Call on private Tg group🍀💸💥 DZmXWwSuzxfCw7WFVT4V2WqUYeFogYnbnYKiru7JETCH #Solanamemecoin #Solana #Earlyalphacalls #Memecoin1000x #Memecoin https://t.co/QMbPrABils https://…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-08T20:44:19Z"
-        },
-        {
-          "url": "https://x.com/Kinscaller/status/2130403112984756621",
-          "author": "Kinscaller",
-          "text": "8X on $SATS CA DZmXWwSuzxfCw7WFVT4V2WqUYeFogYnbnYKiru7JETCH #Solana #SolanaMemecoins #Memecoin #bbvipks5 https://t.co/CmBzX04dNF https://t.co/UI5NVJus7a",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-08T20:44:17Z"
-        }
-      ]
-    },
-    {
       "symbol": "TAMTRU",
       "mint": "jEmmHvxtPyp8RxSxuXKenZH5dGqFVB3piotA84ipump",
-      "mentions": 2,
-      "mentions_prev": 0,
-      "velocity": 2.0,
+      "mentions": 1,
+      "mentions_prev": 2,
+      "velocity": 0.5,
       "engagement": 1,
       "first_seen_at": "2026-12-08T20:42:38Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/Moonkey_gem/status/2130402949134463474",
@@ -127,294 +535,6 @@
           "likes": 1,
           "reposts": 0,
           "created_at": "2026-12-08T20:43:38Z"
-        },
-        {
-          "url": "https://x.com/_hillscaller/status/2130402695165227434",
-          "author": "_hillscaller",
-          "text": "Watch your entry on $TAMTRU jEmmHvxtPyp8RxSxuXKenZH5dGqFVB3piotA84ipump ENTRY STILL ONGOING 🖨️🖨️🖨️🖨️🖨️ #solana #memecoin #memecoin1000x #fomo https://t.co/3JFFYBmHGd",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-08T20:42:38Z"
-        }
-      ]
-    },
-    {
-      "symbol": "GFRAPPE",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 4,
-      "first_seen_at": "2026-12-08T20:43:13Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/GreekFrappeSOL/status/2130402845295886827",
-          "author": "GreekFrappeSOL",
-          "text": "https://t.co/xJJ6NMISa4 TAKE NOTES, GUYS! 📝☕ This is how you make a proper Greek frappe! 🇬🇷 Even Zeus approves. ⚡ Join Olympus: https://t.co/ripILTlSFX NO STRESS. JUST FRAPPE. $GFRAPPE #GreekFrappe #…",
-          "likes": 2,
-          "reposts": 2,
-          "created_at": "2026-12-08T20:43:13Z"
-        }
-      ]
-    },
-    {
-      "symbol": "DUH",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 2,
-      "first_seen_at": "2026-12-08T20:39:45Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/Numerooo0/status/2130401972926730588",
-          "author": "Numerooo0",
-          "text": "I mean, if you start supporting tokens like \"Nigga it's over\" it's obv that your \"company\" will result into a \"net-loss\" Example a token named: $DUH managed to gain a lot of influence on X Platform w…",
-          "likes": 2,
-          "reposts": 0,
-          "created_at": "2026-12-08T20:39:45Z"
-        }
-      ]
-    },
-    {
-      "symbol": "JIM",
-      "mint": "seih88PkJUA1mi1KbqJpzKujmaDPsmomBDW5iqr4udn",
-      "mentions": 1,
-      "mentions_prev": 1,
-      "velocity": 1.0,
-      "engagement": 1,
-      "first_seen_at": "2026-12-08T20:08:01Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/Sol_masteri/status/2130403236771168395",
-          "author": "Sol_masteri",
-          "text": "⚡ $JIM | FRESH CALL! 🎯 Starting at $13K MC — adding this one to the watchlist. Let's see what the next move brings! 📲 Follow for fresh alpha, calls &amp; MC updates. Join TG — LINK IN BIO! CA: \"seih8…",
-          "likes": 1,
-          "reposts": 0,
-          "created_at": "2026-12-08T20:44:47Z"
-        }
-      ]
-    },
-    {
-      "symbol": "ANSEM",
-      "mint": "9PR7nCP9DpcUotnDPVLUBUZKu5WAYkwrCUx9wDnSpump",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 1,
-      "first_seen_at": "2026-12-08T20:43:30Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/WhisprNews/status/2130402912991936931",
-          "author": "WhisprNews",
-          "text": "📈 Ganadores de hoy en la categoría #memecoins (08-12-2026) Comedian solana:9PR7nCP9DpcUotnDPVLUBUZKu5WAYkwrCUx9wDnSpump +24.25% (@ban_comedian) The Black Bull $ANSEM +22.88% (@BlackBullSol) ApeCoin $…",
-          "likes": 1,
-          "reposts": 0,
-          "created_at": "2026-12-08T20:43:30Z"
-        }
-      ]
-    },
-    {
-      "symbol": "APE",
-      "mint": "9PR7nCP9DpcUotnDPVLUBUZKu5WAYkwrCUx9wDnSpump",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 1,
-      "first_seen_at": "2026-12-08T20:43:30Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/WhisprNews/status/2130402912991936931",
-          "author": "WhisprNews",
-          "text": "📈 Ganadores de hoy en la categoría #memecoins (08-12-2026) Comedian solana:9PR7nCP9DpcUotnDPVLUBUZKu5WAYkwrCUx9wDnSpump +24.25% (@ban_comedian) The Black Bull $ANSEM +22.88% (@BlackBullSol) ApeCoin $…",
-          "likes": 1,
-          "reposts": 0,
-          "created_at": "2026-12-08T20:43:30Z"
-        }
-      ]
-    },
-    {
-      "symbol": "ACT",
-      "mint": "9PR7nCP9DpcUotnDPVLUBUZKu5WAYkwrCUx9wDnSpump",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 1,
-      "first_seen_at": "2026-12-08T20:43:30Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/WhisprNews/status/2130402912991936931",
-          "author": "WhisprNews",
-          "text": "📈 Ganadores de hoy en la categoría #memecoins (08-12-2026) Comedian solana:9PR7nCP9DpcUotnDPVLUBUZKu5WAYkwrCUx9wDnSpump +24.25% (@ban_comedian) The Black Bull $ANSEM +22.88% (@BlackBullSol) ApeCoin $…",
-          "likes": 1,
-          "reposts": 0,
-          "created_at": "2026-12-08T20:43:30Z"
-        }
-      ]
-    },
-    {
-      "symbol": "MARSCOIN",
-      "mint": "9PR7nCP9DpcUotnDPVLUBUZKu5WAYkwrCUx9wDnSpump",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 1,
-      "first_seen_at": "2026-12-08T20:43:30Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/WhisprNews/status/2130402912991936931",
-          "author": "WhisprNews",
-          "text": "📈 Ganadores de hoy en la categoría #memecoins (08-12-2026) Comedian solana:9PR7nCP9DpcUotnDPVLUBUZKu5WAYkwrCUx9wDnSpump +24.25% (@ban_comedian) The Black Bull $ANSEM +22.88% (@BlackBullSol) ApeCoin $…",
-          "likes": 1,
-          "reposts": 0,
-          "created_at": "2026-12-08T20:43:30Z"
-        }
-      ]
-    },
-    {
-      "symbol": "MEME",
-      "mint": "9PR7nCP9DpcUotnDPVLUBUZKu5WAYkwrCUx9wDnSpump",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 1,
-      "first_seen_at": "2026-12-08T20:43:30Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/WhisprNews/status/2130402912991936931",
-          "author": "WhisprNews",
-          "text": "📈 Ganadores de hoy en la categoría #memecoins (08-12-2026) Comedian solana:9PR7nCP9DpcUotnDPVLUBUZKu5WAYkwrCUx9wDnSpump +24.25% (@ban_comedian) The Black Bull $ANSEM +22.88% (@BlackBullSol) ApeCoin $…",
-          "likes": 1,
-          "reposts": 0,
-          "created_at": "2026-12-08T20:43:30Z"
-        }
-      ]
-    },
-    {
-      "symbol": "ANSEMCAT",
-      "mint": "9PR7nCP9DpcUotnDPVLUBUZKu5WAYkwrCUx9wDnSpump",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 1,
-      "first_seen_at": "2026-12-08T20:43:30Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/WhisprNews/status/2130402912991936931",
-          "author": "WhisprNews",
-          "text": "📈 Ganadores de hoy en la categoría #memecoins (08-12-2026) Comedian solana:9PR7nCP9DpcUotnDPVLUBUZKu5WAYkwrCUx9wDnSpump +24.25% (@ban_comedian) The Black Bull $ANSEM +22.88% (@BlackBullSol) ApeCoin $…",
-          "likes": 1,
-          "reposts": 0,
-          "created_at": "2026-12-08T20:43:30Z"
-        }
-      ]
-    },
-    {
-      "symbol": "PEP",
-      "mint": "9PR7nCP9DpcUotnDPVLUBUZKu5WAYkwrCUx9wDnSpump",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 1,
-      "first_seen_at": "2026-12-08T20:43:30Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/WhisprNews/status/2130402912991936931",
-          "author": "WhisprNews",
-          "text": "📈 Ganadores de hoy en la categoría #memecoins (08-12-2026) Comedian solana:9PR7nCP9DpcUotnDPVLUBUZKu5WAYkwrCUx9wDnSpump +24.25% (@ban_comedian) The Black Bull $ANSEM +22.88% (@BlackBullSol) ApeCoin $…",
-          "likes": 1,
-          "reposts": 0,
-          "created_at": "2026-12-08T20:43:30Z"
-        }
-      ]
-    },
-    {
-      "symbol": "HOE",
-      "mint": "EW6X7dogGbMphoWAGRBm9G6DXoAbpTaVp68MqbYipump",
-      "mentions": 1,
-      "mentions_prev": 1,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-08T20:35:22Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/stillmanpaidsol/status/2130403105145577758",
-          "author": "stillmanpaidsol",
-          "text": "$HOE $8.0K ➜ $211K MC. 🚀 While the crowd chased, my members were already positioned. Early access makes the difference. Follow + DM for TG &amp; Discord. 🔥 Ca: EW6X7dogGbMphoWAGRBm9G6DXoAbpTaVp68MqbY…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-08T20:44:15Z"
-        }
-      ]
-    },
-    {
-      "symbol": "CLAUDIA",
-      "mint": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-08T20:42:08Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/Solwhale1000X/status/2130402572028830159",
-          "author": "Solwhale1000X",
-          "text": "5k to $CLAUDIA 🚀📈 CA: 2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM Keeping an eye on this one.👀 #Solana #CryptoAlpha #Memecoin #Degen https://t.co/2J8cYO9JtC",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-08T20:42:08Z"
-        }
-      ]
-    },
-    {
-      "symbol": "NEWDIP",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-08T20:40:51Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/NEWDIP_/status/2130402247267987958",
-          "author": "NEWDIP_",
-          "text": "🍎 NEWTON DISCOVERED GRAVITY. WE DISCOVERED THE DIP. One falling Bitcoin. One brilliant idea. And a whole new theory. $NEWDIP — COMING SOON ON SOLANA. What goes down must go... somewhere. #NEWDIP #Sol…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-08T20:40:51Z"
-        }
-      ]
-    },
-    {
-      "symbol": "SHITCAT",
-      "mint": "7e4hQSM2ceiTr12MHmPfYqU5sZpAJZ9bCkufoXzXpump",
-      "mentions": 1,
-      "mentions_prev": 4,
-      "velocity": 0.25,
-      "engagement": 1,
-      "first_seen_at": "2026-12-08T20:32:29Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/Sol_masteri/status/2130402678610247764",
-          "author": "Sol_masteri",
-          "text": "🚀 $SHITCAT | 3.7X MOVE! $28K → $103K MC 🔥 SHITCAT has climbed from $28K to $103K market cap — a solid 3.7X milestone from the initial call! 📲 Follow for fresh alpha, calls & MC updates. Join TG — LIN…",
-          "likes": 1,
-          "reposts": 0,
-          "created_at": "2026-12-08T20:42:34Z"
         }
       ]
     }
@@ -422,48 +542,48 @@
   "topics": [
     {
       "phrase": "pumpfun",
-      "mentions": 7,
-      "sample_post_url": "https://x.com/FamilyGuy2207/status/2130402709325090922"
-    },
-    {
-      "phrase": "Degen",
-      "mentions": 6,
-      "sample_post_url": "https://x.com/Sol_masteri/status/2130403236771168395"
+      "mentions": 11,
+      "sample_post_url": "https://x.com/shadowggirDEV/status/2130403728532680751"
     },
     {
       "phrase": "SolanaMemecoins",
-      "mentions": 6,
-      "sample_post_url": "https://x.com/Apex_Gms021/status/2130403194563940861"
+      "mentions": 5,
+      "sample_post_url": "https://x.com/Solwhale1000X/status/2130403777802899512"
+    },
+    {
+      "phrase": "memecoin1000x",
+      "mentions": 4,
+      "sample_post_url": "https://x.com/addamsol_999/status/2130403542015873397"
+    },
+    {
+      "phrase": "Degen",
+      "mentions": 4,
+      "sample_post_url": "https://x.com/Sol_masteri/status/2130403394988728416"
     },
     {
       "phrase": "fomo",
-      "mentions": 6,
+      "mentions": 3,
       "sample_post_url": "https://x.com/Apex_Gms021/status/2130403194563940861"
     },
     {
-      "phrase": "Memecoin1000x",
-      "mentions": 5,
-      "sample_post_url": "https://x.com/ReptoldSol1/status/2130403119158948272"
-    },
-    {
-      "phrase": "Solanamemecoin",
-      "mentions": 3,
-      "sample_post_url": "https://x.com/ReptoldSol1/status/2130403119158948272"
-    },
-    {
-      "phrase": "Earlyalphacalls",
-      "mentions": 3,
-      "sample_post_url": "https://x.com/ReptoldSol1/status/2130403119158948272"
-    },
-    {
-      "phrase": "just launched",
-      "mentions": 3,
-      "sample_post_url": "https://x.com/diego_0508_/status/2130402710507983078"
+      "phrase": "Jim",
+      "mentions": 2,
+      "sample_post_url": "https://x.com/Sol_masteri/status/2130403394988728416"
     },
     {
       "phrase": "Alpha",
       "mentions": 2,
-      "sample_post_url": "https://x.com/Sol_masteri/status/2130403236771168395"
+      "sample_post_url": "https://x.com/Sol_masteri/status/2130403394988728416"
+    },
+    {
+      "phrase": "Solanamemecoin",
+      "mentions": 2,
+      "sample_post_url": "https://x.com/ReptoldSol1/status/2130403119158948272"
+    },
+    {
+      "phrase": "Earlyalphacalls",
+      "mentions": 2,
+      "sample_post_url": "https://x.com/ReptoldSol1/status/2130403119158948272"
     },
     {
       "phrase": "bbvipks5",
@@ -471,52 +591,71 @@
       "sample_post_url": "https://x.com/Kinscaller/status/2130403112984756621"
     },
     {
-      "phrase": "CryptoAlpha",
+      "phrase": "just launched",
       "mentions": 2,
-      "sample_post_url": "https://x.com/stillmanpaidsol/status/2130403105145577758"
+      "sample_post_url": "https://x.com/diego_0508_/status/2130402710507983078"
     },
     {
-      "phrase": "Jim",
+      "phrase": "DEXSCREENER",
       "mentions": 1,
-      "sample_post_url": "https://x.com/Sol_masteri/status/2130403236771168395"
+      "sample_post_url": "https://x.com/shadowggirDEV/status/2130403728532680751"
+    },
+    {
+      "phrase": "SMASH",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/SMASH_Cash_/status/2130403573640966526"
+    },
+    {
+      "phrase": "CATGANG",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/Rocafonda30/status/2130403561087304066"
+    },
+    {
+      "phrase": "GTA6",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/Clipifun/status/2130403318329434354"
+    },
+    {
+      "phrase": "AIAgents",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/Clipifun/status/2130403318329434354"
+    },
+    {
+      "phrase": "CryptoTwitter",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/Clipifun/status/2130403318329434354"
+    },
+    {
+      "phrase": "Launchpad",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/Clipifun/status/2130403318329434354"
+    },
+    {
+      "phrase": "CryptoAlpha",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/stillmanpaidsol/status/2130403105145577758"
     },
     {
       "phrase": "bbvpicks4",
       "mentions": 1,
       "sample_post_url": "https://x.com/stillmanpaidsol/status/2130403105145577758"
-    },
-    {
-      "phrase": "cryptocurrency",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/MrTitanBull/status/2130403033498493072"
-    },
-    {
-      "phrase": "GreekFrappe",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/GreekFrappeSOL/status/2130402845295886827"
-    },
-    {
-      "phrase": "GreekCulture",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/GreekFrappeSOL/status/2130402845295886827"
-    },
-    {
-      "phrase": "Shitcat",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/Sol_masteri/status/2130402678610247764"
-    },
-    {
-      "phrase": "memecoins1000x",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/diego_0508_/status/2130401949212119093"
-    },
-    {
-      "phrase": "NEWDIP",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/NEWDIP_/status/2130402247267987958"
     }
   ],
   "new_launches": [
+    {
+      "symbol": "STARKA",
+      "mint": "4BnHuLWf31ZfdhDp1zR3RTkrbeVQfLg6Qbud9tCqpump",
+      "post_url": "https://x.com/Starkavault/status/2130403700728349148",
+      "author": "Starkavault",
+      "created_at": "2026-12-08T20:46:37Z"
+    },
+    {
+      "symbol": "CATGANG",
+      "mint": "aHhXCJ4dUzmjPE8kMPh3XoMXsmfYyEoMiDtvYogpump",
+      "post_url": "https://x.com/Rocafonda30/status/2130403561087304066",
+      "author": "Rocafonda30",
+      "created_at": "2026-12-08T20:46:04Z"
+    },
     {
       "symbol": "HOE",
       "mint": "EW6X7dogGbMphoWAGRBm9G6DXoAbpTaVp68MqbYipump",
@@ -532,32 +671,18 @@
       "created_at": "2026-12-08T20:43:30Z"
     },
     {
-      "symbol": "SHITCAT",
-      "mint": "7e4hQSM2ceiTr12MHmPfYqU5sZpAJZ9bCkufoXzXpump",
-      "post_url": "https://x.com/Sol_masteri/status/2130402678610247764",
-      "author": "Sol_masteri",
-      "created_at": "2026-12-08T20:42:34Z"
+      "symbol": "TREEHORSE",
+      "mint": "ZYq1ZfVmXN27fcUD2bprFG5DTLcfYVQUnDBUToGpump",
+      "post_url": "https://x.com/Apex_Gms021/status/2130402846139167044",
+      "author": "Apex_Gms021",
+      "created_at": "2026-12-08T20:43:14Z"
     },
     {
       "symbol": "TAMTRY",
       "mint": "jEmmHvxtPyp8RxSxuXKenZH5dGqFVB3piotA84ipump",
-      "post_url": "https://x.com/ReptoldSol1/status/2130402608716063105",
-      "author": "ReptoldSol1",
-      "created_at": "2026-12-08T20:42:17Z"
-    },
-    {
-      "symbol": "TREEHORSE",
-      "mint": "ZYq1ZfVmXN27fcUD2bprFG5DTLcfYVQUnDBUToGpump",
-      "post_url": "https://x.com/Apex_Gms021/status/2130402526885208425",
-      "author": "Apex_Gms021",
-      "created_at": "2026-12-08T20:41:58Z"
-    },
-    {
-      "symbol": null,
-      "mint": "5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump",
-      "post_url": "https://x.com/MemeGCR/status/2130401985614467498",
-      "author": "MemeGCR",
-      "created_at": "2026-12-08T20:39:48Z"
+      "post_url": "https://x.com/Strong69107/status/2130402818045751439",
+      "author": "Strong69107",
+      "created_at": "2026-12-08T20:43:07Z"
     }
   ]
 }
