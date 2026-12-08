@@ -1,17 +1,25 @@
 {
-  "updated_at": "2026-12-08T16:30:50Z",
+  "updated_at": "2026-12-08T16:32:48Z",
   "window_minutes": 5,
   "tickers": [
     {
       "symbol": "OPCAT",
       "mint": "BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH",
-      "mentions": 2,
-      "mentions_prev": 0,
-      "velocity": 2.0,
-      "engagement": 0,
+      "mentions": 3,
+      "mentions_prev": 2,
+      "velocity": 1.5,
+      "engagement": 1,
       "first_seen_at": "2026-12-08T16:28:22Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
+        {
+          "url": "https://x.com/crypt_josh_/status/2130339734195142988",
+          "author": "crypt_josh_",
+          "text": "35X delivered on my call $OPCAT CA BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH #Solana #SolanaMemecoins #Memecoin #bbvipks5 https://t.co/rIZiXBcT6O https://t.co/lWTVwdCW7A",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-08T16:32:27Z"
+        },
         {
           "url": "https://x.com/fred_alph/status/2130338759942033605",
           "author": "fred_alph",
@@ -31,12 +39,40 @@
       ]
     },
     {
+      "symbol": "SHITCOIN",
+      "mint": "26fF1MMy3w1m2VniEcGDX1W9a2bUG412LsSWgERQpump",
+      "mentions": 2,
+      "mentions_prev": 2,
+      "velocity": 1.0,
+      "engagement": 2,
+      "first_seen_at": "2026-12-08T16:02:44Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/crypt_josh_/status/2130338901491343637",
+          "author": "crypt_josh_",
+          "text": "6X on $SHITCOIN CA 26fF1MMy3w1m2VniEcGDX1W9a2bUG412LsSWgERQpump #Solana #SolanaMemecoins #Memecoin #bbvipks5 https://t.co/v8dFmpjJrP https://t.co/4lALkdy8So",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-08T16:29:08Z"
+        },
+        {
+          "url": "https://x.com/crypt_josh_/status/2130338472741253403",
+          "author": "crypt_josh_",
+          "text": "$SHITCOIN CA 26fF1MMy3w1m2VniEcGDX1W9a2bUG412LsSWgERQpump #Solana #SolanaMemecoins #Memecoin #bbvipks5 https://t.co/v4JWU4QPjJ",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-08T16:27:26Z"
+        }
+      ]
+    },
+    {
       "symbol": "ALM",
       "mint": "21GBsY1LdNEvEzk5qLejqNEDLPAUHUf76s7qK6Kicpuh",
       "mentions": 1,
       "mentions_prev": 1,
       "velocity": 1.0,
-      "engagement": 16,
+      "engagement": 34,
       "first_seen_at": "2026-12-08T16:16:27Z",
       "is_new": false,
       "sample_posts": [
@@ -44,349 +80,29 @@
           "url": "https://x.com/Theblackbullxxx/status/2130339133839081653",
           "author": "Theblackbullxxx",
           "text": "$10K mcap on Solana. Original ALM ran to $2M+. Don't fade ALM Movement ($ALM) — live now on PumpSwap! 🚀 CA: 21GBsY1LdNEvEzk5qLejqNEDLPAUHUf76s7qK6Kicpuh If you missed the first ALM wave on Solana bef…",
-          "likes": 8,
-          "reposts": 8,
+          "likes": 17,
+          "reposts": 17,
           "created_at": "2026-12-08T16:30:03Z"
         }
       ]
     },
     {
-      "symbol": "STRK",
-      "mint": "21GBsY1LdNEvEzk5qLejqNEDLPAUHUf76s7qK6Kicpuh",
+      "symbol": "SUNOBOX",
+      "mint": "GxV3DvoG5tGuqHs1W7djeFMdSewYgUuJgJVNyPcBBAGS",
       "mentions": 1,
-      "mentions_prev": 1,
+      "mentions_prev": 0,
       "velocity": 1.0,
-      "engagement": 16,
-      "first_seen_at": "2026-12-08T16:17:05Z",
-      "is_new": false,
+      "engagement": 2,
+      "first_seen_at": "2026-12-08T16:32:11Z",
+      "is_new": true,
       "sample_posts": [
         {
-          "url": "https://x.com/Theblackbullxxx/status/2130339133839081653",
-          "author": "Theblackbullxxx",
-          "text": "$10K mcap on Solana. Original ALM ran to $2M+. Don't fade ALM Movement ($ALM) — live now on PumpSwap! 🚀 CA: 21GBsY1LdNEvEzk5qLejqNEDLPAUHUf76s7qK6Kicpuh If you missed the first ALM wave on Solana bef…",
-          "likes": 8,
-          "reposts": 8,
-          "created_at": "2026-12-08T16:30:03Z"
-        }
-      ]
-    },
-    {
-      "symbol": "CASHCAT",
-      "mint": "21GBsY1LdNEvEzk5qLejqNEDLPAUHUf76s7qK6Kicpuh",
-      "mentions": 1,
-      "mentions_prev": 1,
-      "velocity": 1.0,
-      "engagement": 16,
-      "first_seen_at": "2026-12-08T16:17:05Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/Theblackbullxxx/status/2130339133839081653",
-          "author": "Theblackbullxxx",
-          "text": "$10K mcap on Solana. Original ALM ran to $2M+. Don't fade ALM Movement ($ALM) — live now on PumpSwap! 🚀 CA: 21GBsY1LdNEvEzk5qLejqNEDLPAUHUf76s7qK6Kicpuh If you missed the first ALM wave on Solana bef…",
-          "likes": 8,
-          "reposts": 8,
-          "created_at": "2026-12-08T16:30:03Z"
-        }
-      ]
-    },
-    {
-      "symbol": "AMC",
-      "mint": "21GBsY1LdNEvEzk5qLejqNEDLPAUHUf76s7qK6Kicpuh",
-      "mentions": 1,
-      "mentions_prev": 1,
-      "velocity": 1.0,
-      "engagement": 16,
-      "first_seen_at": "2026-12-08T16:17:05Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/Theblackbullxxx/status/2130339133839081653",
-          "author": "Theblackbullxxx",
-          "text": "$10K mcap on Solana. Original ALM ran to $2M+. Don't fade ALM Movement ($ALM) — live now on PumpSwap! 🚀 CA: 21GBsY1LdNEvEzk5qLejqNEDLPAUHUf76s7qK6Kicpuh If you missed the first ALM wave on Solana bef…",
-          "likes": 8,
-          "reposts": 8,
-          "created_at": "2026-12-08T16:30:03Z"
-        }
-      ]
-    },
-    {
-      "symbol": "HOODRAT",
-      "mint": "21GBsY1LdNEvEzk5qLejqNEDLPAUHUf76s7qK6Kicpuh",
-      "mentions": 1,
-      "mentions_prev": 1,
-      "velocity": 1.0,
-      "engagement": 16,
-      "first_seen_at": "2026-12-08T16:17:05Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/Theblackbullxxx/status/2130339133839081653",
-          "author": "Theblackbullxxx",
-          "text": "$10K mcap on Solana. Original ALM ran to $2M+. Don't fade ALM Movement ($ALM) — live now on PumpSwap! 🚀 CA: 21GBsY1LdNEvEzk5qLejqNEDLPAUHUf76s7qK6Kicpuh If you missed the first ALM wave on Solana bef…",
-          "likes": 8,
-          "reposts": 8,
-          "created_at": "2026-12-08T16:30:03Z"
-        }
-      ]
-    },
-    {
-      "symbol": "CLAUDIA",
-      "mint": "21GBsY1LdNEvEzk5qLejqNEDLPAUHUf76s7qK6Kicpuh",
-      "mentions": 1,
-      "mentions_prev": 1,
-      "velocity": 1.0,
-      "engagement": 16,
-      "first_seen_at": "2026-12-08T16:17:05Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/Theblackbullxxx/status/2130339133839081653",
-          "author": "Theblackbullxxx",
-          "text": "$10K mcap on Solana. Original ALM ran to $2M+. Don't fade ALM Movement ($ALM) — live now on PumpSwap! 🚀 CA: 21GBsY1LdNEvEzk5qLejqNEDLPAUHUf76s7qK6Kicpuh If you missed the first ALM wave on Solana bef…",
-          "likes": 8,
-          "reposts": 8,
-          "created_at": "2026-12-08T16:30:03Z"
-        }
-      ]
-    },
-    {
-      "symbol": "CARDS",
-      "mint": "21GBsY1LdNEvEzk5qLejqNEDLPAUHUf76s7qK6Kicpuh",
-      "mentions": 1,
-      "mentions_prev": 1,
-      "velocity": 1.0,
-      "engagement": 16,
-      "first_seen_at": "2026-12-08T16:17:05Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/Theblackbullxxx/status/2130339133839081653",
-          "author": "Theblackbullxxx",
-          "text": "$10K mcap on Solana. Original ALM ran to $2M+. Don't fade ALM Movement ($ALM) — live now on PumpSwap! 🚀 CA: 21GBsY1LdNEvEzk5qLejqNEDLPAUHUf76s7qK6Kicpuh If you missed the first ALM wave on Solana bef…",
-          "likes": 8,
-          "reposts": 8,
-          "created_at": "2026-12-08T16:30:03Z"
-        }
-      ]
-    },
-    {
-      "symbol": "MIHAO",
-      "mint": "21GBsY1LdNEvEzk5qLejqNEDLPAUHUf76s7qK6Kicpuh",
-      "mentions": 1,
-      "mentions_prev": 1,
-      "velocity": 1.0,
-      "engagement": 16,
-      "first_seen_at": "2026-12-08T16:17:05Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/Theblackbullxxx/status/2130339133839081653",
-          "author": "Theblackbullxxx",
-          "text": "$10K mcap on Solana. Original ALM ran to $2M+. Don't fade ALM Movement ($ALM) — live now on PumpSwap! 🚀 CA: 21GBsY1LdNEvEzk5qLejqNEDLPAUHUf76s7qK6Kicpuh If you missed the first ALM wave on Solana bef…",
-          "likes": 8,
-          "reposts": 8,
-          "created_at": "2026-12-08T16:30:03Z"
-        }
-      ]
-    },
-    {
-      "symbol": "ANSEM",
-      "mint": "21GBsY1LdNEvEzk5qLejqNEDLPAUHUf76s7qK6Kicpuh",
-      "mentions": 1,
-      "mentions_prev": 1,
-      "velocity": 1.0,
-      "engagement": 16,
-      "first_seen_at": "2026-12-08T16:17:05Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/Theblackbullxxx/status/2130339133839081653",
-          "author": "Theblackbullxxx",
-          "text": "$10K mcap on Solana. Original ALM ran to $2M+. Don't fade ALM Movement ($ALM) — live now on PumpSwap! 🚀 CA: 21GBsY1LdNEvEzk5qLejqNEDLPAUHUf76s7qK6Kicpuh If you missed the first ALM wave on Solana bef…",
-          "likes": 8,
-          "reposts": 8,
-          "created_at": "2026-12-08T16:30:03Z"
-        }
-      ]
-    },
-    {
-      "symbol": "POIS",
-      "mint": "21GBsY1LdNEvEzk5qLejqNEDLPAUHUf76s7qK6Kicpuh",
-      "mentions": 1,
-      "mentions_prev": 1,
-      "velocity": 1.0,
-      "engagement": 16,
-      "first_seen_at": "2026-12-08T16:17:05Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/Theblackbullxxx/status/2130339133839081653",
-          "author": "Theblackbullxxx",
-          "text": "$10K mcap on Solana. Original ALM ran to $2M+. Don't fade ALM Movement ($ALM) — live now on PumpSwap! 🚀 CA: 21GBsY1LdNEvEzk5qLejqNEDLPAUHUf76s7qK6Kicpuh If you missed the first ALM wave on Solana bef…",
-          "likes": 8,
-          "reposts": 8,
-          "created_at": "2026-12-08T16:30:03Z"
-        }
-      ]
-    },
-    {
-      "symbol": "AI",
-      "mint": "21GBsY1LdNEvEzk5qLejqNEDLPAUHUf76s7qK6Kicpuh",
-      "mentions": 1,
-      "mentions_prev": 1,
-      "velocity": 1.0,
-      "engagement": 16,
-      "first_seen_at": "2026-12-08T16:17:05Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/Theblackbullxxx/status/2130339133839081653",
-          "author": "Theblackbullxxx",
-          "text": "$10K mcap on Solana. Original ALM ran to $2M+. Don't fade ALM Movement ($ALM) — live now on PumpSwap! 🚀 CA: 21GBsY1LdNEvEzk5qLejqNEDLPAUHUf76s7qK6Kicpuh If you missed the first ALM wave on Solana bef…",
-          "likes": 8,
-          "reposts": 8,
-          "created_at": "2026-12-08T16:30:03Z"
-        }
-      ]
-    },
-    {
-      "symbol": "ETCHY",
-      "mint": "21GBsY1LdNEvEzk5qLejqNEDLPAUHUf76s7qK6Kicpuh",
-      "mentions": 1,
-      "mentions_prev": 1,
-      "velocity": 1.0,
-      "engagement": 16,
-      "first_seen_at": "2026-12-08T16:17:05Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/Theblackbullxxx/status/2130339133839081653",
-          "author": "Theblackbullxxx",
-          "text": "$10K mcap on Solana. Original ALM ran to $2M+. Don't fade ALM Movement ($ALM) — live now on PumpSwap! 🚀 CA: 21GBsY1LdNEvEzk5qLejqNEDLPAUHUf76s7qK6Kicpuh If you missed the first ALM wave on Solana bef…",
-          "likes": 8,
-          "reposts": 8,
-          "created_at": "2026-12-08T16:30:03Z"
-        }
-      ]
-    },
-    {
-      "symbol": "ZCAT",
-      "mint": "21GBsY1LdNEvEzk5qLejqNEDLPAUHUf76s7qK6Kicpuh",
-      "mentions": 1,
-      "mentions_prev": 1,
-      "velocity": 1.0,
-      "engagement": 16,
-      "first_seen_at": "2026-12-08T16:17:05Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/Theblackbullxxx/status/2130339133839081653",
-          "author": "Theblackbullxxx",
-          "text": "$10K mcap on Solana. Original ALM ran to $2M+. Don't fade ALM Movement ($ALM) — live now on PumpSwap! 🚀 CA: 21GBsY1LdNEvEzk5qLejqNEDLPAUHUf76s7qK6Kicpuh If you missed the first ALM wave on Solana bef…",
-          "likes": 8,
-          "reposts": 8,
-          "created_at": "2026-12-08T16:30:03Z"
-        }
-      ]
-    },
-    {
-      "symbol": "NEET",
-      "mint": "21GBsY1LdNEvEzk5qLejqNEDLPAUHUf76s7qK6Kicpuh",
-      "mentions": 1,
-      "mentions_prev": 1,
-      "velocity": 1.0,
-      "engagement": 16,
-      "first_seen_at": "2026-12-08T16:17:05Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/Theblackbullxxx/status/2130339133839081653",
-          "author": "Theblackbullxxx",
-          "text": "$10K mcap on Solana. Original ALM ran to $2M+. Don't fade ALM Movement ($ALM) — live now on PumpSwap! 🚀 CA: 21GBsY1LdNEvEzk5qLejqNEDLPAUHUf76s7qK6Kicpuh If you missed the first ALM wave on Solana bef…",
-          "likes": 8,
-          "reposts": 8,
-          "created_at": "2026-12-08T16:30:03Z"
-        }
-      ]
-    },
-    {
-      "symbol": "MASK",
-      "mint": "21GBsY1LdNEvEzk5qLejqNEDLPAUHUf76s7qK6Kicpuh",
-      "mentions": 1,
-      "mentions_prev": 1,
-      "velocity": 1.0,
-      "engagement": 16,
-      "first_seen_at": "2026-12-08T16:17:05Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/Theblackbullxxx/status/2130339133839081653",
-          "author": "Theblackbullxxx",
-          "text": "$10K mcap on Solana. Original ALM ran to $2M+. Don't fade ALM Movement ($ALM) — live now on PumpSwap! 🚀 CA: 21GBsY1LdNEvEzk5qLejqNEDLPAUHUf76s7qK6Kicpuh If you missed the first ALM wave on Solana bef…",
-          "likes": 8,
-          "reposts": 8,
-          "created_at": "2026-12-08T16:30:03Z"
-        }
-      ]
-    },
-    {
-      "symbol": "TROLL",
-      "mint": "21GBsY1LdNEvEzk5qLejqNEDLPAUHUf76s7qK6Kicpuh",
-      "mentions": 1,
-      "mentions_prev": 1,
-      "velocity": 1.0,
-      "engagement": 16,
-      "first_seen_at": "2026-12-08T16:17:05Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/Theblackbullxxx/status/2130339133839081653",
-          "author": "Theblackbullxxx",
-          "text": "$10K mcap on Solana. Original ALM ran to $2M+. Don't fade ALM Movement ($ALM) — live now on PumpSwap! 🚀 CA: 21GBsY1LdNEvEzk5qLejqNEDLPAUHUf76s7qK6Kicpuh If you missed the first ALM wave on Solana bef…",
-          "likes": 8,
-          "reposts": 8,
-          "created_at": "2026-12-08T16:30:03Z"
-        }
-      ]
-    },
-    {
-      "symbol": "BONER",
-      "mint": "21GBsY1LdNEvEzk5qLejqNEDLPAUHUf76s7qK6Kicpuh",
-      "mentions": 1,
-      "mentions_prev": 1,
-      "velocity": 1.0,
-      "engagement": 16,
-      "first_seen_at": "2026-12-08T16:17:05Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/Theblackbullxxx/status/2130339133839081653",
-          "author": "Theblackbullxxx",
-          "text": "$10K mcap on Solana. Original ALM ran to $2M+. Don't fade ALM Movement ($ALM) — live now on PumpSwap! 🚀 CA: 21GBsY1LdNEvEzk5qLejqNEDLPAUHUf76s7qK6Kicpuh If you missed the first ALM wave on Solana bef…",
-          "likes": 8,
-          "reposts": 8,
-          "created_at": "2026-12-08T16:30:03Z"
-        }
-      ]
-    },
-    {
-      "symbol": "HMM",
-      "mint": "21GBsY1LdNEvEzk5qLejqNEDLPAUHUf76s7qK6Kicpuh",
-      "mentions": 1,
-      "mentions_prev": 1,
-      "velocity": 1.0,
-      "engagement": 16,
-      "first_seen_at": "2026-12-08T16:17:05Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/Theblackbullxxx/status/2130339133839081653",
-          "author": "Theblackbullxxx",
-          "text": "$10K mcap on Solana. Original ALM ran to $2M+. Don't fade ALM Movement ($ALM) — live now on PumpSwap! 🚀 CA: 21GBsY1LdNEvEzk5qLejqNEDLPAUHUf76s7qK6Kicpuh If you missed the first ALM wave on Solana bef…",
-          "likes": 8,
-          "reposts": 8,
-          "created_at": "2026-12-08T16:30:03Z"
+          "url": "https://x.com/enfermeria_y/status/2130339669569077439",
+          "author": "enfermeria_y",
+          "text": "Explore the token: ⚡ Check out Suno Jukebox $SUNOBOX and explore its place in the Solana ecosystem. A Solana-based crypto token for your memecoin radar. CA=GxV3DvoG5tGuqHs1W7djeFMdSewYgUuJgJVNyPcBBAG…",
+          "likes": 0,
+          "reposts": 2,
+          "created_at": "2026-12-08T16:32:11Z"
         }
       ]
     },
@@ -394,16 +110,16 @@
       "symbol": "LIANG",
       "mint": "h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 1,
       "first_seen_at": "2026-12-08T16:28:00Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/solanavipcalls/status/2130338614915838018",
           "author": "solanavipcalls",
-          "text": "💎 Vip call Updates. &gt; Justice for Liang Jie Cai - #SOL 🟣 $LIANG 12x From Premium call.🚨 🚀Ca: h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump 💹Now Marketcap: $62,416.90 To $747,237.01 📈Chart: https://t…",
+          "text": "💎 Vip call Updates. > Justice for Liang Jie Cai - #SOL 🟣 $LIANG 12x From Premium call.🚨 🚀Ca: h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump 💹Now Marketcap: $62,416.90 To $747,237.01 📈Chart: https://t.co…",
           "likes": 1,
           "reposts": 0,
           "created_at": "2026-12-08T16:28:00Z"
@@ -414,11 +130,11 @@
       "symbol": "FLOKIMAS",
       "mint": "8euSAnEHb8TGUR2KiXN8jvSmKQJAMqqnJFs2TLPGpump",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 1,
       "first_seen_at": "2026-12-08T16:30:21Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/FixitCanada/status/2130339206840844427",
@@ -454,11 +170,11 @@
       "symbol": "NEURALINK",
       "mint": "PrekqLJvJ3qVdXmBGDiexvwUTF4rLFDa6HWS4HJbw9S",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 1,
       "first_seen_at": "2026-12-08T16:28:50Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/FixitCanada/status/2130338825368969721",
@@ -474,11 +190,11 @@
       "symbol": "CATMODE",
       "mint": null,
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 1,
       "first_seen_at": "2026-12-08T16:26:04Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/PotatoModecoin/status/2130338127994814687",
@@ -491,159 +207,19 @@
       ]
     },
     {
-      "symbol": "PUMPMAS",
-      "mint": "EwUVBpdM5vw1CJHRMSLywzVjyQSJZpy6qboxEPBKpump",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 1,
-      "first_seen_at": "2026-12-08T16:25:41Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/FixitCanada/status/2130338032331129016",
-          "author": "FixitCanada",
-          "text": "🦄 Meet your next memecoin discovery on Solana: PumpMas $PUMPMAS. Check out the project details and discover this Solana memecoin. Token link: CA=EwUVBpdM5vw1CJHRMSLywzVjyQSJZpy6qboxEPBKpump https://t…",
-          "likes": 0,
-          "reposts": 1,
-          "created_at": "2026-12-08T16:25:41Z"
-        }
-      ]
-    },
-    {
-      "symbol": "MAGIC",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 1,
-      "first_seen_at": "2026-12-08T16:30:00Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/ApexRisingio/status/2130339119385514161",
-          "author": "ApexRisingio",
-          "text": "🦅 MULTI-CHAIN NEWS ROUNDUP Arbitrum • Ethereum • Polygon — DEC 8, 2026 What builders shipped on Arbitrum, Ethereum and Polygon from Dec 3 to 8, straight from the projects themselves. 👇 ━━━━━━━━━━━━━━…",
-          "likes": 1,
-          "reposts": 0,
-          "created_at": "2026-12-08T16:30:00Z"
-        }
-      ]
-    },
-    {
-      "symbol": "MOG",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 1,
-      "first_seen_at": "2026-12-08T16:30:00Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/ApexRisingio/status/2130339119385514161",
-          "author": "ApexRisingio",
-          "text": "🦅 MULTI-CHAIN NEWS ROUNDUP Arbitrum • Ethereum • Polygon — DEC 8, 2026 What builders shipped on Arbitrum, Ethereum and Polygon from Dec 3 to 8, straight from the projects themselves. 👇 ━━━━━━━━━━━━━━…",
-          "likes": 1,
-          "reposts": 0,
-          "created_at": "2026-12-08T16:30:00Z"
-        }
-      ]
-    },
-    {
-      "symbol": "NEIRO",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 1,
-      "first_seen_at": "2026-12-08T16:30:00Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/ApexRisingio/status/2130339119385514161",
-          "author": "ApexRisingio",
-          "text": "🦅 MULTI-CHAIN NEWS ROUNDUP Arbitrum • Ethereum • Polygon — DEC 8, 2026 What builders shipped on Arbitrum, Ethereum and Polygon from Dec 3 to 8, straight from the projects themselves. 👇 ━━━━━━━━━━━━━━…",
-          "likes": 1,
-          "reposts": 0,
-          "created_at": "2026-12-08T16:30:00Z"
-        }
-      ]
-    },
-    {
-      "symbol": "GHST",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 1,
-      "first_seen_at": "2026-12-08T16:30:00Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/ApexRisingio/status/2130339119385514161",
-          "author": "ApexRisingio",
-          "text": "🦅 MULTI-CHAIN NEWS ROUNDUP Arbitrum • Ethereum • Polygon — DEC 8, 2026 What builders shipped on Arbitrum, Ethereum and Polygon from Dec 3 to 8, straight from the projects themselves. 👇 ━━━━━━━━━━━━━━…",
-          "likes": 1,
-          "reposts": 0,
-          "created_at": "2026-12-08T16:30:00Z"
-        }
-      ]
-    },
-    {
-      "symbol": "VULT",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 1,
-      "first_seen_at": "2026-12-08T16:30:00Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/ApexRisingio/status/2130339119385514161",
-          "author": "ApexRisingio",
-          "text": "🦅 MULTI-CHAIN NEWS ROUNDUP Arbitrum • Ethereum • Polygon — DEC 8, 2026 What builders shipped on Arbitrum, Ethereum and Polygon from Dec 3 to 8, straight from the projects themselves. 👇 ━━━━━━━━━━━━━━…",
-          "likes": 1,
-          "reposts": 0,
-          "created_at": "2026-12-08T16:30:00Z"
-        }
-      ]
-    },
-    {
-      "symbol": "APEX",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 1,
-      "first_seen_at": "2026-12-08T16:30:00Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/ApexRisingio/status/2130339119385514161",
-          "author": "ApexRisingio",
-          "text": "🦅 MULTI-CHAIN NEWS ROUNDUP Arbitrum • Ethereum • Polygon — DEC 8, 2026 What builders shipped on Arbitrum, Ethereum and Polygon from Dec 3 to 8, straight from the projects themselves. 👇 ━━━━━━━━━━━━━━…",
-          "likes": 1,
-          "reposts": 0,
-          "created_at": "2026-12-08T16:30:00Z"
-        }
-      ]
-    },
-    {
       "symbol": "SHEEP",
       "mint": "F1YkD4GF1vzAjKpoFKi46o8BQUU2tXqnpPJz34hfpump",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-08T16:28:46Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/dex_kolwatcher/status/2130338809690849366",
           "author": "dex_kolwatcher",
-          "text": "Detect PAID DEXScreener: $Sheep 👇 PUMPFUN SOLANA CA: F1YkD4GF1vzAjKpoFKi46o8BQUU2tXqnpPJz34hfpump VolumeBuy 24H: $13,784 | VolumSell 24H: $10,672 Liquid: $0 | MC: $12,554 Check Chart Buy 👉",
+          "text": "Detect PAID DEXScreener: $Sheep 👇 PUMPFUN SOLANA CA: F1YkD4GF1vzAjKpoFKi46o8BQUU2tXqnpPJz34hfpump VolumeBuy 24H: $13,784 | VolumSell 24H: $10,672 Liquid: $0 | MC: $12,554 Check Chart Buy 👉 https://t.…",
           "likes": 0,
           "reposts": 0,
           "created_at": "2026-12-08T16:28:46Z"
@@ -651,14 +227,54 @@
       ]
     },
     {
-      "symbol": "SLJK",
-      "mint": "9EraTTbc5SFzjef4mdakefZwjKs1La8FWw8rxzFipump",
+      "symbol": "HUG",
+      "mint": null,
       "mentions": 1,
       "mentions_prev": 0,
       "velocity": 1.0,
       "engagement": 0,
-      "first_seen_at": "2026-12-08T16:28:47Z",
+      "first_seen_at": "2026-12-08T16:31:38Z",
       "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/meme_hunter11/status/2130339531723506124",
+          "author": "meme_hunter11",
+          "text": "4.9x up on $HUG Private chad printing good on early calls Dm https://t.co/7xKngsMEIk 5TjMEzdd8RZhdA2UnGGkqbp9Qf47kGkjaRzMtCFyNza3 #solana #memecoin #pumpfun https://t.co/9nVyMyH6Fn https://t.co/EZbsm…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-08T16:31:38Z"
+        }
+      ]
+    },
+    {
+      "symbol": "HOUSE",
+      "mint": "6BooHDRdcZjP4e5y1NvSrMtZeReew4RSbYPnJgY6xHUx",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-08T16:31:38Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/addamsol_999/status/2130339531622670555",
+          "author": "addamsol_999",
+          "text": "Watch your entry on $HOUSE High Risk Gamble 💱 CA 6BooHDRdcZjP4e5y1NvSrMtZeReew4RSbYPnJgY6xHUx #memecoin #Solana #Eth #memecoin1000x https://t.co/huAkrgoBaO",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-08T16:31:38Z"
+        }
+      ]
+    },
+    {
+      "symbol": "SLJK",
+      "mint": "9EraTTbc5SFzjef4mdakefZwjKs1La8FWw8rxzFipump",
+      "mentions": 1,
+      "mentions_prev": 1,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-08T16:28:47Z",
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/AiSolanaKols/status/2130338812215881831",
@@ -669,91 +285,63 @@
           "created_at": "2026-12-08T16:28:47Z"
         }
       ]
-    },
-    {
-      "symbol": "SHITCOIN",
-      "mint": "26fF1MMy3w1m2VniEcGDX1W9a2bUG412LsSWgERQpump",
-      "mentions": 2,
-      "mentions_prev": 3,
-      "velocity": 0.67,
-      "engagement": 2,
-      "first_seen_at": "2026-12-08T16:02:44Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/crypt_josh_/status/2130338901491343637",
-          "author": "crypt_josh_",
-          "text": "6X on $SHITCOIN CA 26fF1MMy3w1m2VniEcGDX1W9a2bUG412LsSWgERQpump #Solana #SolanaMemecoins #Memecoin #bbvipks5 https://t.co/v8dFmpjJrP https://t.co/4lALkdy8So",
-          "likes": 1,
-          "reposts": 0,
-          "created_at": "2026-12-08T16:29:08Z"
-        },
-        {
-          "url": "https://x.com/crypt_josh_/status/2130338472741253403",
-          "author": "crypt_josh_",
-          "text": "$SHITCOIN CA 26fF1MMy3w1m2VniEcGDX1W9a2bUG412LsSWgERQpump #Solana #SolanaMemecoins #Memecoin #bbvipks5 https://t.co/v4JWU4QPjJ",
-          "likes": 1,
-          "reposts": 0,
-          "created_at": "2026-12-08T16:27:26Z"
-        }
-      ]
-    },
-    {
-      "symbol": "STONK",
-      "mint": "21GBsY1LdNEvEzk5qLejqNEDLPAUHUf76s7qK6Kicpuh",
-      "mentions": 1,
-      "mentions_prev": 2,
-      "velocity": 0.5,
-      "engagement": 16,
-      "first_seen_at": "2026-12-08T16:17:05Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/Theblackbullxxx/status/2130339133839081653",
-          "author": "Theblackbullxxx",
-          "text": "$10K mcap on Solana. Original ALM ran to $2M+. Don't fade ALM Movement ($ALM) — live now on PumpSwap! 🚀 CA: 21GBsY1LdNEvEzk5qLejqNEDLPAUHUf76s7qK6Kicpuh If you missed the first ALM wave on Solana bef…",
-          "likes": 8,
-          "reposts": 8,
-          "created_at": "2026-12-08T16:30:03Z"
-        }
-      ]
     }
   ],
   "topics": [
     {
-      "phrase": "pumpfun",
+      "phrase": "SolanaMemecoins",
       "mentions": 5,
+      "sample_post_url": "https://x.com/crypt_josh_/status/2130339734195142988"
+    },
+    {
+      "phrase": "bbvipks5",
+      "mentions": 5,
+      "sample_post_url": "https://x.com/crypt_josh_/status/2130339734195142988"
+    },
+    {
+      "phrase": "pumpfun",
+      "mentions": 4,
       "sample_post_url": "https://x.com/dex_kolwatcher/status/2130338809690849366"
     },
     {
       "phrase": "solana memecoin",
-      "mentions": 4,
+      "mentions": 2,
       "sample_post_url": "https://x.com/FixitCanada/status/2130339206840844427"
     },
     {
-      "phrase": "SolanaMemecoins",
-      "mentions": 4,
-      "sample_post_url": "https://x.com/crypt_josh_/status/2130338901491343637"
-    },
-    {
-      "phrase": "bbvipks5",
-      "mentions": 4,
-      "sample_post_url": "https://x.com/crypt_josh_/status/2130338901491343637"
-    },
-    {
-      "phrase": "SolanaGems",
-      "mentions": 2,
-      "sample_post_url": "https://x.com/Theblackbullxxx/status/2130339133839081653"
-    },
-    {
-      "phrase": "Altcoins",
+      "phrase": "Meteora",
       "mentions": 1,
-      "sample_post_url": "https://x.com/Theblackbullxxx/status/2130339133839081653"
+      "sample_post_url": "https://x.com/solanavipcalls/status/2130338614915838018"
     },
     {
-      "phrase": "CryptoSignal",
+      "phrase": "LaunchLab",
       "mentions": 1,
-      "sample_post_url": "https://x.com/Theblackbullxxx/status/2130339133839081653"
+      "sample_post_url": "https://x.com/solanavipcalls/status/2130338614915838018"
+    },
+    {
+      "phrase": "Boopfun",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/solanavipcalls/status/2130338614915838018"
+    },
+    {
+      "phrase": "Vipcall",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/solanavipcalls/status/2130338614915838018"
+    },
+    {
+      "phrase": "HOHOHOLD",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/andrew_btty/status/2130339655455326557"
+    },
+    {
+      "phrase": "PUMP",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/andrew_btty/status/2130339655455326557"
+    },
+    {
+      "phrase": "memecoin1000x",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/addamsol_999/status/2130339531622670555"
     },
     {
       "phrase": "BSTRD",
@@ -808,13 +396,6 @@
       "post_url": "https://x.com/crypt_josh_/status/2130338472741253403",
       "author": "crypt_josh_",
       "created_at": "2026-12-08T16:27:26Z"
-    },
-    {
-      "symbol": "PUMPMAS",
-      "mint": "EwUVBpdM5vw1CJHRMSLywzVjyQSJZpy6qboxEPBKpump",
-      "post_url": "https://x.com/FixitCanada/status/2130338032331129016",
-      "author": "FixitCanada",
-      "created_at": "2026-12-08T16:25:41Z"
     }
   ]
 }
