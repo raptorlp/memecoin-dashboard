@@ -1,40 +1,32 @@
 {
-  "updated_at": "2026-12-08T04:14:07Z",
+  "updated_at": "2026-12-08T04:16:18Z",
   "window_minutes": 5,
   "tickers": [
     {
-      "symbol": "BOB",
-      "mint": "7JzJtTcUwwaWChZ1FUSGqdjKiFRnPbz8fBr5yrGSpump",
-      "mentions": 3,
-      "mentions_prev": 0,
-      "velocity": 3.0,
-      "engagement": 2,
-      "first_seen_at": "2026-12-08T04:09:19Z",
-      "is_new": true,
+      "symbol": "MEMELESS",
+      "mint": "e1zZUCSMtpy75Gsb7CBE3xia3xUREB1xViH4MBspump",
+      "mentions": 2,
+      "mentions_prev": 1,
+      "velocity": 2.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-08T04:03:35Z",
+      "is_new": false,
       "sample_posts": [
         {
-          "url": "https://x.com/CipherEdgeCalls/status/2130152841633235151",
-          "author": "CipherEdgeCalls",
-          "text": "$bob 18x+ 🚀🔥 $2K → $36K MC 👀 Ca: 7JzJtTcUwwaWChZ1FUSGqdjKiFRnPbz8fBr5yrGSpump #bob #memecoin #Solana #crypto https://t.co/5iaNHeHTMu https://t.co/eKLQuxZZqO",
-          "likes": 1,
-          "reposts": 0,
-          "created_at": "2026-12-08T04:09:48Z"
-        },
-        {
-          "url": "https://x.com/CipherEdgeCalls/status/2130152719193379021",
-          "author": "CipherEdgeCalls",
-          "text": "$bob called around $2K MC 🚀🔥 Early entry shared with the community 👀 CA: 7JzJtTcUwwaWChZ1FUSGqdjKiFRnPbz8fBr5yrGSpump #bob #memecoin #Solana #crypto https://t.co/xZNRxlMmYd",
-          "likes": 1,
-          "reposts": 0,
-          "created_at": "2026-12-08T04:09:19Z"
-        },
-        {
-          "url": "https://x.com/callerfiona11/status/2130153273193550290",
-          "author": "callerfiona11",
-          "text": "7x up on my call $bob 7JzJtTcUwwaWChZ1FUSGqdjKiFRnPbz8fBr5yrGSpump #solana #memecoin #memecoin1000x https://t.co/GdxqlBxPao https://t.co/pZY0IEND1z",
+          "url": "https://x.com/MarsSyndicxwb/status/2130154375050117559",
+          "author": "MarsSyndicxwb",
+          "text": "$MEMELESS 4.79x+ 🚀 $14K → $67K MC 👀 Ca: e1zZUCSMtpy75Gsb7CBE3xia3xUREB1xViH4MBspump #PumpSwap #Solana #USA #memecoin #Donbelle To Join dm 👉🏼https://t.co/GxlzsibUxY https://t.co/muUtvnNx2d https://t.c…",
           "likes": 0,
           "reposts": 0,
-          "created_at": "2026-12-08T04:11:31Z"
+          "created_at": "2026-12-08T04:15:54Z"
+        },
+        {
+          "url": "https://x.com/MarsSyndicxwb/status/2130153820282032602",
+          "author": "MarsSyndicxwb",
+          "text": "$MEMELESS called around $14K MC 🚀🔥 CA: e1zZUCSMtpy75Gsb7CBE3xia3xUREB1xViH4MBspump #PumpSwap #Solana #USA #memecoin #Donbelle To Join dm 👉🏼https://t.co/GxlzsibUxY https://t.co/A8zBICrRBn",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-08T04:13:41Z"
         }
       ]
     },
@@ -42,8 +34,8 @@
       "symbol": "GRINDOOR",
       "mint": null,
       "mentions": 4,
-      "mentions_prev": 2,
-      "velocity": 2.0,
+      "mentions_prev": 4,
+      "velocity": 1.0,
       "engagement": 2,
       "first_seen_at": "2026-12-08T03:55:54Z",
       "is_new": false,
@@ -75,15 +67,59 @@
       ]
     },
     {
+      "symbol": "BOB",
+      "mint": "7JzJtTcUwwaWChZ1FUSGqdjKiFRnPbz8fBr5yrGSpump",
+      "mentions": 3,
+      "mentions_prev": 3,
+      "velocity": 1.0,
+      "engagement": 2,
+      "first_seen_at": "2026-12-08T04:09:19Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/CipherEdgeCalls/status/2130152841633235151",
+          "author": "CipherEdgeCalls",
+          "text": "$bob 18x+ 🚀🔥 $2K → $36K MC 👀 Ca: 7JzJtTcUwwaWChZ1FUSGqdjKiFRnPbz8fBr5yrGSpump #bob #memecoin #Solana #crypto https://t.co/5iaNHeHTMu https://t.co/eKLQuxZZqO",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-08T04:09:48Z"
+        },
+        {
+          "url": "https://x.com/CipherEdgeCalls/status/2130152719193379021",
+          "author": "CipherEdgeCalls",
+          "text": "$bob called around $2K MC 🚀🔥 Early entry shared with the community 👀 CA: 7JzJtTcUwwaWChZ1FUSGqdjKiFRnPbz8fBr5yrGSpump #bob #memecoin #Solana #crypto https://t.co/xZNRxlMmYd",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-08T04:09:19Z"
+        },
+        {
+          "url": "https://x.com/callerfiona11/status/2130153273193550290",
+          "author": "callerfiona11",
+          "text": "7x up on my call $bob 7JzJtTcUwwaWChZ1FUSGqdjKiFRnPbz8fBr5yrGSpump #solana #memecoin #memecoin1000x https://t.co/GdxqlBxPao https://t.co/pZY0IEND1z",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-08T04:11:31Z"
+        }
+      ]
+    },
+    {
       "symbol": "BITJESUS",
       "mint": null,
       "mentions": 2,
-      "mentions_prev": 0,
-      "velocity": 2.0,
+      "mentions_prev": 2,
+      "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-08T04:08:43Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
+        {
+          "url": "https://x.com/21Huncho_sol/status/2130154351691698639",
+          "author": "21Huncho_sol",
+          "text": "💎 Aped $bitjesus at $24k mcap → currently $534k mcap in my alpha TG That’s a solid 22.2x gain 🚀🚀 📩 DM if you want to join my alpha TG 🔥📉 ⛓️ #Solana #memecoin #CryptoTrading https://t.co/uu4GVCNwJg",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-08T04:15:48Z"
+        },
         {
           "url": "https://x.com/Sammwolff_/status/2130152734301024324",
           "author": "Sammwolff_",
@@ -91,14 +127,6 @@
           "likes": 0,
           "reposts": 0,
           "created_at": "2026-12-08T04:09:22Z"
-        },
-        {
-          "url": "https://x.com/Sammwolff_/status/2130152569720783285",
-          "author": "Sammwolff_",
-          "text": "💰Token : $BitJesus 📊Entry: $21k 📈Peak: $480k 🔥Gain: 22.9x Profit No hype — just early calls, sharp entries, serious profits and solid insider info Dm for the invite link to my Alpha telegram Channel…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-08T04:08:43Z"
         }
       ]
     },
@@ -159,94 +187,14 @@
       ]
     },
     {
-      "symbol": "KET",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 1,
-      "first_seen_at": "2026-12-08T04:08:37Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/MKBQHD/status/2130152544362230240",
-          "author": "MKBQHD",
-          "text": "My memecoin rankings: $KET Why? S tier memes low MC deserves billions Solana shilled and followed 20M ATH $mihao Why? 50k holders almost Many kols in Should revisit ATH of 30M sometime in future",
-          "likes": 1,
-          "reposts": 0,
-          "created_at": "2026-12-08T04:08:37Z"
-        }
-      ]
-    },
-    {
-      "symbol": "MIHAO",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 1,
-      "first_seen_at": "2026-12-08T04:08:37Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/MKBQHD/status/2130152544362230240",
-          "author": "MKBQHD",
-          "text": "My memecoin rankings: $KET Why? S tier memes low MC deserves billions Solana shilled and followed 20M ATH $mihao Why? 50k holders almost Many kols in Should revisit ATH of 30M sometime in future",
-          "likes": 1,
-          "reposts": 0,
-          "created_at": "2026-12-08T04:08:37Z"
-        }
-      ]
-    },
-    {
-      "symbol": "LEVENT",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 1,
-      "first_seen_at": "2026-12-08T04:08:04Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/Alphamegaups/status/2130152406281506986",
-          "author": "Alphamegaups",
-          "text": "Called $Levent at $9K for the insiders Now it’s up 6x at $54K 🔥 Tap in to know what it looks to be among the alpha 💼 42rhStJjJbs1zoFRbYkwiNeKeFvWjHLFBWdM1a6Y3YaP #Memecoin #Solana #PumpFun #LowCaps h…",
-          "likes": 1,
-          "reposts": 0,
-          "created_at": "2026-12-08T04:08:04Z"
-        }
-      ]
-    },
-    {
-      "symbol": "MEMELESS",
-      "mint": "e1zZUCSMtpy75Gsb7CBE3xia3xUREB1xViH4MBspump",
+      "symbol": "BALLHOG",
+      "mint": "3fWp9A3QXU5kkCSGPNazezMJ7ze99W15NKTbiST8pump",
       "mentions": 1,
       "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
-      "first_seen_at": "2026-12-08T04:03:35Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/MarsSyndicxwb/status/2130153820282032602",
-          "author": "MarsSyndicxwb",
-          "text": "$MEMELESS called around $14K MC 🚀🔥 CA: e1zZUCSMtpy75Gsb7CBE3xia3xUREB1xViH4MBspump #PumpSwap #Solana #USA #memecoin #Donbelle To Join dm 👉🏼https://t.co/GxlzsibUxY https://t.co/A8zBICrRBn",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-08T04:13:41Z"
-        }
-      ]
-    },
-    {
-      "symbol": "BALLHOG",
-      "mint": "3fWp9A3QXU5kkCSGPNazezMJ7ze99W15NKTbiST8pump",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
       "first_seen_at": "2026-12-08T04:13:33Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/GGMCRYPTO/status/2130153786953875472",
@@ -262,11 +210,11 @@
       "symbol": "SOLVEX",
       "mint": "3msU6EAD8nrfLJe3SHpPFfA2TzDfDK4ECTf11keypump",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-08T04:12:42Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/GGMCRYPTO/status/2130153570989207709",
@@ -282,11 +230,11 @@
       "symbol": "CAPI",
       "mint": "8MLPKrzMWioowMy24b4LqUmDx1tSWiBv125fvCVMpump",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-08T04:11:39Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/GGMCRYPTO/status/2130153306626372080",
@@ -302,11 +250,11 @@
       "symbol": "IBG",
       "mint": "GeyagmAZzTFE8DATn7QYWquRHLLrZ1aTtoZM2APmDxGk",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-08T04:10:37Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/GGMCRYPTO/status/2130153048148263000",
@@ -322,11 +270,11 @@
       "symbol": "LURKER",
       "mint": null,
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-08T04:09:34Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/Lurkeonsol/status/2130152784100294829",
@@ -337,53 +285,13 @@
           "created_at": "2026-12-08T04:09:34Z"
         }
       ]
-    },
-    {
-      "symbol": "BRUISED",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-08T04:08:22Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/BscKOLScanner/status/2130152480931561501",
-          "author": "BscKOLScanner",
-          "text": "🚨 PUMP AMM BREAKOUT 🚨 🔥 Token: Bruised Banana ($BRUISED) 📍 Launch: pump_mayhem → Pump AMM 📈 PERFORMANCE & CAPACITY: • All-Time High MC: $1.22K • Total Liquidity: $37.39 • Current Holders: 27 🛡 SECURI…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-08T04:08:22Z"
-        }
-      ]
-    },
-    {
-      "symbol": "WASHINGTON",
-      "mint": "7tAKytCP2uCy4JunrEnkjET1freXopABM7fk3Dgjz3Eu",
-      "mentions": 1,
-      "mentions_prev": 2,
-      "velocity": 0.5,
-      "engagement": 1,
-      "first_seen_at": "2026-12-08T04:06:46Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/CipherEdgeCalls/status/2130152180640571397",
-          "author": "CipherEdgeCalls",
-          "text": "$Washington 10.12x+ 🚀🔥 $8.2K → $83K MC 👀 Ca: 7tAKytCP2uCy4JunrEnkjET1freXopABM7fk3Dgjz3Eu #Washington #memecoin #Solana #crypto https://t.co/1RMcox6HgU https://t.co/o6o1yYx5jM",
-          "likes": 1,
-          "reposts": 0,
-          "created_at": "2026-12-08T04:07:10Z"
-        }
-      ]
     }
   ],
   "topics": [
     {
       "phrase": "CryptoTrading",
       "mentions": 8,
-      "sample_post_url": "https://x.com/Sammwolff_/status/2130153672516518038"
+      "sample_post_url": "https://x.com/21Huncho_sol/status/2130154351691698639"
     },
     {
       "phrase": "Alpha",
@@ -391,9 +299,19 @@
       "sample_post_url": "https://x.com/GGMCRYPTO/status/2130153786953875472"
     },
     {
-      "phrase": "pumpfun",
+      "phrase": "PumpSwap",
       "mentions": 2,
-      "sample_post_url": "https://x.com/rufloon/status/2130153800564679074"
+      "sample_post_url": "https://x.com/MarsSyndicxwb/status/2130154375050117559"
+    },
+    {
+      "phrase": "USA",
+      "mentions": 2,
+      "sample_post_url": "https://x.com/MarsSyndicxwb/status/2130154375050117559"
+    },
+    {
+      "phrase": "Donbelle",
+      "mentions": 2,
+      "sample_post_url": "https://x.com/MarsSyndicxwb/status/2130154375050117559"
     },
     {
       "phrase": "DYOR",
@@ -421,19 +339,9 @@
       "sample_post_url": "https://x.com/rufloon/status/2130153800564679074"
     },
     {
-      "phrase": "PumpSwap",
+      "phrase": "pumpfun",
       "mentions": 1,
-      "sample_post_url": "https://x.com/MarsSyndicxwb/status/2130153820282032602"
-    },
-    {
-      "phrase": "USA",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/MarsSyndicxwb/status/2130153820282032602"
-    },
-    {
-      "phrase": "Donbelle",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/MarsSyndicxwb/status/2130153820282032602"
+      "sample_post_url": "https://x.com/rufloon/status/2130153800564679074"
     },
     {
       "phrase": "memecoin1000x",
@@ -449,16 +357,6 @@
       "phrase": "lurkin",
       "mentions": 1,
       "sample_post_url": "https://x.com/Lurkeonsol/status/2130152784100294829"
-    },
-    {
-      "phrase": "LowCaps",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/Alphamegaups/status/2130152406281506986"
-    },
-    {
-      "phrase": "Washington",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/CipherEdgeCalls/status/2130152180640571397"
     },
     {
       "phrase": "just launched",
