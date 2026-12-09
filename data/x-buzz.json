@@ -1,180 +1,636 @@
 {
-  "updated_at": "2026-12-09T17:31:23Z",
+  "updated_at": "2026-12-09T17:38:33Z",
   "window_minutes": 5,
   "tickers": [
     {
+      "symbol": "KATP",
+      "mint": "CTjxSGb6FVHfgKKgADA4KUdPcRemktgeqVLovBLgpump",
+      "mentions": 3,
+      "mentions_prev": 0,
+      "velocity": 3.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-09T17:34:53Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/KATPMISSION/status/2130718032834031974",
+          "author": "KATPMISSION",
+          "text": "@konig0000 Turning attention into action. Turning memes into meaningful change. $KATP — 40% of profits pledged to charity. CA: CTjxSGb6FVHfgKKgADA4KUdPcRemktgeqVLovBLgpump #KATP #CryptoForGood #PumpF…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-09T17:35:40Z"
+        },
+        {
+          "url": "https://x.com/KATPMISSION/status/2130717920930287838",
+          "author": "KATPMISSION",
+          "text": "@FearedBuck Turning attention into action. Turning memes into meaningful change. $KATP — 40% of profits pledged to charity. CA: CTjxSGb6FVHfgKKgADA4KUdPcRemktgeqVLovBLgpump #KATP #CryptoForGood #Pump…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-09T17:35:13Z"
+        },
+        {
+          "url": "https://x.com/KATPMISSION/status/2130717836779942219",
+          "author": "KATPMISSION",
+          "text": "Turning attention into action. Turning memes into meaningful change. $KATP — 40% of profits pledged to charity. CA: CTjxSGb6FVHfgKKgADA4KUdPcRemktgeqVLovBLgpump #KATP #CryptoForGood #PumpFun",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-09T17:34:53Z"
+        }
+      ]
+    },
+    {
+      "symbol": "PUMP",
+      "mint": null,
+      "mentions": 2,
+      "mentions_prev": 0,
+      "velocity": 2.0,
+      "engagement": 3,
+      "first_seen_at": "2026-12-09T17:34:57Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Altsteinn/status/2130717852168499282",
+          "author": "Altsteinn",
+          "text": "If you believe $SOL can still hit $1000 then better prepare for $PUMP at ~$50bn mcap love it or not, pumpfun is the > biggest social trading app > biggest memecoin launchpad by a mile > rewards milli…",
+          "likes": 1,
+          "reposts": 1,
+          "created_at": "2026-12-09T17:34:57Z"
+        },
+        {
+          "url": "https://x.com/DankoWeb3/status/2130718544589386225",
+          "author": "DankoWeb3",
+          "text": "pump fun is running at a loss dec 4 pump doubled callout rewards to $1m a day for 8 days dec 8: > pump revenue - $1.06m > $PUMP buyback - $440k > callout pool - $1m > so they're paying out ~$380k a d…",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-09T17:37:42Z"
+        }
+      ]
+    },
+    {
+      "symbol": "SAH",
+      "mint": "6z5ZhAF8zBLESR8nSQBFhR22s1D6PnuZqwwxVhXDpump",
+      "mentions": 6,
+      "mentions_prev": 5,
+      "velocity": 1.2,
+      "engagement": 1,
+      "first_seen_at": "2026-12-09T17:16:42Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Alphamegaups/status/2130717303427703021",
+          "author": "Alphamegaups",
+          "text": "Early conviction pays. $SAH In: $6K Top: $56K Gain: 9x Spot gems before the pump. Join TG for the next call. EjrgjZAhj1ijq4RhAQvD6LzZeonXuS5PXzKqHAbDqRTB #Memecoin #Solana #PumpFun #LowCaps https://t…",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-09T17:32:46Z"
+        },
+        {
+          "url": "https://x.com/moon_sol_01/status/2130718600138781028",
+          "author": "moon_sol_01",
+          "text": "7x profit on $SAH EjrgjZAhj1ijq4RhAQvD6LzZeonXuS5PXzKqHAbDqRTB #Solana #SolanaMemecoins #Memecoin #bbvipks5 https://t.co/AYhD1VLNOz",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-09T17:37:55Z"
+        },
+        {
+          "url": "https://x.com/Alph_gems/status/2130717295857242263",
+          "author": "Alph_gems",
+          "text": "2X up on my call $SAH EjrgjZAhj1ijq4RhAQvD6LzZeonXuS5PXzKqHAbDqRTB #alpha #Solana #memecoin1000x #memecoin #bbvipks5 https://t.co/wRNdpccpiI https://t.co/zcOOMJaSPl",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-09T17:32:44Z"
+        }
+      ]
+    },
+    {
+      "symbol": "ALM",
+      "mint": "FkEkojXU5TYqKiGAMW1wXJuR8rQZcKbBtrZBkGNRLjXe",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 36,
+      "first_seen_at": "2026-12-09T17:34:02Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2130717622467703063",
+          "author": "Theblackbullxxx",
+          "text": "Hunting early Solana low caps before volume rotates? Asian Lives Matter Lore ($ALM) is live on PumpSwap at ~$10k mcap 🚀 CA: FkEkojXU5TYqKiGAMW1wXJuR8rQZcKbBtrZBkGNRLjXe When the original ALM ran to $…",
+          "likes": 18,
+          "reposts": 18,
+          "created_at": "2026-12-09T17:34:02Z"
+        }
+      ]
+    },
+    {
+      "symbol": "CLAUDIA",
+      "mint": "FkEkojXU5TYqKiGAMW1wXJuR8rQZcKbBtrZBkGNRLjXe",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 36,
+      "first_seen_at": "2026-12-09T17:34:02Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2130717622467703063",
+          "author": "Theblackbullxxx",
+          "text": "Hunting early Solana low caps before volume rotates? Asian Lives Matter Lore ($ALM) is live on PumpSwap at ~$10k mcap 🚀 CA: FkEkojXU5TYqKiGAMW1wXJuR8rQZcKbBtrZBkGNRLjXe When the original ALM ran to $…",
+          "likes": 18,
+          "reposts": 18,
+          "created_at": "2026-12-09T17:34:02Z"
+        }
+      ]
+    },
+    {
+      "symbol": "STONK",
+      "mint": "FkEkojXU5TYqKiGAMW1wXJuR8rQZcKbBtrZBkGNRLjXe",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 36,
+      "first_seen_at": "2026-12-09T17:34:02Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2130717622467703063",
+          "author": "Theblackbullxxx",
+          "text": "Hunting early Solana low caps before volume rotates? Asian Lives Matter Lore ($ALM) is live on PumpSwap at ~$10k mcap 🚀 CA: FkEkojXU5TYqKiGAMW1wXJuR8rQZcKbBtrZBkGNRLjXe When the original ALM ran to $…",
+          "likes": 18,
+          "reposts": 18,
+          "created_at": "2026-12-09T17:34:02Z"
+        }
+      ]
+    },
+    {
+      "symbol": "CASHCAT",
+      "mint": "FkEkojXU5TYqKiGAMW1wXJuR8rQZcKbBtrZBkGNRLjXe",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 36,
+      "first_seen_at": "2026-12-09T17:34:02Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2130717622467703063",
+          "author": "Theblackbullxxx",
+          "text": "Hunting early Solana low caps before volume rotates? Asian Lives Matter Lore ($ALM) is live on PumpSwap at ~$10k mcap 🚀 CA: FkEkojXU5TYqKiGAMW1wXJuR8rQZcKbBtrZBkGNRLjXe When the original ALM ran to $…",
+          "likes": 18,
+          "reposts": 18,
+          "created_at": "2026-12-09T17:34:02Z"
+        }
+      ]
+    },
+    {
+      "symbol": "ETCHY",
+      "mint": "FkEkojXU5TYqKiGAMW1wXJuR8rQZcKbBtrZBkGNRLjXe",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 36,
+      "first_seen_at": "2026-12-09T17:34:02Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2130717622467703063",
+          "author": "Theblackbullxxx",
+          "text": "Hunting early Solana low caps before volume rotates? Asian Lives Matter Lore ($ALM) is live on PumpSwap at ~$10k mcap 🚀 CA: FkEkojXU5TYqKiGAMW1wXJuR8rQZcKbBtrZBkGNRLjXe When the original ALM ran to $…",
+          "likes": 18,
+          "reposts": 18,
+          "created_at": "2026-12-09T17:34:02Z"
+        }
+      ]
+    },
+    {
+      "symbol": "FARTCOIN",
+      "mint": "FkEkojXU5TYqKiGAMW1wXJuR8rQZcKbBtrZBkGNRLjXe",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 36,
+      "first_seen_at": "2026-12-09T17:34:02Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2130717622467703063",
+          "author": "Theblackbullxxx",
+          "text": "Hunting early Solana low caps before volume rotates? Asian Lives Matter Lore ($ALM) is live on PumpSwap at ~$10k mcap 🚀 CA: FkEkojXU5TYqKiGAMW1wXJuR8rQZcKbBtrZBkGNRLjXe When the original ALM ran to $…",
+          "likes": 18,
+          "reposts": 18,
+          "created_at": "2026-12-09T17:34:02Z"
+        }
+      ]
+    },
+    {
+      "symbol": "USELESS",
+      "mint": "FkEkojXU5TYqKiGAMW1wXJuR8rQZcKbBtrZBkGNRLjXe",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 36,
+      "first_seen_at": "2026-12-09T17:34:02Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2130717622467703063",
+          "author": "Theblackbullxxx",
+          "text": "Hunting early Solana low caps before volume rotates? Asian Lives Matter Lore ($ALM) is live on PumpSwap at ~$10k mcap 🚀 CA: FkEkojXU5TYqKiGAMW1wXJuR8rQZcKbBtrZBkGNRLjXe When the original ALM ran to $…",
+          "likes": 18,
+          "reposts": 18,
+          "created_at": "2026-12-09T17:34:02Z"
+        }
+      ]
+    },
+    {
+      "symbol": "AI",
+      "mint": "FkEkojXU5TYqKiGAMW1wXJuR8rQZcKbBtrZBkGNRLjXe",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 36,
+      "first_seen_at": "2026-12-09T17:34:02Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2130717622467703063",
+          "author": "Theblackbullxxx",
+          "text": "Hunting early Solana low caps before volume rotates? Asian Lives Matter Lore ($ALM) is live on PumpSwap at ~$10k mcap 🚀 CA: FkEkojXU5TYqKiGAMW1wXJuR8rQZcKbBtrZBkGNRLjXe When the original ALM ran to $…",
+          "likes": 18,
+          "reposts": 18,
+          "created_at": "2026-12-09T17:34:02Z"
+        }
+      ]
+    },
+    {
+      "symbol": "ANSEM",
+      "mint": "FkEkojXU5TYqKiGAMW1wXJuR8rQZcKbBtrZBkGNRLjXe",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 36,
+      "first_seen_at": "2026-12-09T17:34:02Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2130717622467703063",
+          "author": "Theblackbullxxx",
+          "text": "Hunting early Solana low caps before volume rotates? Asian Lives Matter Lore ($ALM) is live on PumpSwap at ~$10k mcap 🚀 CA: FkEkojXU5TYqKiGAMW1wXJuR8rQZcKbBtrZBkGNRLjXe When the original ALM ran to $…",
+          "likes": 18,
+          "reposts": 18,
+          "created_at": "2026-12-09T17:34:02Z"
+        }
+      ]
+    },
+    {
+      "symbol": "AMC",
+      "mint": "FkEkojXU5TYqKiGAMW1wXJuR8rQZcKbBtrZBkGNRLjXe",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 36,
+      "first_seen_at": "2026-12-09T17:34:02Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2130717622467703063",
+          "author": "Theblackbullxxx",
+          "text": "Hunting early Solana low caps before volume rotates? Asian Lives Matter Lore ($ALM) is live on PumpSwap at ~$10k mcap 🚀 CA: FkEkojXU5TYqKiGAMW1wXJuR8rQZcKbBtrZBkGNRLjXe When the original ALM ran to $…",
+          "likes": 18,
+          "reposts": 18,
+          "created_at": "2026-12-09T17:34:02Z"
+        }
+      ]
+    },
+    {
+      "symbol": "MIHAO",
+      "mint": "FkEkojXU5TYqKiGAMW1wXJuR8rQZcKbBtrZBkGNRLjXe",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 36,
+      "first_seen_at": "2026-12-09T17:34:02Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2130717622467703063",
+          "author": "Theblackbullxxx",
+          "text": "Hunting early Solana low caps before volume rotates? Asian Lives Matter Lore ($ALM) is live on PumpSwap at ~$10k mcap 🚀 CA: FkEkojXU5TYqKiGAMW1wXJuR8rQZcKbBtrZBkGNRLjXe When the original ALM ran to $…",
+          "likes": 18,
+          "reposts": 18,
+          "created_at": "2026-12-09T17:34:02Z"
+        }
+      ]
+    },
+    {
+      "symbol": "KLED",
+      "mint": "FkEkojXU5TYqKiGAMW1wXJuR8rQZcKbBtrZBkGNRLjXe",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 36,
+      "first_seen_at": "2026-12-09T17:34:02Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2130717622467703063",
+          "author": "Theblackbullxxx",
+          "text": "Hunting early Solana low caps before volume rotates? Asian Lives Matter Lore ($ALM) is live on PumpSwap at ~$10k mcap 🚀 CA: FkEkojXU5TYqKiGAMW1wXJuR8rQZcKbBtrZBkGNRLjXe When the original ALM ran to $…",
+          "likes": 18,
+          "reposts": 18,
+          "created_at": "2026-12-09T17:34:02Z"
+        }
+      ]
+    },
+    {
+      "symbol": "DBR",
+      "mint": "FkEkojXU5TYqKiGAMW1wXJuR8rQZcKbBtrZBkGNRLjXe",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 36,
+      "first_seen_at": "2026-12-09T17:34:02Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2130717622467703063",
+          "author": "Theblackbullxxx",
+          "text": "Hunting early Solana low caps before volume rotates? Asian Lives Matter Lore ($ALM) is live on PumpSwap at ~$10k mcap 🚀 CA: FkEkojXU5TYqKiGAMW1wXJuR8rQZcKbBtrZBkGNRLjXe When the original ALM ran to $…",
+          "likes": 18,
+          "reposts": 18,
+          "created_at": "2026-12-09T17:34:02Z"
+        }
+      ]
+    },
+    {
+      "symbol": "ZCAT",
+      "mint": "FkEkojXU5TYqKiGAMW1wXJuR8rQZcKbBtrZBkGNRLjXe",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 36,
+      "first_seen_at": "2026-12-09T17:34:02Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2130717622467703063",
+          "author": "Theblackbullxxx",
+          "text": "Hunting early Solana low caps before volume rotates? Asian Lives Matter Lore ($ALM) is live on PumpSwap at ~$10k mcap 🚀 CA: FkEkojXU5TYqKiGAMW1wXJuR8rQZcKbBtrZBkGNRLjXe When the original ALM ran to $…",
+          "likes": 18,
+          "reposts": 18,
+          "created_at": "2026-12-09T17:34:02Z"
+        }
+      ]
+    },
+    {
+      "symbol": "RINGS",
+      "mint": "FkEkojXU5TYqKiGAMW1wXJuR8rQZcKbBtrZBkGNRLjXe",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 36,
+      "first_seen_at": "2026-12-09T17:34:02Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2130717622467703063",
+          "author": "Theblackbullxxx",
+          "text": "Hunting early Solana low caps before volume rotates? Asian Lives Matter Lore ($ALM) is live on PumpSwap at ~$10k mcap 🚀 CA: FkEkojXU5TYqKiGAMW1wXJuR8rQZcKbBtrZBkGNRLjXe When the original ALM ran to $…",
+          "likes": 18,
+          "reposts": 18,
+          "created_at": "2026-12-09T17:34:02Z"
+        }
+      ]
+    },
+    {
+      "symbol": "BONER",
+      "mint": "FkEkojXU5TYqKiGAMW1wXJuR8rQZcKbBtrZBkGNRLjXe",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 36,
+      "first_seen_at": "2026-12-09T17:34:02Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2130717622467703063",
+          "author": "Theblackbullxxx",
+          "text": "Hunting early Solana low caps before volume rotates? Asian Lives Matter Lore ($ALM) is live on PumpSwap at ~$10k mcap 🚀 CA: FkEkojXU5TYqKiGAMW1wXJuR8rQZcKbBtrZBkGNRLjXe When the original ALM ran to $…",
+          "likes": 18,
+          "reposts": 18,
+          "created_at": "2026-12-09T17:34:02Z"
+        }
+      ]
+    },
+    {
+      "symbol": "KNOTS",
+      "mint": "FkEkojXU5TYqKiGAMW1wXJuR8rQZcKbBtrZBkGNRLjXe",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 36,
+      "first_seen_at": "2026-12-09T17:34:02Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2130717622467703063",
+          "author": "Theblackbullxxx",
+          "text": "Hunting early Solana low caps before volume rotates? Asian Lives Matter Lore ($ALM) is live on PumpSwap at ~$10k mcap 🚀 CA: FkEkojXU5TYqKiGAMW1wXJuR8rQZcKbBtrZBkGNRLjXe When the original ALM ran to $…",
+          "likes": 18,
+          "reposts": 18,
+          "created_at": "2026-12-09T17:34:02Z"
+        }
+      ]
+    },
+    {
+      "symbol": "HMM",
+      "mint": "FkEkojXU5TYqKiGAMW1wXJuR8rQZcKbBtrZBkGNRLjXe",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 36,
+      "first_seen_at": "2026-12-09T17:34:02Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2130717622467703063",
+          "author": "Theblackbullxxx",
+          "text": "Hunting early Solana low caps before volume rotates? Asian Lives Matter Lore ($ALM) is live on PumpSwap at ~$10k mcap 🚀 CA: FkEkojXU5TYqKiGAMW1wXJuR8rQZcKbBtrZBkGNRLjXe When the original ALM ran to $…",
+          "likes": 18,
+          "reposts": 18,
+          "created_at": "2026-12-09T17:34:02Z"
+        }
+      ]
+    },
+    {
+      "symbol": "DEGEN",
+      "mint": "FkEkojXU5TYqKiGAMW1wXJuR8rQZcKbBtrZBkGNRLjXe",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 36,
+      "first_seen_at": "2026-12-09T17:34:02Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2130717622467703063",
+          "author": "Theblackbullxxx",
+          "text": "Hunting early Solana low caps before volume rotates? Asian Lives Matter Lore ($ALM) is live on PumpSwap at ~$10k mcap 🚀 CA: FkEkojXU5TYqKiGAMW1wXJuR8rQZcKbBtrZBkGNRLjXe When the original ALM ran to $…",
+          "likes": 18,
+          "reposts": 18,
+          "created_at": "2026-12-09T17:34:02Z"
+        }
+      ]
+    },
+    {
+      "symbol": "POSSUM",
+      "mint": "4HJni3fpWJRLaUwkKRjksVkpjvJGPdLXapMEwagDpump",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 2,
+      "first_seen_at": "2026-12-09T17:35:00Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/999POSSUM/status/2130717864198062564",
+          "author": "999POSSUM",
+          "text": "every possum holder at 3:14 AM with 0.2 SOL left 😭 red button or gold button? wrong answers only 👇 CA: 4HJni3fpWJRLaUwkKRjksVkpjvJGPdLXapMEwagDpump #memecoin #Solana solana:So111111111111111111111111…",
+          "likes": 2,
+          "reposts": 0,
+          "created_at": "2026-12-09T17:35:00Z"
+        }
+      ]
+    },
+    {
+      "symbol": "THKR",
+      "mint": "Cbu4hwh2xSsMnRYhK74TJD4a5d5RNKDzzR3pwrBbpump",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 1,
+      "first_seen_at": "2026-12-09T17:33:59Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/ThinkrOS/status/2130717607242477592",
+          "author": "ThinkrOS",
+          "text": "$THKR is live on Solana Chain, launched through @Pumpfun . CA: Cbu4hwh2xSsMnRYhK74TJD4a5d5RNKDzzR3pwrBbpump It gives discounts, premium access, and higher usage limits in the Thinkr app, with a buyba…",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-09T17:33:59Z"
+        }
+      ]
+    },
+    {
+      "symbol": "NPLB",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 1,
+      "first_seen_at": "2026-12-09T17:33:40Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/NPLB_/status/2130717527927840822",
+          "author": "NPLB_",
+          "text": "Pre-launch PSA 🛡️ We're still pre-launch. Any \"$NPLB contract address\" sliding into your DMs or replies is not from us. Rule of thumb: whoever DMs you first with a CA is not your friend. No plan B. P…",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-09T17:33:40Z"
+        }
+      ]
+    },
+    {
+      "symbol": "PQC",
+      "mint": "2CofXzGXd6NhKpmByNY59o2Kg2ajJ68myZ4dNrq8pump",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-09T17:37:30Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/SenatorLTD/status/2130718492584272134",
+          "author": "SenatorLTD",
+          "text": "⏰Early TOP calls https://t.co/0WEwtiBhzr 🚀This coin has already reached 2X. 🔗 TRADING AUTOMATION https://t.co/J904IgGtge 🚨 NEW MEMECOIN FOUND 🪙 Post-Quantum Cat ($PQC) 📄 Contract Address: 2CofXzGXd6N…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-09T17:37:30Z"
+        }
+      ]
+    },
+    {
       "symbol": "PATCHUP",
       "mint": "2KTGBFTJaKYmVNdD69B9atpXHrEGPtwmpU7Lf9appump",
-      "mentions": 4,
-      "mentions_prev": 3,
-      "velocity": 1.33,
+      "mentions": 3,
+      "mentions_prev": 4,
+      "velocity": 0.75,
       "engagement": 2,
       "first_seen_at": "2026-12-09T16:57:57Z",
       "is_new": false,
       "sample_posts": [
         {
-          "url": "https://x.com/DegenFlow_/status/2130716437287174484",
-          "author": "DegenFlow_",
-          "text": "13X 🚀🔥 from my $Patchup call. Called early. Momentum went CRAZY. 📈💰 CA: 2KTGBFTJaKYmVNdD69B9atpXHrEGPtwmpU7Lf9appump #Solana #SolanaMemecoins #Memecoin https://t.co/r0Asq1ccCT https://t.co/XEXo9MTBRA",
+          "url": "https://x.com/dyt5050/status/2130717990576705963",
+          "author": "dyt5050",
+          "text": "🚀 $PATCHUP made a serious move! From $3K to $40K MCAP — another impressive run from an early entry. Spotting opportunities early and letting the numbers speak. Timing is everything. 📈🔥 #Solana #Memec…",
           "likes": 1,
           "reposts": 0,
-          "created_at": "2026-12-09T17:29:20Z"
+          "created_at": "2026-12-09T17:35:30Z"
         },
         {
-          "url": "https://x.com/DegenFlow_/status/2130716250288603575",
-          "author": "DegenFlow_",
-          "text": "3k to $Patchup 🚀📈 CA: 2KTGBFTJaKYmVNdD69B9atpXHrEGPtwmpU7Lf9appump Keeping an eye on this one.👀 #Solana #CryptoAlpha #Memecoin #Degen https://t.co/oRmiQBX0Gg",
+          "url": "https://x.com/dyt5050/status/2130717864717865085",
+          "author": "dyt5050",
+          "text": "📊 Entered $PATCHUP at a $3K MC, positioning early ahead of wider market exposure. Early entry, strong potential. 🚀 CA: 2KTGBFTJaKYmVNdD69B9atpXHrEGPtwmpU7Lf9appump #Solana #Memecoin #Degen https://t.…",
           "likes": 1,
           "reposts": 0,
-          "created_at": "2026-12-09T17:28:35Z"
+          "created_at": "2026-12-09T17:35:00Z"
         },
         {
-          "url": "https://x.com/Shdow_Sol111/status/2130716342101958731",
-          "author": "Shdow_Sol111",
-          "text": "$3K → $58K MC = 19.33x 🚀 My $PATCHUP call. Called early. Momentum followed. 🔥 Keep watching — the next move could be bigger. 👀 CA: 2KTGBFTJaKYmVNdD69B9atpXHrEGPtwmpU7Lf9appump #Solana #SolanaMemecoin…",
+          "url": "https://x.com/solCallermike_/status/2130717054210568303",
+          "author": "solCallermike_",
+          "text": "13X up on my call $Patchup #Solana #SolanaMemecoins #Memecoin #fomo https://t.co/fYRqelkmxS https://t.co/EyEtUhn68j",
           "likes": 0,
           "reposts": 0,
-          "created_at": "2026-12-09T17:28:57Z"
+          "created_at": "2026-12-09T17:31:47Z"
         }
       ]
     },
     {
       "symbol": "FAKEBEAR",
       "mint": "UZakUPaWN8WmyZMyatweVMhBmzSMkGBKRm6oRTTpump",
-      "mentions": 6,
+      "mentions": 3,
       "mentions_prev": 6,
-      "velocity": 1.0,
-      "engagement": 1,
+      "velocity": 0.5,
+      "engagement": 0,
       "first_seen_at": "2026-12-09T17:08:20Z",
       "is_new": false,
       "sample_posts": [
         {
-          "url": "https://x.com/itsmeflow18/status/2130715288094261332",
-          "author": "itsmeflow18",
-          "text": "25k to $FAKEBEAR 🚀📈 CA: UZakUPaWN8WmyZMyatweVMhBmzSMkGBKRm6oRTTpump Keeping an eye on this one.👀 #Solana #CryptoAlpha #Memecoin #Degen https://t.co/0qONT7XMwM",
-          "likes": 1,
+          "url": "https://x.com/Great_Calls/status/2130718683873808819",
+          "author": "Great_Calls",
+          "text": "8.88X 🚀🔥 from my $FAKEBEAR call. Called early. Momentum went CRAZY. 📈💰 CA: UZakUPaWN8WmyZMyatweVMhBmzSMkGBKRm6oRTTpump Pumpfun @dexscreener @JupiterExchange @RaydiumProtocol @Phantom @bonk_inu @CoinM…",
+          "likes": 0,
           "reposts": 0,
-          "created_at": "2026-12-09T17:24:46Z"
+          "created_at": "2026-12-09T17:38:15Z"
         },
         {
-          "url": "https://x.com/memex_callers/status/2130716550344675697",
-          "author": "memex_callers",
-          "text": "34.5x on my call $FAKEBEAR Called early. Momentum went CRAZY. 📈💰 UZakUPaWN8WmyZMyatweVMhBmzSMkGBKRm6oRTTpump #Solana #SolanaMemecoins #Memecoin #bbvipks5 https://t.co/uYQrKBwHsW https://t.co/6JlTx5eD…",
+          "url": "https://x.com/Shdow_Sol111/status/2130718634645614726",
+          "author": "Shdow_Sol111",
+          "text": "$FAKEBEAR — $25K MC 🚀📈 👀 Eyes on this one. 🔥 Don’t sleep on it. CA: UZakUPaWN8WmyZMyatweVMhBmzSMkGBKRm6oRTTpump #Solana #CryptoAlpha #Memecoin #Degen #bbvpicks4 https://t.co/TUxiQohFvA",
           "likes": 0,
           "reposts": 0,
-          "created_at": "2026-12-09T17:29:47Z"
+          "created_at": "2026-12-09T17:38:03Z"
         },
         {
-          "url": "https://x.com/memex_callers/status/2130716337932497113",
-          "author": "memex_callers",
-          "text": "Entry on $FAKEBEAR Ca UZakUPaWN8WmyZMyatweVMhBmzSMkGBKRm6oRTTpump Keeping an eye on this one.👀 #Solana #CryptoAlpha #Memecoin #Degen https://t.co/UQnUrG7MQU",
+          "url": "https://x.com/moon_sol_01/status/2130718314443735417",
+          "author": "moon_sol_01",
+          "text": "34x on $FAKEBEAR UZakUPaWN8WmyZMyatweVMhBmzSMkGBKRm6oRTTpump #Solana #SolanaMemecoins #Memecoin #bbvipks5 https://t.co/QObax2RsX8",
           "likes": 0,
           "reposts": 0,
-          "created_at": "2026-12-09T17:28:56Z"
-        }
-      ]
-    },
-    {
-      "symbol": "URANUS",
-      "mint": "BFgdzMkTPdKKJeTipv2njtDEwhKxkgFueJQfJGt1jups",
-      "mentions": 2,
-      "mentions_prev": 2,
-      "velocity": 1.0,
-      "engagement": 2,
-      "first_seen_at": "2026-12-09T17:26:25Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/VeltrixCapital_/status/2130715947048796661",
-          "author": "VeltrixCapital_",
-          "text": "#🚀 $URANUS | $15K → $200K MCAP That’s approximately 13.3× growth from our entry. What a move! 📈🔥 CA: BFgdzMkTPdKKJeTipv2njtDEwhKxkgFueJQfJGt1jups #Solana #SolanaMemecoins #Memecoin https://t.co/sHbjC…",
-          "likes": 1,
-          "reposts": 0,
-          "created_at": "2026-12-09T17:27:23Z"
-        },
-        {
-          "url": "https://x.com/VeltrixCapital_/status/2130715703351329180",
-          "author": "VeltrixCapital_",
-          "text": "#👀 $URANUS spotted at $15K! Watching this one closely. Let’s see how it plays out. 🚀📈 CA: BFgdzMkTPdKKJeTipv2njtDEwhKxkgFueJQfJGt1jups #Solana #CryptoAlpha #Memecoin #Degen https://t.co/FRry1VjwiR",
-          "likes": 1,
-          "reposts": 0,
-          "created_at": "2026-12-09T17:26:25Z"
-        }
-      ]
-    },
-    {
-      "symbol": "KOTAKO",
-      "mint": "82sxdXNCc8dN7xeUNLxbbeNMnAg2NRi57oVxPEjspump",
-      "mentions": 1,
-      "mentions_prev": 1,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-09T17:26:10Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/PeepRadars/status/2130715641074040856",
-          "author": "PeepRadars",
-          "text": "🟢 $KOTAKO ·pump — Kotako 💰 5 smart wallets just bought · Solana 🐬 Arbitrager · +$8K 30d 🐬 Arbitrager · +$8K 30d 🐬 Arbitrager · +$6K 30d +2 more 📊 MCap $2K · Price $2.06e-6 📈 24h +19% · Vol $2K 🚀 laun…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-09T17:26:10Z"
-        }
-      ]
-    },
-    {
-      "symbol": "SAH",
-      "mint": "EjrgjZAhj1ijq4RhAQvD6LzZeonXuS5PXzKqHAbDqRTB",
-      "mentions": 5,
-      "mentions_prev": 7,
-      "velocity": 0.71,
-      "engagement": 0,
-      "first_seen_at": "2026-12-09T17:16:42Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/_hillscaller/status/2130716490559365602",
-          "author": "_hillscaller",
-          "text": "7x profit on $SAH EjrgjZAhj1ijq4RhAQvD6LzZeonXuS5PXzKqHAbDqRTB Entry still ongoing 🖨️🖨️🖨️ #solana #memecoin #memecoin1000x #fomo https://t.co/HvP0zLuJN0 https://t.co/HiBiDo3m86",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-09T17:29:32Z"
-        },
-        {
-          "url": "https://x.com/SOLANACHAD009/status/2130716297696518449",
-          "author": "SOLANACHAD009",
-          "text": "3x profits up from my call on $SAH Ca&gt;&gt; EjrgjZAhj1ijq4RhAQvD6LzZeonXuS5PXzKqHAbDqRTB #solana #memecoin #Degen https://t.co/rTKm3rRUEq https://t.co/bcU7y5jMQZ",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-09T17:28:46Z"
-        },
-        {
-          "url": "https://x.com/_hillscaller/status/2130716044687802839",
-          "author": "_hillscaller",
-          "text": "5x profit on $SAH EjrgjZAhj1ijq4RhAQvD6LzZeonXuS5PXzKqHAbDqRTB #solana #memecoin #memecoin1000x #fomo https://t.co/3VXmIPcNJV https://t.co/HiBiDo2Oiy",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-09T17:27:46Z"
-        }
-      ]
-    },
-    {
-      "symbol": "SONIC4",
-      "mint": "2EFwDjKXvpi5EbZbFfcSUVMMAy5TFyQRNmG3u32Mpump",
-      "mentions": 1,
-      "mentions_prev": 2,
-      "velocity": 0.5,
-      "engagement": 0,
-      "first_seen_at": "2026-12-09T17:24:13Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/Sol_Kinetix/status/2130715314774216970",
-          "author": "Sol_Kinetix",
-          "text": "3x up on my calls $SONIC4 🖨️🚀🚀 2EFwDjKXvpi5EbZbFfcSUVMMAy5TFyQRNmG3u32Mpump #memecoin #Dewtee #helevier #Solana #memecoin1000x #Eth #crypto #LEAN https://t.co/ex3i2YLggE https://t.co/f6Fhh8uqzu",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-09T17:24:52Z"
+          "created_at": "2026-12-09T17:36:47Z"
         }
       ]
     }
@@ -182,154 +638,168 @@
   "topics": [
     {
       "phrase": "pumpfun",
-      "mentions": 6,
-      "sample_post_url": "https://x.com/dex_kolwatcher/status/2130716828137881724"
+      "mentions": 11,
+      "sample_post_url": "https://x.com/Great_Calls/status/2130718683873808819"
     },
     {
-      "phrase": "memecoin1000x",
-      "mentions": 6,
-      "sample_post_url": "https://x.com/Sol_95X/status/2130716701826187730"
+      "phrase": "KATP",
+      "mentions": 3,
+      "sample_post_url": "https://x.com/KATPMISSION/status/2130718032834031974"
     },
     {
-      "phrase": "SolanaMemecoins",
-      "mentions": 6,
-      "sample_post_url": "https://x.com/memex_callers/status/2130716550344675697"
+      "phrase": "CryptoForGood",
+      "mentions": 3,
+      "sample_post_url": "https://x.com/KATPMISSION/status/2130718032834031974"
     },
     {
       "phrase": "Degen",
-      "mentions": 6,
-      "sample_post_url": "https://x.com/memex_callers/status/2130716337932497113"
-    },
-    {
-      "phrase": "CryptoAlpha",
-      "mentions": 5,
-      "sample_post_url": "https://x.com/memex_callers/status/2130716337932497113"
-    },
-    {
-      "phrase": "fomo",
       "mentions": 3,
-      "sample_post_url": "https://x.com/_hillscaller/status/2130716490559365602"
+      "sample_post_url": "https://x.com/Shdow_Sol111/status/2130718634645614726"
     },
     {
-      "phrase": "helevier",
+      "phrase": "SolanaMemecoins",
       "mentions": 3,
-      "sample_post_url": "https://x.com/whales_snipe/status/2130715760284623091"
-    },
-    {
-      "phrase": "Dewtee",
-      "mentions": 2,
-      "sample_post_url": "https://x.com/Sol_Kinetix/status/2130715584287416446"
-    },
-    {
-      "phrase": "LEAN",
-      "mentions": 2,
-      "sample_post_url": "https://x.com/Sol_Kinetix/status/2130715584287416446"
-    },
-    {
-      "phrase": "Fortnite",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/RegisteredCrypt/status/2130715703556628702"
-    },
-    {
-      "phrase": "PostMalone",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/RegisteredCrypt/status/2130715703556628702"
-    },
-    {
-      "phrase": "axiom",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/RegisteredCrypt/status/2130715703556628702"
-    },
-    {
-      "phrase": "gaming",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/RegisteredCrypt/status/2130715703556628702"
-    },
-    {
-      "phrase": "FortniteItemShop",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/RegisteredCrypt/status/2130715703556628702"
-    },
-    {
-      "phrase": "CHRISTMAS",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/memeversetradez/status/2130716609656377425"
-    },
-    {
-      "phrase": "XMAS",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/memeversetradez/status/2130716609656377425"
-    },
-    {
-      "phrase": "memes",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/memeversetradez/status/2130716609656377425"
+      "sample_post_url": "https://x.com/moon_sol_01/status/2130718600138781028"
     },
     {
       "phrase": "bbvipks5",
+      "mentions": 3,
+      "sample_post_url": "https://x.com/moon_sol_01/status/2130718600138781028"
+    },
+    {
+      "phrase": "contract address",
+      "mentions": 3,
+      "sample_post_url": "https://x.com/SenatorLTD/status/2130718492584272134"
+    },
+    {
+      "phrase": "memecoin1000x",
+      "mentions": 3,
+      "sample_post_url": "https://x.com/Alph_gems/status/2130717295857242263"
+    },
+    {
+      "phrase": "Altcoins",
+      "mentions": 2,
+      "sample_post_url": "https://x.com/whales_snipe/status/2130717730609254598"
+    },
+    {
+      "phrase": "CryptoAlpha",
       "mentions": 1,
-      "sample_post_url": "https://x.com/memex_callers/status/2130716550344675697"
+      "sample_post_url": "https://x.com/Shdow_Sol111/status/2130718634645614726"
     },
     {
       "phrase": "bbvpicks4",
       "mentions": 1,
-      "sample_post_url": "https://x.com/Shdow_Sol111/status/2130716148740083868"
+      "sample_post_url": "https://x.com/Shdow_Sol111/status/2130718634645614726"
     },
     {
-      "phrase": "phantomwallet",
+      "phrase": "helevier",
       "mentions": 1,
-      "sample_post_url": "https://x.com/angel_coinx/status/2130716143778234405"
+      "sample_post_url": "https://x.com/whales_snipe/status/2130717730609254598"
+    },
+    {
+      "phrase": "LoveIslandUK",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/whales_snipe/status/2130717730609254598"
+    },
+    {
+      "phrase": "SolanaGems",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/Theblackbullxxx/status/2130717622467703063"
+    },
+    {
+      "phrase": "CryptoSignal",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/Theblackbullxxx/status/2130717622467703063"
+    },
+    {
+      "phrase": "NPLB",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/NPLB_/status/2130717527927840822"
+    },
+    {
+      "phrase": "NoPlanB",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/NPLB_/status/2130717527927840822"
+    },
+    {
+      "phrase": "LowCaps",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/Alphamegaups/status/2130717303427703021"
+    },
+    {
+      "phrase": "alpha",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/Alph_gems/status/2130717295857242263"
+    },
+    {
+      "phrase": "fomo",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/solCallermike_/status/2130717054210568303"
     }
   ],
   "new_launches": [
     {
       "symbol": null,
-      "mint": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
-      "post_url": "https://x.com/chuppe_G/status/2130716747002953918",
-      "author": "chuppe_G",
-      "created_at": "2026-12-09T17:30:33Z"
+      "mint": "E25hS13Q4vNntgEpP8wDdZqBLPU6HbueqMnSTjbepump",
+      "post_url": "https://x.com/whales_snipe/status/2130718625044820074",
+      "author": "whales_snipe",
+      "created_at": "2026-12-09T17:38:01Z"
     },
     {
-      "symbol": null,
-      "mint": "6z5ZhAF8zBLESR8nSQBFhR22s1D6PnuZqwwxVhXDpump",
-      "post_url": "https://x.com/Sol_95X/status/2130716701826187730",
-      "author": "Sol_95X",
-      "created_at": "2026-12-09T17:30:23Z"
-    },
-    {
-      "symbol": null,
-      "mint": "G8MSSaDqdLD1AvgVDBZ4Tme4L5N17oVHcZjGgkvYpump",
-      "post_url": "https://x.com/GemChaserSOL/status/2130716263160660113",
-      "author": "GemChaserSOL",
-      "created_at": "2026-12-09T17:28:38Z"
-    },
-    {
-      "symbol": "PATCHUP",
-      "mint": "2KTGBFTJaKYmVNdD69B9atpXHrEGPtwmpU7Lf9appump",
-      "post_url": "https://x.com/Shdow_Sol111/status/2130716148740083868",
-      "author": "Shdow_Sol111",
-      "created_at": "2026-12-09T17:28:11Z"
-    },
-    {
-      "symbol": "KOTAKO",
-      "mint": "82sxdXNCc8dN7xeUNLxbbeNMnAg2NRi57oVxPEjspump",
-      "post_url": "https://x.com/PeepRadars/status/2130715641074040856",
-      "author": "PeepRadars",
-      "created_at": "2026-12-09T17:26:10Z"
-    },
-    {
-      "symbol": "SONIC4",
-      "mint": "2EFwDjKXvpi5EbZbFfcSUVMMAy5TFyQRNmG3u32Mpump",
-      "post_url": "https://x.com/Sol_Kinetix/status/2130715314774216970",
-      "author": "Sol_Kinetix",
-      "created_at": "2026-12-09T17:24:52Z"
+      "symbol": "PQC",
+      "mint": "2CofXzGXd6NhKpmByNY59o2Kg2ajJ68myZ4dNrq8pump",
+      "post_url": "https://x.com/SenatorLTD/status/2130718492584272134",
+      "author": "SenatorLTD",
+      "created_at": "2026-12-09T17:37:30Z"
     },
     {
       "symbol": "FAKEBEAR",
       "mint": "UZakUPaWN8WmyZMyatweVMhBmzSMkGBKRm6oRTTpump",
-      "post_url": "https://x.com/Great_Calls/status/2130715217193738451",
-      "author": "Great_Calls",
-      "created_at": "2026-12-09T17:24:29Z"
+      "post_url": "https://x.com/moon_sol_01/status/2130718314443735417",
+      "author": "moon_sol_01",
+      "created_at": "2026-12-09T17:36:47Z"
+    },
+    {
+      "symbol": "POSSUM",
+      "mint": "4HJni3fpWJRLaUwkKRjksVkpjvJGPdLXapMEwagDpump",
+      "post_url": "https://x.com/999POSSUM/status/2130717864198062564",
+      "author": "999POSSUM",
+      "created_at": "2026-12-09T17:35:00Z"
+    },
+    {
+      "symbol": "PATCHUP",
+      "mint": "2KTGBFTJaKYmVNdD69B9atpXHrEGPtwmpU7Lf9appump",
+      "post_url": "https://x.com/dyt5050/status/2130717864717865085",
+      "author": "dyt5050",
+      "created_at": "2026-12-09T17:35:00Z"
+    },
+    {
+      "symbol": "KATP",
+      "mint": "CTjxSGb6FVHfgKKgADA4KUdPcRemktgeqVLovBLgpump",
+      "post_url": "https://x.com/KATPMISSION/status/2130717836779942219",
+      "author": "KATPMISSION",
+      "created_at": "2026-12-09T17:34:53Z"
+    },
+    {
+      "symbol": "ALM",
+      "mint": "FkEkojXU5TYqKiGAMW1wXJuR8rQZcKbBtrZBkGNRLjXe",
+      "post_url": "https://x.com/Theblackbullxxx/status/2130717622467703063",
+      "author": "Theblackbullxxx",
+      "created_at": "2026-12-09T17:34:02Z"
+    },
+    {
+      "symbol": "THKR",
+      "mint": "Cbu4hwh2xSsMnRYhK74TJD4a5d5RNKDzzR3pwrBbpump",
+      "post_url": "https://x.com/ThinkrOS/status/2130717607242477592",
+      "author": "ThinkrOS",
+      "created_at": "2026-12-09T17:33:59Z"
+    },
+    {
+      "symbol": "SAH",
+      "mint": "6z5ZhAF8zBLESR8nSQBFhR22s1D6PnuZqwwxVhXDpump",
+      "post_url": "https://x.com/Sol_95X/status/2130717055838310683",
+      "author": "Sol_95X",
+      "created_at": "2026-12-09T17:31:47Z"
     }
   ]
 }
