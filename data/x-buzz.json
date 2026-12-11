@@ -1,7 +1,323 @@
 {
-  "updated_at": "2026-12-11T07:34:43Z",
+  "updated_at": "2026-12-11T07:39:19Z",
   "window_minutes": 5,
-  "tickers": [],
-  "topics": [],
-  "new_launches": []
+  "tickers": [
+    {
+      "symbol": "CATE",
+      "mint": "Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 3,
+      "first_seen_at": "2026-12-11T07:35:25Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/nateebee235/status/2131291752220996032",
+          "author": "nateebee235",
+          "text": "We launched the new and improved community backed CateCoin $CATE on @solana in July 2026. More than 4 months later, you can still trace our history on-chain. This address will remain the official $CA…",
+          "likes": 2,
+          "reposts": 1,
+          "created_at": "2026-12-11T07:35:25Z"
+        }
+      ]
+    },
+    {
+      "symbol": "MERKLE",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-11T07:36:56Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/BillyOnChain1/status/2131292133936005489",
+          "author": "BillyOnChain1",
+          "text": "Still fading good alpha 7X on my Tg call on $MERKLE Join our vip group to get early alpha calls on trending memecoin before they take off HHUW3cWCeKFRZu754hpiL5K954pFLp3HXrmqhrypiTEB DM https://t.co/…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-11T07:36:56Z"
+        }
+      ]
+    },
+    {
+      "symbol": "CRR",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-11T07:36:20Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/mindweaverraw/status/2131291979560427697",
+          "author": "mindweaverraw",
+          "text": "🧠 Something interesting is happening around Crowd Error. The conversations have started. People are sharing ideas, doing research, creating content and beginning to contribute. We're still early. We'…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-11T07:36:20Z"
+        }
+      ]
+    },
+    {
+      "symbol": "JENSEN",
+      "mint": "8h2Hbx8skNmCLZaBSk2tmMSt4TbhrJicosRHYbCQpump",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-11T07:36:19Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/m4t3lizzz/status/2131291979053203506",
+          "author": "m4t3lizzz",
+          "text": "🧥 THE JACKET HAS ARRIVED. AI is the future. The jacket is forever. Introducing $JENSEN on Solana. ⚡ Powered by memes. 🟢 Inspired by AI. 🧥 THE JACKET NEVER SELLS. CA: 8h2Hbx8skNmCLZaBSk2tmMSt4TbhrJico…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-11T07:36:19Z"
+        }
+      ]
+    },
+    {
+      "symbol": "MOONCAT",
+      "mint": "HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-11T07:35:25Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/xdjuuuna/status/2131291750232989729",
+          "author": "xdjuuuna",
+          "text": "$MOONCAT $7.0K ➜ $742K MC. 🚀 While the crowd chased, my members were already positioned. Early access makes the difference. Follow + DM for TG &amp; Discord. 🔥 Ca: HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4X…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-11T07:35:25Z"
+        }
+      ]
+    },
+    {
+      "symbol": "ROBOT",
+      "mint": "GHWLHQPV3fgUzHBtGRNH43hoFby1YZSWoct8XvEpmfun",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-11T07:34:38Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/xdjuuuna/status/2131291552286724575",
+          "author": "xdjuuuna",
+          "text": "$ROBOT $4.8K ➜ $368K MC. 🚀 🔥 Saw early momentum, took a position with defined risk, and took partial profits on the move. No chasing after the pump. Just a plan, execution, and risk management. Ca: G…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-11T07:34:38Z"
+        }
+      ]
+    },
+    {
+      "symbol": "BITPE",
+      "mint": "4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-11T07:33:25Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/xdjuuuna/status/2131291245989224613",
+          "author": "xdjuuuna",
+          "text": "$BITPE $14K ➜ $1.0M MC. 🚀 Saw early momentum, took a position with defined risk, and took partial profits on the move. No chasing after the pump. Just a plan, execution, and risk management. 🔥 Ca: 4y…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-11T07:33:25Z"
+        }
+      ]
+    },
+    {
+      "symbol": "PUMP",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-11T07:36:27Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/SteveStreet_/status/2131292012636746012",
+          "author": "SteveStreet_",
+          "text": "📊 CRYPTO TOKEN UNLOCKS | DEC 11, 2026 (EST) Key scheduled releases: 🔴 $PUMP (https://t.co/CSRm9DchZr) • 6.875B tokens | ~$17.4M • 1.96% of circulating supply • 6:14 PM EST • Cliff: Team (4.167B) &amp…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-11T07:36:27Z"
+        }
+      ]
+    },
+    {
+      "symbol": "GOAT",
+      "mint": "ARWxzNmNJ7JWFDbaCYE1sGqRyM9dvpb5WLC9Htu8pump",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-11T07:35:01Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/BscKOLScanner/status/2131291648936030553",
+          "author": "BscKOLScanner",
+          "text": "📊 PUMP MIGRATION INTEL | $GOAT Greatest Of All Tokens CA: ARWxzNmNJ7JWFDbaCYE1sGqRyM9dvpb5WLC9Htu8pump 🚀 Launch: Pump Fun → Pump AMM CTO: ❌ | DEX Updated: ❌ 💧 Liq: $8.31K | Holders: 279 Migration MC:…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-11T07:35:01Z"
+        }
+      ]
+    },
+    {
+      "symbol": "MFRG",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-11T07:33:01Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/SolanaTren59241/status/2131291145842147493",
+          "author": "SolanaTren59241",
+          "text": "🚨 PUMP AMM BREAKOUT 🚨 🔥 Token: 🐸 Moon Frog ($$MFRG) 📍 Launch: pump_mayhem → Pump AMM 📈 PERFORMANCE &amp; CAPACITY: • All-Time High MC: $1.62K • Total Liquidity: $20.70 • Current Holders: 27 🛡 SECURIT…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-11T07:33:01Z"
+        }
+      ]
+    }
+  ],
+  "topics": [
+    {
+      "phrase": "pumpfun",
+      "mentions": 3,
+      "sample_post_url": "https://x.com/HonestDeveloped/status/2131292621385379923"
+    },
+    {
+      "phrase": "bbvipks5",
+      "mentions": 3,
+      "sample_post_url": "https://x.com/xdjuuuna/status/2131291750232989729"
+    },
+    {
+      "phrase": "Degen",
+      "mentions": 2,
+      "sample_post_url": "https://x.com/majorrngm/status/2131292494922916213"
+    },
+    {
+      "phrase": "fomo",
+      "mentions": 2,
+      "sample_post_url": "https://x.com/majorrngm/status/2131292494922916213"
+    },
+    {
+      "phrase": "PEPECASH",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/PEPECASHVU/status/2131292526019743905"
+    },
+    {
+      "phrase": "SolanaMemes",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/PEPECASHVU/status/2131292526019743905"
+    },
+    {
+      "phrase": "Pepe",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/PEPECASHVU/status/2131292526019743905"
+    },
+    {
+      "phrase": "Altcoin",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/PEPECASHVU/status/2131292526019743905"
+    },
+    {
+      "phrase": "Raydium",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/PEPECASHVU/status/2131292526019743905"
+    },
+    {
+      "phrase": "SolanaEcosystem",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/PEPECASHVU/status/2131292526019743905"
+    },
+    {
+      "phrase": "CryptoTwitter",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/PEPECASHVU/status/2131292526019743905"
+    },
+    {
+      "phrase": "solana memecoin",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/Xmark02dd/status/2131292320662442192"
+    },
+    {
+      "phrase": "CrowdError",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/mindweaverraw/status/2131291979560427697"
+    },
+    {
+      "phrase": "CRR",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/mindweaverraw/status/2131291979560427697"
+    },
+    {
+      "phrase": "TheErrors",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/mindweaverraw/status/2131291979560427697"
+    },
+    {
+      "phrase": "CryptoCommunity",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/mindweaverraw/status/2131291979560427697"
+    },
+    {
+      "phrase": "JensenHuang",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/m4t3lizzz/status/2131291979053203506"
+    }
+  ],
+  "new_launches": [
+    {
+      "symbol": "JENSEN",
+      "mint": "8h2Hbx8skNmCLZaBSk2tmMSt4TbhrJicosRHYbCQpump",
+      "post_url": "https://x.com/m4t3lizzz/status/2131291979053203506",
+      "author": "m4t3lizzz",
+      "created_at": "2026-12-11T07:36:19Z"
+    },
+    {
+      "symbol": "CATE",
+      "mint": "Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump",
+      "post_url": "https://x.com/nateebee235/status/2131291752220996032",
+      "author": "nateebee235",
+      "created_at": "2026-12-11T07:35:25Z"
+    },
+    {
+      "symbol": "GOAT",
+      "mint": "ARWxzNmNJ7JWFDbaCYE1sGqRyM9dvpb5WLC9Htu8pump",
+      "post_url": "https://x.com/BscKOLScanner/status/2131291648936030553",
+      "author": "BscKOLScanner",
+      "created_at": "2026-12-11T07:35:01Z"
+    },
+    {
+      "symbol": "BITPE",
+      "mint": "4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump",
+      "post_url": "https://x.com/xdjuuuna/status/2131291245989224613",
+      "author": "xdjuuuna",
+      "created_at": "2026-12-11T07:33:25Z"
+    }
+  ]
 }
