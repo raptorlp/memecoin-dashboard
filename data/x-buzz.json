@@ -1,16 +1,44 @@
 {
-  "updated_at": "2026-12-11T02:58:21Z",
+  "updated_at": "2026-12-11T03:01:12Z",
   "window_minutes": 5,
   "tickers": [
+    {
+      "symbol": "CATE",
+      "mint": "FzCVNRH4bhZxAxNZxc6QnjTbBLNxKmJgKogE1DYVpump",
+      "mentions": 2,
+      "mentions_prev": 0,
+      "velocity": 2.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-11T02:58:38Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/solana_scout/status/2131222125637763301",
+          "author": "solana_scout",
+          "text": "Another fresh Pump migration worth watching 👀 $CATE — Catecoin ATH $2.96K • Liq $86.91 • 29 holders Top10 45.2% • Dev 0.0% • Rug 0% CA: FzCVNRH4bhZxAxNZxc6QnjTbBLNxKmJgKogE1DYVpump 🚀 Trade Token: htt…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-11T02:58:45Z"
+        },
+        {
+          "url": "https://x.com/SolanaTren59241/status/2131222094801449093",
+          "author": "SolanaTren59241",
+          "text": "🚨 PUMP AMM BREAKOUT 🚨 🔥 Token: Catecoin ($CATE) 📍 Launch: pump_mayhem → Pump AMM 📈 PERFORMANCE & CAPACITY: • All-Time High MC: $2.96K • Total Liquidity: $86.91 • Current Holders: 29 🛡 SECURITY SNAPSH…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-11T02:58:38Z"
+        }
+      ]
+    },
     {
       "symbol": "MOONDOG",
       "mint": "GgWz1TRAESF3XuEAHmmvpVJV95Uiorwzmp73JZoepump",
       "mentions": 6,
-      "mentions_prev": 0,
-      "velocity": 6.0,
+      "mentions_prev": 6,
+      "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-11T02:54:37Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/Apex_Gms021/status/2131221851921617234",
@@ -39,22 +67,22 @@
       ]
     },
     {
-      "symbol": "LDC",
+      "symbol": "QWOJAK",
       "mint": null,
       "mentions": 1,
-      "mentions_prev": 1,
+      "mentions_prev": 0,
       "velocity": 1.0,
-      "engagement": 2,
-      "first_seen_at": "2026-12-11T02:51:21Z",
-      "is_new": false,
+      "engagement": 0,
+      "first_seen_at": "2026-12-11T02:58:46Z",
+      "is_new": true,
       "sample_posts": [
         {
-          "url": "https://x.com/elli40228/status/2131220261152436527",
-          "author": "elli40228",
-          "text": "🚨 JUST LAUNCHED: LAST DOLLAR CLUB ($LDC) 🚨 💰 EVERYBODY'S GOT ONE LAST DOLLAR! 🔥 Fresh launch 💎 Community-driven 🚀 The journey starts NOW! ONE DOLLAR LEFT. ONE MORE SHOT. #LDC #Solana #PumpFun",
-          "likes": 2,
+          "url": "https://x.com/sol_prof1/status/2131222127416156224",
+          "author": "sol_prof1",
+          "text": "💰Token : $QWOJAK 📊Entry: $10k 📈Peak: $358k 🔥Gain: 35.8x Profit No hype — just early calls, sharp entries, serious profits and solid insider info Dm for the invite link to my Alpha telegram Channel no…",
+          "likes": 0,
           "reposts": 0,
-          "created_at": "2026-12-11T02:51:21Z"
+          "created_at": "2026-12-11T02:58:46Z"
         }
       ]
     },
@@ -62,11 +90,11 @@
       "symbol": "ETCHY",
       "mint": "GM8EysYT8NRSsoULdeYShbRsUdhoUoiB9EN4eW3YETCH",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-11T02:55:55Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/crypt0fre4k/status/2131221410483749224",
@@ -82,11 +110,11 @@
       "symbol": "BITCOIN",
       "mint": "GM8EysYT8NRSsoULdeYShbRsUdhoUoiB9EN4eW3YETCH",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-11T02:55:55Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/crypt0fre4k/status/2131221410483749224",
@@ -102,11 +130,11 @@
       "symbol": "MONTRA",
       "mint": "GM8EysYT8NRSsoULdeYShbRsUdhoUoiB9EN4eW3YETCH",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-11T02:55:55Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/crypt0fre4k/status/2131221410483749224",
@@ -122,11 +150,11 @@
       "symbol": "SOLANA",
       "mint": "GM8EysYT8NRSsoULdeYShbRsUdhoUoiB9EN4eW3YETCH",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-11T02:55:55Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/crypt0fre4k/status/2131221410483749224",
@@ -142,11 +170,11 @@
       "symbol": "OS",
       "mint": null,
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-11T02:55:23Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/PeepRadars/status/2131221279059345525",
@@ -159,22 +187,22 @@
       ]
     },
     {
-      "symbol": "TAP2",
-      "mint": null,
+      "symbol": "TROLL",
+      "mint": "5UUH9RTDiSpq6HKS6bp4NdU9PNJpXRXuiw6ShBTBhgH2",
       "mentions": 1,
-      "mentions_prev": 1,
+      "mentions_prev": 0,
       "velocity": 1.0,
       "engagement": 0,
-      "first_seen_at": "2026-12-11T02:53:21Z",
-      "is_new": false,
+      "first_seen_at": "2026-12-11T02:58:50Z",
+      "is_new": true,
       "sample_posts": [
         {
-          "url": "https://x.com/WeyattaT70255/status/2131220764624044361",
-          "author": "WeyattaT70255",
-          "text": "@trendtraderalgo @Pumpfun @nechanickyn @solana You launched another one of the same token? wtf is $TAP2",
+          "url": "https://x.com/KeyWhisperer_/status/2131222145170567368",
+          "author": "KeyWhisperer_",
+          "text": "Time to check your rewards, family! See your $TROLL allocation on pump fun 👀 🚀🔥 Review your eligible token holdings and history to see an estimated $TROLL allocation. 👑 CA: 5UUH9RTDiSpq6HKS6bp4NdU9PN…",
           "likes": 0,
           "reposts": 0,
-          "created_at": "2026-12-11T02:53:21Z"
+          "created_at": "2026-12-11T02:58:50Z"
         }
       ]
     },
@@ -182,11 +210,11 @@
       "symbol": "ORE",
       "mint": "oreoU2P8bN6jkk3jbaiVxYnG1dCXcYxwhwyK9jSybcp",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-11T02:56:24Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/KeyWhisperer_/status/2131221535033823453",
@@ -195,26 +223,6 @@
           "likes": 0,
           "reposts": 0,
           "created_at": "2026-12-11T02:56:24Z"
-        }
-      ]
-    },
-    {
-      "symbol": "ATT",
-      "mint": "BGuuf1GiiUzcgPkoLeN4WeNjvkapojGpWCye6Ryzpump",
-      "mentions": 1,
-      "mentions_prev": 1,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-11T02:53:15Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/GemChaserSOL/status/2131220742230643037",
-          "author": "GemChaserSOL",
-          "text": "Pump migration: $ATT (attention) just hit the AMM. Sitting at $1.52K MC with $25.70 liquidity and 19 holders. Mint is renounced and LP shows locked. CA below if you're tracking it: BGuuf1GiiUzcgPkoLe…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-11T02:53:15Z"
         }
       ]
     }
@@ -232,13 +240,43 @@
     },
     {
       "phrase": "pumpfun",
-      "mentions": 4,
-      "sample_post_url": "https://x.com/coilson_green/status/2131221764323643405"
+      "mentions": 2,
+      "sample_post_url": "https://x.com/mrpopeweb/status/2131222541868081195"
     },
     {
       "phrase": "Coilson",
       "mentions": 1,
       "sample_post_url": "https://x.com/coilson_green/status/2131221764323643405"
+    },
+    {
+      "phrase": "solana memecoin",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/CyloTrades/status/2131222455897174480"
+    },
+    {
+      "phrase": "CHRISTMAS",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/memeversetradez/status/2131222442148548790"
+    },
+    {
+      "phrase": "XMAS",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/memeversetradez/status/2131222442148548790"
+    },
+    {
+      "phrase": "memes",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/memeversetradez/status/2131222442148548790"
+    },
+    {
+      "phrase": "cryptoTrading",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/sol_prof1/status/2131222127416156224"
+    },
+    {
+      "phrase": "contract address",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/QuantumQNTM/status/2131222689515745704"
     },
     {
       "phrase": "BNBChain",
@@ -261,14 +299,24 @@
       "sample_post_url": "https://x.com/08x44/status/2131221089393226048"
     },
     {
-      "phrase": "LDC",
+      "phrase": "TROLL",
       "mentions": 1,
-      "sample_post_url": "https://x.com/elli40228/status/2131220261152436527"
+      "sample_post_url": "https://x.com/KeyWhisperer_/status/2131222145170567368"
     },
     {
-      "phrase": "just launched",
+      "phrase": "Binance",
       "mentions": 1,
-      "sample_post_url": "https://x.com/elli40228/status/2131220261152436527"
+      "sample_post_url": "https://x.com/KeyWhisperer_/status/2131222145170567368"
+    },
+    {
+      "phrase": "Gem",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/KeyWhisperer_/status/2131222145170567368"
+    },
+    {
+      "phrase": "pump.fun",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/UseBitInk/status/2131221985086824566"
     },
     {
       "phrase": "ORE",
@@ -279,19 +327,23 @@
       "phrase": "BullRun",
       "mentions": 1,
       "sample_post_url": "https://x.com/KeyWhisperer_/status/2131221535033823453"
-    },
-    {
-      "phrase": "Altcoin",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/KeyWhisperer_/status/2131221535033823453"
-    },
-    {
-      "phrase": "Altcoins",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/KeyWhisperer_/status/2131221535033823453"
     }
   ],
   "new_launches": [
+    {
+      "symbol": null,
+      "mint": "JCf5T8n9DmNR2qMnyZuFdtCSdqWvfxidB9kJEz2dpump",
+      "post_url": "https://x.com/QuantumQNTM/status/2131222689515745704",
+      "author": "QuantumQNTM",
+      "created_at": "2026-12-11T03:01:00Z"
+    },
+    {
+      "symbol": "CATE",
+      "mint": "FzCVNRH4bhZxAxNZxc6QnjTbBLNxKmJgKogE1DYVpump",
+      "post_url": "https://x.com/solana_scout/status/2131222125637763301",
+      "author": "solana_scout",
+      "created_at": "2026-12-11T02:58:45Z"
+    },
     {
       "symbol": null,
       "mint": "C7YjHvkPMMbWLV1pjBUBr1QFDSQfk4JY1XLdT75vpump",
@@ -312,20 +364,6 @@
       "post_url": "https://x.com/Apex_Gms021/status/2131221083395428449",
       "author": "Apex_Gms021",
       "created_at": "2026-12-11T02:54:37Z"
-    },
-    {
-      "symbol": "ATT",
-      "mint": "BGuuf1GiiUzcgPkoLeN4WeNjvkapojGpWCye6Ryzpump",
-      "post_url": "https://x.com/GemChaserSOL/status/2131220742230643037",
-      "author": "GemChaserSOL",
-      "created_at": "2026-12-11T02:53:15Z"
-    },
-    {
-      "symbol": null,
-      "mint": "2zHfBdad787qG5gEvTp6Pk1Jxs4ceskiYKWLzr2Xpump",
-      "post_url": "https://x.com/norida_onchain/status/2131220620474011832",
-      "author": "norida_onchain",
-      "created_at": "2026-12-11T02:52:46Z"
     }
   ]
 }
