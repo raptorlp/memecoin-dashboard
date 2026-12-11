@@ -1,7 +1,576 @@
 {
-  "updated_at": "2026-12-11T17:23:33Z",
+  "updated_at": "2026-12-11T17:26:53Z",
   "window_minutes": 5,
-  "tickers": [],
-  "topics": [],
-  "new_launches": []
+  "tickers": [
+    {
+      "symbol": "FOOL",
+      "mint": null,
+      "mentions": 5,
+      "mentions_prev": 0,
+      "velocity": 5.0,
+      "engagement": 3,
+      "first_seen_at": "2026-12-11T17:24:51Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/apx_gmso2I/status/2131440085447160223",
+          "author": "apx_gmso2I",
+          "text": "$FOOL G4UACkXKz47Czs2NF9yBL72a5KUo8XSd1bjDDi6mETCH #Solana #Memecoin #fomo https://t.co/LCS8Zqfbl6",
+          "likes": 2,
+          "reposts": 0,
+          "created_at": "2026-12-11T17:24:51Z"
+        },
+        {
+          "url": "https://x.com/apx_gmso2I/status/2131440193387266136",
+          "author": "apx_gmso2I",
+          "text": "8x from my call $FOOL G4UACkXKz47Czs2NF9yBL72a5KUo8XSd1bjDDi6mETCH #Solana #Memecoin #fomo https://t.co/RHvoAaLk7b https://t.co/fAik27nM2y",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-11T17:25:17Z"
+        },
+        {
+          "url": "https://x.com/apx_gmso2I/status/2131440490918936606",
+          "author": "apx_gmso2I",
+          "text": "41x from my call $FOOL Join my tg for early calls G4UACkXKz47Czs2NF9yBL72a5KUo8XSd1bjDDi6mETCH #Solana #Memecoin #fomo https://t.co/76bRNr7k6h https://t.co/fAik27ojS6",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-11T17:26:27Z"
+        }
+      ]
+    },
+    {
+      "symbol": "TWO",
+      "mint": "Dp5qA163uJgPhkqvWCAFtput5NiCcNzQBcYLN1BRpump",
+      "mentions": 3,
+      "mentions_prev": 0,
+      "velocity": 3.0,
+      "engagement": 6,
+      "first_seen_at": "2026-12-11T17:23:20Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/apx_gmso2I/status/2131439892332986674",
+          "author": "apx_gmso2I",
+          "text": "20x from my call $TWO Dp5qA163uJgPhkqvWCAFtput5NiCcNzQBcYLN1BRpump #Solana #Memecoin #fomo https://t.co/QHz6BHKzZL https://t.co/hG7MPiEnzZ",
+          "likes": 2,
+          "reposts": 0,
+          "created_at": "2026-12-11T17:24:05Z"
+        },
+        {
+          "url": "https://x.com/apx_gmso2I/status/2131439780780969990",
+          "author": "apx_gmso2I",
+          "text": "6x from my call $TWO Dp5qA163uJgPhkqvWCAFtput5NiCcNzQBcYLN1BRpump #Solana #Memecoin #fomo https://t.co/F9Nh9IqUxq https://t.co/hG7MPiDPKr",
+          "likes": 2,
+          "reposts": 0,
+          "created_at": "2026-12-11T17:23:38Z"
+        },
+        {
+          "url": "https://x.com/apx_gmso2I/status/2131439703295705452",
+          "author": "apx_gmso2I",
+          "text": "Watch your entry on $TWO Dp5qA163uJgPhkqvWCAFtput5NiCcNzQBcYLN1BRpump #Solana #Memecoin #fomo https://t.co/yxQy3RWFeM",
+          "likes": 2,
+          "reposts": 0,
+          "created_at": "2026-12-11T17:23:20Z"
+        }
+      ]
+    },
+    {
+      "symbol": "PUNCH",
+      "mint": "CUskktgnB6B4LFSc6236G9kcZFHSq5qmowuxvMeCpump",
+      "mentions": 2,
+      "mentions_prev": 0,
+      "velocity": 2.0,
+      "engagement": 3,
+      "first_seen_at": "2026-12-11T17:24:32Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Vance_Trades/status/2131440005893525621",
+          "author": "Vance_Trades",
+          "text": "$PUNCH 📊 CA\\F2W7NDb6xRnPf1iyvRosmp3V5kfqnKM3aKJGkiP8pump #Solana #Memecoin #BBVIPKS5 https://t.co/lQEAOZtksD",
+          "likes": 2,
+          "reposts": 0,
+          "created_at": "2026-12-11T17:24:32Z"
+        },
+        {
+          "url": "https://x.com/mizanci31/status/2131440375000887443",
+          "author": "mizanci31",
+          "text": "The Nietzschean Penguin walked into the mountains alone for years. Now he finally found パンチ ($PUNCH) to walk beside him. Two viral legends, one journey. 🐧🐒 $PP PENGUIN PUNCH CA:CUskktgnB6B4LFSc6236G9…",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-11T17:26:00Z"
+        }
+      ]
+    },
+    {
+      "symbol": "CLAWDE",
+      "mint": "HScgBMFKFLQnN3LkU4mBmDTfrSiwzRzGT3ZM5a3apump",
+      "mentions": 2,
+      "mentions_prev": 0,
+      "velocity": 2.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-11T17:23:42Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/FixitCanada/status/2131440239134826804",
+          "author": "FixitCanada",
+          "text": "✨ CLAWDE $CLAWDE: Solana memecoin. Check token, coin, crypto &amp; airdrop info. CA=HScgBMFKFLQnN3LkU4mBmDTfrSiwzRzGT3ZM5a3apump https://t.co/TvgYhuVQFj",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-11T17:25:27Z"
+        },
+        {
+          "url": "https://x.com/FixitCanada/status/2131439797612790103",
+          "author": "FixitCanada",
+          "text": "✨ CLAWDE $CLAWDE: Solana memecoin. Check token, coin, crypto &amp; airdrop info. CA=HScgBMFKFLQnN3LkU4mBmDTfrSiwzRzGT3ZM5a3apump https://t.co/TvgYhuViPL",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-11T17:23:42Z"
+        }
+      ]
+    },
+    {
+      "symbol": "PP",
+      "mint": "CUskktgnB6B4LFSc6236G9kcZFHSq5qmowuxvMeCpump",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 1,
+      "first_seen_at": "2026-12-11T17:26:00Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/mizanci31/status/2131440375000887443",
+          "author": "mizanci31",
+          "text": "The Nietzschean Penguin walked into the mountains alone for years. Now he finally found パンチ ($PUNCH) to walk beside him. Two viral legends, one journey. 🐧🐒 $PP PENGUIN PUNCH CA:CUskktgnB6B4LFSc6236G9…",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-11T17:26:00Z"
+        }
+      ]
+    },
+    {
+      "symbol": "FALCON9",
+      "mint": "HzoAeoN6SxDFKwEjZzWJzpF2wSDDHsnTHMWWuT28pump",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 1,
+      "first_seen_at": "2026-12-11T17:24:36Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/SOLANACHAD009/status/2131440025401495830",
+          "author": "SOLANACHAD009",
+          "text": "4x profits up from my call on $FALCON9 Ca&gt;&gt; HzoAeoN6SxDFKwEjZzWJzpF2wSDDHsnTHMWWuT28pump #solana #memecoin #Degen https://t.co/dH12EeVgNA https://t.co/3qZ8rVCoeI",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-11T17:24:36Z"
+        }
+      ]
+    },
+    {
+      "symbol": "BCAT",
+      "mint": "7baZFyFhWLhQeJkM9JVeUqhVaf9ySuCMB9ACCjQfpump",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 1,
+      "first_seen_at": "2026-12-11T17:24:16Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/SOLANACHAD009/status/2131439937816035414",
+          "author": "SOLANACHAD009",
+          "text": "5x profits up from my call on $BCAT Ca&gt;&gt; 7baZFyFhWLhQeJkM9JVeUqhVaf9ySuCMB9ACCjQfpump #solana #memecoin #Degen https://t.co/LlcGbNmenU https://t.co/oEwPgKqVCc",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-11T17:24:16Z"
+        }
+      ]
+    },
+    {
+      "symbol": "HEDGEMAS",
+      "mint": "12FM9aH8sXatqgj91fZBteUn6JgR1DLNh83ePBX4pump",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 1,
+      "first_seen_at": "2026-12-11T17:24:15Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/GrindKing_x/status/2131439936708444574",
+          "author": "GrindKing_x",
+          "text": "$HEDGEMAS early at $13K MC 🚀📈 Keeping a close eye on this one. 👀🔥 CA: 12FM9aH8sXatqgj91fZBteUn6JgR1DLNh83ePBX4pump #Solana #CryptoAlpha #Memecoin #Degen #bbvpicks4 https://t.co/SyC3YiwkMH",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-11T17:24:15Z"
+        }
+      ]
+    },
+    {
+      "symbol": "PNUT",
+      "mint": "8tR4eGDXJP84bTuJsdmoSg96Fj22kXE7gY5KbHDHpump",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 1,
+      "first_seen_at": "2026-12-11T17:23:45Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/MarsSyndicxwb/status/2131439810510234043",
+          "author": "MarsSyndicxwb",
+          "text": "$Pnut 12.86x 🚀🔥 $7K → $90K MC 👀 Ca: 8tR4eGDXJP84bTuJsdmoSg96Fj22kXE7gY5KbHDHpump #PumpSwap #Solana #USA #memecoin #1000x #altcoins To Join dm 👉🏼https://t.co/GxlzsibmIq https://t.co/z6ZenRmWnX https:/…",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-11T17:23:45Z"
+        }
+      ]
+    },
+    {
+      "symbol": "HINGEFACE",
+      "mint": "4ei9bw7sq2sCRAtHjyi3YeuK4d42NG7Upgu2EvrbQNMg",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 1,
+      "first_seen_at": "2026-12-11T17:21:56Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/HingeFace/status/2131439350613258576",
+          "author": "HingeFace",
+          "text": "Diamond hands only. $HINGEFACE just launched on Solana / Pump Fun, fresh and zero dev buy. Smirk up, the early crew is gathering. CA: 4ei9bw7sq2sCRAtHjyi3YeuK4d42NG7Upgu2EvrbQNMg https://t.co/F3uHdv3…",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-11T17:21:56Z"
+        }
+      ]
+    },
+    {
+      "symbol": "BUMPFUN",
+      "mint": "hB6kBqBNhYaauqqVbYKTX769EVBFC4CgRzRNP5bpump",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-11T17:26:19Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/MemCoinsRadar/status/2131440454734389482",
+          "author": "MemCoinsRadar",
+          "text": "$Bumpfun 2.05x 🚀 $24.3K → $49.9K in 1h 12m Spotted by MemCoinsRadar right at migration. Free rug check: paste any CA into our bot 🔎 https://t.co/F2Nf7B3JG9 📱 iOS app: https://t.co/NjV5FvovST CA: hB6k…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-11T17:26:19Z"
+        }
+      ]
+    },
+    {
+      "symbol": "RIPPUNCH",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-11T17:24:29Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/rippunch_dev/status/2131439993033744762",
+          "author": "rippunch_dev",
+          "text": "This one's for Punch He deserves a place in meme history $RIPPUNCH coming soon #Punch #RIPPUNCH #Solana #Memecoin #Crypto #Pumpfun #FOMO #DEX #Meme #SOL #CryptoTwitter https://t.co/akQGXtovQv",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-11T17:24:29Z"
+        }
+      ]
+    },
+    {
+      "symbol": "GTA",
+      "mint": "Aqdp7kBfi9aUmB5Eiu5ZFtM7TVFMnaUjuYTet1hhKAtj",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-11T17:24:22Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/enfermeria_y/status/2131439964336370136",
+          "author": "enfermeria_y",
+          "text": "🔍 Tracking GTA 7 VII $GTA 7 VII? Check this Solana memecoin token, coin, crypto &amp; airdrop info. CA=Aqdp7kBfi9aUmB5Eiu5ZFtM7TVFMnaUjuYTet1hhKAtj https://t.co/jrcgMVzWw3",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-11T17:24:22Z"
+        }
+      ]
+    },
+    {
+      "symbol": "MINT",
+      "mint": "MyvmyMijnEZMaUF4K8dbu34LWuHBPPQhv67W11Apump",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-11T17:24:03Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/FixitCanada/status/2131439886833991857",
+          "author": "FixitCanada",
+          "text": "🧐 Tracking MoveMint $MINT? Check this Solana memecoin token, coin, crypto &amp; airdrop info. CA=MyvmyMijnEZMaUF4K8dbu34LWuHBPPQhv67W11Apump https://t.co/Utlzq6gMgI",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-11T17:24:03Z"
+        }
+      ]
+    },
+    {
+      "symbol": "MOG",
+      "mint": "7Tfr8yt5i8FhqfSSzdrQx1edjZSWiU5atyVavaUCpump",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-11T17:23:51Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/SolDegen_/status/2131439833109164404",
+          "author": "SolDegen_",
+          "text": "📈 $Mog flagged around $11k MC. 🔗 7Tfr8yt5i8FhqfSSzdrQx1edjZSWiU5atyVavaUCpump 🚨 Live entry alert on my Telegram! 📩 DM to join and access the next opportunities early. Stay ahead of the market. #Mog #…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-11T17:23:51Z"
+        }
+      ]
+    },
+    {
+      "symbol": "RCLAUS",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-11T17:20:57Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/0x_ZoroJuro/status/2131439104068128955",
+          "author": "0x_ZoroJuro",
+          "text": "every dev buys his own coin first this cat bought nothing Refund Claus $RCLAUS dev holdings: 0% merry christmas trenches https://t.co/6deMCtMEoI #Solana #pumpfun #memecoin #Christmas",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-11T17:20:57Z"
+        }
+      ]
+    }
+  ],
+  "topics": [
+    {
+      "phrase": "pumpfun",
+      "mentions": 11,
+      "sample_post_url": "https://x.com/solme_bot/status/2131439827077697927"
+    },
+    {
+      "phrase": "fomo",
+      "mentions": 8,
+      "sample_post_url": "https://x.com/apx_gmso2I/status/2131440490918936606"
+    },
+    {
+      "phrase": "solana memecoin",
+      "mentions": 8,
+      "sample_post_url": "https://x.com/FixitCanada/status/2131440239134826804"
+    },
+    {
+      "phrase": "Degen",
+      "mentions": 3,
+      "sample_post_url": "https://x.com/SOLANACHAD009/status/2131440025401495830"
+    },
+    {
+      "phrase": "bbvipks5",
+      "mentions": 2,
+      "sample_post_url": "https://x.com/moon_sol_01/status/2131440188966813908"
+    },
+    {
+      "phrase": "Pumpswap",
+      "mentions": 2,
+      "sample_post_url": "https://x.com/SolDegen_/status/2131439833109164404"
+    },
+    {
+      "phrase": "TESLAERA",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/solme_bot/status/2131439827077697927"
+    },
+    {
+      "phrase": "Penguin",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/mizanci31/status/2131440375000887443"
+    },
+    {
+      "phrase": "punchkun",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/mizanci31/status/2131440375000887443"
+    },
+    {
+      "phrase": "SolanaMemecoins",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/moon_sol_01/status/2131440188966813908"
+    },
+    {
+      "phrase": "Punch",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/rippunch_dev/status/2131439993033744762"
+    },
+    {
+      "phrase": "RIPPUNCH",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/rippunch_dev/status/2131439993033744762"
+    },
+    {
+      "phrase": "Meme",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/rippunch_dev/status/2131439993033744762"
+    },
+    {
+      "phrase": "CryptoTwitter",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/rippunch_dev/status/2131439993033744762"
+    },
+    {
+      "phrase": "CryptoAlpha",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/GrindKing_x/status/2131439936708444574"
+    },
+    {
+      "phrase": "bbvpicks4",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/GrindKing_x/status/2131439936708444574"
+    },
+    {
+      "phrase": "Mog",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/SolDegen_/status/2131439833109164404"
+    },
+    {
+      "phrase": "USA",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/MarsSyndicxwb/status/2131439810510234043"
+    },
+    {
+      "phrase": "altcoins",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/MarsSyndicxwb/status/2131439810510234043"
+    },
+    {
+      "phrase": "SolanaMemes",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/HingeFace/status/2131439350613258576"
+    }
+  ],
+  "new_launches": [
+    {
+      "symbol": "BUMPFUN",
+      "mint": "hB6kBqBNhYaauqqVbYKTX769EVBFC4CgRzRNP5bpump",
+      "post_url": "https://x.com/MemCoinsRadar/status/2131440454734389482",
+      "author": "MemCoinsRadar",
+      "created_at": "2026-12-11T17:26:19Z"
+    },
+    {
+      "symbol": "PUNCH",
+      "mint": "CUskktgnB6B4LFSc6236G9kcZFHSq5qmowuxvMeCpump",
+      "post_url": "https://x.com/mizanci31/status/2131440375000887443",
+      "author": "mizanci31",
+      "created_at": "2026-12-11T17:26:00Z"
+    },
+    {
+      "symbol": "FALCON9",
+      "mint": "HzoAeoN6SxDFKwEjZzWJzpF2wSDDHsnTHMWWuT28pump",
+      "post_url": "https://x.com/SOLANACHAD009/status/2131440025401495830",
+      "author": "SOLANACHAD009",
+      "created_at": "2026-12-11T17:24:36Z"
+    },
+    {
+      "symbol": "PUNCH",
+      "mint": "F2W7NDb6xRnPf1iyvRosmp3V5kfqnKM3aKJGkiP8pump",
+      "post_url": "https://x.com/Vance_Trades/status/2131440005893525621",
+      "author": "Vance_Trades",
+      "created_at": "2026-12-11T17:24:32Z"
+    },
+    {
+      "symbol": "BCAT",
+      "mint": "7baZFyFhWLhQeJkM9JVeUqhVaf9ySuCMB9ACCjQfpump",
+      "post_url": "https://x.com/SOLANACHAD009/status/2131439937816035414",
+      "author": "SOLANACHAD009",
+      "created_at": "2026-12-11T17:24:16Z"
+    },
+    {
+      "symbol": "HEDGEMAS",
+      "mint": "12FM9aH8sXatqgj91fZBteUn6JgR1DLNh83ePBX4pump",
+      "post_url": "https://x.com/GrindKing_x/status/2131439936708444574",
+      "author": "GrindKing_x",
+      "created_at": "2026-12-11T17:24:15Z"
+    },
+    {
+      "symbol": "MINT",
+      "mint": "MyvmyMijnEZMaUF4K8dbu34LWuHBPPQhv67W11Apump",
+      "post_url": "https://x.com/FixitCanada/status/2131439886833991857",
+      "author": "FixitCanada",
+      "created_at": "2026-12-11T17:24:03Z"
+    },
+    {
+      "symbol": "MOG",
+      "mint": "7Tfr8yt5i8FhqfSSzdrQx1edjZSWiU5atyVavaUCpump",
+      "post_url": "https://x.com/SolDegen_/status/2131439833109164404",
+      "author": "SolDegen_",
+      "created_at": "2026-12-11T17:23:51Z"
+    },
+    {
+      "symbol": null,
+      "mint": "DiUCfdg9PHKtGUouNHwFaHur7ARyDvewDqD4ERBZpump",
+      "post_url": "https://x.com/solme_bot/status/2131439827077697927",
+      "author": "solme_bot",
+      "created_at": "2026-12-11T17:23:49Z"
+    },
+    {
+      "symbol": "PNUT",
+      "mint": "8tR4eGDXJP84bTuJsdmoSg96Fj22kXE7gY5KbHDHpump",
+      "post_url": "https://x.com/MarsSyndicxwb/status/2131439810510234043",
+      "author": "MarsSyndicxwb",
+      "created_at": "2026-12-11T17:23:45Z"
+    },
+    {
+      "symbol": "CLAWDE",
+      "mint": "HScgBMFKFLQnN3LkU4mBmDTfrSiwzRzGT3ZM5a3apump",
+      "post_url": "https://x.com/FixitCanada/status/2131439797612790103",
+      "author": "FixitCanada",
+      "created_at": "2026-12-11T17:23:42Z"
+    },
+    {
+      "symbol": "TWO",
+      "mint": "Dp5qA163uJgPhkqvWCAFtput5NiCcNzQBcYLN1BRpump",
+      "post_url": "https://x.com/apx_gmso2I/status/2131439703295705452",
+      "author": "apx_gmso2I",
+      "created_at": "2026-12-11T17:23:20Z"
+    },
+    {
+      "symbol": null,
+      "mint": "GexThZHgaswpAQ7Fi8QrHFubjPimUNSYhJiAA7XZpump",
+      "post_url": "https://x.com/Trenchexe/status/2131439472436732384",
+      "author": "Trenchexe",
+      "created_at": "2026-12-11T17:22:25Z"
+    },
+    {
+      "symbol": "HINGEFACE",
+      "mint": "4ei9bw7sq2sCRAtHjyi3YeuK4d42NG7Upgu2EvrbQNMg",
+      "post_url": "https://x.com/HingeFace/status/2131439350613258576",
+      "author": "HingeFace",
+      "created_at": "2026-12-11T17:21:56Z"
+    }
+  ]
 }
