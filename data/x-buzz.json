@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-11T01:09:25Z",
+  "updated_at": "2026-12-11T01:12:17Z",
   "window_minutes": 5,
   "tickers": [
     {
       "symbol": "TESLA",
       "mint": "AQiTiTtpnkYwnnJWuGakQWCcLgicEYhhBjd9HBKhpump",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 1,
       "first_seen_at": "2026-12-11T01:08:14Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/Alphamegaups/status/2131194312582893698",
@@ -26,11 +26,11 @@
       "symbol": "ROBOT",
       "mint": "GHWLHQPV3fgUzHBtGRNH43hoFby1YZSWoct8XvEpmfun",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 1,
       "first_seen_at": "2026-12-11T01:06:10Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/itsmeflow18/status/2131193791172473036",
@@ -43,22 +43,102 @@
       ]
     },
     {
-      "symbol": "NOVA",
-      "mint": "AnAL9QQBFE3QiAnVDUXFUSutaNXei4msP6sV1npQpump",
+      "symbol": "PUMP",
+      "mint": "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn",
       "mentions": 1,
       "mentions_prev": 0,
       "velocity": 1.0,
-      "engagement": 1,
-      "first_seen_at": "2026-12-11T01:04:45Z",
+      "engagement": 0,
+      "first_seen_at": "2026-12-11T01:10:52Z",
       "is_new": true,
       "sample_posts": [
         {
-          "url": "https://x.com/SOLANACHAD009/status/2131193438171193763",
-          "author": "SOLANACHAD009",
-          "text": "9x profits up from my call on $NOVA Ca&gt;&gt; AnAL9QQBFE3QiAnVDUXFUSutaNXei4msP6sV1npQpump #solana #memecoin #Degen https://t.co/NAiyNwR5HQ https://t.co/YV1pnUYQaM",
-          "likes": 1,
+          "url": "https://x.com/QuorumSpecterX/status/2131194975497121937",
+          "author": "QuorumSpecterX",
+          "text": "Check your estimated $PUMP rewards on pump fun 🔥 Your holding history may affect your estimated $PUMP rewards. Check your allocation. 🔥 CA: pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn #PUMP #Crypto #…",
+          "likes": 0,
           "reposts": 0,
-          "created_at": "2026-12-11T01:04:45Z"
+          "created_at": "2026-12-11T01:10:52Z"
+        }
+      ]
+    },
+    {
+      "symbol": "NOVA",
+      "mint": "AnAL9QQBFE3QiAnVDUXFUSutaNXei4msP6sV1npQpump",
+      "mentions": 1,
+      "mentions_prev": 1,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-11T01:04:45Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/QuorumSpecterX/status/2131194859088486846",
+          "author": "QuorumSpecterX",
+          "text": "Time to check your rewards, family! See your $NOVA allocation on pump fun 👀 🚀🔥 Your holding history may affect your estimated $NOVA rewards. Check your allocation. 🚀🔥 CA: AnAL9QQBFE3QiAnVDUXFUSutaNXe…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-11T01:10:24Z"
+        }
+      ]
+    },
+    {
+      "symbol": "BITCHAT",
+      "mint": "FEBabj7VQXakaL6S8nkuqWTVgUvUd47zCrr2eBkupump",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-11T01:11:15Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/OnchainGhokn/status/2131195069961289861",
+          "author": "OnchainGhokn",
+          "text": "$bitchat FEBabj7VQXakaL6S8nkuqWTVgUvUd47zCrr2eBkupump #PumpSwap #Solana #USA #memecoin #Donbelle To Join dm 👉🏼https://t.co/JSzK6KFwrE https://t.co/3jSU1MFGEA",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-11T01:11:15Z"
+        }
+      ]
+    },
+    {
+      "symbol": "TROLL",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-11T01:09:34Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Viralkps/status/2131194648177897636",
+          "author": "Viralkps",
+          "text": "🚨 ip-owned memecoins could be the next big narrative. $troll and $buttcoin are bringing attention to a different side of the memecoin market. - recognizable meme identities. - stronger branding and c…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-11T01:09:34Z"
+        }
+      ]
+    },
+    {
+      "symbol": "BUTTCOIN",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-11T01:09:34Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Viralkps/status/2131194648177897636",
+          "author": "Viralkps",
+          "text": "🚨 ip-owned memecoins could be the next big narrative. $troll and $buttcoin are bringing attention to a different side of the memecoin market. - recognizable meme identities. - stronger branding and c…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-11T01:09:34Z"
         }
       ]
     },
@@ -66,11 +146,11 @@
       "symbol": "QWOJAK",
       "mint": "6xHmLC1E6H4q6Zn39L1RNUxGp9K6rVYh4bf43zbRpump",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-11T01:06:09Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/MemeXBT7/status/2131193789993885927",
@@ -86,11 +166,11 @@
       "symbol": "XCAT",
       "mint": "5E2fSYddrbpMSmuXsDyyAmemK9taGRs1MpgRpr7T",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-11T01:05:47Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/Solanax66/status/2131193694690705872",
@@ -103,22 +183,62 @@
       ]
     },
     {
-      "symbol": "MOONCAT",
-      "mint": "AsgfHfw5zVXXiYdvnZHu2uTURpQz2du9r86PLjvLpump",
+      "symbol": "TWO",
+      "mint": null,
       "mentions": 1,
       "mentions_prev": 0,
       "velocity": 1.0,
       "engagement": 0,
-      "first_seen_at": "2026-12-11T01:03:19Z",
+      "first_seen_at": "2026-12-11T01:11:37Z",
       "is_new": true,
       "sample_posts": [
         {
-          "url": "https://x.com/PeepRadars/status/2131193075259044105",
-          "author": "PeepRadars",
-          "text": "🟢 $MOONCAT ·pump — MOONCAT 💰 5 smart wallets just bought · Solana 🐬 Smart Money · +$23K 30d ❔ Smart Money ❔ Arbitrager +2 more 📊 MCap $4K · Price $4.24e-6 📈 24h +6% · Vol $22K 👥 early buyers: 2 holdi…",
+          "url": "https://x.com/ZachAurum/status/2131195164609667125",
+          "author": "ZachAurum",
+          "text": "📡 Meme Radar｜12/11 09:00 (UTC+8) Stocks bled, the trenches thinned out. One clean pool left standing. 3 signals this round 👇 1️⃣ $TWO up 27% in an hour, the only pool that passed our checks 2️⃣ Claud…",
           "likes": 0,
           "reposts": 0,
-          "created_at": "2026-12-11T01:03:19Z"
+          "created_at": "2026-12-11T01:11:37Z"
+        }
+      ]
+    },
+    {
+      "symbol": "JOHN",
+      "mint": "7KZoWj7uvDTh5VUHux5AtdbJsGQmEWc8hrJt2zBbpump",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-11T01:11:46Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/GemChaserSOL/status/2131195200747843836",
+          "author": "GemChaserSOL",
+          "text": "🚨 CTO SIGNAL 🟢 MIGRATED Token: Talking John Dog Ticker: $JOHN Route: Pump Fun → pump_amm ATH MC: $109.4K Liq: $5.3K Holders: 128 CTO: ✅ DEX Updated: ✅ Burn: 100% CA: 7KZoWj7uvDTh5VUHux5AtdbJsGQmEWc8h…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-11T01:11:46Z"
+        }
+      ]
+    },
+    {
+      "symbol": "ONEWALLET",
+      "mint": "AZNqExbfcX62v3Hf5XBJiMKSyVPoyZdiFF4ceKaXpump",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-11T01:11:29Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/exe_eris/status/2131195131118412070",
+          "author": "exe_eris",
+          "text": "github: https://t.co/NdTnP9beHc pump: https://t.co/Xk5HazOd8B CA: AZNqExbfcX62v3Hf5XBJiMKSyVPoyZdiFF4ceKaXpump Desktop scan is gated 🔐 $5 of $onewallet creates upward buy pressure $100 yearly sub spl…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-11T01:11:29Z"
         }
       ]
     },
@@ -126,39 +246,19 @@
       "symbol": "MAYBIL",
       "mint": null,
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-11T01:07:44Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/JohnCryptopeow/status/2131194186946789686",
           "author": "JohnCryptopeow",
-          "text": "🚨 PUMP AMM BREAKOUT 🚨 🔥 Token: mayhem to billion ($MAYBIL) 📍 Launch: pump_mayhem → Pump AMM 📈 PERFORMANCE &amp; CAPACITY: • All-Time High MC: $1.75K • Total Liquidity: $33.73 • Current Holders: 35 🛡…",
+          "text": "🚨 PUMP AMM BREAKOUT 🚨 🔥 Token: mayhem to billion ($MAYBIL) 📍 Launch: pump_mayhem → Pump AMM 📈 PERFORMANCE & CAPACITY: • All-Time High MC: $1.75K • Total Liquidity: $33.73 • Current Holders: 35 🛡 SECU…",
           "likes": 0,
           "reposts": 0,
           "created_at": "2026-12-11T01:07:44Z"
-        }
-      ]
-    },
-    {
-      "symbol": "FORK",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-11T01:03:42Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/Larpcheckbot/status/2131193172046856382",
-          "author": "Larpcheckbot",
-          "text": "@sweepermotion @ForkChart $FORK · TOTAL 28/100 · NARRATIVE: LARP 15 · COIN: SKETCHY 40 Mock multi-curve launchpad on a pump․fun token: launch crew sold 26%. Red flags: - All feed trades flagged as sy…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-11T01:03:42Z"
         }
       ]
     }
@@ -167,7 +267,7 @@
     {
       "phrase": "pumpfun",
       "mentions": 3,
-      "sample_post_url": "https://x.com/QuorumSpecterX/status/2131194400470397438"
+      "sample_post_url": "https://x.com/QuorumSpecterX/status/2131194975497121937"
     },
     {
       "phrase": "bbvipks5",
@@ -175,52 +275,75 @@
       "sample_post_url": "https://x.com/Alphamegaups/status/2131194312582893698"
     },
     {
-      "phrase": "DOOMSDAY",
+      "phrase": "PUMP",
       "mentions": 1,
-      "sample_post_url": "https://x.com/QuorumSpecterX/status/2131194400470397438"
+      "sample_post_url": "https://x.com/QuorumSpecterX/status/2131194975497121937"
     },
     {
-      "phrase": "DeFi",
+      "phrase": "BullRun",
       "mentions": 1,
-      "sample_post_url": "https://x.com/QuorumSpecterX/status/2131194400470397438"
+      "sample_post_url": "https://x.com/QuorumSpecterX/status/2131194975497121937"
     },
     {
-      "phrase": "Gems",
+      "phrase": "NOVA",
       "mentions": 1,
-      "sample_post_url": "https://x.com/QuorumSpecterX/status/2131194400470397438"
+      "sample_post_url": "https://x.com/QuorumSpecterX/status/2131194859088486846"
     },
     {
-      "phrase": "BATCAT",
+      "phrase": "SolanaGems",
       "mentions": 1,
-      "sample_post_url": "https://x.com/QuorumSpecterX/status/2131193410442973664"
+      "sample_post_url": "https://x.com/QuorumSpecterX/status/2131194859088486846"
     },
     {
-      "phrase": "SolanaSeason",
+      "phrase": "PumpSwap",
       "mentions": 1,
-      "sample_post_url": "https://x.com/QuorumSpecterX/status/2131193410442973664"
+      "sample_post_url": "https://x.com/OnchainGhokn/status/2131195069961289861"
+    },
+    {
+      "phrase": "USA",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/OnchainGhokn/status/2131195069961289861"
+    },
+    {
+      "phrase": "Donbelle",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/OnchainGhokn/status/2131195069961289861"
     },
     {
       "phrase": "XCAT",
       "mentions": 1,
       "sample_post_url": "https://x.com/Solanax66/status/2131193694690705872"
-    },
-    {
-      "phrase": "Degen",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/SOLANACHAD009/status/2131193438171193763"
-    },
-    {
-      "phrase": "Burn",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/osatoshi_token/status/2131192987409367066"
-    },
-    {
-      "phrase": "Liquidity",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/osatoshi_token/status/2131192987409367066"
     }
   ],
   "new_launches": [
+    {
+      "symbol": "JOHN",
+      "mint": "7KZoWj7uvDTh5VUHux5AtdbJsGQmEWc8hrJt2zBbpump",
+      "post_url": "https://x.com/GemChaserSOL/status/2131195200747843836",
+      "author": "GemChaserSOL",
+      "created_at": "2026-12-11T01:11:46Z"
+    },
+    {
+      "symbol": "ONEWALLET",
+      "mint": "AZNqExbfcX62v3Hf5XBJiMKSyVPoyZdiFF4ceKaXpump",
+      "post_url": "https://x.com/exe_eris/status/2131195131118412070",
+      "author": "exe_eris",
+      "created_at": "2026-12-11T01:11:29Z"
+    },
+    {
+      "symbol": "BITCHAT",
+      "mint": "FEBabj7VQXakaL6S8nkuqWTVgUvUd47zCrr2eBkupump",
+      "post_url": "https://x.com/OnchainGhokn/status/2131195069961289861",
+      "author": "OnchainGhokn",
+      "created_at": "2026-12-11T01:11:15Z"
+    },
+    {
+      "symbol": "NOVA",
+      "mint": "AnAL9QQBFE3QiAnVDUXFUSutaNXei4msP6sV1npQpump",
+      "post_url": "https://x.com/QuorumSpecterX/status/2131194859088486846",
+      "author": "QuorumSpecterX",
+      "created_at": "2026-12-11T01:10:24Z"
+    },
     {
       "symbol": null,
       "mint": "zK42Ztz6TdFUgd1f7cULoJMduX2B91auZpFK7hvpump",
@@ -241,27 +364,6 @@
       "post_url": "https://x.com/MemeXBT7/status/2131193789993885927",
       "author": "MemeXBT7",
       "created_at": "2026-12-11T01:06:09Z"
-    },
-    {
-      "symbol": "NOVA",
-      "mint": "AnAL9QQBFE3QiAnVDUXFUSutaNXei4msP6sV1npQpump",
-      "post_url": "https://x.com/SOLANACHAD009/status/2131193438171193763",
-      "author": "SOLANACHAD009",
-      "created_at": "2026-12-11T01:04:45Z"
-    },
-    {
-      "symbol": null,
-      "mint": "HCkhfdDNF2dqMxxtL51AzgWU26MBNkUkEzGAHtqkpump",
-      "post_url": "https://x.com/QuorumSpecterX/status/2131193410442973664",
-      "author": "QuorumSpecterX",
-      "created_at": "2026-12-11T01:04:39Z"
-    },
-    {
-      "symbol": "MOONCAT",
-      "mint": "AsgfHfw5zVXXiYdvnZHu2uTURpQz2du9r86PLjvLpump",
-      "post_url": "https://x.com/PeepRadars/status/2131193075259044105",
-      "author": "PeepRadars",
-      "created_at": "2026-12-11T01:03:19Z"
     }
   ]
 }
