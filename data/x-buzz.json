@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-12T00:50:59Z",
+  "updated_at": "2026-12-12T00:52:40Z",
   "window_minutes": 5,
   "tickers": [
     {
       "symbol": "METH",
       "mint": "2enanS4thZH5N4R93gfQdHGjp2Jkikte3JG9Zj4NbETH",
       "mentions": 2,
-      "mentions_prev": 0,
-      "velocity": 2.0,
+      "mentions_prev": 2,
+      "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-12T00:45:47Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/addamsol_999/status/2131551426027388955",
@@ -34,19 +34,39 @@
       "symbol": "GIFT",
       "mint": null,
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
-      "engagement": 0,
+      "engagement": 1,
       "first_seen_at": "2026-12-12T00:50:28Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/SolanaGiftCoin/status/2131552231291789380",
           "author": "SolanaGiftCoin",
           "text": "No kid should wake up to nothing on Christmas morning. That's why 100% of $GIFT creator fees go to Toys for Tots, sent through @donatedotgg straight to the Marine Toys for Tots Foundation. Since 1947…",
-          "likes": 0,
+          "likes": 1,
           "reposts": 0,
           "created_at": "2026-12-12T00:50:28Z"
+        }
+      ]
+    },
+    {
+      "symbol": "GAT",
+      "mint": "AGrVSbU45oWjW88F4qKPzdwr7tvsDsNAiJZkH8Pb84RC",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-12T00:51:30Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/OxNormie/status/2131552488457449580",
+          "author": "OxNormie",
+          "text": "$GAT TOUCHED 3X BEFORE THE PARTY ENDED 😂🤧 Hope you caught profits! TG frens get the CA first. X gets the recap later. 😈 CA: AGrVSbU45oWjW88F4qKPzdwr7tvsDsNAiJZkH8Pb84RC Don’t miss the next one. Get i…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-12T00:51:30Z"
         }
       ]
     },
@@ -54,11 +74,11 @@
       "symbol": "KOC",
       "mint": null,
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-12T00:49:58Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/KocCoinOfficial/status/2131552103890035078",
@@ -74,11 +94,11 @@
       "symbol": "SHAWTY",
       "mint": "8TkPni958Zkz44DdVucBE9cC3mZfCBQiFXNzYDFNpump",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-12T00:47:06Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/SenatorLTD/status/2131551383413248495",
@@ -94,11 +114,11 @@
       "symbol": "SANTA",
       "mint": null,
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-12T00:46:47Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/noliankuhyaa/status/2131551304548041014",
@@ -113,14 +133,19 @@
   ],
   "topics": [
     {
+      "phrase": "Dewtee",
+      "mentions": 3,
+      "sample_post_url": "https://x.com/OxNormie/status/2131552488457449580"
+    },
+    {
+      "phrase": "memecoin1000x",
+      "mentions": 3,
+      "sample_post_url": "https://x.com/OxNormie/status/2131552488457449580"
+    },
+    {
       "phrase": "solana memecoin",
       "mentions": 3,
       "sample_post_url": "https://x.com/KocCoinOfficial/status/2131552103890035078"
-    },
-    {
-      "phrase": "Dewtee",
-      "mentions": 2,
-      "sample_post_url": "https://x.com/addamsol_999/status/2131551426027388955"
     },
     {
       "phrase": "helevier",
@@ -128,14 +153,14 @@
       "sample_post_url": "https://x.com/addamsol_999/status/2131551426027388955"
     },
     {
-      "phrase": "memecoin1000x",
-      "mentions": 2,
-      "sample_post_url": "https://x.com/addamsol_999/status/2131551426027388955"
-    },
-    {
       "phrase": "pumpfun",
       "mentions": 2,
       "sample_post_url": "https://x.com/ViaPaypad/status/2131551210419142774"
+    },
+    {
+      "phrase": "wataa",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/OxNormie/status/2131552488457449580"
     },
     {
       "phrase": "contract address",
