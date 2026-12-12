@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-12T01:30:52Z",
+  "updated_at": "2026-12-12T01:32:06Z",
   "window_minutes": 5,
   "tickers": [
     {
       "symbol": "NVDAX",
       "mint": "Xsc9qvGR1efVDFGLrVsmkzv3qi45LTBjeUKSPmx9qEh",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-12T01:28:00Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/MergeSamura1/status/2131561675283411159",
@@ -21,43 +21,23 @@
           "created_at": "2026-12-12T01:28:00Z"
         }
       ]
-    },
-    {
-      "symbol": "GMEOW",
-      "mint": "8zqnZLx4sg8CHrYDFy3MoHFQPfuDz7g14SXUe5Lrpump",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-12T01:25:00Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/Torsy_t0rsy/status/2131560921747083429",
-          "author": "Torsy_t0rsy",
-          "text": "@_emmaonchain_ @Pumpfun @PumpfunEco Cheak my coin ⚖️ $GMEOW CA: 8zqnZLx4sg8CHrYDFy3MoHFQPfuDz7g14SXUe5Lrpump",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-12T01:25:00Z"
-        }
-      ]
     }
   ],
   "topics": [
     {
-      "phrase": "pumpfun",
-      "mentions": 5,
-      "sample_post_url": "https://x.com/MergeSamura1/status/2131561675283411159"
-    },
-    {
       "phrase": "SolanaMemecoins",
-      "mentions": 5,
+      "mentions": 4,
       "sample_post_url": "https://x.com/Apex_Gms021/status/2131562190998008090"
     },
     {
       "phrase": "fomo",
-      "mentions": 5,
+      "mentions": 4,
       "sample_post_url": "https://x.com/Apex_Gms021/status/2131562190998008090"
+    },
+    {
+      "phrase": "pumpfun",
+      "mentions": 3,
+      "sample_post_url": "https://x.com/MergeSamura1/status/2131561675283411159"
     },
     {
       "phrase": "NVDAX",
@@ -77,7 +57,7 @@
     {
       "phrase": "PPM",
       "mentions": 1,
-      "sample_post_url": "https://x.com/TcKayso/status/2131562267078770715"
+      "sample_post_url": "https://x.com/antirugdev2/status/2131562267078770715"
     },
     {
       "phrase": "Dewtee",
@@ -104,23 +84,16 @@
     {
       "symbol": null,
       "mint": "7yEoC1q9FRcrWj2LQkFFYwP5pvScdNMja4T16Juopump",
-      "post_url": "https://x.com/TcKayso/status/2131562267078770715",
-      "author": "TcKayso",
+      "post_url": "https://x.com/antirugdev2/status/2131562267078770715",
+      "author": "antirugdev2",
       "created_at": "2026-12-12T01:30:21Z"
-    },
-    {
-      "symbol": "GMEOW",
-      "mint": "8zqnZLx4sg8CHrYDFy3MoHFQPfuDz7g14SXUe5Lrpump",
-      "post_url": "https://x.com/Torsy_t0rsy/status/2131560921747083429",
-      "author": "Torsy_t0rsy",
-      "created_at": "2026-12-12T01:25:00Z"
     },
     {
       "symbol": null,
       "mint": "7VQZKqG6GqttfzFUwwvvbQ6FEQaR7DUXxShCCy4spump",
-      "post_url": "https://x.com/Apex_Gms021/status/2131560890709275021",
+      "post_url": "https://x.com/Apex_Gms021/status/2131560992161374232",
       "author": "Apex_Gms021",
-      "created_at": "2026-12-12T01:24:53Z"
+      "created_at": "2026-12-12T01:25:17Z"
     }
   ]
 }
