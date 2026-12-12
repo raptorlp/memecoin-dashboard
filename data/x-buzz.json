@@ -1,17 +1,25 @@
 {
-  "updated_at": "2026-12-12T21:50:01Z",
+  "updated_at": "2026-12-12T21:51:14Z",
   "window_minutes": 5,
   "tickers": [
     {
       "symbol": "CONCENTRIC",
       "mint": "AejoXuZM4ATs1bv2wk8iKiBUKNoBnxnnS4bzUDPxpump",
-      "mentions": 2,
-      "mentions_prev": 0,
-      "velocity": 2.0,
-      "engagement": 1,
+      "mentions": 3,
+      "mentions_prev": 2,
+      "velocity": 1.5,
+      "engagement": 2,
       "first_seen_at": "2026-12-12T21:49:28Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
+        {
+          "url": "https://x.com/WAVE_CALLS12/status/2131869464849260736",
+          "author": "WAVE_CALLS12",
+          "text": "3x pump up on my call on $concentric Ca&gt; AejoXuZM4ATs1bv2wk8iKiBUKNoBnxnnS4bzUDPxpump #solana #memecoin #Degen https://t.co/HHqWgDYY7n https://t.co/dcWctzrjhR",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-12T21:51:03Z"
+        },
         {
           "url": "https://x.com/WAVE_CALLS12/status/2131869066474430922",
           "author": "WAVE_CALLS12",
@@ -34,11 +42,11 @@
       "symbol": "PENGUIN",
       "mint": "8Jx8AAHj86wbQgUTjGuj6GTTL5Ps3cqxKRTvpaJApump",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 1,
       "first_seen_at": "2026-12-12T21:44:21Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/QuorumSpecterX/status/2131867779934622148",
@@ -51,14 +59,54 @@
       ]
     },
     {
-      "symbol": "SIQ",
-      "mint": "4YFFy2yWMFrUWvFeCVxgxyGyKDBrFs8CkgXA8PDLpump",
+      "symbol": "BRUCE",
+      "mint": "GHwx87cFqJLJxFQQQopzdNukYnyYLBTg5BdRscqFpump",
       "mentions": 1,
       "mentions_prev": 0,
       "velocity": 1.0,
       "engagement": 0,
-      "first_seen_at": "2026-12-12T21:48:01Z",
+      "first_seen_at": "2026-12-12T21:51:00Z",
       "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/AlphaPips0/status/2131869453633630558",
+          "author": "AlphaPips0",
+          "text": "Called $BRUCE at $23K in my VIP TG — now sitting on $172K Mcap. Don’t miss the next one, join my TG. Ca: GHwx87cFqJLJxFQQQopzdNukYnyYLBTg5BdRscqFpump #bbvipks5 #lowcaps #pumpfun https://t.co/4vh2i5H1…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-12T21:51:00Z"
+        }
+      ]
+    },
+    {
+      "symbol": "BURN",
+      "mint": "3KfsNhL7ct8vqcFDZ5QygfNX6KJowoNSfPDgRKeApump",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-12T21:50:13Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/TheL4stRosee/status/2131869254618141182",
+          "author": "TheL4stRosee",
+          "text": "The Burn Money ($BURN) Telegram is officially live. Pull up, drop your best memes, and watch fiat melt with the earliest crew on https://t.co/Ibatw4VSxS. TG: https://t.co/ngtbDSz7je CA: 3KfsNhL7ct8vq…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-12T21:50:13Z"
+        }
+      ]
+    },
+    {
+      "symbol": "SIQ",
+      "mint": "4YFFy2yWMFrUWvFeCVxgxyGyKDBrFs8CkgXA8PDLpump",
+      "mentions": 1,
+      "mentions_prev": 1,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-12T21:48:01Z",
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/dex_kolwatcher/status/2131868701888839843",
@@ -71,14 +119,34 @@
       ]
     },
     {
+      "symbol": "GAS",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 1,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-12T21:30:13Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/degenpilott/status/2131867916660289704",
+          "author": "degenpilott",
+          "text": "48x up on my call $GAS TG eating massively Dm for entry #solana #memecoin #memecoin1000x https://t.co/ygmxgWf5ET https://t.co/RVcEu1wIFe",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-12T21:44:54Z"
+        }
+      ]
+    },
+    {
       "symbol": "CHACHA",
       "mint": null,
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-12T21:44:27Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/chacha75076/status/2131867804836221336",
@@ -94,11 +162,11 @@
       "symbol": "QTC",
       "mint": "69AfuCfRYidxyRSuivN4exSSTSjRsyGXUgUdpqhAkUyS",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-12T21:49:43Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/GemChaserSOL/status/2131869130772914458",
@@ -109,38 +177,33 @@
           "created_at": "2026-12-12T21:49:43Z"
         }
       ]
-    },
-    {
-      "symbol": "GAS",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 10,
-      "velocity": 0.1,
-      "engagement": 0,
-      "first_seen_at": "2026-12-12T21:30:13Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/degenpilott/status/2131867916660289704",
-          "author": "degenpilott",
-          "text": "48x up on my call $GAS TG eating massively Dm for entry #solana #memecoin #memecoin1000x https://t.co/ygmxgWf5ET https://t.co/RVcEu1wIFe",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-12T21:44:54Z"
-        }
-      ]
     }
   ],
   "topics": [
     {
       "phrase": "Degen",
-      "mentions": 5,
-      "sample_post_url": "https://x.com/SOLANACHAD009/status/2131869142634336554"
+      "mentions": 6,
+      "sample_post_url": "https://x.com/WAVE_CALLS12/status/2131869464849260736"
     },
     {
       "phrase": "pumpfun",
-      "mentions": 3,
-      "sample_post_url": "https://x.com/dex_kolwatcher/status/2131868701888839843"
+      "mentions": 5,
+      "sample_post_url": "https://x.com/AlphaPips0/status/2131869453633630558"
+    },
+    {
+      "phrase": "bbvipks5",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/AlphaPips0/status/2131869453633630558"
+    },
+    {
+      "phrase": "lowcaps",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/AlphaPips0/status/2131869453633630558"
+    },
+    {
+      "phrase": "BURN",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/TheL4stRosee/status/2131869254618141182"
     },
     {
       "phrase": "PENGUIN",
@@ -185,6 +248,20 @@
   ],
   "new_launches": [
     {
+      "symbol": "BRUCE",
+      "mint": "GHwx87cFqJLJxFQQQopzdNukYnyYLBTg5BdRscqFpump",
+      "post_url": "https://x.com/AlphaPips0/status/2131869453633630558",
+      "author": "AlphaPips0",
+      "created_at": "2026-12-12T21:51:00Z"
+    },
+    {
+      "symbol": "BURN",
+      "mint": "3KfsNhL7ct8vqcFDZ5QygfNX6KJowoNSfPDgRKeApump",
+      "post_url": "https://x.com/TheL4stRosee/status/2131869254618141182",
+      "author": "TheL4stRosee",
+      "created_at": "2026-12-12T21:50:13Z"
+    },
+    {
       "symbol": "CONCENTRIC",
       "mint": "AejoXuZM4ATs1bv2wk8iKiBUKNoBnxnnS4bzUDPxpump",
       "post_url": "https://x.com/WAVE_CALLS12/status/2131869066474430922",
@@ -211,13 +288,6 @@
       "post_url": "https://x.com/QuorumSpecterX/status/2131867779934622148",
       "author": "QuorumSpecterX",
       "created_at": "2026-12-12T21:44:21Z"
-    },
-    {
-      "symbol": null,
-      "mint": "HkKQGZrLdPYdiBEBYuWve4xaZHMZpXEVfnQBShRxpump",
-      "post_url": "https://x.com/SolTokenScan/status/2131867460861317309",
-      "author": "SolTokenScan",
-      "created_at": "2026-12-12T21:43:05Z"
     }
   ]
 }
