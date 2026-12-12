@@ -1,16 +1,52 @@
 {
-  "updated_at": "2026-12-12T17:45:04Z",
+  "updated_at": "2026-12-12T17:49:38Z",
   "window_minutes": 5,
   "tickers": [
+    {
+      "symbol": "HERTZLINE",
+      "mint": "BdUyeYPWcSBSu2ikqtn8MmaNBNjWEbe6mjnUw5FGpump",
+      "mentions": 5,
+      "mentions_prev": 0,
+      "velocity": 5.0,
+      "engagement": 5,
+      "first_seen_at": "2026-12-12T17:45:52Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/WestmarkCalls/status/2131807983466377663",
+          "author": "WestmarkCalls",
+          "text": "4.6X on my $HERTZLINE call! 🚀 Spotted early. The momentum delivered. CA: BdUyeYPWcSBSu2ikqtn8MmaNBNjWEbe6mjnUw5FGpump #Solana #SolanaMemecoins #Memecoin https://t.co/yzcN1uA3zo https://t.co/xiFi0SG4nJ",
+          "likes": 2,
+          "reposts": 0,
+          "created_at": "2026-12-12T17:46:44Z"
+        },
+        {
+          "url": "https://x.com/WestmarkCalls/status/2131807812028105136",
+          "author": "WestmarkCalls",
+          "text": "👀$HERTZLINE spotted at $10.8K! Early entry. Watching for the next move. CA: BdUyeYPWcSBSu2ikqtn8MmaNBNjWEbe6mjnUw5FGpump #Solana #CryptoAlpha #Memecoin #Degen https://t.co/upV8Qas2zh",
+          "likes": 2,
+          "reposts": 0,
+          "created_at": "2026-12-12T17:46:04Z"
+        },
+        {
+          "url": "https://x.com/Kinscaller/status/2131807763949044206",
+          "author": "Kinscaller",
+          "text": "$HERTZLINE CA BdUyeYPWcSBSu2ikqtn8MmaNBNjWEbe6mjnUw5FGpump #Solana #SolanaMemecoins #Memecoin #bbvipks5 https://t.co/m3CCxvF2Kw",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-12T17:45:52Z"
+        }
+      ]
+    },
     {
       "symbol": "PERPS",
       "mint": "HRfv4uMRqZXVu77BCwDRdMcwyX97jS5SjJbyjLozsB8k",
       "mentions": 3,
-      "mentions_prev": 0,
-      "velocity": 3.0,
+      "mentions_prev": 3,
+      "velocity": 1.0,
       "engagement": 3,
       "first_seen_at": "2026-12-12T17:43:03Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/MrTitanBull/status/2131807230416564265",
@@ -39,118 +75,62 @@
       ]
     },
     {
-      "symbol": "BEAT",
-      "mint": "3yEaiiDXzAsvSkEpoksMH6UPMhoMym1bwDTfqyd4pump",
-      "mentions": 9,
-      "mentions_prev": 4,
-      "velocity": 2.25,
-      "engagement": 3,
-      "first_seen_at": "2026-12-12T17:15:40Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/DegenFlow_/status/2131806385121661043",
-          "author": "DegenFlow_",
-          "text": "94.12X 🚀🔥 from my $BEAT call. Called early. Momentum went CRAZY. 📈💰 CA: 3yEaiiDXzAsvSkEpoksMH6UPMhoMym1bwDTfqyd4pump #Solana #SolanaMemecoins #Memecoin https://t.co/v8K3nCogo8 https://t.co/ZPJw3rASYC",
-          "likes": 2,
-          "reposts": 0,
-          "created_at": "2026-12-12T17:40:23Z"
-        },
-        {
-          "url": "https://x.com/DegenFlow_/status/2131807380547514553",
-          "author": "DegenFlow_",
-          "text": "100X 🚀🔥 from my $BEAT call. Called early. Momentum went CRAZY. 📈💰 CA: 3yEaiiDXzAsvSkEpoksMH6UPMhoMym1bwDTfqyd4pump #Solana #SolanaMemecoins #Memecoin https://t.co/uhr6mlbhtB https://t.co/ZPJw3rASYC",
-          "likes": 1,
-          "reposts": 0,
-          "created_at": "2026-12-12T17:44:21Z"
-        },
-        {
-          "url": "https://x.com/_hillscaller/status/2131807414353535401",
-          "author": "_hillscaller",
-          "text": "223x profit on $BEAT 3yEaiiDXzAsvSkEpoksMH6UPMhoMym1bwDTfqyd4pump #solana #memecoin #memecoin1000x #fomo https://t.co/yNk7eFKtNq https://t.co/OjKKTunab6",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-12T17:44:29Z"
-        }
-      ]
-    },
-    {
-      "symbol": "ZVLO",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 4,
-      "first_seen_at": "2026-12-12T17:41:07Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/ZORVLO/status/2131806568253473045",
-          "author": "ZORVLO",
-          "text": "Went fishing for dinner. 🎣 Accidentally caught a spaceship. Earth is full of surprises. 👽🛸 $ZVLO #ZORVLO #Solana #MemeCoin https://t.co/HEwAsREYZ5",
-          "likes": 2,
-          "reposts": 2,
-          "created_at": "2026-12-12T17:41:07Z"
-        }
-      ]
-    },
-    {
-      "symbol": "FORKED",
-      "mint": "ANQPw9KioMMM2nHpNhZsVCekianZfhNXtGCiZZXNpump",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-12T17:41:13Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/ForkedLIVE/status/2131806592878399782",
-          "author": "ForkedLIVE",
-          "text": "$Forked is now LIVE on @Pumpfun! Find New, Trending and the most Popular projects on GitHub and deploy a coin for them, locking 100% of the Creator Rewards to the GitHub owner. CA: ANQPw9KioMMM2nHpNh…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-12T17:41:13Z"
-        }
-      ]
-    },
-    {
-      "symbol": "CLUDE",
-      "mint": "AWGCDT2gd8JadbYbYyZy1iKxfWokPNgrEQoU24zUpump",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-12T17:39:46Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/MergeSamura1/status/2131806228250845417",
-          "author": "MergeSamura1",
-          "text": "Take a look at your estimated $CLUDE reward allocation 💎 Curious about your $CLUDE rewards? Use the allocation page to review your estimate. 💎 CA: AWGCDT2gd8JadbYbYyZy1iKxfWokPNgrEQoU24zUpump #CLUDE…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-12T17:39:46Z"
-        }
-      ]
-    },
-    {
       "symbol": "DRDOOM",
       "mint": null,
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
-      "engagement": 0,
+      "engagement": 2,
       "first_seen_at": "2026-12-12T17:44:29Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/DRDOOMmeme/status/2131807414215180722",
           "author": "DRDOOMmeme",
           "text": "The master plan had one weakness: the unplugged router. 📶🟢 $DRDOOM is an independent Solana meme coin. Find the https://t.co/AFJ4NKUrqr link at https://t.co/MgitFtSDir AI illustration. #DRDOOM #Solan…",
-          "likes": 0,
+          "likes": 2,
           "reposts": 0,
           "created_at": "2026-12-12T17:44:29Z"
+        }
+      ]
+    },
+    {
+      "symbol": "TRADER",
+      "mint": "7TnXXR1ytJ9PZDxgSA8VwbyKmEWZmiA2YAn55YyVpump",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 1,
+      "first_seen_at": "2026-12-12T17:45:00Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Mabsvegas/status/2131807544720945381",
+          "author": "Mabsvegas",
+          "text": "Why are we here? 🪖 Trader in a world Red candles. The dev left. Helmets on, numbers up. No bots. Always check the CA. One world. One army. All Traders, 100% Transparent since day 1 🎬 @MemeForge07 $Tr…",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-12T17:45:00Z"
+        }
+      ]
+    },
+    {
+      "symbol": "PEPE",
+      "mint": "7TnXXR1ytJ9PZDxgSA8VwbyKmEWZmiA2YAn55YyVpump",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 1,
+      "first_seen_at": "2026-12-12T17:45:00Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Mabsvegas/status/2131807544720945381",
+          "author": "Mabsvegas",
+          "text": "Why are we here? 🪖 Trader in a world Red candles. The dev left. Helmets on, numbers up. No bots. Always check the CA. One world. One army. All Traders, 100% Transparent since day 1 🎬 @MemeForge07 $Tr…",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-12T17:45:00Z"
         }
       ]
     },
@@ -158,11 +138,11 @@
       "symbol": "ZOMBCASH",
       "mint": "6cCBF9gtyp3c6VmyxUWzETk3yFmxhjvPm15cxicfpump",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-12T17:43:10Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/ZOMB_CASH/status/2131807083733389391",
@@ -175,106 +155,122 @@
       ]
     },
     {
-      "symbol": "TIGRIX",
-      "mint": "2J2uucX5N9QovJX667PNXTipcun5NnZu9SiuisQRpump",
+      "symbol": "PAPUCOIN",
+      "mint": null,
       "mentions": 1,
       "mentions_prev": 0,
       "velocity": 1.0,
       "engagement": 0,
-      "first_seen_at": "2026-12-12T17:41:03Z",
+      "first_seen_at": "2026-12-12T17:45:00Z",
       "is_new": true,
       "sample_posts": [
         {
-          "url": "https://x.com/_tigrix/status/2131806549848858677",
-          "author": "_tigrix",
-          "text": "@elonmusk @XFreeze bear town was quiet. then the tiger rode in 🤠🐯 no smoke. no whiskey. just vibes. $TIGRIX on @pumpdotfun 2J2uucX5N9QovJX667PNXTipcun5NnZu9SiuisQRpump #Solana #memecoin #pumpfun",
+          "url": "https://x.com/PapuCoinDev/status/2131807544049889757",
+          "author": "PapuCoinDev",
+          "text": "Better safe than sorry—and Papu... Papu, are you old or young? Well, what matters is that he plays it safe. 👽🛸🛡️😅💚 $PAPUCOIN #Memecoin #bitcoin #pumpfun https://t.co/vSnkRUCbfK",
           "likes": 0,
           "reposts": 0,
-          "created_at": "2026-12-12T17:41:03Z"
+          "created_at": "2026-12-12T17:45:00Z"
         }
       ]
     },
     {
-      "symbol": "EVERYTHING",
-      "mint": "7dDnR136jiK3UDi7FpdRVueerDz8tvo1YgEEuvVHpump",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-12T17:40:56Z",
-      "is_new": true,
+      "symbol": "BEAT",
+      "mint": "3yEaiiDXzAsvSkEpoksMH6UPMhoMym1bwDTfqyd4pump",
+      "mentions": 5,
+      "mentions_prev": 9,
+      "velocity": 0.56,
+      "engagement": 1,
+      "first_seen_at": "2026-12-12T17:15:40Z",
+      "is_new": false,
       "sample_posts": [
         {
-          "url": "https://x.com/MrEverythingIAm/status/2131806523189834052",
-          "author": "MrEverythingIAm",
-          "text": "@TrinaVerse FEATURED ON CRYPTIC PUMP @SocketAi $EVERYTHING IS A MEMECOIN 7dDnR136jiK3UDi7FpdRVueerDz8tvo1YgEEuvVHpump https://t.co/mTgCnaM6tH",
-          "likes": 0,
+          "url": "https://x.com/DegenFlow_/status/2131807380547514553",
+          "author": "DegenFlow_",
+          "text": "100X 🚀🔥 from my $BEAT call. Called early. Momentum went CRAZY. 📈💰 CA: 3yEaiiDXzAsvSkEpoksMH6UPMhoMym1bwDTfqyd4pump #Solana #SolanaMemecoins #Memecoin https://t.co/uhr6mlbhtB https://t.co/ZPJw3rASYC",
+          "likes": 1,
           "reposts": 0,
-          "created_at": "2026-12-12T17:40:56Z"
-        }
-      ]
-    },
-    {
-      "symbol": "ACR",
-      "mint": "jgoE4imyr6TtxfPT63aA9AsU6gGs76CByqzVJHypump",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-12T17:40:32Z",
-      "is_new": true,
-      "sample_posts": [
+          "created_at": "2026-12-12T17:44:21Z"
+        },
         {
-          "url": "https://x.com/MergeSamura1/status/2131806420592890161",
-          "author": "MergeSamura1",
-          "text": "Check your estimated $ACR rewards on pump fun 🚀 Review your eligible token holdings and history to see an estimated $ACR allocation. 👑 CA: jgoE4imyr6TtxfPT63aA9AsU6gGs76CByqzVJHypump #ACR #Gems #FOMO…",
+          "url": "https://x.com/Kinscaller/status/2131808319660556622",
+          "author": "Kinscaller",
+          "text": "72X up on $BEAT CA 3yEaiiDXzAsvSkEpoksMH6UPMhoMym1bwDTfqyd4pump #Solana #SolanaMemecoins #Memecoin #bbvipks5 https://t.co/jNkcoQudhy https://t.co/mYQPovWEZk",
           "likes": 0,
           "reposts": 0,
-          "created_at": "2026-12-12T17:40:32Z"
+          "created_at": "2026-12-12T17:48:05Z"
+        },
+        {
+          "url": "https://x.com/_hillscaller/status/2131807414353535401",
+          "author": "_hillscaller",
+          "text": "223x profit on $BEAT 3yEaiiDXzAsvSkEpoksMH6UPMhoMym1bwDTfqyd4pump #solana #memecoin #memecoin1000x #fomo https://t.co/yNk7eFKtNq https://t.co/OjKKTunab6",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-12T17:44:29Z"
         }
       ]
     }
   ],
   "topics": [
     {
+      "phrase": "SolanaMemecoins",
+      "mentions": 9,
+      "sample_post_url": "https://x.com/Kinscaller/status/2131808319660556622"
+    },
+    {
       "phrase": "pumpfun",
-      "mentions": 8,
+      "mentions": 6,
       "sample_post_url": "https://x.com/Setchfun/status/2131807423635554690"
     },
     {
-      "phrase": "SolanaMemecoins",
-      "mentions": 7,
-      "sample_post_url": "https://x.com/DegenFlow_/status/2131807380547514553"
-    },
-    {
-      "phrase": "fomo",
+      "phrase": "bbvipks5",
       "mentions": 4,
-      "sample_post_url": "https://x.com/_hillscaller/status/2131807414353535401"
-    },
-    {
-      "phrase": "memecoin1000x",
-      "mentions": 2,
-      "sample_post_url": "https://x.com/_hillscaller/status/2131807414353535401"
+      "sample_post_url": "https://x.com/Kinscaller/status/2131808319660556622"
     },
     {
       "phrase": "CryptoAlpha",
       "mentions": 2,
-      "sample_post_url": "https://x.com/WestmarkCalls/status/2131807054671323304"
+      "sample_post_url": "https://x.com/WestmarkCalls/status/2131807812028105136"
     },
     {
-      "phrase": "CLUDE",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/MergeSamura1/status/2131806228250845417"
+      "phrase": "Degen",
+      "mentions": 2,
+      "sample_post_url": "https://x.com/WestmarkCalls/status/2131807812028105136"
     },
     {
-      "phrase": "SolanaSeason",
+      "phrase": "KESHOG",
       "mentions": 1,
-      "sample_post_url": "https://x.com/MergeSamura1/status/2131806228250845417"
+      "sample_post_url": "https://x.com/KeshogOfficial/status/2131808608308391984"
     },
     {
-      "phrase": "Altcoin",
+      "phrase": "PEPE",
       "mentions": 1,
-      "sample_post_url": "https://x.com/MergeSamura1/status/2131806228250845417"
+      "sample_post_url": "https://x.com/KeshogOfficial/status/2131808608308391984"
+    },
+    {
+      "phrase": "DoNothingClub",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/DNothingClub/status/2131808219433746918"
+    },
+    {
+      "phrase": "DNC",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/DNothingClub/status/2131808219433746918"
+    },
+    {
+      "phrase": "JustVibes",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/DNothingClub/status/2131808219433746918"
+    },
+    {
+      "phrase": "memecoin1000x",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/_hillscaller/status/2131807414353535401"
+    },
+    {
+      "phrase": "fomo",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/_hillscaller/status/2131807414353535401"
     },
     {
       "phrase": "DRDOOM",
@@ -315,84 +311,36 @@
       "phrase": "GoViral",
       "mentions": 1,
       "sample_post_url": "https://x.com/AlphaPulsevw/status/2131807218253382039"
-    },
-    {
-      "phrase": "ZombieCash",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/ZOMB_CASH/status/2131807083733389391"
-    },
-    {
-      "phrase": "ZombieCashAfterDark",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/ZOMB_CASH/status/2131807083733389391"
-    },
-    {
-      "phrase": "Degen",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/WestmarkCalls/status/2131807054671323304"
-    },
-    {
-      "phrase": "PEPE",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/Cryptomash0/status/2131806586679275739"
     }
   ],
   "new_launches": [
+    {
+      "symbol": "HERTZLINE",
+      "mint": "BdUyeYPWcSBSu2ikqtn8MmaNBNjWEbe6mjnUw5FGpump",
+      "post_url": "https://x.com/Kinscaller/status/2131807763949044206",
+      "author": "Kinscaller",
+      "created_at": "2026-12-12T17:45:52Z"
+    },
+    {
+      "symbol": "TRADER",
+      "mint": "7TnXXR1ytJ9PZDxgSA8VwbyKmEWZmiA2YAn55YyVpump",
+      "post_url": "https://x.com/Mabsvegas/status/2131807544720945381",
+      "author": "Mabsvegas",
+      "created_at": "2026-12-12T17:45:00Z"
+    },
+    {
+      "symbol": "BEAT",
+      "mint": "3yEaiiDXzAsvSkEpoksMH6UPMhoMym1bwDTfqyd4pump",
+      "post_url": "https://x.com/MemeSniper_0/status/2131807314370076819",
+      "author": "MemeSniper_0",
+      "created_at": "2026-12-12T17:44:05Z"
+    },
     {
       "symbol": "ZOMBCASH",
       "mint": "6cCBF9gtyp3c6VmyxUWzETk3yFmxhjvPm15cxicfpump",
       "post_url": "https://x.com/ZOMB_CASH/status/2131807083733389391",
       "author": "ZOMB_CASH",
       "created_at": "2026-12-12T17:43:10Z"
-    },
-    {
-      "symbol": "FORKED",
-      "mint": "ANQPw9KioMMM2nHpNhZsVCekianZfhNXtGCiZZXNpump",
-      "post_url": "https://x.com/ForkedLIVE/status/2131806592878399782",
-      "author": "ForkedLIVE",
-      "created_at": "2026-12-12T17:41:13Z"
-    },
-    {
-      "symbol": null,
-      "mint": "4htgg1WaAis8nui7d5PrHiou6YyNykzzA35yA53Vpump",
-      "post_url": "https://x.com/Cryptomash0/status/2131806586679275739",
-      "author": "Cryptomash0",
-      "created_at": "2026-12-12T17:41:11Z"
-    },
-    {
-      "symbol": "TIGRIX",
-      "mint": "2J2uucX5N9QovJX667PNXTipcun5NnZu9SiuisQRpump",
-      "post_url": "https://x.com/_tigrix/status/2131806549848858677",
-      "author": "_tigrix",
-      "created_at": "2026-12-12T17:41:03Z"
-    },
-    {
-      "symbol": "EVERYTHING",
-      "mint": "7dDnR136jiK3UDi7FpdRVueerDz8tvo1YgEEuvVHpump",
-      "post_url": "https://x.com/MrEverythingIAm/status/2131806523189834052",
-      "author": "MrEverythingIAm",
-      "created_at": "2026-12-12T17:40:56Z"
-    },
-    {
-      "symbol": "ACR",
-      "mint": "jgoE4imyr6TtxfPT63aA9AsU6gGs76CByqzVJHypump",
-      "post_url": "https://x.com/MergeSamura1/status/2131806420592890161",
-      "author": "MergeSamura1",
-      "created_at": "2026-12-12T17:40:32Z"
-    },
-    {
-      "symbol": "BEAT",
-      "mint": "3yEaiiDXzAsvSkEpoksMH6UPMhoMym1bwDTfqyd4pump",
-      "post_url": "https://x.com/DegenFlow_/status/2131806385121661043",
-      "author": "DegenFlow_",
-      "created_at": "2026-12-12T17:40:23Z"
-    },
-    {
-      "symbol": "CLUDE",
-      "mint": "AWGCDT2gd8JadbYbYyZy1iKxfWokPNgrEQoU24zUpump",
-      "post_url": "https://x.com/MergeSamura1/status/2131806228250845417",
-      "author": "MergeSamura1",
-      "created_at": "2026-12-12T17:39:46Z"
     }
   ]
 }
