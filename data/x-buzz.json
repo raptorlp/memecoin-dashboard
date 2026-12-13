@@ -1,72 +1,16 @@
 {
-  "updated_at": "2026-12-13T06:49:58Z",
+  "updated_at": "2026-12-13T06:51:18Z",
   "window_minutes": 5,
   "tickers": [
-    {
-      "symbol": "ZKOIN",
-      "mint": "6mS2DxtxdtHnWdKm4gdSSzYuhqjZ2oj4sC39VuMQpump",
-      "mentions": 2,
-      "mentions_prev": 0,
-      "velocity": 2.0,
-      "engagement": 1,
-      "first_seen_at": "2026-12-13T06:43:50Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/solme_bot/status/2132004524415947132",
-          "author": "solme_bot",
-          "text": "🚀 $ZKOIN did 2.2x after our call! 💰 Market cap: 45.9K → 101.0K 📋 CA: 6mS2DxtxdtHnWdKm4gdSSzYuhqjZ2oj4sC39VuMQpump #Solana #Memecoin #pumpfun #ZKOIN",
-          "likes": 1,
-          "reposts": 0,
-          "created_at": "2026-12-13T06:47:44Z"
-        },
-        {
-          "url": "https://x.com/0x_jackgems11/status/2132003543716663688",
-          "author": "0x_jackgems11",
-          "text": "3x up on my call $ZKOIN 🖨️🚀🚀 6mS2DxtxdtHnWdKm4gdSSzYuhqjZ2oj4sC39VuMQpump #memecoin #Dewtee #helevier #Solana #memecoin1000x #Eth #crypto #LEAN https://t.co/7ko8RiNqp2 https://t.co/WayVP1921H",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-13T06:43:50Z"
-        }
-      ]
-    },
-    {
-      "symbol": "BTW",
-      "mint": null,
-      "mentions": 2,
-      "mentions_prev": 0,
-      "velocity": 2.0,
-      "engagement": 1,
-      "first_seen_at": "2026-12-13T06:49:10Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/WhaleTalkNews/status/2132004888053739534",
-          "author": "WhaleTalkNews",
-          "text": "BREAKING: ZACHXBT ACCUSES BITWAY'S BTW TOKEN OF PUMP-AND-DUMP 🚨 On-chain investigator @ZACHXBT has accused Shane Qiu of controlling 99% of $BTW's supply and manipulating the token's price. The allega…",
-          "likes": 1,
-          "reposts": 0,
-          "created_at": "2026-12-13T06:49:10Z"
-        },
-        {
-          "url": "https://x.com/WhaleTalkNews/status/2132004981804875992",
-          "author": "WhaleTalkNews",
-          "text": "BREAKING: ZACHXBT ACCUSES BITWAY'S BTW TOKEN OF PUMP-AND-DUMP 🚨 On-chain investigator @ZACHXBT has accused Shane Qiu of controlling 99% of $BTW's supply and manipulating the token's price. The allega…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-13T06:49:33Z"
-        }
-      ]
-    },
     {
       "symbol": "CALYPSO",
       "mint": "27m2TaQU8A3Sg9dU43zNRCgYvAcuafAifEyTPiUUpump",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 1,
       "first_seen_at": "2026-12-13T06:44:50Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/Great_Meme02/status/2132003797102927978",
@@ -82,11 +26,11 @@
       "symbol": "G20",
       "mint": null,
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-13T06:47:51Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/G20SummitToken/status/2132004556246798847",
@@ -97,12 +41,52 @@
           "created_at": "2026-12-13T06:47:51Z"
         }
       ]
+    },
+    {
+      "symbol": "ZKOIN",
+      "mint": "6mS2DxtxdtHnWdKm4gdSSzYuhqjZ2oj4sC39VuMQpump",
+      "mentions": 1,
+      "mentions_prev": 2,
+      "velocity": 0.5,
+      "engagement": 1,
+      "first_seen_at": "2026-12-13T06:43:50Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/solme_bot/status/2132004524415947132",
+          "author": "solme_bot",
+          "text": "🚀 $ZKOIN did 2.2x after our call! 💰 Market cap: 45.9K → 101.0K 📋 CA: 6mS2DxtxdtHnWdKm4gdSSzYuhqjZ2oj4sC39VuMQpump #Solana #Memecoin #pumpfun #ZKOIN",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-13T06:47:44Z"
+        }
+      ]
+    },
+    {
+      "symbol": "BTW",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 2,
+      "velocity": 0.5,
+      "engagement": 1,
+      "first_seen_at": "2026-12-13T06:49:10Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/WhaleTalkNews/status/2132004888053739534",
+          "author": "WhaleTalkNews",
+          "text": "BREAKING: ZACHXBT ACCUSES BITWAY'S BTW TOKEN OF PUMP-AND-DUMP 🚨 On-chain investigator @ZACHXBT has accused Shane Qiu of controlling 99% of $BTW's supply and manipulating the token's price. The allega…",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-13T06:49:10Z"
+        }
+      ]
     }
   ],
   "topics": [
     {
       "phrase": "pumpfun",
-      "mentions": 3,
+      "mentions": 2,
       "sample_post_url": "https://x.com/solme_bot/status/2132004524415947132"
     },
     {
@@ -129,42 +113,22 @@
       "phrase": "solana memecoin",
       "mentions": 1,
       "sample_post_url": "https://x.com/damn_then/status/2132003688034296114"
-    },
-    {
-      "phrase": "Dewtee",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/0x_jackgems11/status/2132003543716663688"
-    },
-    {
-      "phrase": "helevier",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/0x_jackgems11/status/2132003543716663688"
-    },
-    {
-      "phrase": "memecoin1000x",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/0x_jackgems11/status/2132003543716663688"
-    },
-    {
-      "phrase": "LEAN",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/0x_jackgems11/status/2132003543716663688"
     }
   ],
   "new_launches": [
+    {
+      "symbol": "ZKOIN",
+      "mint": "6mS2DxtxdtHnWdKm4gdSSzYuhqjZ2oj4sC39VuMQpump",
+      "post_url": "https://x.com/solme_bot/status/2132004524415947132",
+      "author": "solme_bot",
+      "created_at": "2026-12-13T06:47:44Z"
+    },
     {
       "symbol": "CALYPSO",
       "mint": "27m2TaQU8A3Sg9dU43zNRCgYvAcuafAifEyTPiUUpump",
       "post_url": "https://x.com/Great_Meme02/status/2132003797102927978",
       "author": "Great_Meme02",
       "created_at": "2026-12-13T06:44:50Z"
-    },
-    {
-      "symbol": "ZKOIN",
-      "mint": "6mS2DxtxdtHnWdKm4gdSSzYuhqjZ2oj4sC39VuMQpump",
-      "post_url": "https://x.com/0x_jackgems11/status/2132003543716663688",
-      "author": "0x_jackgems11",
-      "created_at": "2026-12-13T06:43:50Z"
     }
   ]
 }
