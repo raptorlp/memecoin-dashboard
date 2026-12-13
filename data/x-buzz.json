@@ -1,428 +1,607 @@
 {
-  "updated_at": "2026-12-13T20:59:07Z",
+  "updated_at": "2026-12-13T21:05:56Z",
   "window_minutes": 5,
   "tickers": [
     {
-      "symbol": "ALNX",
+      "symbol": "BROK",
+      "mint": "9k1CPhHvrCrkMcZ9yWqU1nHZv1ya5mvg4Y1hR3HsPhkQ",
+      "mentions": 7,
+      "mentions_prev": 0,
+      "velocity": 7.0,
+      "engagement": 7,
+      "first_seen_at": "2026-12-13T21:02:00Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/DegenFlow_/status/2132219511621493096",
+          "author": "DegenFlow_",
+          "text": "12k to $BROK 🚀📈 CA: 9k1CPhHvrCrkMcZ9yWqU1nHZv1ya5mvg4Y1hR3HsPhkQ Keeping an eye on this one.👀 #Solana #CryptoAlpha #Memecoin #Degen https://t.co/gtiBo5FgeV",
+          "likes": 2,
+          "reposts": 0,
+          "created_at": "2026-12-13T21:02:00Z"
+        },
+        {
+          "url": "https://x.com/VeltrixCapital_/status/2132220296321225000",
+          "author": "VeltrixCapital_",
+          "text": "#🚀 $BROK | $12K → $185K MCAP That’s approximately 15.4× growth from our entry. What a move! 📈🔥 CA: 5Db6HvnqiToEsP6fYQx16xRY9hqUGxDYvX1i7PDBJ7VV #Solana #SolanaMemecoins #Memecoin https://t.co/VAls1Cm…",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-13T21:05:08Z"
+        },
+        {
+          "url": "https://x.com/VeltrixCapital_/status/2132220010252865877",
+          "author": "VeltrixCapital_",
+          "text": "#👀 $BROK spotted at $12K! Watching this one closely. Let’s see how it plays out. 🚀📈 CA: 5Db6HvnqiToEsP6fYQx16xRY9hqUGxDYvX1i7PDBJ7VV #Solana #CryptoAlpha #Memecoin #Degen https://t.co/QwAULZFpei",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-13T21:03:59Z"
+        }
+      ]
+    },
+    {
+      "symbol": "XQC",
+      "mint": "2jNvcPWx4FqG7eFWoCCzEKfUqgSaym94KQ3CopoQpump",
+      "mentions": 4,
+      "mentions_prev": 0,
+      "velocity": 4.0,
+      "engagement": 2,
+      "first_seen_at": "2026-12-13T21:02:13Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/ElSica_/status/2132220027201798504",
+          "author": "ElSica_",
+          "text": "🚀 $XQC — $23K MARKET CAP! A new Solana name entering the conversation. Take a closer look, check the chart and community, and make your own assessment. I share potential Solana calls, entry ideas and…",
+          "likes": 2,
+          "reposts": 0,
+          "created_at": "2026-12-13T21:04:03Z"
+        },
+        {
+          "url": "https://x.com/ElSica_/status/2132220395704992039",
+          "author": "ElSica_",
+          "text": "🔥 $XQC NOW AT $251K MARKET CAP! The move from its $23K starting reference has reached 10.9X market-cap growth. A major milestone for this Solana token! Want more potential opportunities backed by mar…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-13T21:05:31Z"
+        },
+        {
+          "url": "https://x.com/ElSica_/status/2132220290298151054",
+          "author": "ElSica_",
+          "text": "🚀 $XQC HAS REACHED $100K MC! A strong move from its original $23K reference to $100K — that's 4.3X market-cap expansion! This Solana token has reached a notable milestone. Stay informed, study the ch…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-13T21:05:06Z"
+        }
+      ]
+    },
+    {
+      "symbol": "STARKY",
+      "mint": "BiqKFx4AKjqoY6oQjLKb6HeCpphiv8LSwNfmTACVu9sj",
+      "mentions": 3,
+      "mentions_prev": 0,
+      "velocity": 3.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-13T21:02:06Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/ASTRAsol4/status/2132220201487716636",
+          "author": "ASTRAsol4",
+          "text": "$5K → $31K MC = 6.2x 🚀 $STARKY CA&gt;&gt;&gt; Called early. Momentum followed. 🔥 Keep watching — the next move could be bigger. 👀 BiqKFx4AKjqoY6oQjLKb6HeCpphiv8LSwNfmTACVu9sj #Solana #SolanaMemecoins…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-13T21:04:45Z"
+        },
+        {
+          "url": "https://x.com/doganayodabass/status/2132219878455021715",
+          "author": "doganayodabass",
+          "text": "🚀 $STARKY: 5K → $31K MC = 6.2X! 🔥 Called early. Momentum followed! 📈💰 CA: \"BiqKFx4AKjqoY6oQjLKb6HeCpphiv8LSwNfmTACVu9sj\" #Solana #SolanaMemecoins #Memecoin https://t.co/VgNrbyLBNm",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-13T21:03:28Z"
+        },
+        {
+          "url": "https://x.com/Legend_Britney/status/2132219534060736722",
+          "author": "Legend_Britney",
+          "text": "🚀 $STARKY — EARLY ALPHA ALERT! 🔥 ENTRY: $5.2K MC EXIT: $22K MC MOVE: 4.2X 💎 Early entries matter! Get timely signals inside TG. DM to join Early Buyers! CA: BiqKFx4AKjqoY6oQjLKb6HeCpphiv8LSwNfmTACVu9…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-13T21:02:06Z"
+        }
+      ]
+    },
+    {
+      "symbol": "SLOP",
+      "mint": "EggTkq2v4TWy5oDvNM9m3Rfds52ZGZqWPhH8pvropump",
+      "mentions": 2,
+      "mentions_prev": 0,
+      "velocity": 2.0,
+      "engagement": 1,
+      "first_seen_at": "2026-12-13T21:03:49Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/dyt5050/status/2132220446326325301",
+          "author": "dyt5050",
+          "text": "📊 Entered $SLOP at a $9K MC, positioning early ahead of wider market exposure. Early entry, strong potential. 🚀 CA: EggTkq2v4TWy5oDvNM9m3Rfds52ZGZqWPhH8pvropump #Solana #Memecoin #Degen https://t.co/…",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-13T21:05:43Z"
+        },
+        {
+          "url": "https://x.com/SenatorLTD/status/2132219967730770115",
+          "author": "SenatorLTD",
+          "text": "⏰Early TOP calls https://t.co/WQRKlp1Rge 🚀This coin has already reached 2X. 🔗 TRADING AUTOMATION https://t.co/rk4p3Wwlh8 🚨 NEW MEMECOIN FOUND 🪙 Slopcoin ($SLOP) 📄 Contract Address: EggTkq2v4TWy5oDvNM…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-13T21:03:49Z"
+        }
+      ]
+    },
+    {
+      "symbol": "WICKEDPISSA",
       "mint": null,
       "mentions": 2,
       "mentions_prev": 0,
       "velocity": 2.0,
       "engagement": 0,
-      "first_seen_at": "2026-12-13T20:54:58Z",
+      "first_seen_at": "2026-12-13T20:59:54Z",
       "is_new": true,
       "sample_posts": [
         {
-          "url": "https://x.com/ALNXCOIN/status/2132217953433321895",
-          "author": "ALNXCOIN",
-          "text": "👽 $ALNX IS JUST GETTING STARTED! They see a tiny price. We see a galaxy of possibilities. 🌌🚀 1.26M ALNX in the bag. Patience is part of the game. 💎🙌 Small price. BIG DREAMS! Who’s riding with Alienx?…",
+          "url": "https://x.com/MajorLgCornhole/status/2132219289927372821",
+          "author": "MajorLgCornhole",
+          "text": "🎅🐾 Santa’s Paws &amp; WickedPissa Rally is LIVE! 🐾🎄 Looking to spread some holiday cheer 4 the paws AND win a piece of 10,000,000 $WICKEDPISSA? Here’s how you can make a real difference for rescue an…",
           "likes": 0,
           "reposts": 0,
-          "created_at": "2026-12-13T20:55:49Z"
+          "created_at": "2026-12-13T21:01:08Z"
         },
         {
-          "url": "https://x.com/ALNXCOIN/status/2132217741071258030",
-          "author": "ALNXCOIN",
-          "text": "POV: You discovered $ALNX before everyone starts talking about it. 👀👽 No crystal ball. Just curiosity and conviction. 🚀 Alienx crew, make some noise! 🔥 #ALNX #Alienx #Memecoin #Solana&lt;/WritingBloc…",
+          "url": "https://x.com/MajorLgCornhole/status/2132218981960523812",
+          "author": "MajorLgCornhole",
+          "text": "🎅🐾 Santa’s Paws &amp; WickedPissa Rally is LIVE! 🐾🎄 Looking to spread some holiday cheer 4 the paws AND win a piece of 10,000,000 $WICKEDPISSA? Here’s how you can make a real difference for rescue an…",
           "likes": 0,
           "reposts": 0,
-          "created_at": "2026-12-13T20:54:58Z"
+          "created_at": "2026-12-13T20:59:54Z"
         }
       ]
     },
     {
-      "symbol": "HONEY",
-      "mint": "4nV5gNwwP68zUDat26ySChREqVaQaLudfJBkSgEzpump",
-      "mentions": 1,
+      "symbol": "FOMOCAT",
+      "mint": "6yxJ9HjTT2eLdLSaXUVvTdjhbL3qUezT6fXQ4xJSpump",
+      "mentions": 2,
       "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 5,
-      "first_seen_at": "2026-12-13T20:56:21Z",
+      "velocity": 2.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-13T21:02:02Z",
       "is_new": true,
       "sample_posts": [
         {
-          "url": "https://x.com/Honeyforthebear/status/2132218087135228090",
-          "author": "Honeyforthebear",
-          "text": "Since $HONEY was launched (Paired to solana:4nV5gNwwP68zUDat26ySChREqVaQaLudfJBkSgEzpump ) we have seen an increase on people adding honey to their bear memes. Feels organic because its inside the be…",
-          "likes": 3,
-          "reposts": 2,
-          "created_at": "2026-12-13T20:56:21Z"
+          "url": "https://x.com/MemCoinsRadar/status/2132219975578652936",
+          "author": "MemCoinsRadar",
+          "text": "$FOMOCAT 2.19x 🚀 $17.8K → $39.0K in 1 min Spotted by MemCoinsRadar right at migration. Free rug check: paste any CA into our bot 🔎 https://t.co/F2Nf7B4hvH 📱 iOS app: https://t.co/NjV5Fvp3Ir CA: 6yxJ9…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-13T21:03:51Z"
+        },
+        {
+          "url": "https://x.com/AiSolanaKols/status/2132219519208964212",
+          "author": "AiSolanaKols",
+          "text": "🚨 PUMP AMM BREAKOUT 🚨 🔥 Token: Fomocat ($FOMOCAT) 📍 Launch: Pump Fun → Pump AMM 📈 PERFORMANCE &amp; CAPACITY: • All-Time High MC: $39.8K • Total Liquidity: $10.4K • Current Holders: 431 🛡 SECURITY SN…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-13T21:02:02Z"
         }
       ]
     },
     {
-      "symbol": "HUSS",
+      "symbol": "HABIBI",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 2,
+      "first_seen_at": "2026-12-13T21:03:39Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/EBROhero/status/2132219924282040622",
+          "author": "EBROhero",
+          "text": "@LovelyHabibis $HABIBI https://t.co/6a3lMq3rIT #SOLANA #MEMECOIN https://t.co/hKjvKLm1RY",
+          "likes": 1,
+          "reposts": 1,
+          "created_at": "2026-12-13T21:03:39Z"
+        }
+      ]
+    },
+    {
+      "symbol": "AFTER",
+      "mint": "852gwNXVkSH2y2KpchiEBDp3br3YHhS4KynRybxQpump",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 1,
+      "first_seen_at": "2026-12-13T21:04:36Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/afterhours_sol/status/2132220165915832725",
+          "author": "afterhours_sol",
+          "text": "Everyone wants to be early until it's midnight and the timeline goes quiet. That's when the real moves form. $AFTER is live on PumpFun — for the ones still locked in after the closing bell. CA: 852gw…",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-13T21:04:36Z"
+        }
+      ]
+    },
+    {
+      "symbol": "XST",
+      "mint": "XSTuo1fV7HHMhs4BYiwtrWSLsMCJNrooH2AssWTYZqP",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 1,
+      "first_seen_at": "2026-12-13T21:05:06Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/solblender99/status/2132220291808125298",
+          "author": "solblender99",
+          "text": "$XST $1K MC 👀💎 Early call in my private 📉 TG first before publishing on X. CA&gt; XSTuo1fV7HHMhs4BYiwtrWSLsMCJNrooH2AssWTYZqP #Solana #CryptoAlpha #Memecoin https://t.co/n9rsnZ6htk",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-13T21:05:06Z"
+        }
+      ]
+    },
+    {
+      "symbol": "ORDILINK",
       "mint": null,
       "mentions": 1,
       "mentions_prev": 0,
       "velocity": 1.0,
       "engagement": 1,
-      "first_seen_at": "2026-12-13T20:55:18Z",
+      "first_seen_at": "2026-12-13T21:01:00Z",
       "is_new": true,
       "sample_posts": [
         {
-          "url": "https://x.com/bubbubbdex/status/2132217822461726881",
-          "author": "bubbubbdex",
-          "text": "I used Claude Fable 5.2 to build a self-learning trading algorithm and made +$4,287.30 in 5 days 1,277 pumpfun launches tracked. 25,540 holders analyzed. 115 wallet clusters detected. Only 9 tokens p…",
+          "url": "https://x.com/dyt5050/status/2132219257391853640",
+          "author": "dyt5050",
+          "text": "🚀 $ORDILINK made a serious move! From $14K to $338K MCAP — another impressive run from an early entry. Spotting opportunities early and letting the numbers speak. Timing is everything. 📈🔥 #Solana #Me…",
           "likes": 1,
           "reposts": 0,
-          "created_at": "2026-12-13T20:55:18Z"
+          "created_at": "2026-12-13T21:01:00Z"
         }
       ]
     },
     {
-      "symbol": "WW",
+      "symbol": "WEALTH",
+      "mint": "8Mi9E1V2bdPeAaRkR5yxUsAvpzP6UBUEEUrYmgKNpump",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-13T21:04:47Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Stanisla_Ch/status/2132220212082770113",
+          "author": "Stanisla_Ch",
+          "text": "@GSXR_Asset @6az___ All eyes on $WEALTH. 👀 @Pumpfun CA: 8Mi9E1V2bdPeAaRkR5yxUsAvpzP6UBUEEUrYmgKNpump",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-13T21:04:47Z"
+        }
+      ]
+    },
+    {
+      "symbol": "NETWORK",
+      "mint": "HoqsFQjyr3S4rJtpFWrt6SDTz269g67q6kKXji55pump",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-13T21:01:54Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Legend_Britney/status/2132219484454666454",
+          "author": "Legend_Britney",
+          "text": "🚀 $NETWORK — 2.7X MOVE! 🔥 ENTRY: $7K MC EXIT: $19K MC RESULT: 2.7X 🚀 Early entries make the difference! Join our TG for early signals. DM to join Alpha! CA: HoqsFQjyr3S4rJtpFWrt6SDTz269g67q6kKXji55pu…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-13T21:01:54Z"
+        }
+      ]
+    },
+    {
+      "symbol": "BRUME",
+      "mint": "6rSz9pv4bBiNKu8vp6o53SLH6mcLkNhoTHUgVHrZpump",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-13T21:01:20Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/doganayodabass/status/2132219341429248101",
+          "author": "doganayodabass",
+          "text": "🚀 $BRUME: 1.4K → $82K MC = 58.57X! 🔥 Called early. Momentum went crazy! 📈💰 CA: 6rSz9pv4bBiNKu8vp6o53SLH6mcLkNhoTHUgVHrZpump #Solana #Memecoin #SolanaMemecoins https://t.co/LO4u5reF4d",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-13T21:01:20Z"
+        }
+      ]
+    },
+    {
+      "symbol": "SIRIUS",
       "mint": null,
       "mentions": 1,
       "mentions_prev": 0,
       "velocity": 1.0,
-      "engagement": 1,
-      "first_seen_at": "2026-12-13T20:55:18Z",
+      "engagement": 0,
+      "first_seen_at": "2026-12-13T21:04:34Z",
       "is_new": true,
       "sample_posts": [
         {
-          "url": "https://x.com/bubbubbdex/status/2132217822461726881",
-          "author": "bubbubbdex",
-          "text": "I used Claude Fable 5.2 to build a self-learning trading algorithm and made +$4,287.30 in 5 days 1,277 pumpfun launches tracked. 25,540 holders analyzed. 115 wallet clusters detected. Only 9 tokens p…",
-          "likes": 1,
+          "url": "https://x.com/ChideraHenry15/status/2132220155157692697",
+          "author": "ChideraHenry15",
+          "text": "@Maverickdotsol @FanLauraSats @Pumpfun See This this is the first ever $SIRIUS deployed First bitcoin cat $SIRIUS, the first ever token deployed on @EtchydotFun 🐈‍⬛ 9eGXxqJn8ET1vmzPopPyg1P9FHkv4V2eco…",
+          "likes": 0,
           "reposts": 0,
-          "created_at": "2026-12-13T20:55:18Z"
+          "created_at": "2026-12-13T21:04:34Z"
         }
       ]
     },
     {
-      "symbol": "FIONA",
+      "symbol": "TICKERS",
       "mint": null,
       "mentions": 1,
       "mentions_prev": 0,
       "velocity": 1.0,
-      "engagement": 1,
-      "first_seen_at": "2026-12-13T20:55:18Z",
+      "engagement": 0,
+      "first_seen_at": "2026-12-13T21:04:07Z",
       "is_new": true,
       "sample_posts": [
         {
-          "url": "https://x.com/bubbubbdex/status/2132217822461726881",
-          "author": "bubbubbdex",
-          "text": "I used Claude Fable 5.2 to build a self-learning trading algorithm and made +$4,287.30 in 5 days 1,277 pumpfun launches tracked. 25,540 holders analyzed. 115 wallet clusters detected. Only 9 tokens p…",
-          "likes": 1,
+          "url": "https://x.com/CryptoThro/status/2132220043966726430",
+          "author": "CryptoThro",
+          "text": "🚨📈 WHICH #MEMECOIN IS PRINTING THE BIGGEST GREEN CANDLES IN YOUR PORTFOLIO TODAY? Who's leading your bag right now? 👀💚 👇 DROP YOUR $TICKERS! LET'S SEE WHICH COMMUNITY IS CELEBRATING THE BIGGEST PUMP!…",
+          "likes": 0,
           "reposts": 0,
-          "created_at": "2026-12-13T20:55:18Z"
+          "created_at": "2026-12-13T21:04:07Z"
         }
       ]
     },
     {
-      "symbol": "CHARIZARD",
-      "mint": "EeQ4wJEXooXp9tjU9vifMEQkmnkjTeUmSN321M7cpump",
+      "symbol": "ANSEM",
+      "mint": "C9rimZpnw16CyuENy5KpyuKe3jxLQWqnbzhAgzCUpump",
       "mentions": 1,
       "mentions_prev": 0,
       "velocity": 1.0,
       "engagement": 0,
-      "first_seen_at": "2026-12-13T20:56:20Z",
+      "first_seen_at": "2026-12-13T21:02:02Z",
       "is_new": true,
       "sample_posts": [
         {
-          "url": "https://x.com/Legend_Britney/status/2132218082831835623",
-          "author": "Legend_Britney",
-          "text": "⚡ $CHARIZARD — EARLY ALPHA ALERT! BUY: $6K MC SELL: $29K MC TARGET: 4.8X 🚀 Early positioning. Smart timing. Join our TG for early signals. DM for Alpha access! CA: EeQ4wJEXooXp9tjU9vifMEQkmnkjTeUmSN3…",
+          "url": "https://x.com/BscKOLScanner/status/2132219518659543296",
+          "author": "BscKOLScanner",
+          "text": "🟢 PUMP MIGRATION SPOTTED $ANSEM — The Black Butcher 💧 Liq: $73.77 | 👥 Holders: 16 CTO: ❌ | DEX: ❌ | Burn: ✅ ⚠️ Top10: 17.5% | Rug: 0% CA: C9rimZpnw16CyuENy5KpyuKe3jxLQWqnbzhAgzCUpump 🚀 Trade Token: h…",
           "likes": 0,
           "reposts": 0,
-          "created_at": "2026-12-13T20:56:20Z"
+          "created_at": "2026-12-13T21:02:02Z"
         }
       ]
     },
     {
-      "symbol": "HODLFI",
-      "mint": "3boZ6pc23JPiVTSyJVMd8zxfiB1xmfCcNDCfWHB9pump",
+      "symbol": "SOLCHY",
+      "mint": "GnvDE6CTwuKV16uasRTbkXGtCEoMavj4NgmvVnhapump",
       "mentions": 1,
       "mentions_prev": 0,
       "velocity": 1.0,
       "engagement": 0,
-      "first_seen_at": "2026-12-13T20:56:07Z",
+      "first_seen_at": "2026-12-13T21:01:42Z",
       "is_new": true,
       "sample_posts": [
         {
-          "url": "https://x.com/Legend_Britney/status/2132218029144482001",
-          "author": "Legend_Britney",
-          "text": "💎 $HODLFI — EARLY ALPHA ALERT! BUY: $8.1K MC SELL: $33K MC TARGET: 4X 🚀 Timing matters! Early signals inside TG. DM to join Alpha. CA: 3boZ6pc23JPiVTSyJVMd8zxfiB1xmfCcNDCfWHB9pump #Solana #PumpFun #M…",
+          "url": "https://x.com/SolanaTren59241/status/2132219432869183751",
+          "author": "SolanaTren59241",
+          "text": "📊 PUMP MIGRATION INTEL | $SOLCHY Solchy CA: GnvDE6CTwuKV16uasRTbkXGtCEoMavj4NgmvVnhapump 🚀 Launch: Pump Fun → Pump AMM CTO: ✅ | DEX Updated: ✅ 💧 Liq: $6.82K | Holders: 317 Migration MC: 410.84 SOL 🛡…",
           "likes": 0,
           "reposts": 0,
-          "created_at": "2026-12-13T20:56:07Z"
-        }
-      ]
-    },
-    {
-      "symbol": "BASKET",
-      "mint": "645w4DQbAAnzvk3ZPFdd2uBbzn6DJLfo8wQumC5Bpump",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-13T20:55:44Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/Legend_Britney/status/2132217934269337825",
-          "author": "Legend_Britney",
-          "text": "🚀 $BASKET — EARLY ALPHA SIGNAL! BUY: $2.5K MCAP EXIT: $20K MCAP TARGET: 8X 🔥 Early calls. Exclusive TG access. DM to join Alpha! CA: 645w4DQbAAnzvk3ZPFdd2uBbzn6DJLfo8wQumC5Bpump #Solana #PumpFun #Mem…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-13T20:55:44Z"
-        }
-      ]
-    },
-    {
-      "symbol": "ULA",
-      "mint": "7pq2Ddw3fNMgVGXASsQh3iyXwiHj64MF4izrmn7zpump",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-13T20:56:59Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/callerfiona11/status/2132218248796266636",
-          "author": "callerfiona11",
-          "text": "Watch your entry on $ULA HIGH RISK GAMBLE CA 7pq2Ddw3fNMgVGXASsQh3iyXwiHj64MF4izrmn7zpump #solana #memecoin #Memecoin1000x https://t.co/TONFmJCDea",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-13T20:56:59Z"
-        }
-      ]
-    },
-    {
-      "symbol": "METH",
-      "mint": "9z27NJckJGozsbDnG6PMFAPme6EKS4QsWUEzQqNBpump",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-13T20:54:44Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/SolTokenScan/status/2132217679528538422",
-          "author": "SolTokenScan",
-          "text": "Pump migration: $METH (Meth Facts) just hit the AMM. Sitting at $6.20K MC with $2.11 liquidity and 20 holders. Mint is renounced and LP shows locked. CA below if you're tracking it: 9z27NJckJGozsbDnG…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-13T20:54:44Z"
+          "created_at": "2026-12-13T21:01:42Z"
         }
       ]
     },
     {
       "symbol": "AUGHHH",
       "mint": "BvP3pSw2qoVw3gCss3zUUsccxUV46n8zMmNDNpgppump",
-      "mentions": 4,
-      "mentions_prev": 5,
-      "velocity": 0.8,
-      "engagement": 0,
+      "mentions": 2,
+      "mentions_prev": 4,
+      "velocity": 0.5,
+      "engagement": 2,
       "first_seen_at": "2026-12-13T20:47:53Z",
       "is_new": false,
       "sample_posts": [
         {
-          "url": "https://x.com/Legend_Britney/status/2132218153182576969",
-          "author": "Legend_Britney",
-          "text": "📈 $AUGHHH — EARLY ALPHA ALERT! BUY: $10K MC SELL: $47K MC MOVE: 4.7X 🚀 Early calls. Smart positioning. Get ahead of the crowd! DM to join Alpha. CA: BvP3pSw2qoVw3gCss3zUUsccxUV46n8zMmNDNpgppump #Sola…",
-          "likes": 0,
+          "url": "https://x.com/itsmeflow18/status/2132219813065809952",
+          "author": "itsmeflow18",
+          "text": "2k to $AUGHHH 🚀📈 CA: BvP3pSw2qoVw3gCss3zUUsccxUV46n8zMmNDNpgppump Keeping an eye on this one.👀 #Solana #CryptoAlpha #Memecoin #Degen https://t.co/u7OLmi4qtC",
+          "likes": 2,
           "reposts": 0,
-          "created_at": "2026-12-13T20:56:37Z"
+          "created_at": "2026-12-13T21:03:12Z"
         },
         {
-          "url": "https://x.com/majorrngm/status/2132217259590287681",
-          "author": "majorrngm",
-          "text": "Still fading good alpha 3.5X on my Tg call on $AUGHHH Join our vip group to get early alpha calls on trending memecoin before they take off BvP3pSw2qoVw3gCss3zUUsccxUV46n8zMmNDNpgppump DM https://t.c…",
+          "url": "https://x.com/itsmeflow18/status/2132220081841361066",
+          "author": "itsmeflow18",
+          "text": "18X 🚀🔥 from my $AUGHHH call. Called early. Momentum went CRAZY. 📈💰 CA: BvP3pSw2qoVw3gCss3zUUsccxUV46n8zMmNDNpgppump #Solana #SolanaMemecoins #Memecoin https://t.co/9FGHWSbDXD https://t.co/O1MI3Svisv",
           "likes": 0,
           "reposts": 0,
-          "created_at": "2026-12-13T20:53:04Z"
-        },
-        {
-          "url": "https://x.com/memex_callers/status/2132217187645501446",
-          "author": "memex_callers",
-          "text": "18x on my call $AUGHHH Called early. Momentum went CRAZY. 📈💰 BvP3pSw2qoVw3gCss3zUUsccxUV46n8zMmNDNpgppump #Solana #SolanaMemecoins #Memecoin #bbvipks5 https://t.co/KCtM7F5tTt https://t.co/Rv385pN1L5",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-13T20:52:46Z"
-        }
-      ]
-    },
-    {
-      "symbol": "TEKO",
-      "mint": "tQZfMJoZAtNFoanXHokeUA16fAEBViVQBTP1x62pump",
-      "mentions": 1,
-      "mentions_prev": 2,
-      "velocity": 0.5,
-      "engagement": 0,
-      "first_seen_at": "2026-12-13T20:47:55Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/solana_scout/status/2132217108628992385",
-          "author": "solana_scout",
-          "text": "Detected PAID DEXScreener: $Teko キジトラのテコ CHAIN: PUMPFUN SOLANA Created: NaN days ago CA: tQZfMJoZAtNFoanXHokeUA16fAEBViVQBTP1x62pump Txns: ├ Buys 5M: 102 | Sells 5M: 85 ├ Buys 24H: 1072 | Sells 24H:…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-13T20:52:28Z"
-        }
-      ]
-    },
-    {
-      "symbol": "HASHSMASHERS",
-      "mint": "3VzjP6wGJf5DxCJvcnzeqzjEZBky4EJEgg2VtxWPpump",
-      "mentions": 1,
-      "mentions_prev": 4,
-      "velocity": 0.25,
-      "engagement": 0,
-      "first_seen_at": "2026-12-13T20:47:32Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/callerfiona11/status/2132217375541874967",
-          "author": "callerfiona11",
-          "text": "6x on my call $HashSmashers 3VzjP6wGJf5DxCJvcnzeqzjEZBky4EJEgg2VtxWPpump #solana #memecoin #memecoin1000x https://t.co/i6MWsKJfYQ https://t.co/BVR9nEFfsu",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-13T20:53:31Z"
+          "created_at": "2026-12-13T21:04:16Z"
         }
       ]
     }
   ],
   "topics": [
     {
-      "phrase": "pumpfun",
-      "mentions": 10,
-      "sample_post_url": "https://x.com/sniffcheckapp/status/2132218655178101179"
-    },
-    {
-      "phrase": "LowCaps",
-      "mentions": 4,
-      "sample_post_url": "https://x.com/Legend_Britney/status/2132218153182576969"
-    },
-    {
-      "phrase": "Memecoin1000x",
-      "mentions": 2,
-      "sample_post_url": "https://x.com/callerfiona11/status/2132218248796266636"
-    },
-    {
-      "phrase": "ALNX",
-      "mentions": 2,
-      "sample_post_url": "https://x.com/ALNXCOIN/status/2132217953433321895"
-    },
-    {
-      "phrase": "Alienx",
-      "mentions": 2,
-      "sample_post_url": "https://x.com/ALNXCOIN/status/2132217953433321895"
-    },
-    {
       "phrase": "Degen",
-      "mentions": 2,
-      "sample_post_url": "https://x.com/majorrngm/status/2132217259590287681"
+      "mentions": 8,
+      "sample_post_url": "https://x.com/dyt5050/status/2132220446326325301"
     },
     {
-      "phrase": "fomo",
-      "mentions": 2,
-      "sample_post_url": "https://x.com/majorrngm/status/2132217259590287681"
+      "phrase": "pumpfun",
+      "mentions": 6,
+      "sample_post_url": "https://x.com/Stanisla_Ch/status/2132220212082770113"
     },
     {
       "phrase": "SolanaMemecoins",
+      "mentions": 6,
+      "sample_post_url": "https://x.com/VeltrixCapital_/status/2132220296321225000"
+    },
+    {
+      "phrase": "CryptoAlpha",
+      "mentions": 5,
+      "sample_post_url": "https://x.com/solblender99/status/2132220291808125298"
+    },
+    {
+      "phrase": "LowCaps",
+      "mentions": 2,
+      "sample_post_url": "https://x.com/Legend_Britney/status/2132219534060736722"
+    },
+    {
+      "phrase": "contract address",
       "mentions": 1,
-      "sample_post_url": "https://x.com/memex_callers/status/2132217187645501446"
+      "sample_post_url": "https://x.com/SenatorLTD/status/2132219967730770115"
+    },
+    {
+      "phrase": "alpha",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/Alph_gems/status/2132219789221187761"
+    },
+    {
+      "phrase": "memecoin1000x",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/Alph_gems/status/2132219789221187761"
     },
     {
       "phrase": "bbvipks5",
       "mentions": 1,
-      "sample_post_url": "https://x.com/memex_callers/status/2132217187645501446"
+      "sample_post_url": "https://x.com/Alph_gems/status/2132219789221187761"
     },
     {
-      "phrase": "bonding curve",
+      "phrase": "AltcoinSeason",
       "mentions": 1,
-      "sample_post_url": "https://x.com/bubbubbdex/status/2132217822461726881"
+      "sample_post_url": "https://x.com/CryptoThro/status/2132220043966726430"
+    },
+    {
+      "phrase": "CryptoCommunity",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/CryptoThro/status/2132220043966726430"
+    },
+    {
+      "phrase": "BullRun",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/CryptoThro/status/2132220043966726430"
+    },
+    {
+      "phrase": "HODL",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/CryptoThro/status/2132220043966726430"
+    },
+    {
+      "phrase": "CryptoGems",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/CryptoThro/status/2132220043966726430"
+    },
+    {
+      "phrase": "ElfOnStrike",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/EddieOnStrike/status/2132219008535364024"
+    },
+    {
+      "phrase": "Christmas",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/EddieOnStrike/status/2132219008535364024"
     }
   ],
   "new_launches": [
     {
-      "symbol": "ULA",
-      "mint": "7pq2Ddw3fNMgVGXASsQh3iyXwiHj64MF4izrmn7zpump",
-      "post_url": "https://x.com/callerfiona11/status/2132218248796266636",
-      "author": "callerfiona11",
-      "created_at": "2026-12-13T20:56:59Z"
+      "symbol": "WEALTH",
+      "mint": "8Mi9E1V2bdPeAaRkR5yxUsAvpzP6UBUEEUrYmgKNpump",
+      "post_url": "https://x.com/Stanisla_Ch/status/2132220212082770113",
+      "author": "Stanisla_Ch",
+      "created_at": "2026-12-13T21:04:47Z"
     },
     {
-      "symbol": null,
-      "mint": "Hn2RVLa1YCtmvbx4qLECLnvyrvhaEuLxDcbUguGHpump",
-      "post_url": "https://x.com/eissakilo/status/2132218198686568910",
-      "author": "eissakilo",
-      "created_at": "2026-12-13T20:56:47Z"
+      "symbol": "AFTER",
+      "mint": "852gwNXVkSH2y2KpchiEBDp3br3YHhS4KynRybxQpump",
+      "post_url": "https://x.com/afterhours_sol/status/2132220165915832725",
+      "author": "afterhours_sol",
+      "created_at": "2026-12-13T21:04:36Z"
     },
     {
-      "symbol": "HONEY",
-      "mint": "4nV5gNwwP68zUDat26ySChREqVaQaLudfJBkSgEzpump",
-      "post_url": "https://x.com/Honeyforthebear/status/2132218087135228090",
-      "author": "Honeyforthebear",
-      "created_at": "2026-12-13T20:56:21Z"
+      "symbol": "FOMOCAT",
+      "mint": "6yxJ9HjTT2eLdLSaXUVvTdjhbL3qUezT6fXQ4xJSpump",
+      "post_url": "https://x.com/MemCoinsRadar/status/2132219975578652936",
+      "author": "MemCoinsRadar",
+      "created_at": "2026-12-13T21:03:51Z"
     },
     {
-      "symbol": "CHARIZARD",
-      "mint": "EeQ4wJEXooXp9tjU9vifMEQkmnkjTeUmSN321M7cpump",
-      "post_url": "https://x.com/Legend_Britney/status/2132218082831835623",
-      "author": "Legend_Britney",
-      "created_at": "2026-12-13T20:56:20Z"
-    },
-    {
-      "symbol": "HODLFI",
-      "mint": "3boZ6pc23JPiVTSyJVMd8zxfiB1xmfCcNDCfWHB9pump",
-      "post_url": "https://x.com/Legend_Britney/status/2132218029144482001",
-      "author": "Legend_Britney",
-      "created_at": "2026-12-13T20:56:07Z"
-    },
-    {
-      "symbol": null,
-      "mint": "3nmNfQ8ZxsYmwYzRd4LwcLcj3Gxkhk7hAiBAQv55pump",
-      "post_url": "https://x.com/pumpchysolana/status/2132217994252083544",
-      "author": "pumpchysolana",
-      "created_at": "2026-12-13T20:55:59Z"
-    },
-    {
-      "symbol": "BASKET",
-      "mint": "645w4DQbAAnzvk3ZPFdd2uBbzn6DJLfo8wQumC5Bpump",
-      "post_url": "https://x.com/Legend_Britney/status/2132217934269337825",
-      "author": "Legend_Britney",
-      "created_at": "2026-12-13T20:55:44Z"
-    },
-    {
-      "symbol": null,
-      "mint": "68fn2tLABKmS7VA9Eaz3n6RfoXM3iBWUACckT9dwpump",
-      "post_url": "https://x.com/popcornapu/status/2132217907828396475",
-      "author": "popcornapu",
-      "created_at": "2026-12-13T20:55:38Z"
-    },
-    {
-      "symbol": "METH",
-      "mint": "9z27NJckJGozsbDnG6PMFAPme6EKS4QsWUEzQqNBpump",
-      "post_url": "https://x.com/SolTokenScan/status/2132217679528538422",
-      "author": "SolTokenScan",
-      "created_at": "2026-12-13T20:54:44Z"
-    },
-    {
-      "symbol": "HASHSMASHERS",
-      "mint": "3VzjP6wGJf5DxCJvcnzeqzjEZBky4EJEgg2VtxWPpump",
-      "post_url": "https://x.com/callerfiona11/status/2132217375541874967",
-      "author": "callerfiona11",
-      "created_at": "2026-12-13T20:53:31Z"
+      "symbol": "SLOP",
+      "mint": "EggTkq2v4TWy5oDvNM9m3Rfds52ZGZqWPhH8pvropump",
+      "post_url": "https://x.com/SenatorLTD/status/2132219967730770115",
+      "author": "SenatorLTD",
+      "created_at": "2026-12-13T21:03:49Z"
     },
     {
       "symbol": "AUGHHH",
       "mint": "BvP3pSw2qoVw3gCss3zUUsccxUV46n8zMmNDNpgppump",
-      "post_url": "https://x.com/BillyOnChain1/status/2132217160055603687",
-      "author": "BillyOnChain1",
-      "created_at": "2026-12-13T20:52:40Z"
+      "post_url": "https://x.com/itsmeflow18/status/2132219813065809952",
+      "author": "itsmeflow18",
+      "created_at": "2026-12-13T21:03:12Z"
     },
     {
-      "symbol": "TEKO",
-      "mint": "tQZfMJoZAtNFoanXHokeUA16fAEBViVQBTP1x62pump",
-      "post_url": "https://x.com/solana_scout/status/2132217108628992385",
-      "author": "solana_scout",
-      "created_at": "2026-12-13T20:52:28Z"
+      "symbol": null,
+      "mint": "ChoRX2YgjTtowMJ3NT1SGRdQNhRHxp4ejQi3X9M4pump",
+      "post_url": "https://x.com/Alph_gems/status/2132219789221187761",
+      "author": "Alph_gems",
+      "created_at": "2026-12-13T21:03:07Z"
+    },
+    {
+      "symbol": "XQC",
+      "mint": "2jNvcPWx4FqG7eFWoCCzEKfUqgSaym94KQ3CopoQpump",
+      "post_url": "https://x.com/SignalHQT/status/2132219565165744623",
+      "author": "SignalHQT",
+      "created_at": "2026-12-13T21:02:13Z"
+    },
+    {
+      "symbol": "ANSEM",
+      "mint": "C9rimZpnw16CyuENy5KpyuKe3jxLQWqnbzhAgzCUpump",
+      "post_url": "https://x.com/BscKOLScanner/status/2132219518659543296",
+      "author": "BscKOLScanner",
+      "created_at": "2026-12-13T21:02:02Z"
+    },
+    {
+      "symbol": "NETWORK",
+      "mint": "HoqsFQjyr3S4rJtpFWrt6SDTz269g67q6kKXji55pump",
+      "post_url": "https://x.com/Legend_Britney/status/2132219484454666454",
+      "author": "Legend_Britney",
+      "created_at": "2026-12-13T21:01:54Z"
+    },
+    {
+      "symbol": "SOLCHY",
+      "mint": "GnvDE6CTwuKV16uasRTbkXGtCEoMavj4NgmvVnhapump",
+      "post_url": "https://x.com/SolanaTren59241/status/2132219432869183751",
+      "author": "SolanaTren59241",
+      "created_at": "2026-12-13T21:01:42Z"
+    },
+    {
+      "symbol": "BRUME",
+      "mint": "6rSz9pv4bBiNKu8vp6o53SLH6mcLkNhoTHUgVHrZpump",
+      "post_url": "https://x.com/doganayodabass/status/2132219341429248101",
+      "author": "doganayodabass",
+      "created_at": "2026-12-13T21:01:20Z"
     }
   ]
 }
