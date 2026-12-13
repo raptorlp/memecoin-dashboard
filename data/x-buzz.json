@@ -1,16 +1,44 @@
 {
-  "updated_at": "2026-12-13T05:08:27Z",
+  "updated_at": "2026-12-13T05:12:56Z",
   "window_minutes": 5,
   "tickers": [
+    {
+      "symbol": "AMD",
+      "mint": "HjiBij1BcEwjcgPEb22K8y7imdgaf1kHGMHuEgcDpump",
+      "mentions": 2,
+      "mentions_prev": 0,
+      "velocity": 2.0,
+      "engagement": 1,
+      "first_seen_at": "2026-12-13T05:09:56Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Strong69107/status/2131979913385161174",
+          "author": "Strong69107",
+          "text": "Watch your entry on $Amd $23k MC Ca&gt; HjiBij1BcEwjcgPEb22K8y7imdgaf1kHGMHuEgcDpump #Solana #Memecoin https://t.co/vcvFLvUKaf",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-13T05:09:56Z"
+        },
+        {
+          "url": "https://x.com/Strong69107/status/2131980524868554838",
+          "author": "Strong69107",
+          "text": "🔥 $AMD — $285K MC 👀 From $23K → $285K MC on the early call. 🚀📈 Momentum is building, and I’m keeping a close eye on the next moves. 📩 DM “JOIN” FOR VIP ACCESS 🔗 TG: https://t.co/6KlAQ5LwVc CA: HjiBij…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-13T05:12:22Z"
+        }
+      ]
+    },
     {
       "symbol": "SHITCOIN",
       "mint": "26fF1MMy3w1m2VniEcGDX1W9a2bUG412LsSWgERQpump",
       "mentions": 2,
-      "mentions_prev": 0,
-      "velocity": 2.0,
+      "mentions_prev": 2,
+      "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-13T05:05:56Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/ShitCoinCTO_sol/status/2131979378603040831",
@@ -31,42 +59,122 @@
       ]
     },
     {
-      "symbol": "PUMP",
-      "mint": null,
+      "symbol": "FTR",
+      "mint": "DFMt2FyLpB6ekPNAzVErLXgpSnJ9CRf1VnxBAkTLpump",
       "mentions": 1,
-      "mentions_prev": 1,
+      "mentions_prev": 0,
       "velocity": 1.0,
-      "engagement": 3,
-      "first_seen_at": "2026-12-13T05:03:03Z",
-      "is_new": false,
+      "engagement": 5,
+      "first_seen_at": "2026-12-13T05:10:31Z",
+      "is_new": true,
       "sample_posts": [
         {
-          "url": "https://x.com/StalkHQ/status/2131978181959639074",
-          "author": "StalkHQ",
-          "text": "https://t.co/l73YxYnPZ2 burns ~$15M of $PUMP every single month. So why is the token still down 40% from its ICO? On Dec 12, another 9.2B PUMP (~$22.7M) in insider tokens unlocked — leaving a $5M–$10…",
+          "url": "https://x.com/FTRonSOL/status/2131980061653840253",
+          "author": "FTRonSOL",
+          "text": "$FTR is officially entering its CTO era. \"@Pumpfun verify fee application\" One community. One mission. One comeback. 🚘🌫 CA: DFMt2FyLpB6ekPNAzVErLXgpSnJ9CRf1VnxBAkTLpump https://t.co/ZNDRDKk1AA",
           "likes": 3,
-          "reposts": 0,
-          "created_at": "2026-12-13T05:03:03Z"
+          "reposts": 2,
+          "created_at": "2026-12-13T05:10:31Z"
         }
       ]
     },
     {
-      "symbol": "BITPENGU",
-      "mint": "F2h2yaWQzb9eFP4RAzrDmsQVNL9eDSLgfDSiLfuupump",
+      "symbol": "SCROLL",
+      "mint": "tHW91YNCNGsvLVoZe1PEuEfgUEV2yDPKczMQsTmpump",
       "mentions": 1,
-      "mentions_prev": 1,
+      "mentions_prev": 0,
       "velocity": 1.0,
       "engagement": 0,
-      "first_seen_at": "2026-12-13T05:03:03Z",
-      "is_new": false,
+      "first_seen_at": "2026-12-13T05:12:05Z",
+      "is_new": true,
       "sample_posts": [
         {
-          "url": "https://x.com/AlphaPips0/status/2131978180172919104",
-          "author": "AlphaPips0",
-          "text": "$BITPENGU blew up from $23K MC to $681K MC — absolute monster move! 🚀💥 My TG crew got in early, played it smart, and scored massive gains. 📈🏆 This is pure alpha at work. Ca: F2h2yaWQzb9eFP4RAzrDmsQVN…",
+          "url": "https://x.com/dex_kolwatcher/status/2131980457306685517",
+          "author": "dex_kolwatcher",
+          "text": "Detect PAID DEXScreener: $Scroll 👇 PUMPFUN SOLANA CA: tHW91YNCNGsvLVoZe1PEuEfgUEV2yDPKczMQsTmpump VolumeBuy 24H: $20,821 | VolumSell 24H: $18,329 Liquid: $0 | MC: $14,099 Check Chart Buy 👉",
           "likes": 0,
           "reposts": 0,
-          "created_at": "2026-12-13T05:03:03Z"
+          "created_at": "2026-12-13T05:12:05Z"
+        }
+      ]
+    },
+    {
+      "symbol": "XQC",
+      "mint": "7rrUHfQ2ZfDpHom65wDecGn2FZGUsZ4EZRPt5Jynpump",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-13T05:08:47Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/AlphaPips0/status/2131979623667761386",
+          "author": "AlphaPips0",
+          "text": "Called $xQc when nobody cared at $11k MC. Now it’s ripping through $370k MC and melting faces. 🚀🔥 The next runner is loading. ✅ FOLLOW me ✅ Join VIP TG ✅ Don’t be the guy buying the top again. CA: 7r…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-13T05:08:47Z"
+        }
+      ]
+    },
+    {
+      "symbol": "BEAT",
+      "mint": "8KoF4zVrNCPePDDqZTwCsN8aYxsHbnZp98HJckgexwcs",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-13T05:11:43Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/doganayodabass/status/2131980362326622667",
+          "author": "doganayodabass",
+          "text": "🚀🔥 11.82X on $BEAT! Called it early. Caught the momentum before it went CRAZY! 📈💰 Another explosive runner! Early calls. Strong momentum. Big moves. 💎🔥 Who's catching the next 100X gem? 👀🚀 CA: \"8KoF4…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-13T05:11:43Z"
+        }
+      ]
+    },
+    {
+      "symbol": "CONCENTRIC",
+      "mint": "AejoXuZM4ATs1bv2wk8iKiBUKNoBnxnnS4bzUDPxpump",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-13T05:10:40Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/doganayodabass/status/2131980099708731835",
+          "author": "doganayodabass",
+          "text": "🚀🔥 17.13X on $CONCENTRIC! Called it early. Caught the momentum before it went PARABOLIC! 📈💰 Another winner on the board. Early entry. Explosive momentum. 💎🔥 Who's ready for the next runner? 👀 CA: \"Ae…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-13T05:10:40Z"
+        }
+      ]
+    },
+    {
+      "symbol": "DECINTERN",
+      "mint": "GhGTbUEdgr9jt94wcXnKuZRxYxkA6mTsQptqr9wwpump",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-13T05:09:23Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/doganayodabass/status/2131979773874163754",
+          "author": "doganayodabass",
+          "text": "🚀🔥 14.75X on $DECINTERN! Called it early. Caught the momentum before it went CRAZY! 📈💰 Another solid move. Early calls. Big momentum. 💎🔥 Who's catching the next runner? 👀 CA: \"GhGTbUEdgr9jt94wcXnKuZR…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-13T05:09:23Z"
         }
       ]
     },
@@ -74,11 +182,11 @@
       "symbol": "BEATCAT",
       "mint": "3k5WaAqRUMCieYMw4MCbGHS3WMu3FSJjmXJD2ty9pump",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-13T05:08:16Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/doganayodabass/status/2131979496072872166",
@@ -94,11 +202,11 @@
       "symbol": "BOOM",
       "mint": "DXU4Vn8S8gL9G1zJhMMrup2HY6GLoPDbvdr1ngvMpump",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-13T05:07:18Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/doganayodabass/status/2131979252354502996",
@@ -109,88 +217,43 @@
           "created_at": "2026-12-13T05:07:18Z"
         }
       ]
-    },
-    {
-      "symbol": "WORMS",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-13T05:04:23Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/SolanaMemesScan/status/2131978515566268789",
-          "author": "SolanaMemesScan",
-          "text": "🚨 PUMP AMM BREAKOUT 🚨 🔥 Token: Wormie ($WORMS) 📍 Launch: pump_mayhem → Pump AMM 📈 PERFORMANCE & CAPACITY: • All-Time High MC: $2.38K • Total Liquidity: $41.90 • Current Holders: 31 🛡 SECURITY SNAPSHO…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-13T05:04:23Z"
-        }
-      ]
-    },
-    {
-      "symbol": "PQBNB",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 1,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-13T05:03:27Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/bschousesignal/status/2131978284539818028",
-          "author": "bschousesignal",
-          "text": "$PQBNB (Post-Quantum BNB) just hit 2x 💎 📊 MC: $34.0K | Liq: $14.2K 💵 Vol 24h: $14.6K 🔄 Buys/Sells: 159 / 127 📋 CA: 0x794d14245e50129d776252df1fab267d694d7777 📡 Free calls + VIP early access → link in…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-13T05:03:27Z"
-        }
-      ]
-    },
-    {
-      "symbol": "ZK256",
-      "mint": "GfU6MjnZagCCbfiaFbnAvVpC92D4rQntt6hHGTLypump",
-      "mentions": 1,
-      "mentions_prev": 2,
-      "velocity": 0.5,
-      "engagement": 1,
-      "first_seen_at": "2026-12-13T04:51:26Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/sol_lord111/status/2131978657992147297",
-          "author": "sol_lord111",
-          "text": "Decent 6x profits from my call on $Zk256 CA&gt;&gt; GfU6MjnZagCCbfiaFbnAvVpC92D4rQntt6hHGTLypump #Memecoin #Solana #Degen https://t.co/poklm34srD https://t.co/Q33Fu1r9oL",
-          "likes": 1,
-          "reposts": 0,
-          "created_at": "2026-12-13T05:04:56Z"
-        }
-      ]
     }
   ],
   "topics": [
     {
+      "phrase": "pumpfun",
+      "mentions": 5,
+      "sample_post_url": "https://x.com/AlphaPips0/status/2131980512113676536"
+    },
+    {
       "phrase": "SolanaMemecoins",
-      "mentions": 2,
-      "sample_post_url": "https://x.com/doganayodabass/status/2131979496072872166"
+      "mentions": 3,
+      "sample_post_url": "https://x.com/doganayodabass/status/2131979773874163754"
     },
     {
       "phrase": "bbvipks5",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/AlphaPips0/status/2131978180172919104"
+      "mentions": 2,
+      "sample_post_url": "https://x.com/AlphaPips0/status/2131980512113676536"
     },
     {
       "phrase": "lowcaps",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/AlphaPips0/status/2131978180172919104"
+      "mentions": 2,
+      "sample_post_url": "https://x.com/AlphaPips0/status/2131980512113676536"
     },
     {
-      "phrase": "pumpfun",
+      "phrase": "BEAT",
       "mentions": 1,
-      "sample_post_url": "https://x.com/AlphaPips0/status/2131978180172919104"
+      "sample_post_url": "https://x.com/doganayodabass/status/2131980362326622667"
+    },
+    {
+      "phrase": "CONCENTRIC",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/doganayodabass/status/2131980099708731835"
+    },
+    {
+      "phrase": "DECINTERN",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/doganayodabass/status/2131979773874163754"
     },
     {
       "phrase": "BEATCAT",
@@ -206,34 +269,58 @@
       "phrase": "CryptoGems",
       "mentions": 1,
       "sample_post_url": "https://x.com/doganayodabass/status/2131979252354502996"
-    },
-    {
-      "phrase": "Degen",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/sol_lord111/status/2131978657992147297"
-    },
-    {
-      "phrase": "contract address",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/zkpodai/status/2131978734257176870"
-    },
-    {
-      "phrase": "PQBNB",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/bschousesignal/status/2131978284539818028"
-    },
-    {
-      "phrase": "bschousesignal",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/bschousesignal/status/2131978284539818028"
-    },
-    {
-      "phrase": "pump",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/bschousesignal/status/2131978284539818028"
     }
   ],
   "new_launches": [
+    {
+      "symbol": null,
+      "mint": "Fr1sapx829MkojZPSKVzmbeFqk6yQBBa8EmVo4Vpump",
+      "post_url": "https://x.com/AlphaPips0/status/2131980512113676536",
+      "author": "AlphaPips0",
+      "created_at": "2026-12-13T05:12:19Z"
+    },
+    {
+      "symbol": "SCROLL",
+      "mint": "tHW91YNCNGsvLVoZe1PEuEfgUEV2yDPKczMQsTmpump",
+      "post_url": "https://x.com/dex_kolwatcher/status/2131980457306685517",
+      "author": "dex_kolwatcher",
+      "created_at": "2026-12-13T05:12:05Z"
+    },
+    {
+      "symbol": "CONCENTRIC",
+      "mint": "AejoXuZM4ATs1bv2wk8iKiBUKNoBnxnnS4bzUDPxpump",
+      "post_url": "https://x.com/doganayodabass/status/2131980099708731835",
+      "author": "doganayodabass",
+      "created_at": "2026-12-13T05:10:40Z"
+    },
+    {
+      "symbol": "FTR",
+      "mint": "DFMt2FyLpB6ekPNAzVErLXgpSnJ9CRf1VnxBAkTLpump",
+      "post_url": "https://x.com/FTRonSOL/status/2131980061653840253",
+      "author": "FTRonSOL",
+      "created_at": "2026-12-13T05:10:31Z"
+    },
+    {
+      "symbol": "AMD",
+      "mint": "HjiBij1BcEwjcgPEb22K8y7imdgaf1kHGMHuEgcDpump",
+      "post_url": "https://x.com/Strong69107/status/2131979913385161174",
+      "author": "Strong69107",
+      "created_at": "2026-12-13T05:09:56Z"
+    },
+    {
+      "symbol": "DECINTERN",
+      "mint": "GhGTbUEdgr9jt94wcXnKuZRxYxkA6mTsQptqr9wwpump",
+      "post_url": "https://x.com/doganayodabass/status/2131979773874163754",
+      "author": "doganayodabass",
+      "created_at": "2026-12-13T05:09:23Z"
+    },
+    {
+      "symbol": "XQC",
+      "mint": "7rrUHfQ2ZfDpHom65wDecGn2FZGUsZ4EZRPt5Jynpump",
+      "post_url": "https://x.com/AlphaPips0/status/2131979623667761386",
+      "author": "AlphaPips0",
+      "created_at": "2026-12-13T05:08:47Z"
+    },
     {
       "symbol": "BEATCAT",
       "mint": "3k5WaAqRUMCieYMw4MCbGHS3WMu3FSJjmXJD2ty9pump",
@@ -261,20 +348,6 @@
       "post_url": "https://x.com/ShitCoinCTO_sol/status/2131978908627005559",
       "author": "ShitCoinCTO_sol",
       "created_at": "2026-12-13T05:05:56Z"
-    },
-    {
-      "symbol": "ZK256",
-      "mint": "GfU6MjnZagCCbfiaFbnAvVpC92D4rQntt6hHGTLypump",
-      "post_url": "https://x.com/sol_lord111/status/2131978657992147297",
-      "author": "sol_lord111",
-      "created_at": "2026-12-13T05:04:56Z"
-    },
-    {
-      "symbol": "BITPENGU",
-      "mint": "F2h2yaWQzb9eFP4RAzrDmsQVNL9eDSLgfDSiLfuupump",
-      "post_url": "https://x.com/AlphaPips0/status/2131978180172919104",
-      "author": "AlphaPips0",
-      "created_at": "2026-12-13T05:03:03Z"
     }
   ]
 }
