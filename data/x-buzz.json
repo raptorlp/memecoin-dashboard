@@ -1,231 +1,500 @@
 {
-  "updated_at": "2026-12-14T05:54:16Z",
+  "updated_at": "2026-12-14T06:00:33Z",
   "window_minutes": 5,
   "tickers": [
     {
-      "symbol": "WONDER",
+      "symbol": "ELON",
       "mint": null,
-      "mentions": 1,
+      "mentions": 3,
       "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 1,
-      "first_seen_at": "2026-12-14T05:53:01Z",
+      "velocity": 3.0,
+      "engagement": 3,
+      "first_seen_at": "2026-12-14T05:56:03Z",
       "is_new": true,
       "sample_posts": [
         {
-          "url": "https://x.com/DEXPIONsyntra/status/2132353142691954945",
-          "author": "DEXPIONsyntra",
-          "text": "🚨 $WONDER IS UP 154% IN 24H. BUT LOOK AT THE RISK. 5 days old. $371K in 24h volume. Only $51.4K in liquidity. Volume is 7.2x the liquidity pool. Dexpion scan: 🔴 Risk score: 76.5 — HIGH 🔒 LP locked ✅…",
+          "url": "https://x.com/apx_gmso2I/status/2132354176248414591",
+          "author": "apx_gmso2I",
+          "text": "14x from my call $ELON AeQofNN41VhTLzXg3akv6fYWiHPHfmoknwKwfEPjMqX7 #Solana #Memecoin #fomo https://t.co/EswiTUfDQ5 https://t.co/F2XTLNlcXp",
           "likes": 1,
           "reposts": 0,
-          "created_at": "2026-12-14T05:53:01Z"
-        }
-      ]
-    },
-    {
-      "symbol": "WEIGHTS",
-      "mint": "9vv3fTog9tHyUV14QyxoRf1zT8WaerH7pLfCbYj6pump",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 1,
-      "first_seen_at": "2026-12-14T05:49:07Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/HappyNappyCakes/status/2132352164060090768",
-          "author": "HappyNappyCakes",
-          "text": "$WEIGHTS 180K 9vv3fTog9tHyUV14QyxoRf1zT8WaerH7pLfCbYj6pump okx: https://t.co/1X3qioGbXq Someone put Qwen model weights directly on Solana. They didn’t want to upload their ID just to download open-we…",
-          "likes": 1,
-          "reposts": 0,
-          "created_at": "2026-12-14T05:49:07Z"
-        }
-      ]
-    },
-    {
-      "symbol": "WOT",
-      "mint": "56TqELz3iQeV31Ka9gdpHuwTdbMFkM3L5vQUnnvypump",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-14T05:52:19Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/constructedMeMe/status/2132352967655243971",
-          "author": "constructedMeMe",
-          "text": "Another early move. Another reminder. $WOT $23K ➜ $54K MC. 🚀 The advantage goes to those who move before the crowd. Follow + Join the TG for early access. Ca: 56TqELz3iQeV31Ka9gdpHuwTdbMFkM3L5vQUnnvy…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-14T05:52:19Z"
-        }
-      ]
-    },
-    {
-      "symbol": "XMAS",
-      "mint": "2ndLezp47MFFmvV7NNSQHMu9Sv654CXCNTARogTupump",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-14T05:51:05Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/constructedMeMe/status/2132352656328782237",
-          "author": "constructedMeMe",
-          "text": "$XMAS went from $33K to $133K MC. While the crowd waits for confirmation, early positioning captures the opportunity. Stay ahead of the market. Join the TG. Ca: 2ndLezp47MFFmvV7NNSQHMu9Sv654CXCNTARog…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-14T05:51:05Z"
-        }
-      ]
-    },
-    {
-      "symbol": "JOSE",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-14T05:51:00Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/OXWHISPRR/status/2132352636032581769",
-          "author": "OXWHISPRR",
-          "text": "You buy a memecoin at 0.4% on the bonding curve, and then you just sit there staring at the bar. Like watching a kettle that isn't even plugged in. So this morning I opened the @onepumpcc trenches. I…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-14T05:51:00Z"
-        }
-      ]
-    },
-    {
-      "symbol": "BITDOG",
-      "mint": "3BGAHr9UhrfnjwSpsjYzocV31HwfeXDmZJZPHnzhpump",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-14T05:49:35Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/constructedMeMe/status/2132352281827840075",
-          "author": "constructedMeMe",
-          "text": "$3.6K ➜ $346K MC. $BitDog proves why early positioning matters. No chasing. Just better timing. Join the TG for the next early call. Ca: 3BGAHr9UhrfnjwSpsjYzocV31HwfeXDmZJZPHnzhpump #Solana #memecoin…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-14T05:49:35Z"
-        }
-      ]
-    },
-    {
-      "symbol": "VVAULT",
-      "mint": "3CJvRhpUuuuSWcbw44Mf6mCAmdpByTQrDpdnVxVKpump",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-14T05:47:51Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/constructedMeMe/status/2132351845813080316",
-          "author": "constructedMeMe",
-          "text": "The crowd follows momentum. We focus on early positioning. $vVAULT: $2.2K ➜ $124K MC. 💰 Don't arrive late to the next move. Follow + Join the TG. Ca: 3CJvRhpUuuuSWcbw44Mf6mCAmdpByTQrDpdnVxVKpump #Sol…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-14T05:47:51Z"
-        }
-      ]
-    },
-    {
-      "symbol": "EDEN",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-14T05:50:42Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/thebitwhale/status/2132352560313045256",
-          "author": "thebitwhale",
-          "text": "$EDEN this will be the level to short it big if it gets there before token unlocks before December 30. Either it fails here or it goes for $0.24 scam pump which is another 80% from here. https://t.co…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-14T05:50:42Z"
-        }
-      ]
-    },
-    {
-      "symbol": "PUNCH",
-      "mint": "22dZk3GKPtC2ikHvncfuSAc7vgJ8iPfcwohd26etpump",
-      "mentions": 2,
-      "mentions_prev": 3,
-      "velocity": 0.67,
-      "engagement": 2,
-      "first_seen_at": "2026-12-14T05:44:29Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/Moonkey_gem/status/2132353199751225768",
-          "author": "Moonkey_gem",
-          "text": "3.4x from my call $PUNCH CA; 22dZk3GKPtC2ikHvncfuSAc7vgJ8iPfcwohd26etpump #bbvipks5 #memecoin #Solana #crypto https://t.co/Xe0hdGWlMf https://t.co/Q8JwJ1iG4m",
-          "likes": 1,
-          "reposts": 0,
-          "created_at": "2026-12-14T05:53:14Z"
+          "created_at": "2026-12-14T05:57:07Z"
         },
         {
-          "url": "https://x.com/Moonkey_gem/status/2132352692861485461",
-          "author": "Moonkey_gem",
-          "text": "Entry $PUNCH CA; 22dZk3GKPtC2ikHvncfuSAc7vgJ8iPfcwohd26etpump #bbvipks5 #memecoin #Solana #crypto https://t.co/P8UkuxC5hn",
+          "url": "https://x.com/apx_gmso2I/status/2132354080827699476",
+          "author": "apx_gmso2I",
+          "text": "10x from my call $ELON AeQofNN41VhTLzXg3akv6fYWiHPHfmoknwKwfEPjMqX7 #Solana #Memecoin #fomo https://t.co/fyx8Qev70C https://t.co/F2XTLNkF7R",
           "likes": 1,
           "reposts": 0,
-          "created_at": "2026-12-14T05:51:13Z"
+          "created_at": "2026-12-14T05:56:44Z"
+        },
+        {
+          "url": "https://x.com/apx_gmso2I/status/2132353908408246318",
+          "author": "apx_gmso2I",
+          "text": "$ELON AeQofNN41VhTLzXg3akv6fYWiHPHfmoknwKwfEPjMqX7 #Solana #Memecoin #fomo https://t.co/suw62kKvSR",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-14T05:56:03Z"
         }
       ]
     },
     {
-      "symbol": "LOOK",
-      "mint": "BkBZfRLwejdgh1kTmq74VvR71eoopMuXcAQbAiBxpump",
-      "mentions": 1,
-      "mentions_prev": 2,
-      "velocity": 0.5,
-      "engagement": 1,
-      "first_seen_at": "2026-12-14T05:45:21Z",
-      "is_new": false,
+      "symbol": "BOB",
+      "mint": null,
+      "mentions": 2,
+      "mentions_prev": 0,
+      "velocity": 2.0,
+      "engagement": 3,
+      "first_seen_at": "2026-12-14T05:55:09Z",
+      "is_new": true,
       "sample_posts": [
         {
-          "url": "https://x.com/Moonkey_gem/status/2132351993402261815",
-          "author": "Moonkey_gem",
-          "text": "2.8x from my call $LOOK CA; BkBZfRLwejdgh1kTmq74VvR71eoopMuXcAQbAiBxpump #bbvipks5 #memecoin #Solana #crypto https://t.co/83Alv0ghzC https://t.co/vk6ovIybvs",
+          "url": "https://x.com/apx_gmso2I/status/2132353679869001851",
+          "author": "apx_gmso2I",
+          "text": "$BOB B7FNt1a4VRZL2kCsL9F8K4qeRKkBBtjJVru4XCcbETCH #Solana #Memecoin #fomo https://t.co/BG6KvBBVYu",
+          "likes": 1,
+          "reposts": 1,
+          "created_at": "2026-12-14T05:55:09Z"
+        },
+        {
+          "url": "https://x.com/apx_gmso2I/status/2132353791148335487",
+          "author": "apx_gmso2I",
+          "text": "4x from my call $BOB B7FNt1a4VRZL2kCsL9F8K4qeRKkBBtjJVru4XCcbETCH #Solana #Memecoin #fomo https://t.co/7WPiTiHyqi https://t.co/Gsrvn2j3Ct",
           "likes": 1,
           "reposts": 0,
-          "created_at": "2026-12-14T05:48:27Z"
+          "created_at": "2026-12-14T05:55:35Z"
+        }
+      ]
+    },
+    {
+      "symbol": "VYN",
+      "mint": "Fu12GJLfPkmwbL2gzVJCSC85MQ8WbUaBYCvyGWJWpump",
+      "mentions": 2,
+      "mentions_prev": 0,
+      "velocity": 2.0,
+      "engagement": 1,
+      "first_seen_at": "2026-12-14T05:54:38Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/memex_callers/status/2132353552819351848",
+          "author": "memex_callers",
+          "text": "Entry on $VYN Ca Fu12GJLfPkmwbL2gzVJCSC85MQ8WbUaBYCvyGWJWpump Keeping an eye on this one.👀 #Solana #CryptoAlpha #Memecoin #Degen https://t.co/M7OLyysp83",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-14T05:54:38Z"
+        },
+        {
+          "url": "https://x.com/memex_callers/status/2132353769677455529",
+          "author": "memex_callers",
+          "text": "16.1x on my call $VYN Called early. Momentum went CRAZY. 📈💰 Fu12GJLfPkmwbL2gzVJCSC85MQ8WbUaBYCvyGWJWpump #Solana #SolanaMemecoins #Memecoin #bbvipks5 https://t.co/GohwqvKAwW https://t.co/3iKDxLNoJJ",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-14T05:55:30Z"
+        }
+      ]
+    },
+    {
+      "symbol": "ECHO",
+      "mint": "AteRckQskw39fr7Qxxu2kqBMVhtjtcKD1ADV5MXb9xz7",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 1,
+      "first_seen_at": "2026-12-14T05:54:19Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/constructedMeMe/status/2132353469654700271",
+          "author": "constructedMeMe",
+          "text": "Another early move. Another reminder. $ECHO $6K ➜ $65K MC. 🚀 The advantage goes to those who move before the crowd. Follow + Join the TG for early access. Ca: AteRckQskw39fr7Qxxu2kqBMVhtjtcKD1ADV5MXb…",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-14T05:54:19Z"
+        }
+      ]
+    },
+    {
+      "symbol": "BACK2TEN",
+      "mint": "FYVPpr2kyUabpywSEvwWm9Uu2B6GMfpHSU71aji6pump",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-14T05:59:57Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/backtwoten_/status/2132354889019785487",
+          "author": "backtwoten_",
+          "text": "Hey .. $Back2ten landed on pumpfun! CA: FYVPpr2kyUabpywSEvwWm9Uu2B6GMfpHSU71aji6pump #Back2ten #pumpfun https://t.co/IPFkR5IHhE",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-14T05:59:57Z"
+        }
+      ]
+    },
+    {
+      "symbol": "KNKR",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-14T05:59:43Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/ayeshaaksara/status/2132354831893348683",
+          "author": "ayeshaaksara",
+          "text": "@8lI3l @TommyKnockclan $KNKR is bringing fresh energy to the Solana memecoin community! Excited to see how the project develops. DYOR and stay strong! 🔥🚀",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-14T05:59:43Z"
+        }
+      ]
+    },
+    {
+      "symbol": "NINJACAT",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-14T05:57:56Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/KarthikMet72225/status/2132354381001761054",
+          "author": "KarthikMet72225",
+          "text": "@RHDaily__ @Asteroidonlong @ArtificiallyInu @ChumpCoinX @memorycowmoo @cashcat_token @clawdecat 🥷🐱 $NINJACAT is making its presence felt! Not just another name in the memecoin space. We’re building,…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-14T05:57:56Z"
+        }
+      ]
+    },
+    {
+      "symbol": "ENA",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-14T05:57:30Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Marspective/status/2132354274399232463",
+          "author": "Marspective",
+          "text": "The shipping pace across Web3 remains high, with fresh launches spanning AI, DeFi, RWA, payments and blockchain infrastructure. Several projects pushed new products into the market in the last week,…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-14T05:57:30Z"
+        }
+      ]
+    },
+    {
+      "symbol": "RHEA",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-14T05:57:30Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Marspective/status/2132354274399232463",
+          "author": "Marspective",
+          "text": "The shipping pace across Web3 remains high, with fresh launches spanning AI, DeFi, RWA, payments and blockchain infrastructure. Several projects pushed new products into the market in the last week,…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-14T05:57:30Z"
+        }
+      ]
+    },
+    {
+      "symbol": "TENEO",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-14T05:57:30Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Marspective/status/2132354274399232463",
+          "author": "Marspective",
+          "text": "The shipping pace across Web3 remains high, with fresh launches spanning AI, DeFi, RWA, payments and blockchain infrastructure. Several projects pushed new products into the market in the last week,…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-14T05:57:30Z"
+        }
+      ]
+    },
+    {
+      "symbol": "MVON",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-14T05:57:30Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Marspective/status/2132354274399232463",
+          "author": "Marspective",
+          "text": "The shipping pace across Web3 remains high, with fresh launches spanning AI, DeFi, RWA, payments and blockchain infrastructure. Several projects pushed new products into the market in the last week,…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-14T05:57:30Z"
+        }
+      ]
+    },
+    {
+      "symbol": "PUFFER",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-14T05:57:30Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Marspective/status/2132354274399232463",
+          "author": "Marspective",
+          "text": "The shipping pace across Web3 remains high, with fresh launches spanning AI, DeFi, RWA, payments and blockchain infrastructure. Several projects pushed new products into the market in the last week,…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-14T05:57:30Z"
+        }
+      ]
+    },
+    {
+      "symbol": "STRK",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-14T05:57:30Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Marspective/status/2132354274399232463",
+          "author": "Marspective",
+          "text": "The shipping pace across Web3 remains high, with fresh launches spanning AI, DeFi, RWA, payments and blockchain infrastructure. Several projects pushed new products into the market in the last week,…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-14T05:57:30Z"
+        }
+      ]
+    },
+    {
+      "symbol": "OWL",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-14T05:57:30Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Marspective/status/2132354274399232463",
+          "author": "Marspective",
+          "text": "The shipping pace across Web3 remains high, with fresh launches spanning AI, DeFi, RWA, payments and blockchain infrastructure. Several projects pushed new products into the market in the last week,…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-14T05:57:30Z"
+        }
+      ]
+    },
+    {
+      "symbol": "SEI",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-14T05:57:30Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Marspective/status/2132354274399232463",
+          "author": "Marspective",
+          "text": "The shipping pace across Web3 remains high, with fresh launches spanning AI, DeFi, RWA, payments and blockchain infrastructure. Several projects pushed new products into the market in the last week,…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-14T05:57:30Z"
+        }
+      ]
+    },
+    {
+      "symbol": "VANA",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-14T05:57:30Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Marspective/status/2132354274399232463",
+          "author": "Marspective",
+          "text": "The shipping pace across Web3 remains high, with fresh launches spanning AI, DeFi, RWA, payments and blockchain infrastructure. Several projects pushed new products into the market in the last week,…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-14T05:57:30Z"
+        }
+      ]
+    },
+    {
+      "symbol": "THQ",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-14T05:57:30Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Marspective/status/2132354274399232463",
+          "author": "Marspective",
+          "text": "The shipping pace across Web3 remains high, with fresh launches spanning AI, DeFi, RWA, payments and blockchain infrastructure. Several projects pushed new products into the market in the last week,…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-14T05:57:30Z"
+        }
+      ]
+    },
+    {
+      "symbol": "RE",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-14T05:57:30Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Marspective/status/2132354274399232463",
+          "author": "Marspective",
+          "text": "The shipping pace across Web3 remains high, with fresh launches spanning AI, DeFi, RWA, payments and blockchain infrastructure. Several projects pushed new products into the market in the last week,…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-14T05:57:30Z"
+        }
+      ]
+    },
+    {
+      "symbol": "ERA",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-14T05:57:30Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Marspective/status/2132354274399232463",
+          "author": "Marspective",
+          "text": "The shipping pace across Web3 remains high, with fresh launches spanning AI, DeFi, RWA, payments and blockchain infrastructure. Several projects pushed new products into the market in the last week,…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-14T05:57:30Z"
+        }
+      ]
+    },
+    {
+      "symbol": "BARD",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-14T05:57:30Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Marspective/status/2132354274399232463",
+          "author": "Marspective",
+          "text": "The shipping pace across Web3 remains high, with fresh launches spanning AI, DeFi, RWA, payments and blockchain infrastructure. Several projects pushed new products into the market in the last week,…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-14T05:57:30Z"
+        }
+      ]
+    },
+    {
+      "symbol": "MVRK",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-14T05:57:30Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Marspective/status/2132354274399232463",
+          "author": "Marspective",
+          "text": "The shipping pace across Web3 remains high, with fresh launches spanning AI, DeFi, RWA, payments and blockchain infrastructure. Several projects pushed new products into the market in the last week,…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-14T05:57:30Z"
         }
       ]
     }
   ],
   "topics": [
     {
-      "phrase": "bbvipks5",
-      "mentions": 7,
-      "sample_post_url": "https://x.com/Moonkey_gem/status/2132353199751225768"
-    },
-    {
-      "phrase": "nopainfeeler",
-      "mentions": 2,
-      "sample_post_url": "https://x.com/Ferntler/status/2132352306779979965"
+      "phrase": "fomo",
+      "mentions": 5,
+      "sample_post_url": "https://x.com/apx_gmso2I/status/2132354176248414591"
     },
     {
       "phrase": "pumpfun",
+      "mentions": 3,
+      "sample_post_url": "https://x.com/backtwoten_/status/2132354889019785487"
+    },
+    {
+      "phrase": "bbvipks5",
+      "mentions": 2,
+      "sample_post_url": "https://x.com/memex_callers/status/2132353769677455529"
+    },
+    {
+      "phrase": "CryptoAlpha",
+      "mentions": 2,
+      "sample_post_url": "https://x.com/memex_callers/status/2132353552819351848"
+    },
+    {
+      "phrase": "Back2ten",
       "mentions": 1,
-      "sample_post_url": "https://x.com/dex_kolwatcher/status/2132352953906553094"
+      "sample_post_url": "https://x.com/backtwoten_/status/2132354889019785487"
+    },
+    {
+      "phrase": "solana memecoin",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/ayeshaaksara/status/2132354831893348683"
+    },
+    {
+      "phrase": "SolanaMemecoins",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/memex_callers/status/2132353769677455529"
+    },
+    {
+      "phrase": "Degen",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/memex_callers/status/2132353552819351848"
     },
     {
       "phrase": "AvengersDoomsday",
@@ -286,34 +555,30 @@
       "phrase": "King",
       "mentions": 1,
       "sample_post_url": "https://x.com/MightyBrainNFT/status/2132353361525530728"
-    },
-    {
-      "phrase": "LingOrm",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/MightyBrainNFT/status/2132353361525530728"
-    },
-    {
-      "phrase": "MissFrance",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/MightyBrainNFT/status/2132353361525530728"
-    },
-    {
-      "phrase": "NamtanFilm",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/MightyBrainNFT/status/2132353361525530728"
-    },
-    {
-      "phrase": "OrlandoPirates",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/MightyBrainNFT/status/2132353361525530728"
-    },
-    {
-      "phrase": "QuienEsLaMascara",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/MightyBrainNFT/status/2132353361525530728"
     }
   ],
   "new_launches": [
+    {
+      "symbol": "BACK2TEN",
+      "mint": "FYVPpr2kyUabpywSEvwWm9Uu2B6GMfpHSU71aji6pump",
+      "post_url": "https://x.com/backtwoten_/status/2132354889019785487",
+      "author": "backtwoten_",
+      "created_at": "2026-12-14T05:59:57Z"
+    },
+    {
+      "symbol": null,
+      "mint": "8nWDYxymhTtiJUXKaa12mUtvbdbwpDSaJGqZazuppump",
+      "post_url": "https://x.com/KACOINx/status/2132354533703795034",
+      "author": "KACOINx",
+      "created_at": "2026-12-14T05:58:32Z"
+    },
+    {
+      "symbol": "VYN",
+      "mint": "Fu12GJLfPkmwbL2gzVJCSC85MQ8WbUaBYCvyGWJWpump",
+      "post_url": "https://x.com/memex_callers/status/2132353552819351848",
+      "author": "memex_callers",
+      "created_at": "2026-12-14T05:54:38Z"
+    },
     {
       "symbol": null,
       "mint": "76r29NpnRW8PAxpnSnVBFcZPUcukgvno1Kkiysg8pump",
@@ -327,62 +592,6 @@
       "post_url": "https://x.com/KingBoris_Sol/status/2132353287122759860",
       "author": "KingBoris_Sol",
       "created_at": "2026-12-14T05:53:35Z"
-    },
-    {
-      "symbol": "WOT",
-      "mint": "56TqELz3iQeV31Ka9gdpHuwTdbMFkM3L5vQUnnvypump",
-      "post_url": "https://x.com/constructedMeMe/status/2132352967655243971",
-      "author": "constructedMeMe",
-      "created_at": "2026-12-14T05:52:19Z"
-    },
-    {
-      "symbol": null,
-      "mint": "6PYSoyMHgsx3ScZWvNbbbLoDDkCH6cmRVu86WxFCpump",
-      "post_url": "https://x.com/SolTokenScan/status/2132352792215896364",
-      "author": "SolTokenScan",
-      "created_at": "2026-12-14T05:51:37Z"
-    },
-    {
-      "symbol": "PUNCH",
-      "mint": "22dZk3GKPtC2ikHvncfuSAc7vgJ8iPfcwohd26etpump",
-      "post_url": "https://x.com/Moonkey_gem/status/2132352692861485461",
-      "author": "Moonkey_gem",
-      "created_at": "2026-12-14T05:51:13Z"
-    },
-    {
-      "symbol": "XMAS",
-      "mint": "2ndLezp47MFFmvV7NNSQHMu9Sv654CXCNTARogTupump",
-      "post_url": "https://x.com/constructedMeMe/status/2132352656328782237",
-      "author": "constructedMeMe",
-      "created_at": "2026-12-14T05:51:05Z"
-    },
-    {
-      "symbol": "BITDOG",
-      "mint": "3BGAHr9UhrfnjwSpsjYzocV31HwfeXDmZJZPHnzhpump",
-      "post_url": "https://x.com/constructedMeMe/status/2132352281827840075",
-      "author": "constructedMeMe",
-      "created_at": "2026-12-14T05:49:35Z"
-    },
-    {
-      "symbol": "WEIGHTS",
-      "mint": "9vv3fTog9tHyUV14QyxoRf1zT8WaerH7pLfCbYj6pump",
-      "post_url": "https://x.com/HappyNappyCakes/status/2132352164060090768",
-      "author": "HappyNappyCakes",
-      "created_at": "2026-12-14T05:49:07Z"
-    },
-    {
-      "symbol": "LOOK",
-      "mint": "BkBZfRLwejdgh1kTmq74VvR71eoopMuXcAQbAiBxpump",
-      "post_url": "https://x.com/Moonkey_gem/status/2132351993402261815",
-      "author": "Moonkey_gem",
-      "created_at": "2026-12-14T05:48:27Z"
-    },
-    {
-      "symbol": "VVAULT",
-      "mint": "3CJvRhpUuuuSWcbw44Mf6mCAmdpByTQrDpdnVxVKpump",
-      "post_url": "https://x.com/constructedMeMe/status/2132351845813080316",
-      "author": "constructedMeMe",
-      "created_at": "2026-12-14T05:47:51Z"
     }
   ]
 }
