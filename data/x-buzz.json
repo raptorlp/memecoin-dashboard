@@ -1,23 +1,23 @@
 {
-  "updated_at": "2026-12-15T07:49:22Z",
+  "updated_at": "2026-12-15T07:51:11Z",
   "window_minutes": 5,
   "tickers": [
     {
       "symbol": "CSC",
       "mint": "4Grbb8nHgJQytMp4HQGSHEFH3CUfYboenWC5jiX4STNK",
       "mentions": 2,
-      "mentions_prev": 0,
-      "velocity": 2.0,
-      "engagement": 1,
+      "mentions_prev": 2,
+      "velocity": 1.0,
+      "engagement": 3,
       "first_seen_at": "2026-12-15T07:47:17Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/donts_kayy/status/2132744687006130308",
           "author": "donts_kayy",
           "text": "Recently, amid the current BTC decline, many traders are skeptical about trading in crypto, and there are even many FUDders saying that crypto has been destroyed! This time I found an interesting coi…",
-          "likes": 1,
-          "reposts": 0,
+          "likes": 2,
+          "reposts": 1,
           "created_at": "2026-12-15T07:48:52Z"
         },
         {
@@ -31,42 +31,14 @@
       ]
     },
     {
-      "symbol": "COAL",
-      "mint": "4xuf9wqNtSecyhHXguzTsg4519tqLHkD8STUu6rjpump",
-      "mentions": 2,
-      "mentions_prev": 0,
-      "velocity": 2.0,
-      "engagement": 1,
-      "first_seen_at": "2026-12-15T07:44:05Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/soondump/status/2132743484205650021",
-          "author": "soondump",
-          "text": "Naughty Coal just launched on https://t.co/bOQ5DtpgFc 🎅⚫ Santa checked the list twice… you’re on the naughty side. No presents this year — just pure Christmas Coal. $COAL | Stack it and stay naughty.…",
-          "likes": 1,
-          "reposts": 0,
-          "created_at": "2026-12-15T07:44:05Z"
-        },
-        {
-          "url": "https://x.com/soondump/status/2132744308457722307",
-          "author": "soondump",
-          "text": "Who’s on the naughty list? 🎅⚫ $COAL is live. CA: 4xuf9wqNtSecyhHXguzTsg4519tqLHkD8STUu6rjpump Stack coal and stay naughty. #COAL #PumpFun https://t.co/XG8wbWtvi3",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-15T07:47:22Z"
-        }
-      ]
-    },
-    {
       "symbol": "PUMFUN",
       "mint": "Qs37PWxDELar6hguZk5yo7Tp1rmaPUrxbZ9b2U6pump",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 1,
       "first_seen_at": "2026-12-15T07:48:31Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/allexanderwang/status/2132744598896423039",
@@ -82,11 +54,11 @@
       "symbol": "EBREAD",
       "mint": null,
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 1,
       "first_seen_at": "2026-12-15T07:44:10Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/ElectricBread_1/status/2132743506020221226",
@@ -102,11 +74,11 @@
       "symbol": "HUMPH",
       "mint": "7jNwX4Me9zGEjmWY7zARDG2LYjVs1WXD6DZ1JvSfpump",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-15T07:45:43Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/WhaleEmpir77/status/2132743892248433032",
@@ -122,11 +94,11 @@
       "symbol": "DRKT",
       "mint": "F9b1WdM5vBivjay9rJDeea3hWpiuZrncqVyPRiVDpump",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-15T07:46:32Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/GGMCRYPTO/status/2132744097936949296",
@@ -142,11 +114,11 @@
       "symbol": "XDOGE",
       "mint": "8FaDLCNcAhaXX56ExXn3FKvNavN9y8q3UDbMmFg2pump",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-15T07:45:25Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/GGMCRYPTO/status/2132743817195319461",
@@ -162,11 +134,11 @@
       "symbol": "DOLLAR",
       "mint": "FpmNqSwJUrY5TQiCQJ3MrfkzAoKh63TPyoZJ18BPpump",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-15T07:44:30Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/GGMCRYPTO/status/2132743587565625529",
@@ -182,11 +154,11 @@
       "symbol": "BITCOIN",
       "mint": null,
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-15T07:46:09Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/solumsursum/status/2132744004898848975",
@@ -202,11 +174,11 @@
       "symbol": "SPX",
       "mint": null,
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-15T07:46:09Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/solumsursum/status/2132744004898848975",
@@ -222,11 +194,11 @@
       "symbol": "MOG",
       "mint": null,
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-15T07:46:09Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/solumsursum/status/2132744004898848975",
@@ -237,12 +209,32 @@
           "created_at": "2026-12-15T07:46:09Z"
         }
       ]
+    },
+    {
+      "symbol": "COAL",
+      "mint": "4xuf9wqNtSecyhHXguzTsg4519tqLHkD8STUu6rjpump",
+      "mentions": 1,
+      "mentions_prev": 2,
+      "velocity": 0.5,
+      "engagement": 1,
+      "first_seen_at": "2026-12-15T07:44:05Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/soondump/status/2132744308457722307",
+          "author": "soondump",
+          "text": "Who’s on the naughty list? 🎅⚫ $COAL is live. CA: 4xuf9wqNtSecyhHXguzTsg4519tqLHkD8STUu6rjpump Stack coal and stay naughty. #COAL #PumpFun https://t.co/XG8wbWtvi3",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-15T07:47:22Z"
+        }
+      ]
     }
   ],
   "topics": [
     {
       "phrase": "pumpfun",
-      "mentions": 7,
+      "mentions": 5,
       "sample_post_url": "https://x.com/donts_kayy/status/2132744687006130308"
     },
     {
@@ -252,18 +244,13 @@
     },
     {
       "phrase": "COAL",
-      "mentions": 2,
+      "mentions": 1,
       "sample_post_url": "https://x.com/soondump/status/2132744308457722307"
     },
     {
       "phrase": "HUMPH",
       "mentions": 1,
       "sample_post_url": "https://x.com/WhaleEmpir77/status/2132743892248433032"
-    },
-    {
-      "phrase": "just launched",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/soondump/status/2132743484205650021"
     },
     {
       "phrase": "cuspey",
@@ -278,11 +265,25 @@
   ],
   "new_launches": [
     {
+      "symbol": "CSC",
+      "mint": "4Grbb8nHgJQytMp4HQGSHEFH3CUfYboenWC5jiX4STNK",
+      "post_url": "https://x.com/donts_kayy/status/2132744687006130308",
+      "author": "donts_kayy",
+      "created_at": "2026-12-15T07:48:52Z"
+    },
+    {
       "symbol": "PUMFUN",
       "mint": "Qs37PWxDELar6hguZk5yo7Tp1rmaPUrxbZ9b2U6pump",
       "post_url": "https://x.com/allexanderwang/status/2132744598896423039",
       "author": "allexanderwang",
       "created_at": "2026-12-15T07:48:31Z"
+    },
+    {
+      "symbol": "COAL",
+      "mint": "4xuf9wqNtSecyhHXguzTsg4519tqLHkD8STUu6rjpump",
+      "post_url": "https://x.com/soondump/status/2132744308457722307",
+      "author": "soondump",
+      "created_at": "2026-12-15T07:47:22Z"
     },
     {
       "symbol": "DRKT",
@@ -311,13 +312,6 @@
       "post_url": "https://x.com/GGMCRYPTO/status/2132743587565625529",
       "author": "GGMCRYPTO",
       "created_at": "2026-12-15T07:44:30Z"
-    },
-    {
-      "symbol": "COAL",
-      "mint": "4xuf9wqNtSecyhHXguzTsg4519tqLHkD8STUu6rjpump",
-      "post_url": "https://x.com/soondump/status/2132743484205650021",
-      "author": "soondump",
-      "created_at": "2026-12-15T07:44:05Z"
     }
   ]
 }
