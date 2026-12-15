@@ -1,80 +1,40 @@
 {
-  "updated_at": "2026-12-15T05:40:09Z",
+  "updated_at": "2026-12-15T05:41:50Z",
   "window_minutes": 5,
   "tickers": [
     {
-      "symbol": "BI",
-      "mint": "DTpb42Q9HCnYwWMm1eoEE2CV3BgMD5DpkkSjhWw6pump",
-      "mentions": 2,
-      "mentions_prev": 0,
-      "velocity": 2.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-15T05:34:38Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/constructedMeMe/status/2132710970870947907",
-          "author": "constructedMeMe",
-          "text": "Market cap tells the story. 👀 $4.0K ➜ $202K MC. $BI rewarded those who positioned early. The advantage is clear. Follow + Join the TG for the next early call. 🚀 Ca: DTpb42Q9HCnYwWMm1eoEE2CV3BgMD5Dpkk…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-15T05:34:53Z"
-        },
-        {
-          "url": "https://x.com/Legend_Britney/status/2132710906542829823",
-          "author": "Legend_Britney",
-          "text": "$BI spotted early at low MC! 🚀🔥 After the rally, we're watching the pullback for potential opportunities. Stay alert for the next move! 👀 DM to join our TG for fresh calls and updates. CA: DTpb42Q9HC…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-15T05:34:38Z"
-        }
-      ]
-    },
-    {
-      "symbol": "HAMX",
-      "mint": "HWAZ8ny55YTUpwWCKWUZd4V8QbemXQPWS4vPFT3Upump",
-      "mentions": 2,
-      "mentions_prev": 0,
-      "velocity": 2.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-15T05:34:16Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/constructedMeMe/status/2132711363969536152",
-          "author": "constructedMeMe",
-          "text": "$9.5K to $405K MC. Let that speak. 🔥 $HAMX proves why early positioning matters. Stop chasing. Start moving early. Follow + Join the TG for the next call. 🚀 Ca: Qs37PWxDELar6hguZk5yo7Tp1rmaPUrxbZ9b2U…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-15T05:36:27Z"
-        },
-        {
-          "url": "https://x.com/Legend_Britney/status/2132710813714579631",
-          "author": "Legend_Britney",
-          "text": "$HAMX 🚀 $5.3K ➜ $233K+ MC! 💰 Early positioning made the difference! 🔥 Don't chase pumps, spot opportunities early. 👀 Follow + DM to join our TG &amp; Discord for fresh calls! CA: HWAZ8ny55YTUpwWCKWUZ…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-15T05:34:16Z"
-        }
-      ]
-    },
-    {
       "symbol": "FRENS",
       "mint": "E1xPujss771TsCU8Fntvi1Ca9RGSWuaZtoJTYMbQpump",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 1,
+      "mentions": 3,
+      "mentions_prev": 1,
+      "velocity": 3.0,
+      "engagement": 4,
       "first_seen_at": "2026-12-15T05:39:45Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/TwingoR2/status/2132712192759771645",
           "author": "TwingoR2",
           "text": "👀 $FRENS | $18K MC New Solana entry for the early-watch list. Keep $FRENS on your radar. Get more early finds — VIP Telegram, link in bio. CA: E1xPujss771TsCU8Fntvi1Ca9RGSWuaZtoJTYMbQpump #Solana #Me…",
-          "likes": 1,
+          "likes": 2,
           "reposts": 0,
           "created_at": "2026-12-15T05:39:45Z"
+        },
+        {
+          "url": "https://x.com/ElSica_/status/2132712589519966639",
+          "author": "ElSica_",
+          "text": "THE SOLANA MARKET DESK: $FRENS 📊 Current market cap: $18K A low-cap token worth examining. Serious traders should look at liquidity, volume and project activity before making a decision. Want more pr…",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-15T05:41:19Z"
+        },
+        {
+          "url": "https://x.com/TwingoR2/status/2132712373551243332",
+          "author": "TwingoR2",
+          "text": "🔥 $FRENS | $18K → $144K MC | 8X From $18K to $144K MC. $FRENS is making a statement on Solana. Spotlight more early plays — VIP Telegram, link in bio. CA: E1xPujss771TsCU8Fntvi1Ca9RGSWuaZtoJTYMbQpump…",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-15T05:40:28Z"
         }
       ]
     },
@@ -82,11 +42,11 @@
       "symbol": "SKYNET",
       "mint": "2s9ycNwMgVCB4SWtXmTu14w1ospd88MVYZdHLVEHLdVC",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-15T05:39:20Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/Legend_Britney/status/2132712087868584002",
@@ -102,11 +62,11 @@
       "symbol": "LAST",
       "mint": "5o84YapLYeiFujURZe6ACbhp4KtiCSNUPNdK1sNKpump",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-15T05:39:10Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/Legend_Britney/status/2132712045661319366",
@@ -122,11 +82,11 @@
       "symbol": "SKYDIVE",
       "mint": null,
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-15T05:38:44Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/Legend_Britney/status/2132711936722674051",
@@ -142,11 +102,11 @@
       "symbol": "NANA",
       "mint": null,
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-15T05:35:20Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/Legend_Britney/status/2132711082636476652",
@@ -159,22 +119,22 @@
       ]
     },
     {
-      "symbol": "PUNCHMKY",
+      "symbol": "CELL",
       "mint": null,
       "mentions": 1,
-      "mentions_prev": 1,
+      "mentions_prev": 0,
       "velocity": 1.0,
       "engagement": 0,
-      "first_seen_at": "2026-12-15T05:33:16Z",
-      "is_new": false,
+      "first_seen_at": "2026-12-15T05:40:14Z",
+      "is_new": true,
       "sample_posts": [
         {
-          "url": "https://x.com/PUNCHMKY/status/2132710561330647301",
-          "author": "PUNCHMKY",
-          "text": "🐒❤️ Little monkey. Big heart. $PUNCHMKY is now live on Solana! An independent fan memecoin celebrating love, friendship and community. https://t.co/05kqVpo4Qn #PUNCHMKY #Solana #Memecoin",
+          "url": "https://x.com/QuantTwins/status/2132712316525260869",
+          "author": "QuantTwins",
+          "text": "Everyone left in the Solana trenches is collectively sharing one brain cell. Today was my turn to use it. I deployed a fucking memecoin. $CELL https://t.co/8WunfVyiGU",
           "likes": 0,
           "reposts": 0,
-          "created_at": "2026-12-15T05:33:16Z"
+          "created_at": "2026-12-15T05:40:14Z"
         }
       ]
     },
@@ -182,11 +142,11 @@
       "symbol": "MODU",
       "mint": "2VRYwTjB22efPBdULH6Vhk2cnfywXWmjmbvVBmQopump",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-15T05:37:48Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/PeepRadars/status/2132711704379142340",
@@ -197,33 +157,118 @@
           "created_at": "2026-12-15T05:37:48Z"
         }
       ]
+    },
+    {
+      "symbol": "MARKET",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-15T05:41:24Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/AiSolanaKols/status/2132712608147066969",
+          "author": "AiSolanaKols",
+          "text": "🚨 PUMP AMM BREAKOUT 🚨 🔥 Token: Market ($MARKET) 📍 Launch: pump_mayhem → Pump AMM 📈 PERFORMANCE & CAPACITY: • All-Time High MC: $744.62 • Total Liquidity: $1.50 • Current Holders: 20 🛡 SECURITY SNAPSH…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-15T05:41:24Z"
+        }
+      ]
+    },
+    {
+      "symbol": "HAMX",
+      "mint": "Qs37PWxDELar6hguZk5yo7Tp1rmaPUrxbZ9b2U6pump",
+      "mentions": 1,
+      "mentions_prev": 2,
+      "velocity": 0.5,
+      "engagement": 0,
+      "first_seen_at": "2026-12-15T05:34:16Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/constructedMeMe/status/2132711363969536152",
+          "author": "constructedMeMe",
+          "text": "$9.5K to $405K MC. Let that speak. 🔥 $HAMX proves why early positioning matters. Stop chasing. Start moving early. Follow + Join the TG for the next call. 🚀 Ca: Qs37PWxDELar6hguZk5yo7Tp1rmaPUrxbZ9b2U…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-15T05:36:27Z"
+        }
+      ]
+    },
+    {
+      "symbol": "BI",
+      "mint": "DTpb42Q9HCnYwWMm1eoEE2CV3BgMD5DpkkSjhWw6pump",
+      "mentions": 1,
+      "mentions_prev": 2,
+      "velocity": 0.5,
+      "engagement": 0,
+      "first_seen_at": "2026-12-15T05:34:38Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/constructedMeMe/status/2132710970870947907",
+          "author": "constructedMeMe",
+          "text": "Market cap tells the story. 👀 $4.0K ➜ $202K MC. $BI rewarded those who positioned early. The advantage is clear. Follow + Join the TG for the next early call. 🚀 Ca: DTpb42Q9HCnYwWMm1eoEE2CV3BgMD5Dpkk…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-15T05:34:53Z"
+        }
+      ]
     }
   ],
   "topics": [
     {
       "phrase": "bbvipks5",
-      "mentions": 8,
-      "sample_post_url": "https://x.com/Legend_Britney/status/2132712087868584002"
-    },
-    {
-      "phrase": "pumpfun",
-      "mentions": 7,
-      "sample_post_url": "https://x.com/Legend_Britney/status/2132712087868584002"
-    },
-    {
-      "phrase": "lowcaps",
       "mentions": 6,
       "sample_post_url": "https://x.com/Legend_Britney/status/2132712087868584002"
     },
     {
-      "phrase": "Alpha",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/TwingoR2/status/2132712192759771645"
+      "phrase": "pumpfun",
+      "mentions": 5,
+      "sample_post_url": "https://x.com/Legend_Britney/status/2132712087868584002"
     },
     {
-      "phrase": "PUNCHMKY",
+      "phrase": "lowcaps",
+      "mentions": 4,
+      "sample_post_url": "https://x.com/Legend_Britney/status/2132712087868584002"
+    },
+    {
+      "phrase": "Alpha",
+      "mentions": 2,
+      "sample_post_url": "https://x.com/TwingoR2/status/2132712373551243332"
+    },
+    {
+      "phrase": "FRENS",
       "mentions": 1,
-      "sample_post_url": "https://x.com/PUNCHMKY/status/2132710561330647301"
+      "sample_post_url": "https://x.com/ElSica_/status/2132712589519966639"
+    },
+    {
+      "phrase": "CryptoAlpha",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/ElSica_/status/2132712589519966639"
+    },
+    {
+      "phrase": "Degen",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/ElSica_/status/2132712589519966639"
+    },
+    {
+      "phrase": "DogemasInu",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/Dogemasinu/status/2132712458716618869"
+    },
+    {
+      "phrase": "Dogemas",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/Dogemasinu/status/2132712458716618869"
+    },
+    {
+      "phrase": "SolanaCommunity",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/Dogemasinu/status/2132712458716618869"
     }
   ],
   "new_launches": [
@@ -258,30 +303,9 @@
     {
       "symbol": "BI",
       "mint": "DTpb42Q9HCnYwWMm1eoEE2CV3BgMD5DpkkSjhWw6pump",
-      "post_url": "https://x.com/Legend_Britney/status/2132710906542829823",
-      "author": "Legend_Britney",
-      "created_at": "2026-12-15T05:34:38Z"
-    },
-    {
-      "symbol": "HAMX",
-      "mint": "HWAZ8ny55YTUpwWCKWUZd4V8QbemXQPWS4vPFT3Upump",
-      "post_url": "https://x.com/Legend_Britney/status/2132710813714579631",
-      "author": "Legend_Britney",
-      "created_at": "2026-12-15T05:34:16Z"
-    },
-    {
-      "symbol": null,
-      "mint": "GysnbwiP39sBvLtq87xKNzBi92wR8pVQ8U4EncMnpump",
-      "post_url": "https://x.com/Oyen_Coin/status/2132710777689895334",
-      "author": "Oyen_Coin",
-      "created_at": "2026-12-15T05:34:07Z"
-    },
-    {
-      "symbol": null,
-      "mint": "8RinAUyF2GWjXWKn825STramYj5PN1ZJArJRLtkypump",
-      "post_url": "https://x.com/MemeXBT7/status/2132710773113893026",
-      "author": "MemeXBT7",
-      "created_at": "2026-12-15T05:34:06Z"
+      "post_url": "https://x.com/constructedMeMe/status/2132710970870947907",
+      "author": "constructedMeMe",
+      "created_at": "2026-12-15T05:34:53Z"
     }
   ]
 }
