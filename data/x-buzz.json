@@ -1,7 +1,761 @@
 {
-  "updated_at": "2026-12-15T15:13:14Z",
+  "updated_at": "2026-12-15T15:19:10Z",
   "window_minutes": 5,
-  "tickers": [],
-  "topics": [],
-  "new_launches": []
+  "tickers": [
+    {
+      "symbol": "LOOKSMAXING",
+      "mint": "HoEuh7e2BDC2dCPCDCp5mYiipBif7ByGH9UNJFawck43",
+      "mentions": 3,
+      "mentions_prev": 0,
+      "velocity": 3.0,
+      "engagement": 1,
+      "first_seen_at": "2026-12-15T15:15:23Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/THE_ECHELON1/status/2132857550794068381",
+          "author": "THE_ECHELON1",
+          "text": "👀 $LOOKSMAXING I called $LOOKSMAXING at a $4K market cap in my private Telegram group. CA: HoEuh7e2BDC2dCPCDCp5mYiipBif7ByGH9UNJFawck43 #Looksmaxing #Memecoin #Solana #Crypto https://t.co/dIVFVwDeKP",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-15T15:17:21Z"
+        },
+        {
+          "url": "https://x.com/SolanaMemesScan/status/2132857638429847894",
+          "author": "SolanaMemesScan",
+          "text": "🚨 PUMP AMM BREAKOUT 🚨 🔥 Token: Looksmaxing ($LOOKSMAXING) 📍 Launch: Pump Fun → Pump AMM 📈 PERFORMANCE & CAPACITY: • All-Time High MC: $31.3K • Total Liquidity: $8.71K • Current Holders: 596 🛡 SECURIT…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-15T15:17:42Z"
+        },
+        {
+          "url": "https://x.com/BscKOLScanner/status/2132857058491814024",
+          "author": "BscKOLScanner",
+          "text": "🔥 SOL CTO ALERT Looksmaxing ($LOOKSMAXING) CA: HoEuh7e2BDC2dCPCDCp5mYiipBif7ByGH9UNJFawck43 Status: Pump Fun migrated ATH MC: $40.7K Holders: 407 Top10: 26.79% 🚀 Trade Token: https://t.co/R5rTGRRBlD",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-15T15:15:23Z"
+        }
+      ]
+    },
+    {
+      "symbol": "TWO",
+      "mint": "7TbcweRzBPXnvH4pHUr1zhsgSq4jsNsPWStK8xX3fNS5",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 39,
+      "first_seen_at": "2026-12-15T15:12:21Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2132856294109323341",
+          "author": "Theblackbullxxx",
+          "text": "@Viking4Eth shilled $TWO it did 10x, $Punch it did 66x, $Brok it did 23x, $CLAWDE it did 101x . Now he is at it again? THE PLAY: • Token: $HAMX • Chain: Solana ($SOL) ⚡ • Status: LIVE on PumpSwap 🟢 •…",
+          "likes": 19,
+          "reposts": 20,
+          "created_at": "2026-12-15T15:12:21Z"
+        }
+      ]
+    },
+    {
+      "symbol": "PUNCH",
+      "mint": "7TbcweRzBPXnvH4pHUr1zhsgSq4jsNsPWStK8xX3fNS5",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 39,
+      "first_seen_at": "2026-12-15T15:12:21Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2132856294109323341",
+          "author": "Theblackbullxxx",
+          "text": "@Viking4Eth shilled $TWO it did 10x, $Punch it did 66x, $Brok it did 23x, $CLAWDE it did 101x . Now he is at it again? THE PLAY: • Token: $HAMX • Chain: Solana ($SOL) ⚡ • Status: LIVE on PumpSwap 🟢 •…",
+          "likes": 19,
+          "reposts": 20,
+          "created_at": "2026-12-15T15:12:21Z"
+        }
+      ]
+    },
+    {
+      "symbol": "BROK",
+      "mint": "7TbcweRzBPXnvH4pHUr1zhsgSq4jsNsPWStK8xX3fNS5",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 39,
+      "first_seen_at": "2026-12-15T15:12:21Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2132856294109323341",
+          "author": "Theblackbullxxx",
+          "text": "@Viking4Eth shilled $TWO it did 10x, $Punch it did 66x, $Brok it did 23x, $CLAWDE it did 101x . Now he is at it again? THE PLAY: • Token: $HAMX • Chain: Solana ($SOL) ⚡ • Status: LIVE on PumpSwap 🟢 •…",
+          "likes": 19,
+          "reposts": 20,
+          "created_at": "2026-12-15T15:12:21Z"
+        }
+      ]
+    },
+    {
+      "symbol": "CLAWDE",
+      "mint": "7TbcweRzBPXnvH4pHUr1zhsgSq4jsNsPWStK8xX3fNS5",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 39,
+      "first_seen_at": "2026-12-15T15:12:21Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2132856294109323341",
+          "author": "Theblackbullxxx",
+          "text": "@Viking4Eth shilled $TWO it did 10x, $Punch it did 66x, $Brok it did 23x, $CLAWDE it did 101x . Now he is at it again? THE PLAY: • Token: $HAMX • Chain: Solana ($SOL) ⚡ • Status: LIVE on PumpSwap 🟢 •…",
+          "likes": 19,
+          "reposts": 20,
+          "created_at": "2026-12-15T15:12:21Z"
+        }
+      ]
+    },
+    {
+      "symbol": "HAMX",
+      "mint": "7TbcweRzBPXnvH4pHUr1zhsgSq4jsNsPWStK8xX3fNS5",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 39,
+      "first_seen_at": "2026-12-15T15:12:21Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2132856294109323341",
+          "author": "Theblackbullxxx",
+          "text": "@Viking4Eth shilled $TWO it did 10x, $Punch it did 66x, $Brok it did 23x, $CLAWDE it did 101x . Now he is at it again? THE PLAY: • Token: $HAMX • Chain: Solana ($SOL) ⚡ • Status: LIVE on PumpSwap 🟢 •…",
+          "likes": 19,
+          "reposts": 20,
+          "created_at": "2026-12-15T15:12:21Z"
+        }
+      ]
+    },
+    {
+      "symbol": "STONK",
+      "mint": "7TbcweRzBPXnvH4pHUr1zhsgSq4jsNsPWStK8xX3fNS5",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 39,
+      "first_seen_at": "2026-12-15T15:12:21Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2132856294109323341",
+          "author": "Theblackbullxxx",
+          "text": "@Viking4Eth shilled $TWO it did 10x, $Punch it did 66x, $Brok it did 23x, $CLAWDE it did 101x . Now he is at it again? THE PLAY: • Token: $HAMX • Chain: Solana ($SOL) ⚡ • Status: LIVE on PumpSwap 🟢 •…",
+          "likes": 19,
+          "reposts": 20,
+          "created_at": "2026-12-15T15:12:21Z"
+        }
+      ]
+    },
+    {
+      "symbol": "CASHCAT",
+      "mint": "7TbcweRzBPXnvH4pHUr1zhsgSq4jsNsPWStK8xX3fNS5",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 39,
+      "first_seen_at": "2026-12-15T15:12:21Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2132856294109323341",
+          "author": "Theblackbullxxx",
+          "text": "@Viking4Eth shilled $TWO it did 10x, $Punch it did 66x, $Brok it did 23x, $CLAWDE it did 101x . Now he is at it again? THE PLAY: • Token: $HAMX • Chain: Solana ($SOL) ⚡ • Status: LIVE on PumpSwap 🟢 •…",
+          "likes": 19,
+          "reposts": 20,
+          "created_at": "2026-12-15T15:12:21Z"
+        }
+      ]
+    },
+    {
+      "symbol": "ETCHY",
+      "mint": "7TbcweRzBPXnvH4pHUr1zhsgSq4jsNsPWStK8xX3fNS5",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 39,
+      "first_seen_at": "2026-12-15T15:12:21Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2132856294109323341",
+          "author": "Theblackbullxxx",
+          "text": "@Viking4Eth shilled $TWO it did 10x, $Punch it did 66x, $Brok it did 23x, $CLAWDE it did 101x . Now he is at it again? THE PLAY: • Token: $HAMX • Chain: Solana ($SOL) ⚡ • Status: LIVE on PumpSwap 🟢 •…",
+          "likes": 19,
+          "reposts": 20,
+          "created_at": "2026-12-15T15:12:21Z"
+        }
+      ]
+    },
+    {
+      "symbol": "ACT",
+      "mint": "7TbcweRzBPXnvH4pHUr1zhsgSq4jsNsPWStK8xX3fNS5",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 39,
+      "first_seen_at": "2026-12-15T15:12:21Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2132856294109323341",
+          "author": "Theblackbullxxx",
+          "text": "@Viking4Eth shilled $TWO it did 10x, $Punch it did 66x, $Brok it did 23x, $CLAWDE it did 101x . Now he is at it again? THE PLAY: • Token: $HAMX • Chain: Solana ($SOL) ⚡ • Status: LIVE on PumpSwap 🟢 •…",
+          "likes": 19,
+          "reposts": 20,
+          "created_at": "2026-12-15T15:12:21Z"
+        }
+      ]
+    },
+    {
+      "symbol": "HODL",
+      "mint": "7TbcweRzBPXnvH4pHUr1zhsgSq4jsNsPWStK8xX3fNS5",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 39,
+      "first_seen_at": "2026-12-15T15:12:21Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2132856294109323341",
+          "author": "Theblackbullxxx",
+          "text": "@Viking4Eth shilled $TWO it did 10x, $Punch it did 66x, $Brok it did 23x, $CLAWDE it did 101x . Now he is at it again? THE PLAY: • Token: $HAMX • Chain: Solana ($SOL) ⚡ • Status: LIVE on PumpSwap 🟢 •…",
+          "likes": 19,
+          "reposts": 20,
+          "created_at": "2026-12-15T15:12:21Z"
+        }
+      ]
+    },
+    {
+      "symbol": "AGENC",
+      "mint": "7TbcweRzBPXnvH4pHUr1zhsgSq4jsNsPWStK8xX3fNS5",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 39,
+      "first_seen_at": "2026-12-15T15:12:21Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2132856294109323341",
+          "author": "Theblackbullxxx",
+          "text": "@Viking4Eth shilled $TWO it did 10x, $Punch it did 66x, $Brok it did 23x, $CLAWDE it did 101x . Now he is at it again? THE PLAY: • Token: $HAMX • Chain: Solana ($SOL) ⚡ • Status: LIVE on PumpSwap 🟢 •…",
+          "likes": 19,
+          "reposts": 20,
+          "created_at": "2026-12-15T15:12:21Z"
+        }
+      ]
+    },
+    {
+      "symbol": "USELESS",
+      "mint": "7TbcweRzBPXnvH4pHUr1zhsgSq4jsNsPWStK8xX3fNS5",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 39,
+      "first_seen_at": "2026-12-15T15:12:21Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2132856294109323341",
+          "author": "Theblackbullxxx",
+          "text": "@Viking4Eth shilled $TWO it did 10x, $Punch it did 66x, $Brok it did 23x, $CLAWDE it did 101x . Now he is at it again? THE PLAY: • Token: $HAMX • Chain: Solana ($SOL) ⚡ • Status: LIVE on PumpSwap 🟢 •…",
+          "likes": 19,
+          "reposts": 20,
+          "created_at": "2026-12-15T15:12:21Z"
+        }
+      ]
+    },
+    {
+      "symbol": "BIRB",
+      "mint": "7TbcweRzBPXnvH4pHUr1zhsgSq4jsNsPWStK8xX3fNS5",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 39,
+      "first_seen_at": "2026-12-15T15:12:21Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2132856294109323341",
+          "author": "Theblackbullxxx",
+          "text": "@Viking4Eth shilled $TWO it did 10x, $Punch it did 66x, $Brok it did 23x, $CLAWDE it did 101x . Now he is at it again? THE PLAY: • Token: $HAMX • Chain: Solana ($SOL) ⚡ • Status: LIVE on PumpSwap 🟢 •…",
+          "likes": 19,
+          "reposts": 20,
+          "created_at": "2026-12-15T15:12:21Z"
+        }
+      ]
+    },
+    {
+      "symbol": "CHUMP",
+      "mint": "7TbcweRzBPXnvH4pHUr1zhsgSq4jsNsPWStK8xX3fNS5",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 39,
+      "first_seen_at": "2026-12-15T15:12:21Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2132856294109323341",
+          "author": "Theblackbullxxx",
+          "text": "@Viking4Eth shilled $TWO it did 10x, $Punch it did 66x, $Brok it did 23x, $CLAWDE it did 101x . Now he is at it again? THE PLAY: • Token: $HAMX • Chain: Solana ($SOL) ⚡ • Status: LIVE on PumpSwap 🟢 •…",
+          "likes": 19,
+          "reposts": 20,
+          "created_at": "2026-12-15T15:12:21Z"
+        }
+      ]
+    },
+    {
+      "symbol": "CLAUDIA",
+      "mint": "7TbcweRzBPXnvH4pHUr1zhsgSq4jsNsPWStK8xX3fNS5",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 39,
+      "first_seen_at": "2026-12-15T15:12:21Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2132856294109323341",
+          "author": "Theblackbullxxx",
+          "text": "@Viking4Eth shilled $TWO it did 10x, $Punch it did 66x, $Brok it did 23x, $CLAWDE it did 101x . Now he is at it again? THE PLAY: • Token: $HAMX • Chain: Solana ($SOL) ⚡ • Status: LIVE on PumpSwap 🟢 •…",
+          "likes": 19,
+          "reposts": 20,
+          "created_at": "2026-12-15T15:12:21Z"
+        }
+      ]
+    },
+    {
+      "symbol": "AI",
+      "mint": "7TbcweRzBPXnvH4pHUr1zhsgSq4jsNsPWStK8xX3fNS5",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 39,
+      "first_seen_at": "2026-12-15T15:12:21Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2132856294109323341",
+          "author": "Theblackbullxxx",
+          "text": "@Viking4Eth shilled $TWO it did 10x, $Punch it did 66x, $Brok it did 23x, $CLAWDE it did 101x . Now he is at it again? THE PLAY: • Token: $HAMX • Chain: Solana ($SOL) ⚡ • Status: LIVE on PumpSwap 🟢 •…",
+          "likes": 19,
+          "reposts": 20,
+          "created_at": "2026-12-15T15:12:21Z"
+        }
+      ]
+    },
+    {
+      "symbol": "MASK",
+      "mint": "7TbcweRzBPXnvH4pHUr1zhsgSq4jsNsPWStK8xX3fNS5",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 39,
+      "first_seen_at": "2026-12-15T15:12:21Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2132856294109323341",
+          "author": "Theblackbullxxx",
+          "text": "@Viking4Eth shilled $TWO it did 10x, $Punch it did 66x, $Brok it did 23x, $CLAWDE it did 101x . Now he is at it again? THE PLAY: • Token: $HAMX • Chain: Solana ($SOL) ⚡ • Status: LIVE on PumpSwap 🟢 •…",
+          "likes": 19,
+          "reposts": 20,
+          "created_at": "2026-12-15T15:12:21Z"
+        }
+      ]
+    },
+    {
+      "symbol": "GEOD",
+      "mint": "7TbcweRzBPXnvH4pHUr1zhsgSq4jsNsPWStK8xX3fNS5",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 39,
+      "first_seen_at": "2026-12-15T15:12:21Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2132856294109323341",
+          "author": "Theblackbullxxx",
+          "text": "@Viking4Eth shilled $TWO it did 10x, $Punch it did 66x, $Brok it did 23x, $CLAWDE it did 101x . Now he is at it again? THE PLAY: • Token: $HAMX • Chain: Solana ($SOL) ⚡ • Status: LIVE on PumpSwap 🟢 •…",
+          "likes": 19,
+          "reposts": 20,
+          "created_at": "2026-12-15T15:12:21Z"
+        }
+      ]
+    },
+    {
+      "symbol": "META",
+      "mint": "7TbcweRzBPXnvH4pHUr1zhsgSq4jsNsPWStK8xX3fNS5",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 39,
+      "first_seen_at": "2026-12-15T15:12:21Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2132856294109323341",
+          "author": "Theblackbullxxx",
+          "text": "@Viking4Eth shilled $TWO it did 10x, $Punch it did 66x, $Brok it did 23x, $CLAWDE it did 101x . Now he is at it again? THE PLAY: • Token: $HAMX • Chain: Solana ($SOL) ⚡ • Status: LIVE on PumpSwap 🟢 •…",
+          "likes": 19,
+          "reposts": 20,
+          "created_at": "2026-12-15T15:12:21Z"
+        }
+      ]
+    },
+    {
+      "symbol": "PENGU",
+      "mint": "7TbcweRzBPXnvH4pHUr1zhsgSq4jsNsPWStK8xX3fNS5",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 39,
+      "first_seen_at": "2026-12-15T15:12:21Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2132856294109323341",
+          "author": "Theblackbullxxx",
+          "text": "@Viking4Eth shilled $TWO it did 10x, $Punch it did 66x, $Brok it did 23x, $CLAWDE it did 101x . Now he is at it again? THE PLAY: • Token: $HAMX • Chain: Solana ($SOL) ⚡ • Status: LIVE on PumpSwap 🟢 •…",
+          "likes": 19,
+          "reposts": 20,
+          "created_at": "2026-12-15T15:12:21Z"
+        }
+      ]
+    },
+    {
+      "symbol": "RICHCLAUS",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 3,
+      "first_seen_at": "2026-12-15T15:16:45Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/RichClaus/status/2132857398939336935",
+          "author": "RichClaus",
+          "text": "🎅 LESS THAN ONE HOUR TO GO! The North Pole crew is ready. Are you? 🪙🎄 $RICHCLAUS launches TODAY at 5 PM CET (4 PM UTC) on https://t.co/w1kDRs0Yvf. Official contract address and launch link will be sh…",
+          "likes": 3,
+          "reposts": 0,
+          "created_at": "2026-12-15T15:16:45Z"
+        }
+      ]
+    },
+    {
+      "symbol": "DOGECOIN",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 2,
+      "first_seen_at": "2026-12-15T15:15:19Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Hedmva/status/2132857039290249335",
+          "author": "Hedmva",
+          "text": "@binance Blockchain keeps evolving, markets keep moving, and serious communities keep showing up. https://t.co/thxovrKvfz Keep building, keep engaging and keep contributing. Consistency is the real f…",
+          "likes": 1,
+          "reposts": 1,
+          "created_at": "2026-12-15T15:15:19Z"
+        }
+      ]
+    },
+    {
+      "symbol": "PUMPC",
+      "mint": "tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 1,
+      "first_seen_at": "2026-12-15T15:15:59Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/SenatorLTD/status/2132857207033151613",
+          "author": "SenatorLTD",
+          "text": "⏰Early TOP calls https://t.co/0WEwtiBhzr 🚀This coin has already reached 2X. 🔗 TRADING AUTOMATION https://t.co/J904IgGtge 🚨 NEW MEMECOIN FOUND 🪙 Pump Classic ($PUMPC) 📄 Contract Address: tBCWSK2tXFbCA…",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-15T15:15:59Z"
+        }
+      ]
+    },
+    {
+      "symbol": "PIKKU",
+      "mint": "7nNyXs3zwEPz8fHTNLRX3WuqpriufvSd4caBmyfTpump",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 1,
+      "first_seen_at": "2026-12-15T15:13:16Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/0x_jackgems11/status/2132856524292735042",
+          "author": "0x_jackgems11",
+          "text": "Massive 22.8x gain on Tg $PIKKU My Tg chads are eating good 🖨️🚀🚀 7nNyXs3zwEPz8fHTNLRX3WuqpriufvSd4caBmyfTpump #memecoin #Dewtee #helevier #Solana #memecoin1000x #Eth #crypto #LEAN https://t.co/Da2fkK…",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-15T15:13:16Z"
+        }
+      ]
+    },
+    {
+      "symbol": "BMLR",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-15T15:17:19Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/be_millioner/status/2132857541663043943",
+          "author": "be_millioner",
+          "text": "Suiced soon !!! #BMLR #$BMLR #BeMillionaire #BE_MILLIONER #Forex #ForexTrading #ForexTrader #ForexMarket #ForexLife #FX #Trading #DayTrading #TradingView #StockMarket #CryptoTrading #Investing #Finan…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-15T15:17:19Z"
+        }
+      ]
+    },
+    {
+      "symbol": "TOMMY",
+      "mint": "CF1Rn1suZgoLNZMugDd1J9KQvKLXvyJcKYKg6BKNpump",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-15T15:15:26Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/SOLANACHAD0009/status/2132857067241181579",
+          "author": "SOLANACHAD0009",
+          "text": "SWEET 2x Profit up on my call on $TOMMY Ca..... CF1Rn1suZgoLNZMugDd1J9KQvKLXvyJcKYKg6BKNpump #memecoin #solana #Degen https://t.co/NjPTm8Qsoy https://t.co/fqc01biR4O",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-15T15:15:26Z"
+        }
+      ]
+    },
+    {
+      "symbol": "DRKT",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-15T15:17:46Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/opes0x/status/2132857654691406277",
+          "author": "opes0x",
+          "text": "Give $DRKT time. A real Japanese chat platform, 20M+ reported visits &amp; an active dev. With verification &amp; traction in Japan, $1M MC could be just the beginning, with $10M+ in sight. Optimisti…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-15T15:17:46Z"
+        }
+      ]
+    },
+    {
+      "symbol": "PDAD",
+      "mint": "28tYPKU1enHK9oLMV2HFuLgE8rGdPBrxcacLzZu2pump",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-15T15:17:03Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/GemChaserSOL/status/2132857477788307648",
+          "author": "GemChaserSOL",
+          "text": "Pump migration: $PDAD (Pdad Official Token) just hit the AMM. Sitting at $4.04K MC with $325.45 liquidity and 32 holders. Mint is renounced and LP shows locked. CA below if you're tracking it: 28tYPK…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-15T15:17:03Z"
+        }
+      ]
+    },
+    {
+      "symbol": "FOMOCAT",
+      "mint": "BxdDUSoCusyMrKdD54icwEXNyj3uj5p8EhHVpqu6pump",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-15T15:14:22Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/VolumeOnMEMES/status/2132856801016058309",
+          "author": "VolumeOnMEMES",
+          "text": "🟢 PUMP MIGRATION SPOTTED $FOMOCAT — 🐈⬛ Fomo Cat 🐈⬛ 💧 Liq: $70.02 | 👥 Holders: 14 CTO: ❌ | DEX: ❌ | Burn: ✅ ⚠️ Top10: 100.0% | Rug: 0% CA: BxdDUSoCusyMrKdD54icwEXNyj3uj5p8EhHVpqu6pump 🚀 Trade Token: h…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-15T15:14:22Z"
+        }
+      ]
+    }
+  ],
+  "topics": [
+    {
+      "phrase": "pumpfun",
+      "mentions": 3,
+      "sample_post_url": "https://x.com/RichClaus/status/2132857398939336935"
+    },
+    {
+      "phrase": "memecoin1000x",
+      "mentions": 3,
+      "sample_post_url": "https://x.com/addamsol_999/status/2132857178776035378"
+    },
+    {
+      "phrase": "Degen",
+      "mentions": 2,
+      "sample_post_url": "https://x.com/RichClaus/status/2132857398939336935"
+    },
+    {
+      "phrase": "contract address",
+      "mentions": 2,
+      "sample_post_url": "https://x.com/RichClaus/status/2132857398939336935"
+    },
+    {
+      "phrase": "Dewtee",
+      "mentions": 2,
+      "sample_post_url": "https://x.com/addamsol_999/status/2132857178776035378"
+    },
+    {
+      "phrase": "helevier",
+      "mentions": 2,
+      "sample_post_url": "https://x.com/addamsol_999/status/2132857178776035378"
+    },
+    {
+      "phrase": "RICHCLAUS",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/RichClaus/status/2132857398939336935"
+    },
+    {
+      "phrase": "SolanaMemeCoins",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/RichClaus/status/2132857398939336935"
+    },
+    {
+      "phrase": "CryptoMemes",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/RichClaus/status/2132857398939336935"
+    },
+    {
+      "phrase": "CryptoCommunity",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/RichClaus/status/2132857398939336935"
+    },
+    {
+      "phrase": "CryptoTwitter",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/RichClaus/status/2132857398939336935"
+    },
+    {
+      "phrase": "TokenLaunch",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/RichClaus/status/2132857398939336935"
+    },
+    {
+      "phrase": "MemecoinLaunch",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/RichClaus/status/2132857398939336935"
+    },
+    {
+      "phrase": "Web3",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/RichClaus/status/2132857398939336935"
+    },
+    {
+      "phrase": "CryptoChristmas",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/RichClaus/status/2132857398939336935"
+    },
+    {
+      "phrase": "SantaClaus",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/RichClaus/status/2132857398939336935"
+    },
+    {
+      "phrase": "beach",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/luxury7mvx/status/2132857720822731104"
+    },
+    {
+      "phrase": "bikini",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/luxury7mvx/status/2132857720822731104"
+    },
+    {
+      "phrase": "sexy",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/luxury7mvx/status/2132857720822731104"
+    },
+    {
+      "phrase": "porn",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/luxury7mvx/status/2132857720822731104"
+    }
+  ],
+  "new_launches": [
+    {
+      "symbol": "PDAD",
+      "mint": "28tYPKU1enHK9oLMV2HFuLgE8rGdPBrxcacLzZu2pump",
+      "post_url": "https://x.com/GemChaserSOL/status/2132857477788307648",
+      "author": "GemChaserSOL",
+      "created_at": "2026-12-15T15:17:03Z"
+    },
+    {
+      "symbol": "PUMPC",
+      "mint": "tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc",
+      "post_url": "https://x.com/SenatorLTD/status/2132857207033151613",
+      "author": "SenatorLTD",
+      "created_at": "2026-12-15T15:15:59Z"
+    },
+    {
+      "symbol": "TOMMY",
+      "mint": "CF1Rn1suZgoLNZMugDd1J9KQvKLXvyJcKYKg6BKNpump",
+      "post_url": "https://x.com/SOLANACHAD0009/status/2132857067241181579",
+      "author": "SOLANACHAD0009",
+      "created_at": "2026-12-15T15:15:26Z"
+    },
+    {
+      "symbol": "FOMOCAT",
+      "mint": "BxdDUSoCusyMrKdD54icwEXNyj3uj5p8EhHVpqu6pump",
+      "post_url": "https://x.com/VolumeOnMEMES/status/2132856801016058309",
+      "author": "VolumeOnMEMES",
+      "created_at": "2026-12-15T15:14:22Z"
+    },
+    {
+      "symbol": "PIKKU",
+      "mint": "7nNyXs3zwEPz8fHTNLRX3WuqpriufvSd4caBmyfTpump",
+      "post_url": "https://x.com/0x_jackgems11/status/2132856524292735042",
+      "author": "0x_jackgems11",
+      "created_at": "2026-12-15T15:13:16Z"
+    }
+  ]
 }
