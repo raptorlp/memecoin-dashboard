@@ -1,16 +1,80 @@
 {
-  "updated_at": "2026-12-16T23:24:38Z",
+  "updated_at": "2026-12-16T23:27:58Z",
   "window_minutes": 5,
   "tickers": [
     {
-      "symbol": "PNUT",
-      "mint": "2qEHjDLDLbuBgRYvsxhc5D6uDWAivNFZGan56P1tpump",
+      "symbol": "STONKS",
+      "mint": "H3suh4YhZxUtPTRBmRnJh36c6sLRo2PAKJk4PsNApump",
       "mentions": 2,
       "mentions_prev": 0,
       "velocity": 2.0,
       "engagement": 0,
-      "first_seen_at": "2026-12-16T23:21:57Z",
+      "first_seen_at": "2026-12-16T23:25:36Z",
       "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/popmemecoin/status/2133343260537946347",
+          "author": "popmemecoin",
+          "text": "🚨 Trending DEX Twitter Alpha Alert! $stonks (@mertwig) is surging on Solana with strong social momentum! CA: H3suh4YhZxUtPTRBmRnJh36c6sLRo2PAKJk4PsNApump 📈 24h Change: +484.0% | Market Cap: $128.0K T…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-16T23:27:23Z"
+        },
+        {
+          "url": "https://x.com/SolanaMemesScan/status/2133342811017592874",
+          "author": "SolanaMemesScan",
+          "text": "🚨 CTO SIGNAL 🟢 LAUNCHING Token: stonks Ticker: $STONKS Route: Pump Fun → pump ATH MC: $21.3K Liq: $12.1K Holders: 63 CTO: ✅ DEX Updated: ✅ Burn: 100% CA: H3suh4YhZxUtPTRBmRnJh36c6sLRo2PAKJk4PsNApump…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-16T23:25:36Z"
+        }
+      ]
+    },
+    {
+      "symbol": "ANTHROPIC",
+      "mint": "2s97sGiqH7dao4XjS6ZR1MA6kfBV9B1sdE7QfL836Zrx",
+      "mentions": 3,
+      "mentions_prev": 2,
+      "velocity": 1.5,
+      "engagement": 0,
+      "first_seen_at": "2026-12-16T23:21:44Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/VolumeOnMEMES/status/2133343341664502047",
+          "author": "VolumeOnMEMES",
+          "text": "Pump migration: $ANTHROPIC (Anthropic | Official Team) just hit the AMM. Sitting at $33.6K MC with $9.10K liquidity and 94 holders. Mint is renounced and LP shows locked. CA below if you're tracking…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-16T23:27:42Z"
+        },
+        {
+          "url": "https://x.com/ReptoldSol1/status/2133342229691547832",
+          "author": "ReptoldSol1",
+          "text": "4.4x gain on my call $ANTHROPIC 2s97sGiqH7dao4XjS6ZR1MA6kfBV9B1sdE7QfL836Zrx #Solanamemecoin #Solana #Earlyalphacalls #Memecoin1000x #Memecoin https://t.co/1WoWsgYaI7 https://t.co/1xy3XyPeIU",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-16T23:23:17Z"
+        },
+        {
+          "url": "https://x.com/ReptoldSol1/status/2133341836886659556",
+          "author": "ReptoldSol1",
+          "text": "Watch your entry on $ANTHROPIC high gamble 🎲🎲🎲 Ca:: 2s97sGiqH7dao4XjS6ZR1MA6kfBV9B1sdE7QfL836Zrx #Solanamemecoin #Solana #Earlyalphacalls #Memecoin1000x #Memecoin https://t.co/mRTgSAhzRI",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-16T23:21:44Z"
+        }
+      ]
+    },
+    {
+      "symbol": "PNUT",
+      "mint": "2qEHjDLDLbuBgRYvsxhc5D6uDWAivNFZGan56P1tpump",
+      "mentions": 2,
+      "mentions_prev": 2,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-16T23:21:57Z",
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/LedgerVoyagerX/status/2133342368745111576",
@@ -34,11 +98,11 @@
       "symbol": "BROKBTC",
       "mint": "FipaxjcrHW4JAXmVua6coN8F9qfNsTCBDoGNRTCepump",
       "mentions": 2,
-      "mentions_prev": 0,
-      "velocity": 2.0,
+      "mentions_prev": 2,
+      "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-16T23:22:03Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/Legend_Britney/status/2133341992537014345",
@@ -62,8 +126,8 @@
       "symbol": "ASSTRA",
       "mint": "9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump",
       "mentions": 2,
-      "mentions_prev": 1,
-      "velocity": 2.0,
+      "mentions_prev": 2,
+      "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-16T23:15:59Z",
       "is_new": false,
@@ -87,39 +151,167 @@
       ]
     },
     {
-      "symbol": "ANTHROPIC",
-      "mint": "2s97sGiqH7dao4XjS6ZR1MA6kfBV9B1sdE7QfL836Zrx",
-      "mentions": 2,
+      "symbol": "HYPE",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 1,
+      "velocity": 1.0,
+      "engagement": 2,
+      "first_seen_at": "2026-12-16T23:21:34Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/cryptomili25984/status/2133341796365132037",
+          "author": "cryptomili25984",
+          "text": "🚨 THE NEXT MULTI-BILLION DOLLAR MEMECOIN MIGHT NOT COME FROM SOLANA. It could come from HYPERLIQUID. 🔥 Solana already has its meme legends. But what happens when the next major ecosystem starts build…",
+          "likes": 2,
+          "reposts": 0,
+          "created_at": "2026-12-16T23:21:34Z"
+        }
+      ]
+    },
+    {
+      "symbol": "PEPE",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 1,
+      "velocity": 1.0,
+      "engagement": 2,
+      "first_seen_at": "2026-12-16T23:21:34Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/cryptomili25984/status/2133341796365132037",
+          "author": "cryptomili25984",
+          "text": "🚨 THE NEXT MULTI-BILLION DOLLAR MEMECOIN MIGHT NOT COME FROM SOLANA. It could come from HYPERLIQUID. 🔥 Solana already has its meme legends. But what happens when the next major ecosystem starts build…",
+          "likes": 2,
+          "reposts": 0,
+          "created_at": "2026-12-16T23:21:34Z"
+        }
+      ]
+    },
+    {
+      "symbol": "BRETT",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 1,
+      "velocity": 1.0,
+      "engagement": 2,
+      "first_seen_at": "2026-12-16T23:21:34Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/cryptomili25984/status/2133341796365132037",
+          "author": "cryptomili25984",
+          "text": "🚨 THE NEXT MULTI-BILLION DOLLAR MEMECOIN MIGHT NOT COME FROM SOLANA. It could come from HYPERLIQUID. 🔥 Solana already has its meme legends. But what happens when the next major ecosystem starts build…",
+          "likes": 2,
+          "reposts": 0,
+          "created_at": "2026-12-16T23:21:34Z"
+        }
+      ]
+    },
+    {
+      "symbol": "BLOB",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 1,
+      "velocity": 1.0,
+      "engagement": 2,
+      "first_seen_at": "2026-12-16T23:21:34Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/cryptomili25984/status/2133341796365132037",
+          "author": "cryptomili25984",
+          "text": "🚨 THE NEXT MULTI-BILLION DOLLAR MEMECOIN MIGHT NOT COME FROM SOLANA. It could come from HYPERLIQUID. 🔥 Solana already has its meme legends. But what happens when the next major ecosystem starts build…",
+          "likes": 2,
+          "reposts": 0,
+          "created_at": "2026-12-16T23:21:34Z"
+        }
+      ]
+    },
+    {
+      "symbol": "SETTLE",
+      "mint": null,
+      "mentions": 1,
       "mentions_prev": 0,
-      "velocity": 2.0,
+      "velocity": 1.0,
       "engagement": 0,
-      "first_seen_at": "2026-12-16T23:21:44Z",
+      "first_seen_at": "2026-12-16T23:27:15Z",
       "is_new": true,
       "sample_posts": [
         {
-          "url": "https://x.com/ReptoldSol1/status/2133342229691547832",
-          "author": "ReptoldSol1",
-          "text": "4.4x gain on my call $ANTHROPIC 2s97sGiqH7dao4XjS6ZR1MA6kfBV9B1sdE7QfL836Zrx #Solanamemecoin #Solana #Earlyalphacalls #Memecoin1000x #Memecoin https://t.co/1WoWsgYaI7 https://t.co/1xy3XyPeIU",
+          "url": "https://x.com/settlexyz/status/2133343226077540374",
+          "author": "settlexyz",
+          "text": "Anyone can see your wallet. Not for long: the $Settle roadmap https://t.co/37SFSjna3h",
           "likes": 0,
           "reposts": 0,
-          "created_at": "2026-12-16T23:23:17Z"
+          "created_at": "2026-12-16T23:27:15Z"
+        }
+      ]
+    },
+    {
+      "symbol": "SPACEX",
+      "mint": "7VHFPB4ptrbfpEtkD9PBLs21LBGye7N8LYuTuhpzpump",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-16T23:24:53Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/JohnCryptopeow/status/2133342632965194078",
+          "author": "JohnCryptopeow",
+          "text": "🟢 PUMP MIGRATION SPOTTED $SPACEX GIFT — SpaceX Christmas 💧 Liq: $7.41K | 👥 Holders: 36 CTO: ❌ | DEX: ❌ | Burn: ✅ ⚠️ Top10: 79.2% | Rug: 0% CA: 7VHFPB4ptrbfpEtkD9PBLs21LBGye7N8LYuTuhpzpump 🚀 Trade Tok…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-16T23:24:53Z"
+        }
+      ]
+    },
+    {
+      "symbol": "WHALE",
+      "mint": null,
+      "mentions": 5,
+      "mentions_prev": 6,
+      "velocity": 0.83,
+      "engagement": 0,
+      "first_seen_at": "2026-12-16T23:15:31Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/_Shonsol/status/2133343204762148875",
+          "author": "_Shonsol",
+          "text": "Massive 9x up on my call $WHALE TG eating massively Dm for entry FLFNJdyWDTdCJMaSKcKuZEDbMKb34qBQw54NHCUFxpcp #solana #memecoin #memecoin1000x https://t.co/IHDwN06IgK https://t.co/lZ7WzZThxX",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-16T23:27:10Z"
         },
         {
-          "url": "https://x.com/ReptoldSol1/status/2133341836886659556",
+          "url": "https://x.com/ReptoldSol1/status/2133342692172345597",
           "author": "ReptoldSol1",
-          "text": "Watch your entry on $ANTHROPIC high gamble 🎲🎲🎲 Ca:: 2s97sGiqH7dao4XjS6ZR1MA6kfBV9B1sdE7QfL836Zrx #Solanamemecoin #Solana #Earlyalphacalls #Memecoin1000x #Memecoin https://t.co/mRTgSAhzRI",
+          "text": "8.5x gain on my call $WHALE FLFNJdyWDTdCJMaSKcKuZEDbMKb34qBQw54NHCUFxpcp #Solanamemecoin #Solana #Earlyalphacalls #Memecoin1000x #Memecoin https://t.co/gWhsmnFuUe https://t.co/ncHW9WFmwh",
           "likes": 0,
           "reposts": 0,
-          "created_at": "2026-12-16T23:21:44Z"
+          "created_at": "2026-12-16T23:25:08Z"
+        },
+        {
+          "url": "https://x.com/_Shonsol/status/2133342687033966855",
+          "author": "_Shonsol",
+          "text": "Cool 8x up on my call $WHALE TG eating massively Dm for entry FLFNJdyWDTdCJMaSKcKuZEDbMKb34qBQw54NHCUFxpcp #solana #memecoin #memecoin1000x https://t.co/7J4vhJXXA2 https://t.co/lZ7WzZThxX",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-16T23:25:06Z"
         }
       ]
     },
     {
       "symbol": "BITBUX",
       "mint": "HCBAoMXXaeNEo96nuXiCYJ6BKf84NpW3s51USGw1pump",
-      "mentions": 7,
-      "mentions_prev": 6,
-      "velocity": 1.17,
+      "mentions": 3,
+      "mentions_prev": 7,
+      "velocity": 0.43,
       "engagement": 0,
       "first_seen_at": "2026-12-16T23:14:37Z",
       "is_new": false,
@@ -149,303 +341,22 @@
           "created_at": "2026-12-16T23:21:23Z"
         }
       ]
-    },
-    {
-      "symbol": "HYPE",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 1,
-      "first_seen_at": "2026-12-16T23:21:34Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/cryptomili25984/status/2133341796365132037",
-          "author": "cryptomili25984",
-          "text": "🚨 THE NEXT MULTI-BILLION DOLLAR MEMECOIN MIGHT NOT COME FROM SOLANA. It could come from HYPERLIQUID. 🔥 Solana already has its meme legends. But what happens when the next major ecosystem starts build…",
-          "likes": 1,
-          "reposts": 0,
-          "created_at": "2026-12-16T23:21:34Z"
-        }
-      ]
-    },
-    {
-      "symbol": "PEPE",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 1,
-      "first_seen_at": "2026-12-16T23:21:34Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/cryptomili25984/status/2133341796365132037",
-          "author": "cryptomili25984",
-          "text": "🚨 THE NEXT MULTI-BILLION DOLLAR MEMECOIN MIGHT NOT COME FROM SOLANA. It could come from HYPERLIQUID. 🔥 Solana already has its meme legends. But what happens when the next major ecosystem starts build…",
-          "likes": 1,
-          "reposts": 0,
-          "created_at": "2026-12-16T23:21:34Z"
-        }
-      ]
-    },
-    {
-      "symbol": "BRETT",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 1,
-      "first_seen_at": "2026-12-16T23:21:34Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/cryptomili25984/status/2133341796365132037",
-          "author": "cryptomili25984",
-          "text": "🚨 THE NEXT MULTI-BILLION DOLLAR MEMECOIN MIGHT NOT COME FROM SOLANA. It could come from HYPERLIQUID. 🔥 Solana already has its meme legends. But what happens when the next major ecosystem starts build…",
-          "likes": 1,
-          "reposts": 0,
-          "created_at": "2026-12-16T23:21:34Z"
-        }
-      ]
-    },
-    {
-      "symbol": "BLOB",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 1,
-      "first_seen_at": "2026-12-16T23:21:34Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/cryptomili25984/status/2133341796365132037",
-          "author": "cryptomili25984",
-          "text": "🚨 THE NEXT MULTI-BILLION DOLLAR MEMECOIN MIGHT NOT COME FROM SOLANA. It could come from HYPERLIQUID. 🔥 Solana already has its meme legends. But what happens when the next major ecosystem starts build…",
-          "likes": 1,
-          "reposts": 0,
-          "created_at": "2026-12-16T23:21:34Z"
-        }
-      ]
-    },
-    {
-      "symbol": "FRED",
-      "mint": "CNvitvFnSM5ed6K28RUNSaAjqqz5tX1rA5HgaBN9pump",
-      "mentions": 1,
-      "mentions_prev": 1,
-      "velocity": 1.0,
-      "engagement": 1,
-      "first_seen_at": "2026-12-16T23:20:49Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/MergeSamura1/status/2133341606182887456",
-          "author": "MergeSamura1",
-          "text": "Time to check your rewards, family! See your $FRED allocation on pump fun 👀 👀 Review your eligible token holdings and history to see an estimated $FRED allocation. 👑 CA: CNvitvFnSM5ed6K28RUNSaAjqqz5t…",
-          "likes": 1,
-          "reposts": 0,
-          "created_at": "2026-12-16T23:20:49Z"
-        }
-      ]
-    },
-    {
-      "symbol": "NPAW",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 1,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-16T23:18:32Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/NEONPAWcrypto/status/2133341032527925662",
-          "author": "NEONPAWcrypto",
-          "text": "🚨 THE PAW IS ALMOST OFF THE LEASH 🐻 $NPAW isn’t here to play nice. We’re here to make noise, cause chaos, and send this meme into another dimension. 🚀 THE PACK IS GROWING. 🐾 #NEONPAW #NPAW #Solana #M…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-16T23:18:32Z"
-        }
-      ]
-    },
-    {
-      "symbol": "BATON",
-      "mint": "Hg5Ja55T5wESq4vyFoiVCMeHXtGyVA69X2UHq8hgpump",
-      "mentions": 1,
-      "mentions_prev": 1,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-16T23:19:27Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/MergeSamura1/status/2133341262400888883",
-          "author": "MergeSamura1",
-          "text": "The $BATON community is checking estimated rewards on pump fun 👑 Review your eligible token holdings and history to see an estimated $BATON allocation. 👑 CA: Hg5Ja55T5wESq4vyFoiVCMeHXtGyVA69X2UHq8hgp…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-16T23:19:27Z"
-        }
-      ]
-    },
-    {
-      "symbol": "PUMP",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 1,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-16T23:17:56Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/Fanboycrypto0x/status/2133340883135135809",
-          "author": "Fanboycrypto0x",
-          "text": "deep is probably one of the most overlooked infrastructure plays on solana right now. look at the valuations across the sector: $PUMP — $2.32B $JUP — $1.10B $RAY — $549M $MET — $215M $DEEP — $500K we…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-16T23:17:56Z"
-        }
-      ]
-    },
-    {
-      "symbol": "JUP",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 1,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-16T23:17:56Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/Fanboycrypto0x/status/2133340883135135809",
-          "author": "Fanboycrypto0x",
-          "text": "deep is probably one of the most overlooked infrastructure plays on solana right now. look at the valuations across the sector: $PUMP — $2.32B $JUP — $1.10B $RAY — $549M $MET — $215M $DEEP — $500K we…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-16T23:17:56Z"
-        }
-      ]
-    },
-    {
-      "symbol": "RAY",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 1,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-16T23:17:56Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/Fanboycrypto0x/status/2133340883135135809",
-          "author": "Fanboycrypto0x",
-          "text": "deep is probably one of the most overlooked infrastructure plays on solana right now. look at the valuations across the sector: $PUMP — $2.32B $JUP — $1.10B $RAY — $549M $MET — $215M $DEEP — $500K we…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-16T23:17:56Z"
-        }
-      ]
-    },
-    {
-      "symbol": "MET",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 1,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-16T23:17:56Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/Fanboycrypto0x/status/2133340883135135809",
-          "author": "Fanboycrypto0x",
-          "text": "deep is probably one of the most overlooked infrastructure plays on solana right now. look at the valuations across the sector: $PUMP — $2.32B $JUP — $1.10B $RAY — $549M $MET — $215M $DEEP — $500K we…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-16T23:17:56Z"
-        }
-      ]
-    },
-    {
-      "symbol": "DEEP",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 1,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-16T23:17:56Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/Fanboycrypto0x/status/2133340883135135809",
-          "author": "Fanboycrypto0x",
-          "text": "deep is probably one of the most overlooked infrastructure plays on solana right now. look at the valuations across the sector: $PUMP — $2.32B $JUP — $1.10B $RAY — $549M $MET — $215M $DEEP — $500K we…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-16T23:17:56Z"
-        }
-      ]
-    },
-    {
-      "symbol": "WHALE",
-      "mint": "FLFNJdyWDTdCJMaSKcKuZEDbMKb34qBQw54NHCUFxpcp",
-      "mentions": 6,
-      "mentions_prev": 12,
-      "velocity": 0.5,
-      "engagement": 6,
-      "first_seen_at": "2026-12-16T23:15:31Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/VazAlphQ/status/2133341254284931199",
-          "author": "VazAlphQ",
-          "text": "🔥 $whale [9.0x] ├ VazAlpha └ 24.5K → 221.9K (28m) FLFNJdyWDTdCJMaSKcKuZEDbMKb34qBQw54NHCUFxpcp #solana #memecoin #memecoin1000x https://t.co/dBDRJb82ke https://t.co/tV4dMuQiCk",
-          "likes": 3,
-          "reposts": 1,
-          "created_at": "2026-12-16T23:19:25Z"
-        },
-        {
-          "url": "https://x.com/SOLANACHAD0009/status/2133341130393780570",
-          "author": "SOLANACHAD0009",
-          "text": "9x profits up from my call on $WHALE Ca&gt;&gt; FLFNJdyWDTdCJMaSKcKuZEDbMKb34qBQw54NHCUFxpcp #solana #memecoin #Degen https://t.co/ALoDfNayfa https://t.co/d9GjT78z0A",
-          "likes": 1,
-          "reposts": 0,
-          "created_at": "2026-12-16T23:18:55Z"
-        },
-        {
-          "url": "https://x.com/Kinscaller/status/2133340853913727477",
-          "author": "Kinscaller",
-          "text": "13X on $WHALE CA #Solana #SolanaMemecoins #Memecoin #bbvipks5 https://t.co/I6J7kdLonS https://t.co/fT5IYlJ3NU",
-          "likes": 1,
-          "reposts": 0,
-          "created_at": "2026-12-16T23:17:49Z"
-        }
-      ]
     }
   ],
   "topics": [
     {
       "phrase": "pumpfun",
-      "mentions": 7,
+      "mentions": 8,
       "sample_post_url": "https://x.com/LedgerVoyagerX/status/2133342368745111576"
     },
     {
-      "phrase": "Memecoin1000x",
+      "phrase": "memecoin1000x",
       "mentions": 7,
-      "sample_post_url": "https://x.com/ReptoldSol1/status/2133342229691547832"
-    },
-    {
-      "phrase": "degen",
-      "mentions": 6,
-      "sample_post_url": "https://x.com/caller_fredd9/status/2133342396872114341"
+      "sample_post_url": "https://x.com/_Shonsol/status/2133343204762148875"
     },
     {
       "phrase": "bbvipks5",
-      "mentions": 5,
+      "mentions": 4,
       "sample_post_url": "https://x.com/Legend_Britney/status/2133341992537014345"
     },
     {
@@ -456,22 +367,17 @@
     {
       "phrase": "Solanamemecoin",
       "mentions": 4,
-      "sample_post_url": "https://x.com/ReptoldSol1/status/2133342229691547832"
+      "sample_post_url": "https://x.com/ReptoldSol1/status/2133342692172345597"
     },
     {
       "phrase": "Earlyalphacalls",
       "mentions": 4,
-      "sample_post_url": "https://x.com/ReptoldSol1/status/2133342229691547832"
+      "sample_post_url": "https://x.com/ReptoldSol1/status/2133342692172345597"
     },
     {
-      "phrase": "CryptoAlpha",
-      "mentions": 4,
-      "sample_post_url": "https://x.com/Alphaprofit1/status/2133341834478772595"
-    },
-    {
-      "phrase": "bbvpicks4",
-      "mentions": 4,
-      "sample_post_url": "https://x.com/Alphaprofit1/status/2133341834478772595"
+      "phrase": "degen",
+      "mentions": 3,
+      "sample_post_url": "https://x.com/caller_fredd9/status/2133342396872114341"
     },
     {
       "phrase": "PNUT",
@@ -479,14 +385,39 @@
       "sample_post_url": "https://x.com/LedgerVoyagerX/status/2133342368745111576"
     },
     {
-      "phrase": "Altcoins",
+      "phrase": "CryptoAlpha",
       "mentions": 2,
-      "sample_post_url": "https://x.com/LedgerVoyagerX/status/2133341891781640196"
+      "sample_post_url": "https://x.com/Alphaprofit1/status/2133341834478772595"
+    },
+    {
+      "phrase": "bbvpicks4",
+      "mentions": 2,
+      "sample_post_url": "https://x.com/Alphaprofit1/status/2133341834478772595"
     },
     {
       "phrase": "Altcoin",
       "mentions": 1,
       "sample_post_url": "https://x.com/LedgerVoyagerX/status/2133342368745111576"
+    },
+    {
+      "phrase": "Altcoins",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/LedgerVoyagerX/status/2133341891781640196"
+    },
+    {
+      "phrase": "DexScreener",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/popmemecoin/status/2133343260537946347"
+    },
+    {
+      "phrase": "TwitterAlpha",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/popmemecoin/status/2133343260537946347"
+    },
+    {
+      "phrase": "InsidePredict",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/popmemecoin/status/2133343260537946347"
     },
     {
       "phrase": "fomo",
@@ -512,24 +443,30 @@
       "phrase": "Hyperliquid",
       "mentions": 1,
       "sample_post_url": "https://x.com/cryptomili25984/status/2133341796365132037"
-    },
-    {
-      "phrase": "NEONPAW",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/NEONPAWcrypto/status/2133341032527925662"
-    },
-    {
-      "phrase": "NPAW",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/NEONPAWcrypto/status/2133341032527925662"
-    },
-    {
-      "phrase": "Dewtee",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/0x_jackgems11/status/2133341002752479511"
     }
   ],
   "new_launches": [
+    {
+      "symbol": "STONKS",
+      "mint": "H3suh4YhZxUtPTRBmRnJh36c6sLRo2PAKJk4PsNApump",
+      "post_url": "https://x.com/SolanaMemesScan/status/2133342811017592874",
+      "author": "SolanaMemesScan",
+      "created_at": "2026-12-16T23:25:36Z"
+    },
+    {
+      "symbol": "SPACEX",
+      "mint": "7VHFPB4ptrbfpEtkD9PBLs21LBGye7N8LYuTuhpzpump",
+      "post_url": "https://x.com/JohnCryptopeow/status/2133342632965194078",
+      "author": "JohnCryptopeow",
+      "created_at": "2026-12-16T23:24:53Z"
+    },
+    {
+      "symbol": null,
+      "mint": "9gycPgLpJBypLLm1N1RSNdyJQrXfFg9noJ7vL63bpump",
+      "post_url": "https://x.com/BscKOLScanner/status/2133342532197105746",
+      "author": "BscKOLScanner",
+      "created_at": "2026-12-16T23:24:29Z"
+    },
     {
       "symbol": "BROKBTC",
       "mint": "FipaxjcrHW4JAXmVua6coN8F9qfNsTCBDoGNRTCepump",
@@ -552,25 +489,11 @@
       "created_at": "2026-12-16T23:21:25Z"
     },
     {
-      "symbol": "FRED",
-      "mint": "CNvitvFnSM5ed6K28RUNSaAjqqz5tX1rA5HgaBN9pump",
-      "post_url": "https://x.com/MergeSamura1/status/2133341606182887456",
-      "author": "MergeSamura1",
-      "created_at": "2026-12-16T23:20:49Z"
-    },
-    {
-      "symbol": "BATON",
-      "mint": "Hg5Ja55T5wESq4vyFoiVCMeHXtGyVA69X2UHq8hgpump",
-      "post_url": "https://x.com/MergeSamura1/status/2133341262400888883",
-      "author": "MergeSamura1",
-      "created_at": "2026-12-16T23:19:27Z"
-    },
-    {
       "symbol": "BITBUX",
       "mint": "HCBAoMXXaeNEo96nuXiCYJ6BKf84NpW3s51USGw1pump",
-      "post_url": "https://x.com/MemCoinsRadar/status/2133340854605545803",
-      "author": "MemCoinsRadar",
-      "created_at": "2026-12-16T23:17:49Z"
+      "post_url": "https://x.com/Alphaprofit1/status/2133341750978568214",
+      "author": "Alphaprofit1",
+      "created_at": "2026-12-16T23:21:23Z"
     }
   ]
 }
