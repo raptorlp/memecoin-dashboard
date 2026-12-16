@@ -1,16 +1,44 @@
 {
-  "updated_at": "2026-12-16T02:49:31Z",
+  "updated_at": "2026-12-16T02:51:39Z",
   "window_minutes": 5,
   "tickers": [
+    {
+      "symbol": "GULFSTREAM",
+      "mint": "2gRc1WWhByGkoY56cFazY8qQ1LTFqTbksKe1w8cDpump",
+      "mentions": 2,
+      "mentions_prev": 1,
+      "velocity": 2.0,
+      "engagement": 1,
+      "first_seen_at": "2026-12-16T02:47:24Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/AlphaDrip7/status/2133032093370532035",
+          "author": "AlphaDrip7",
+          "text": "$Gulfstream ripped from $8.2k MC to $140k MC, delivering a jaw-dropping 17x! 🚀🔥 While the public was chasing candles, my private TG was already securing profits. 💰 #memecoin #solana #crypto #bbvipks…",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-16T02:50:55Z"
+        },
+        {
+          "url": "https://x.com/AlphaDrip7/status/2133031208976109634",
+          "author": "AlphaDrip7",
+          "text": "Ape $Gulfstream at $8.2k MC! 💎🚀 Low-cap watch was on ON! 👀 Stayed alerted! 🔥 CA: 2gRc1WWhByGkoY56cFazY8qQ1LTFqTbksKe1w8cDpump #Solana #CryptoAlpha #Memecoin #Degen #bbvpicks4 https://t.co/5lkPY3pqku",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-16T02:47:24Z"
+        }
+      ]
+    },
     {
       "symbol": "FREEFALL",
       "mint": "4f7zwn4ddRc7ahPNk6q6N7kfb5em6Ltjq3A5RyibKoya",
       "mentions": 6,
-      "mentions_prev": 0,
-      "velocity": 6.0,
-      "engagement": 3,
+      "mentions_prev": 6,
+      "velocity": 1.0,
+      "engagement": 4,
       "first_seen_at": "2026-12-16T02:44:56Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/MrTitanBull/status/2133031526958874751",
@@ -21,20 +49,20 @@
           "created_at": "2026-12-16T02:48:40Z"
         },
         {
+          "url": "https://x.com/Sollegacy01/status/2133031261325144450",
+          "author": "Sollegacy01",
+          "text": "Successful took 12x profit on $FREEFALL Called it early. Delivered before the momentum. Now the chart speaks for itself. 📈 Time to snap https://t.co/SriPUUI8Ug Let’s get it 💪 #Solana #SolanaMemecoins…",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-16T02:47:37Z"
+        },
+        {
           "url": "https://x.com/Sollegacy01/status/2133030741403439403",
           "author": "Sollegacy01",
           "text": "Watch your entry on $FREEFALL CA&gt;&gt;4f7zwn4ddRc7ahPNk6q6N7kfb5em6Ltjq3A5RyibKoya #Solana #SolanaMemecoins #Memecoin #bbvipks5 https://t.co/oWsLE5PamV",
           "likes": 1,
           "reposts": 0,
           "created_at": "2026-12-16T02:45:33Z"
-        },
-        {
-          "url": "https://x.com/SOLANACHAD0009/status/2133030589376667688",
-          "author": "SOLANACHAD0009",
-          "text": "9x profits up from my call on $FREEFALL Ca&gt;&gt; 4f7zwn4ddRc7ahPNk6q6N7kfb5em6Ltjq3A5RyibKoya #solana #memecoin #Degen https://t.co/TFXx4RJ0w4 https://t.co/RVCVzf23F6",
-          "likes": 1,
-          "reposts": 0,
-          "created_at": "2026-12-16T02:44:56Z"
         }
       ]
     },
@@ -42,11 +70,11 @@
       "symbol": "GIVEMAS",
       "mint": "8rSfvR7p61uyQ1P9Z3zqfeszSxGWv7bKYsu3wkacpump",
       "mentions": 2,
-      "mentions_prev": 0,
-      "velocity": 2.0,
+      "mentions_prev": 2,
+      "velocity": 1.0,
       "engagement": 1,
       "first_seen_at": "2026-12-16T02:46:39Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/itsmeflow18/status/2133031020777935050",
@@ -70,11 +98,11 @@
       "symbol": "AVENGERS",
       "mint": "BqYx9FpJKrQRZUazNTkFKYxD6MgHURfE8un7VJ4Jpump",
       "mentions": 2,
-      "mentions_prev": 0,
-      "velocity": 2.0,
+      "mentions_prev": 2,
+      "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-16T02:46:49Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/_Shonsol/status/2133031686858277252",
@@ -95,42 +123,22 @@
       ]
     },
     {
-      "symbol": "JOKEBEAR",
-      "mint": null,
+      "symbol": "PUNCH",
+      "mint": "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump",
       "mentions": 1,
       "mentions_prev": 0,
       "velocity": 1.0,
-      "engagement": 1,
-      "first_seen_at": "2026-12-16T02:43:00Z",
+      "engagement": 2,
+      "first_seen_at": "2026-12-16T02:51:04Z",
       "is_new": true,
       "sample_posts": [
         {
-          "url": "https://x.com/Sollegacy01/status/2133030102321496089",
-          "author": "Sollegacy01",
-          "text": "Amazing 4x profit from my call on $JOKEBEAR We don’t chase pumps • We spot them early and snip massively before the crowd. #Solana #SolanaMemecoins #Memecoin #bbvipks5 https://t.co/7qup7uLELa https:/…",
+          "url": "https://x.com/KeyWhisperer_/status/2133032131228299551",
+          "author": "KeyWhisperer_",
+          "text": "Check your estimated $PUNCH rewards on pump fun 💥 Review your eligible token holdings and history to see an estimated $PUNCH allocation. 👑 CA: NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump #PUNCH #Cryp…",
           "likes": 1,
-          "reposts": 0,
-          "created_at": "2026-12-16T02:43:00Z"
-        }
-      ]
-    },
-    {
-      "symbol": "GULFSTREAM",
-      "mint": "2gRc1WWhByGkoY56cFazY8qQ1LTFqTbksKe1w8cDpump",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-16T02:47:24Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/AlphaDrip7/status/2133031208976109634",
-          "author": "AlphaDrip7",
-          "text": "Ape $Gulfstream at $8.2k MC! 💎🚀 Low-cap watch was on ON! 👀 Stayed alerted! 🔥 CA: 2gRc1WWhByGkoY56cFazY8qQ1LTFqTbksKe1w8cDpump #Solana #CryptoAlpha #Memecoin #Degen #bbvpicks4 https://t.co/5lkPY3pqku",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-16T02:47:24Z"
+          "reposts": 1,
+          "created_at": "2026-12-16T02:51:04Z"
         }
       ]
     },
@@ -138,29 +146,104 @@
       "symbol": "BITBALLS",
       "mint": "HkkuEcYRReuqqkcSgPaz5f6RCn66qo68fqThAwwfpump",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-16T02:46:54Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/ASTRAsol4/status/2133031082874274142",
           "author": "ASTRAsol4",
-          "text": "$1.5K → $639K —⟩ MC = 582x 💰 Keeping an eye on this one.👀 $BitBalls CA&gt;&gt;&gt; Join my TG for early CA and entries. 🔥💎 Dm for entry let’s print https://t.co/GXzWISCWHb HkkuEcYRReuqqkcSgPaz5f6RCn6…",
+          "text": "$1.5K → $639K —⟩ MC = 582x 💰 Keeping an eye on this one.👀 $BitBalls CA>>> Join my TG for early CA and entries. 🔥💎 Dm for entry let’s print https://t.co/jFcq7J5AJO HkkuEcYRReuqqkcSgPaz5f6RCn66qo68fqTh…",
           "likes": 0,
           "reposts": 0,
           "created_at": "2026-12-16T02:46:54Z"
         }
       ]
+    },
+    {
+      "symbol": "DRIFT",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-16T02:45:12Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/CoinAndCulture/status/2133030654677778664",
+          "author": "CoinAndCulture",
+          "text": "Victims of a $295M crypto hack can currently recover about one cent on the dollar. The exchange meant to pay them back is closing. That's one of today's top 10 crypto stories. The rest run from a law…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-16T02:45:12Z"
+        }
+      ]
+    },
+    {
+      "symbol": "KAS",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-16T02:45:12Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/CoinAndCulture/status/2133030654677778664",
+          "author": "CoinAndCulture",
+          "text": "Victims of a $295M crypto hack can currently recover about one cent on the dollar. The exchange meant to pay them back is closing. That's one of today's top 10 crypto stories. The rest run from a law…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-16T02:45:12Z"
+        }
+      ]
+    },
+    {
+      "symbol": "QTUM",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-16T02:45:12Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/CoinAndCulture/status/2133030654677778664",
+          "author": "CoinAndCulture",
+          "text": "Victims of a $295M crypto hack can currently recover about one cent on the dollar. The exchange meant to pay them back is closing. That's one of today's top 10 crypto stories. The rest run from a law…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-16T02:45:12Z"
+        }
+      ]
+    },
+    {
+      "symbol": "DYM",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-16T02:45:12Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/CoinAndCulture/status/2133030654677778664",
+          "author": "CoinAndCulture",
+          "text": "Victims of a $295M crypto hack can currently recover about one cent on the dollar. The exchange meant to pay them back is closing. That's one of today's top 10 crypto stories. The rest run from a law…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-16T02:45:12Z"
+        }
+      ]
     }
   ],
   "topics": [
-    {
-      "phrase": "SolanaMemecoins",
-      "mentions": 4,
-      "sample_post_url": "https://x.com/Sollegacy01/status/2133031261325144450"
-    },
     {
       "phrase": "Degen",
       "mentions": 4,
@@ -172,8 +255,18 @@
       "sample_post_url": "https://x.com/_Shonsol/status/2133031686858277252"
     },
     {
-      "phrase": "bbvipks5",
+      "phrase": "SolanaMemecoins",
       "mentions": 3,
+      "sample_post_url": "https://x.com/Sollegacy01/status/2133031261325144450"
+    },
+    {
+      "phrase": "pumpfun",
+      "mentions": 2,
+      "sample_post_url": "https://x.com/EROSIONNBIRD/status/2133031208145826230"
+    },
+    {
+      "phrase": "bbvipks5",
+      "mentions": 2,
       "sample_post_url": "https://x.com/Sollegacy01/status/2133031261325144450"
     },
     {
@@ -192,9 +285,9 @@
       "sample_post_url": "https://x.com/EROSIONNBIRD/status/2133031208145826230"
     },
     {
-      "phrase": "pumpfun",
+      "phrase": "bbvipks",
       "mentions": 1,
-      "sample_post_url": "https://x.com/EROSIONNBIRD/status/2133031208145826230"
+      "sample_post_url": "https://x.com/AlphaDrip7/status/2133032093370532035"
     },
     {
       "phrase": "cryptocurrency",
@@ -207,12 +300,49 @@
       "sample_post_url": "https://x.com/AlphaDrip7/status/2133031208976109634"
     },
     {
-      "phrase": "solhousesignal",
+      "phrase": "BitBalls",
       "mentions": 1,
-      "sample_post_url": "https://x.com/solhousesignals/status/2133030480442229051"
+      "sample_post_url": "https://x.com/ASTRAsol4/status/2133031082874274142"
+    },
+    {
+      "phrase": "CryptoNews",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/CoinAndCulture/status/2133030654677778664"
+    },
+    {
+      "phrase": "Altcoins",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/CoinAndCulture/status/2133030654677778664"
+    },
+    {
+      "phrase": "DeFi",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/CoinAndCulture/status/2133030654677778664"
+    },
+    {
+      "phrase": "PUNCH",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/KeyWhisperer_/status/2133032131228299551"
+    },
+    {
+      "phrase": "Gems",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/KeyWhisperer_/status/2133032131228299551"
+    },
+    {
+      "phrase": "Gem",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/KeyWhisperer_/status/2133032131228299551"
     }
   ],
   "new_launches": [
+    {
+      "symbol": "PUNCH",
+      "mint": "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump",
+      "post_url": "https://x.com/KeyWhisperer_/status/2133032131228299551",
+      "author": "KeyWhisperer_",
+      "created_at": "2026-12-16T02:51:04Z"
+    },
     {
       "symbol": "GULFSTREAM",
       "mint": "2gRc1WWhByGkoY56cFazY8qQ1LTFqTbksKe1w8cDpump",
