@@ -1,13 +1,77 @@
 {
-  "updated_at": "2026-12-16T07:53:41Z",
+  "updated_at": "2026-12-16T07:57:39Z",
   "window_minutes": 5,
   "tickers": [
+    {
+      "symbol": "SONNY",
+      "mint": "5Lb4LYNjtpzgagrcKR6vxvkMfwjs4wovt4XX8podpump",
+      "mentions": 7,
+      "mentions_prev": 3,
+      "velocity": 2.33,
+      "engagement": 0,
+      "first_seen_at": "2026-12-16T07:39:29Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/COSBYOFCRYPTO/status/2133109110019125705",
+          "author": "COSBYOFCRYPTO",
+          "text": "If you missed $SONNY from $5k Mcap to $176k Mcap, don’t blame me. We made a clean 35.2x profit It was dropped early on my TG. X saw it late — as usual. 📩 DM now ✅ Follow and don’t miss the next one.…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-16T07:56:57Z"
+        },
+        {
+          "url": "https://x.com/h4lleng5f/status/2133108761115971831",
+          "author": "h4lleng5f",
+          "text": "✨ $SONNY IS WRITING A BIGGER STORY! From $3.2K to $135K MC, this Solana micro-cap has come a long way. The growing momentum is catching attention, and the next chapter will be worth watching. 👀🚀 Link…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-16T07:55:34Z"
+        },
+        {
+          "url": "https://x.com/h4lleng5f/status/2133108648633135529",
+          "author": "h4lleng5f",
+          "text": "🚀 $SONNY JUST CROSSED ANOTHER MILESTONE! From $3.2K to $101K MC — an impressive change in market activity for this young Solana project. The journey is still unfolding, and SONNY is getting harder to…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-16T07:55:07Z"
+        }
+      ]
+    },
+    {
+      "symbol": "ORB",
+      "mint": null,
+      "mentions": 2,
+      "mentions_prev": 0,
+      "velocity": 2.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-16T07:55:08Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/coinexperttt/status/2133108763070796032",
+          "author": "coinexperttt",
+          "text": "Another profitable exit locked in on $Orb💰 DM to join my Telegram Group ⭕️⭕️ #Orb #Memecoin #Solana #Bitcoin #Crypto #Pumpswap #Binance https://t.co/Aqs4U0HQu1 https://t.co/OkYccCBJgC",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-16T07:55:35Z"
+        },
+        {
+          "url": "https://x.com/coinexperttt/status/2133108653259403283",
+          "author": "coinexperttt",
+          "text": "4x up from my call on $Orb Send a DM to join my Telegram Group ⭕️⭕️ #Orb #Memecoin #Solana #Bitcoin #Crypto #Pumpswap #Binance https://t.co/ews1YxKiQi",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-16T07:55:08Z"
+        }
+      ]
+    },
     {
       "symbol": "NOBODY",
       "mint": "8Yj3i4QXjTjXk4981722rMurZb3B5DiddgKWp9FYpump",
       "mentions": 3,
-      "mentions_prev": 1,
-      "velocity": 3.0,
+      "mentions_prev": 3,
+      "velocity": 1.0,
       "engagement": 2,
       "first_seen_at": "2026-12-16T07:22:55Z",
       "is_new": false,
@@ -39,34 +103,14 @@
       ]
     },
     {
-      "symbol": "SIRIUS",
-      "mint": "BTCmcoKg6J767Bum7nXVDPLsWAZs3ZdYwTQr7YnXpump",
-      "mentions": 1,
-      "mentions_prev": 1,
-      "velocity": 1.0,
-      "engagement": 3,
-      "first_seen_at": "2026-12-16T07:49:33Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/ZerkerTheGreek/status/2133107245114163386",
-          "author": "ZerkerTheGreek",
-          "text": "Before DOGE. Before the memecoin era. There was solana:BTCmcoKg6J767Bum7nXVDPLsWAZs3ZdYwTQr7YnXpump. 🐈 The first cat in crypto, immortalized through the avatar of Martti Malmi, an early Bitcoin devel…",
-          "likes": 2,
-          "reposts": 1,
-          "created_at": "2026-12-16T07:49:33Z"
-        }
-      ]
-    },
-    {
       "symbol": "ODALL",
       "mint": "BEQpYhrErmd7DkJ6mpQM3bqiqFk6bAinVDQvwZqVYBqR",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-16T07:53:05Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/itsmeflow18/status/2133108135699091867",
@@ -82,11 +126,11 @@
       "symbol": "LIBRARY",
       "mint": null,
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-16T07:51:45Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/Hs_Dex/status/2133107799638823077",
@@ -99,39 +143,19 @@
       ]
     },
     {
-      "symbol": "HOBA",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-16T07:50:34Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/hobacoin/status/2133107501021192349",
-          "author": "hobacoin",
-          "text": "2 days left until $HOBA launches on Solana. 🐂⚡ Mark your calendars for December 18. Stay tuned for the official contract address at launch. #HOBA #Solana https://t.co/fSy77JO9TS",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-16T07:50:34Z"
-        }
-      ]
-    },
-    {
       "symbol": "DMR",
-      "mint": null,
+      "mint": "63hc4n3M1wjJCie9Ri1t78971Ky51uH3MBkr1dYBpump",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-16T07:50:38Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/chengBNB/status/2133107520621486526",
           "author": "chengBNB",
-          "text": "$DMR 还值得多说一句，它出生在 pump 里但本质上和 Inspiration4 那次 SpaceX 的全平民航天是同一种叙事，叫“科技给普通人一次机会”。 2021 年 9 月 15 日 SpaceX 的 Inspiration4 任务，4 个平民上太空，其中一个叫 Hayley Arceneaux 的女孩是骨癌幸存者，7 岁的时候在圣裘德儿童医院治疗，28 岁跟着 https://t.c…",
+          "text": "$DMR 还值得多说一句，它出生在 pump 里但本质上和 Inspiration4 那次 SpaceX 的全平民航天是同一种叙事，叫“科技给普通人一次机会”。 2021 年 9 月 15 日 SpaceX 的 Inspiration4 任务，4 个平民上太空，其中一个叫 Hayley Arceneaux 的女孩是骨癌幸存者，7 岁的时候在圣裘德儿童医院治疗，28 岁跟着 SpaceX 的龙飞船…",
           "likes": 0,
           "reposts": 0,
           "created_at": "2026-12-16T07:50:38Z"
@@ -141,72 +165,36 @@
     {
       "symbol": "ACHI",
       "mint": "7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump",
-      "mentions": 15,
-      "mentions_prev": 16,
-      "velocity": 0.94,
-      "engagement": 8,
+      "mentions": 5,
+      "mentions_prev": 15,
+      "velocity": 0.33,
+      "engagement": 0,
       "first_seen_at": "2026-12-16T07:41:00Z",
       "is_new": false,
       "sample_posts": [
         {
-          "url": "https://x.com/Sollegacy01/status/2133106817760673981",
-          "author": "Sollegacy01",
-          "text": "Watch your entry on $ACHI CA&gt;&gt;7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump #Solana #SolanaMemecoins #Memecoin #bbvipks5 https://t.co/xwBQ0awJE3",
-          "likes": 2,
-          "reposts": 0,
-          "created_at": "2026-12-16T07:47:51Z"
-        },
-        {
-          "url": "https://x.com/Sollegacy01/status/2133107386260852916",
-          "author": "Sollegacy01",
-          "text": "🔔🔔🔔 $ACHI just hit 40X. First spotted by my Telegram crew. They ape early. They eat first. You? You’re watching from the shore. 👉 https://t.co/WXNcLYoZpK Join before the next one runs. #Solana #Solan…",
-          "likes": 1,
-          "reposts": 0,
-          "created_at": "2026-12-16T07:50:06Z"
-        },
-        {
-          "url": "https://x.com/COSBYOFCRYPTO/status/2133107374948855964",
-          "author": "COSBYOFCRYPTO",
-          "text": "$Achi Is maxing good on my alpha tg Congrats Team alpha 👏 ⛓️ #Solana #memecoin #CryptoTrading #bbvipks4 https://t.co/m6DkE16XBa https://t.co/UbV8ca5GEA",
-          "likes": 1,
-          "reposts": 0,
-          "created_at": "2026-12-16T07:50:04Z"
-        }
-      ]
-    },
-    {
-      "symbol": "SONNY",
-      "mint": null,
-      "mentions": 3,
-      "mentions_prev": 5,
-      "velocity": 0.6,
-      "engagement": 1,
-      "first_seen_at": "2026-12-16T07:39:29Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/dyt5050/status/2133106665235038537",
-          "author": "dyt5050",
-          "text": "🚀 $SONNY made a serious move! From $3.2K to $215K MCAP — another impressive run from an early entry. Spotting opportunities early and letting the numbers speak. Timing is everything. 📈🔥 #Solana #Meme…",
-          "likes": 1,
-          "reposts": 0,
-          "created_at": "2026-12-16T07:47:14Z"
-        },
-        {
-          "url": "https://x.com/h4lleng5f/status/2133108158054715401",
-          "author": "h4lleng5f",
-          "text": "🚀 $SONNY IS STARTING TO MAKE SOME NOISE! From just $3.2K to $26K MC, SONNY is showing encouraging early momentum on Solana. The market is starting to notice, and this little project is worth keeping…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-16T07:53:10Z"
-        },
-        {
-          "url": "https://x.com/coinexperttt/status/2133108155613880422",
+          "url": "https://x.com/coinexperttt/status/2133107941033247143",
           "author": "coinexperttt",
-          "text": "5.6x up from my call on $SONNY Send a DM to join my Telegram Group ✅ #Sonny #Memecoin #Solana https://t.co/R5gcFkT4lv",
+          "text": "4.8x up from my call on $Achi 💸 Send a DM to join my Telegram Group ✅ #Achi #Memecoin #Solana https://t.co/nDuBecx0lp",
           "likes": 0,
           "reposts": 0,
-          "created_at": "2026-12-16T07:53:10Z"
+          "created_at": "2026-12-16T07:52:19Z"
+        },
+        {
+          "url": "https://x.com/solCallermike_/status/2133107879867457950",
+          "author": "solCallermike_",
+          "text": "167X up on my call $Achi Early gems 💎 on prvt Tg 💎 💸 🕊 #Solana #SolanaMemecoins #Memecoin #fomo https://t.co/dM7EG5zsbd https://t.co/i1UdJvm6tI",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-16T07:52:04Z"
+        },
+        {
+          "url": "https://x.com/solCallermike_/status/2133107688150069382",
+          "author": "solCallermike_",
+          "text": "153X up on my call $Achi #Solana #SolanaMemecoins #Memecoin #fomo https://t.co/dqYmfseRtm https://t.co/i1UdJvm6tI",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-16T07:51:18Z"
         }
       ]
     }
@@ -214,43 +202,73 @@
   "topics": [
     {
       "phrase": "SolanaMemecoins",
-      "mentions": 15,
+      "mentions": 7,
       "sample_post_url": "https://x.com/itsmeflow18/status/2133108135699091867"
     },
     {
-      "phrase": "bbvipks5",
-      "mentions": 7,
-      "sample_post_url": "https://x.com/Kinscaller/status/2133107702825934907"
+      "phrase": "SONNY",
+      "mentions": 6,
+      "sample_post_url": "https://x.com/h4lleng5f/status/2133108761115971831"
+    },
+    {
+      "phrase": "CryptoGems",
+      "mentions": 4,
+      "sample_post_url": "https://x.com/h4lleng5f/status/2133108761115971831"
+    },
+    {
+      "phrase": "SolanaEcosystem",
+      "mentions": 4,
+      "sample_post_url": "https://x.com/h4lleng5f/status/2133108761115971831"
     },
     {
       "phrase": "fomo",
-      "mentions": 5,
+      "mentions": 4,
       "sample_post_url": "https://x.com/solCallermike_/status/2133107879867457950"
     },
     {
       "phrase": "pumpfun",
-      "mentions": 4,
+      "mentions": 3,
       "sample_post_url": "https://x.com/perforafinance/status/2133108204603392504"
     },
     {
-      "phrase": "CryptoTrading",
+      "phrase": "Pumpswap",
+      "mentions": 3,
+      "sample_post_url": "https://x.com/coinexperttt/status/2133108763070796032"
+    },
+    {
+      "phrase": "Binance",
+      "mentions": 3,
+      "sample_post_url": "https://x.com/coinexperttt/status/2133108763070796032"
+    },
+    {
+      "phrase": "CryptoCommunity",
+      "mentions": 3,
+      "sample_post_url": "https://x.com/h4lleng5f/status/2133108761115971831"
+    },
+    {
+      "phrase": "Orb",
       "mentions": 2,
-      "sample_post_url": "https://x.com/COSBYOFCRYPTO/status/2133107374948855964"
+      "sample_post_url": "https://x.com/coinexperttt/status/2133108763070796032"
+    },
+    {
+      "phrase": "bbvipks5",
+      "mentions": 2,
+      "sample_post_url": "https://x.com/Kinscaller/status/2133107702825934907"
+    },
+    {
+      "phrase": "Altcoins",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/COSBYOFCRYPTO/status/2133109110019125705"
+    },
+    {
+      "phrase": "CryptoTrading",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/COSBYOFCRYPTO/status/2133109110019125705"
     },
     {
       "phrase": "bbvipks4",
-      "mentions": 2,
-      "sample_post_url": "https://x.com/COSBYOFCRYPTO/status/2133107374948855964"
-    },
-    {
-      "phrase": "Degen",
-      "mentions": 2,
-      "sample_post_url": "https://x.com/crypto_war05/status/2133106794037682356"
-    },
-    {
-      "phrase": "Sonny",
       "mentions": 1,
-      "sample_post_url": "https://x.com/coinexperttt/status/2133108155613880422"
+      "sample_post_url": "https://x.com/COSBYOFCRYPTO/status/2133109110019125705"
     },
     {
       "phrase": "Achi",
@@ -263,22 +281,31 @@
       "sample_post_url": "https://x.com/Sol_b33y/status/2133107833872753028"
     },
     {
-      "phrase": "Altcoins",
+      "phrase": "dyor",
       "mentions": 1,
-      "sample_post_url": "https://x.com/COSBYOFCRYPTO/status/2133107013542367351"
+      "sample_post_url": "https://x.com/allornothing_np/status/2133109042197475571"
     },
     {
-      "phrase": "HOBA",
+      "phrase": "just launched",
       "mentions": 1,
-      "sample_post_url": "https://x.com/hobacoin/status/2133107501021192349"
-    },
-    {
-      "phrase": "contract address",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/hobacoin/status/2133107501021192349"
+      "sample_post_url": "https://x.com/allornothing_np/status/2133109042197475571"
     }
   ],
   "new_launches": [
+    {
+      "symbol": "SONNY",
+      "mint": "5Lb4LYNjtpzgagrcKR6vxvkMfwjs4wovt4XX8podpump",
+      "post_url": "https://x.com/h4lleng5f/status/2133108158054715401",
+      "author": "h4lleng5f",
+      "created_at": "2026-12-16T07:53:10Z"
+    },
+    {
+      "symbol": "ACHI",
+      "mint": "7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump",
+      "post_url": "https://x.com/Apex_Gms021/status/2133107612111847917",
+      "author": "Apex_Gms021",
+      "created_at": "2026-12-16T07:51:00Z"
+    },
     {
       "symbol": "NOBODY",
       "mint": "8Yj3i4QXjTjXk4981722rMurZb3B5DiddgKWp9FYpump",
@@ -287,25 +314,11 @@
       "created_at": "2026-12-16T07:50:55Z"
     },
     {
-      "symbol": "SIRIUS",
-      "mint": "BTCmcoKg6J767Bum7nXVDPLsWAZs3ZdYwTQr7YnXpump",
-      "post_url": "https://x.com/ZerkerTheGreek/status/2133107245114163386",
-      "author": "ZerkerTheGreek",
-      "created_at": "2026-12-16T07:49:33Z"
-    },
-    {
-      "symbol": "ACHI",
-      "mint": "7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump",
-      "post_url": "https://x.com/crypto_war05/status/2133106794037682356",
-      "author": "crypto_war05",
-      "created_at": "2026-12-16T07:47:45Z"
-    },
-    {
-      "symbol": null,
-      "mint": "5Lb4LYNjtpzgagrcKR6vxvkMfwjs4wovt4XX8podpump",
-      "post_url": "https://x.com/belemradio/status/2133106670687428750",
-      "author": "belemradio",
-      "created_at": "2026-12-16T07:47:16Z"
+      "symbol": "DMR",
+      "mint": "63hc4n3M1wjJCie9Ri1t78971Ky51uH3MBkr1dYBpump",
+      "post_url": "https://x.com/chengBNB/status/2133107520621486526",
+      "author": "chengBNB",
+      "created_at": "2026-12-16T07:50:38Z"
     }
   ]
 }
