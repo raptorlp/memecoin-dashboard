@@ -1,16 +1,72 @@
 {
-  "updated_at": "2026-12-17T02:39:47Z",
+  "updated_at": "2026-12-17T02:41:54Z",
   "window_minutes": 5,
   "tickers": [
+    {
+      "symbol": "BROKAGENC",
+      "mint": "7nMmCqmtjFqSZYroFUsAzUdkyvVCNyKqeCpUmASWpump",
+      "mentions": 2,
+      "mentions_prev": 0,
+      "velocity": 2.0,
+      "engagement": 1,
+      "first_seen_at": "2026-12-17T02:40:06Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Sol_Ficra/status/2133391760219091037",
+          "author": "Sol_Ficra",
+          "text": "$BROKAGENC — $22K MC 🚀📈 👀 Eyes on this one. 🔥 Don’t sleep on it. CA: 7nMmCqmtjFqSZYroFUsAzUdkyvVCNyKqeCpUmASWpump #Solana #CryptoAlpha #Memecoin #Degen #bbvpicks4 https://t.co/jwvCikUjGW",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-17T02:40:06Z"
+        },
+        {
+          "url": "https://x.com/Sol_Ficra/status/2133391922639028522",
+          "author": "Sol_Ficra",
+          "text": "$22K → $139K MC = 6.32x 🚀 My $BROKAGENC call. Called early. Momentum followed. 🔥 Keep watching — the next move could be bigger. 👀 CA: 7nMmCqmtjFqSZYroFUsAzUdkyvVCNyKqeCpUmASWpump #Solana #SolanaMemec…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-17T02:40:45Z"
+        }
+      ]
+    },
+    {
+      "symbol": "ASSTRA",
+      "mint": "9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump",
+      "mentions": 2,
+      "mentions_prev": 0,
+      "velocity": 2.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-17T02:40:08Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/memelordx_/status/2133392143121015091",
+          "author": "memelordx_",
+          "text": "$13K → $266K MC on $ASSTRA 🚀🔥 20.46X GAIN! 📈💰 Called early. Another one delivering serious gains! 👀 CA: 9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump #Solana #Memecoin #Degen #CryptoGems https://t.co/…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-17T02:41:38Z"
+        },
+        {
+          "url": "https://x.com/memelordx_/status/2133391766367924678",
+          "author": "memelordx_",
+          "text": "$ASSTRA called early at $13K MC 🚀📈 Early entry spotted. Let’s see what this one does! 👀🔥 CA: 9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump #Solana #Memecoin #Degen #CryptoGems https://t.co/ZPXWcKqD1V",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-17T02:40:08Z"
+        }
+      ]
+    },
     {
       "symbol": "ANNA",
       "mint": "BAyzxtgJV82un3DLaWMUC9vwinpt5xofCbiEaij9pump",
       "mentions": 2,
-      "mentions_prev": 0,
-      "velocity": 2.0,
+      "mentions_prev": 2,
+      "velocity": 1.0,
       "engagement": 2,
       "first_seen_at": "2026-12-17T02:35:25Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/Sol_Ficra/status/2133390820095242350",
@@ -34,11 +90,11 @@
       "symbol": "WIKI",
       "mint": "9iQZQDw18QHTMfYnYWyKJQJbbioYmNJkDhj1Zv9W2Qop",
       "mentions": 2,
-      "mentions_prev": 0,
-      "velocity": 2.0,
+      "mentions_prev": 2,
+      "velocity": 1.0,
       "engagement": 2,
       "first_seen_at": "2026-12-17T02:35:15Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/milesmorales12/status/2133390537671794702",
@@ -62,11 +118,11 @@
       "symbol": "BLANDA",
       "mint": "7TQR99HRSvHBV5eqW57AMFjmtEch28bxuzuKAcasQo5c",
       "mentions": 2,
-      "mentions_prev": 0,
-      "velocity": 2.0,
+      "mentions_prev": 2,
+      "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-17T02:35:00Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/1000XEARLYGEMS/status/2133390778890068129",
@@ -87,42 +143,34 @@
       ]
     },
     {
-      "symbol": "BI",
-      "mint": "EcuqMJ3d56KhArgYaFt8XmacEgV7Hg8jQyHgDEPWpump",
-      "mentions": 2,
-      "mentions_prev": 0,
-      "velocity": 2.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-17T02:33:29Z",
-      "is_new": true,
+      "symbol": "PNUT",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 1,
+      "velocity": 1.0,
+      "engagement": 4,
+      "first_seen_at": "2026-12-17T02:38:53Z",
+      "is_new": false,
       "sample_posts": [
         {
-          "url": "https://x.com/memelordx_/status/2133390338081378630",
-          "author": "memelordx_",
-          "text": "$12K → $145K MC on $BI 🚀🔥 12.08X GAIN! 📈💰 Another early call delivering! Still watching. 👀 CA: EcuqMJ3d56KhArgYaFt8XmacEgV7Hg8jQyHgDEPWpump #Solana #Memecoin #Degen #CryptoGems https://t.co/FGGVoVrYz…",
-          "likes": 0,
+          "url": "https://x.com/bachkhoabnb/status/2133391450851397680",
+          "author": "bachkhoabnb",
+          "text": "Mỗi ngày 1 câu chuyện hài.. #Binance lại bị chửi tiếp kìa anh em :v Mấy nay cả cộng đồng đang bàn tán sôi nổi về việc $PNUT - memecoin bị delist.. kết thúc cho kỷ nguyên cho 1 meme đã từng đạt MC 2.5…",
+          "likes": 4,
           "reposts": 0,
-          "created_at": "2026-12-17T02:34:27Z"
-        },
-        {
-          "url": "https://x.com/memelordx_/status/2133390093922537696",
-          "author": "memelordx_",
-          "text": "$BI called early at $12K MC 🚀📈 Eyes on this one. Let’s see how far it goes! 👀🔥 CA: EcuqMJ3d56KhArgYaFt8XmacEgV7Hg8jQyHgDEPWpump #Solana #Memecoin #Degen #CryptoGems https://t.co/mCnahG9yyW",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-17T02:33:29Z"
+          "created_at": "2026-12-17T02:38:53Z"
         }
       ]
     },
     {
       "symbol": "FACTORY",
-      "mint": null,
+      "mint": "CcdLz3y7uf87QbvvzDQN99Md6o2hvTNSjLUdhh3tmoon",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 2,
       "first_seen_at": "2026-12-17T02:38:15Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/milesmorales12/status/2133391295024681438",
@@ -136,13 +184,13 @@
     },
     {
       "symbol": "PROBATION",
-      "mint": null,
+      "mint": "37ed9XJCWoL7mqtkq5mKdvrABxiMdttnP8FakJrqpump",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 2,
       "first_seen_at": "2026-12-17T02:37:07Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/milesmorales12/status/2133391008604078245",
@@ -155,74 +203,14 @@
       ]
     },
     {
-      "symbol": "MMGA",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 2,
-      "first_seen_at": "2026-12-17T02:34:20Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/milesmorales12/status/2133390307232547184",
-          "author": "milesmorales12",
-          "text": "💎🔥 FRESH LOW-CAP DISCOVERY — $MMGA! Now at just $1.5K MC! 👀 A tiny Solana project making its way onto the radar. What’s your take? Join my VIP Telegram for more early discoveries. Link in bio! 🚀 #MMG…",
-          "likes": 1,
-          "reposts": 1,
-          "created_at": "2026-12-17T02:34:20Z"
-        }
-      ]
-    },
-    {
-      "symbol": "MCU",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 2,
-      "first_seen_at": "2026-12-17T02:33:03Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/milesmorales12/status/2133389982735982995",
-          "author": "milesmorales12",
-          "text": "🚀🔥 $MCU JUST HIT $3.40B MC! The momentum is drawing serious attention! 👀 What do you think is next for $MCU? Join my VIP Telegram for more market updates and early discoveries. Link in bio! #MCU #Sol…",
-          "likes": 1,
-          "reposts": 1,
-          "created_at": "2026-12-17T02:33:03Z"
-        }
-      ]
-    },
-    {
-      "symbol": "PNUT",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 1,
-      "first_seen_at": "2026-12-17T02:38:53Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/bachkhoabnb/status/2133391450851397680",
-          "author": "bachkhoabnb",
-          "text": "Mỗi ngày 1 câu chuyện hài.. #Binance lại bị chửi tiếp kìa anh em :v Mấy nay cả cộng đồng đang bàn tán sôi nổi về việc $PNUT - memecoin bị delist.. kết thúc cho kỷ nguyên cho 1 meme đã từng đạt MC 2.5…",
-          "likes": 1,
-          "reposts": 0,
-          "created_at": "2026-12-17T02:38:53Z"
-        }
-      ]
-    },
-    {
       "symbol": "MAX",
       "mint": "6bkSS9C75PdtQcdtb68o1nNBFcTT86gqUwpF7DpNpump",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-17T02:39:18Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/1000XEARLYGEMS/status/2133391558745428042",
@@ -238,11 +226,11 @@
       "symbol": "BEANIE",
       "mint": "jHT5o1s9yMBgjfeGEUAsVxfmLDN6YBKtTL5eMJCpump",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-17T02:38:59Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/coin_master80i/status/2133391477124239467",
@@ -258,11 +246,11 @@
       "symbol": "ANTHROPIG",
       "mint": "EosYjDWQHJzA2C51gxPCasWikezu1MEcZBiPexfYpump",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-17T02:38:25Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/1000XEARLYGEMS/status/2133391335772025223",
@@ -278,11 +266,11 @@
       "symbol": "HUGO",
       "mint": "41bntJSiQ8Zd2KHi6hdJ5ApT9X4uULu51G3Eh1sJpump",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-17T02:37:33Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/1000XEARLYGEMS/status/2133391115868926256",
@@ -295,74 +283,14 @@
       ]
     },
     {
-      "symbol": "ANTHROPUG",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-17T02:34:36Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/COSBYOFCRYPTO/status/2133390376543166955",
-          "author": "COSBYOFCRYPTO",
-          "text": "If you missed $Anthropug from $3.2k Mcap to $136k Mcap, don’t blame me. We made a clean 42.6x profit It was dropped early on my TG. X saw it late — as usual. 📩 DM now ✅ Follow and don’t miss the next…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-17T02:34:36Z"
-        }
-      ]
-    },
-    {
-      "symbol": "LOWBAT",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-17T02:33:34Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/1LOWBAT/status/2133390116014239924",
-          "author": "1LOWBAT",
-          "text": "🔋 INTRODUCING $LOWBAT. 1% battery. 100% still going. We’ve all been there. Barely surviving, running on empty, but refusing to shut down. The battery is dying. The movement isn’t. Welcome to LOWBAT.…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-17T02:33:34Z"
-        }
-      ]
-    },
-    {
-      "symbol": "QROK",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-17T02:33:24Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/PeepRadars/status/2133390073370431594",
-          "author": "PeepRadars",
-          "text": "🟢 $QROK ·pump — QROK : Quantum Backrooms 💰 5 smart wallets just bought · Solana 🐬 Smart Degen · +$11K 30d 🐬 Smart Degen · +$7K 30d 🐬 Arbitrager · +$6K 30d +2 more 📊 MCap $9K · Price $8.60e-6 📈 24h +1…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-17T02:33:24Z"
-        }
-      ]
-    },
-    {
       "symbol": "ORDINANCE",
       "mint": null,
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-17T02:39:25Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/SolanaMemesScan/status/2133391588344906218",
@@ -373,38 +301,33 @@
           "created_at": "2026-12-17T02:39:25Z"
         }
       ]
-    },
-    {
-      "symbol": "BERRY",
-      "mint": "Aun8RNDsyPxMXmNo6BzLfsh33SPPco1jR66zPyP6pump",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-17T02:34:21Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/BscKOLScanner/status/2133390311510638888",
-          "author": "BscKOLScanner",
-          "text": "🚨 CTO SIGNAL 🟢 LAUNCHING Token: Everything is Berry Ticker: $BERRY Route: Pump Fun → pump ATH MC: $17.3K Liq: $8.1K Holders: 192 CTO: ✅ DEX Updated: ✅ Burn: 100% CA: Aun8RNDsyPxMXmNo6BzLfsh33SPPco1jR…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-17T02:34:21Z"
-        }
-      ]
     }
   ],
   "topics": [
     {
+      "phrase": "Degen",
+      "mentions": 4,
+      "sample_post_url": "https://x.com/memelordx_/status/2133392143121015091"
+    },
+    {
       "phrase": "CryptoCommunity",
-      "mentions": 6,
+      "mentions": 4,
       "sample_post_url": "https://x.com/milesmorales12/status/2133391295024681438"
     },
     {
       "phrase": "GoViral",
-      "mentions": 6,
+      "mentions": 4,
       "sample_post_url": "https://x.com/milesmorales12/status/2133391295024681438"
+    },
+    {
+      "phrase": "pumpfun",
+      "mentions": 3,
+      "sample_post_url": "https://x.com/LyHourKhm/status/2133391679289975052"
+    },
+    {
+      "phrase": "CryptoAlpha",
+      "mentions": 3,
+      "sample_post_url": "https://x.com/Sol_Ficra/status/2133391760219091037"
     },
     {
       "phrase": "BBVIPKS5",
@@ -412,34 +335,29 @@
       "sample_post_url": "https://x.com/1000XEARLYGEMS/status/2133391558745428042"
     },
     {
-      "phrase": "Degen",
-      "mentions": 3,
-      "sample_post_url": "https://x.com/Sol_Ficra/status/2133390580013223943"
-    },
-    {
       "phrase": "Binance",
       "mentions": 2,
       "sample_post_url": "https://x.com/bachkhoabnb/status/2133391450851397680"
     },
     {
-      "phrase": "CryptoAlpha",
+      "phrase": "CryptoGems",
       "mentions": 2,
-      "sample_post_url": "https://x.com/coin_master80i/status/2133391477124239467"
+      "sample_post_url": "https://x.com/memelordx_/status/2133392143121015091"
+    },
+    {
+      "phrase": "SolanaMemecoins",
+      "mentions": 2,
+      "sample_post_url": "https://x.com/Sol_Ficra/status/2133391922639028522"
+    },
+    {
+      "phrase": "bbvpicks4",
+      "mentions": 2,
+      "sample_post_url": "https://x.com/Sol_Ficra/status/2133391760219091037"
     },
     {
       "phrase": "WIKI",
       "mentions": 2,
       "sample_post_url": "https://x.com/milesmorales12/status/2133390677753127163"
-    },
-    {
-      "phrase": "CryptoGems",
-      "mentions": 2,
-      "sample_post_url": "https://x.com/memelordx_/status/2133390338081378630"
-    },
-    {
-      "phrase": "pumpfun",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/bachkhoabnb/status/2133391450851397680"
     },
     {
       "phrase": "FACTORY",
@@ -450,49 +368,37 @@
       "phrase": "PROBATION",
       "mentions": 1,
       "sample_post_url": "https://x.com/milesmorales12/status/2133391008604078245"
-    },
-    {
-      "phrase": "SolanaMemecoins",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/Sol_Ficra/status/2133390820095242350"
-    },
-    {
-      "phrase": "bbvpicks4",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/Sol_Ficra/status/2133390580013223943"
-    },
-    {
-      "phrase": "Altcoins",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/COSBYOFCRYPTO/status/2133390376543166955"
-    },
-    {
-      "phrase": "CryptoTrading",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/COSBYOFCRYPTO/status/2133390376543166955"
-    },
-    {
-      "phrase": "bbvipks4",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/COSBYOFCRYPTO/status/2133390376543166955"
-    },
-    {
-      "phrase": "MMGA",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/milesmorales12/status/2133390307232547184"
-    },
-    {
-      "phrase": "LOWBAT",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/1LOWBAT/status/2133390116014239924"
-    },
-    {
-      "phrase": "MCU",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/milesmorales12/status/2133389982735982995"
     }
   ],
   "new_launches": [
+    {
+      "symbol": null,
+      "mint": "UKE9Bxiqu8uGJMghBmhpHQHAQjZLw5f4viRYDoepump",
+      "post_url": "https://x.com/hoodtoshi/status/2133392044437504400",
+      "author": "hoodtoshi",
+      "created_at": "2026-12-17T02:41:14Z"
+    },
+    {
+      "symbol": null,
+      "mint": "BTMoS9bQfNitPpZQkBrLW4Njd4G3GW7ESZyA7cxnETCH",
+      "post_url": "https://x.com/SolanaTren59241/status/2133391805207183649",
+      "author": "SolanaTren59241",
+      "created_at": "2026-12-17T02:40:17Z"
+    },
+    {
+      "symbol": "ASSTRA",
+      "mint": "9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump",
+      "post_url": "https://x.com/memelordx_/status/2133391766367924678",
+      "author": "memelordx_",
+      "created_at": "2026-12-17T02:40:08Z"
+    },
+    {
+      "symbol": "BROKAGENC",
+      "mint": "7nMmCqmtjFqSZYroFUsAzUdkyvVCNyKqeCpUmASWpump",
+      "post_url": "https://x.com/Sol_Ficra/status/2133391760219091037",
+      "author": "Sol_Ficra",
+      "created_at": "2026-12-17T02:40:06Z"
+    },
     {
       "symbol": "MAX",
       "mint": "6bkSS9C75PdtQcdtb68o1nNBFcTT86gqUwpF7DpNpump",
@@ -522,25 +428,18 @@
       "created_at": "2026-12-17T02:37:33Z"
     },
     {
+      "symbol": "PROBATION",
+      "mint": "37ed9XJCWoL7mqtkq5mKdvrABxiMdttnP8FakJrqpump",
+      "post_url": "https://x.com/milesmorales12/status/2133391008604078245",
+      "author": "milesmorales12",
+      "created_at": "2026-12-17T02:37:07Z"
+    },
+    {
       "symbol": "ANNA",
       "mint": "BAyzxtgJV82un3DLaWMUC9vwinpt5xofCbiEaij9pump",
       "post_url": "https://x.com/Sol_Ficra/status/2133390580013223943",
       "author": "Sol_Ficra",
       "created_at": "2026-12-17T02:35:25Z"
-    },
-    {
-      "symbol": "BERRY",
-      "mint": "Aun8RNDsyPxMXmNo6BzLfsh33SPPco1jR66zPyP6pump",
-      "post_url": "https://x.com/BscKOLScanner/status/2133390311510638888",
-      "author": "BscKOLScanner",
-      "created_at": "2026-12-17T02:34:21Z"
-    },
-    {
-      "symbol": "BI",
-      "mint": "EcuqMJ3d56KhArgYaFt8XmacEgV7Hg8jQyHgDEPWpump",
-      "post_url": "https://x.com/memelordx_/status/2133390093922537696",
-      "author": "memelordx_",
-      "created_at": "2026-12-17T02:33:29Z"
     }
   ]
 }
