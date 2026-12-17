@@ -1,7 +1,207 @@
 {
-  "updated_at": "2026-12-17T04:12:20Z",
+  "updated_at": "2026-12-17T04:19:44Z",
   "window_minutes": 5,
-  "tickers": [],
-  "topics": [],
-  "new_launches": []
+  "tickers": [
+    {
+      "symbol": "PQC",
+      "mint": "4ABYVsSbLq7gHLVo7xtDnqF9HG2bXFYPELytMCzbpump",
+      "mentions": 6,
+      "mentions_prev": 0,
+      "velocity": 6.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-17T04:15:25Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/h4lleng5f/status/2133416504091619558",
+          "author": "h4lleng5f",
+          "text": "🔥 $PQC JUST HIT ANOTHER BIG MILESTONE! From $6K to an impressive $621K MC! 📈 This Solana gem has come a long way, and the growing momentum is turning heads. What a journey so far! 👀 Don't miss out on…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-17T04:18:26Z"
+        },
+        {
+          "url": "https://x.com/h4lleng5f/status/2133416385371914579",
+          "author": "h4lleng5f",
+          "text": "🚀 $PQC KEEPS RAISING THE BAR! A new milestone at $421K MC, climbing all the way from $6K! 🔥 That's a huge change in market activity, and this run has certainly caught attention. Eyes on the next move…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-17T04:17:57Z"
+        },
+        {
+          "url": "https://x.com/h4lleng5f/status/2133416255356883079",
+          "author": "h4lleng5f",
+          "text": "🚨 $PQC IS MAKING AN IMPRESSION! Now sitting at $299K MC, up from its initial $6K! 📈 That's a major milestone for this Solana micro-cap. The attention is building, and the journey continues! 🔥 Stay co…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-17T04:17:26Z"
+        }
+      ]
+    },
+    {
+      "symbol": "PRINTED",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 1,
+      "first_seen_at": "2026-12-17T04:15:14Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/useprinted/status/2133415700807197094",
+          "author": "useprinted",
+          "text": "every ai model printed on solana burns $PRINTED more ai agents launched, less supply. https://t.co/PqiESZxA3q https://t.co/gNvtFNDDDF",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-17T04:15:14Z"
+        }
+      ]
+    },
+    {
+      "symbol": "SNOWMOON",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-17T04:19:12Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/popmemecoin/status/2133416698208456995",
+          "author": "popmemecoin",
+          "text": "🚨 Trending DEX Twitter Alpha Alert! $SNOWMOON (@snowmoonspace) is surging on Ethereum with strong social momentum! CA: 0x1e20268f51410253A807d4d637eEcaAc02e278B6 📈 24h Change: +5176.0% | Market Cap:…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-17T04:19:12Z"
+        }
+      ]
+    },
+    {
+      "symbol": "AGEN",
+      "mint": "7cwo7LoeYjFbckRZzem2VykmPUQQUFv7MFLN2jKdpump",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-17T04:16:40Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Bruna_meme0/status/2133416062448226430",
+          "author": "Bruna_meme0",
+          "text": "$Agen 📊 $22K → $313K MC 🔥 14.2X move! 🚀💎 Sharp entries Smart execution 🎯 Discipline over hype 🚨 Early TG alerts DM for access! 🤝 7cwo7LoeYjFbckRZzem2VykmPUQQUFv7MFLN2jKdpump #PumpFun #Solana #Crypto…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-17T04:16:40Z"
+        }
+      ]
+    }
+  ],
+  "topics": [
+    {
+      "phrase": "PQC",
+      "mentions": 6,
+      "sample_post_url": "https://x.com/h4lleng5f/status/2133416504091619558"
+    },
+    {
+      "phrase": "CryptoCommunity",
+      "mentions": 5,
+      "sample_post_url": "https://x.com/lastcandycanee/status/2133415788379770989"
+    },
+    {
+      "phrase": "CryptoGems",
+      "mentions": 5,
+      "sample_post_url": "https://x.com/h4lleng5f/status/2133416504091619558"
+    },
+    {
+      "phrase": "SolanaTrending",
+      "mentions": 3,
+      "sample_post_url": "https://x.com/h4lleng5f/status/2133416504091619558"
+    },
+    {
+      "phrase": "pumpfun",
+      "mentions": 2,
+      "sample_post_url": "https://x.com/lastcandycanee/status/2133415788379770989"
+    },
+    {
+      "phrase": "LYN",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/lastcandycanee/status/2133415788379770989"
+    },
+    {
+      "phrase": "CryptoTwitter",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/lastcandycanee/status/2133415788379770989"
+    },
+    {
+      "phrase": "DexScreener",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/popmemecoin/status/2133416698208456995"
+    },
+    {
+      "phrase": "TwitterAlpha",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/popmemecoin/status/2133416698208456995"
+    },
+    {
+      "phrase": "InsidePredict",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/popmemecoin/status/2133416698208456995"
+    },
+    {
+      "phrase": "SolanaGems",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/h4lleng5f/status/2133416385371914579"
+    },
+    {
+      "phrase": "MemeCoinCommunity",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/h4lleng5f/status/2133416255356883079"
+    },
+    {
+      "phrase": "LowCaps",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/Bruna_meme0/status/2133416062448226430"
+    },
+    {
+      "phrase": "bbvipks5",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/Bruna_meme0/status/2133416062448226430"
+    },
+    {
+      "phrase": "SolanaAlpha",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/h4lleng5f/status/2133415962346967282"
+    },
+    {
+      "phrase": "SolanaCommunity",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/h4lleng5f/status/2133415747862876545"
+    }
+  ],
+  "new_launches": [
+    {
+      "symbol": "AGEN",
+      "mint": "7cwo7LoeYjFbckRZzem2VykmPUQQUFv7MFLN2jKdpump",
+      "post_url": "https://x.com/Bruna_meme0/status/2133416062448226430",
+      "author": "Bruna_meme0",
+      "created_at": "2026-12-17T04:16:40Z"
+    },
+    {
+      "symbol": null,
+      "mint": "3hFEAFfPBgquhPcuQYJWufENYg9pjMDvgEEsv4jxpump",
+      "post_url": "https://x.com/lastcandycanee/status/2133415788379770989",
+      "author": "lastcandycanee",
+      "created_at": "2026-12-17T04:15:35Z"
+    },
+    {
+      "symbol": "PQC",
+      "mint": "4ABYVsSbLq7gHLVo7xtDnqF9HG2bXFYPELytMCzbpump",
+      "post_url": "https://x.com/h4lleng5f/status/2133415747862876545",
+      "author": "h4lleng5f",
+      "created_at": "2026-12-17T04:15:25Z"
+    }
+  ]
 }
