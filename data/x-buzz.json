@@ -1,16 +1,80 @@
 {
-  "updated_at": "2026-12-17T07:15:35Z",
+  "updated_at": "2026-12-17T07:18:58Z",
   "window_minutes": 5,
   "tickers": [
+    {
+      "symbol": "MEME",
+      "mint": "CvzicAdRXQwkDuwbW2VtMztUYYU93be3JLbMeNVpump",
+      "mentions": 3,
+      "mentions_prev": 0,
+      "velocity": 3.0,
+      "engagement": 1,
+      "first_seen_at": "2026-12-17T07:18:06Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/ACryend/status/2133461718630281416",
+          "author": "ACryend",
+          "text": "$meme CvzicAdRXQwkDuwbW2VtMztUYYU93be3JLbMeNVpump #Solana #SolanaMemecoins #Memecoin #fomo https://t.co/WdyuErSWji",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-17T07:18:06Z"
+        },
+        {
+          "url": "https://x.com/ACryend/status/2133461872494203132",
+          "author": "ACryend",
+          "text": "22x from my call $meme Early TG gems🍀💎🍀💎🍀 CvzicAdRXQwkDuwbW2VtMztUYYU93be3JLbMeNVpump #Solana #SolanaMemecoins #Memecoin #fomo https://t.co/CFmDzvAKVP https://t.co/AiI0Opyvfh",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-17T07:18:42Z"
+        },
+        {
+          "url": "https://x.com/ACryend/status/2133461832778019195",
+          "author": "ACryend",
+          "text": "19x from my call $meme Early TG gems🍀💎🍀💎🍀 CvzicAdRXQwkDuwbW2VtMztUYYU93be3JLbMeNVpump #Solana #SolanaMemecoins #Memecoin #fomo https://t.co/912ADh53fp https://t.co/AiI0OpxXpJ",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-17T07:18:33Z"
+        }
+      ]
+    },
+    {
+      "symbol": "ANTHROPIC",
+      "mint": null,
+      "mentions": 2,
+      "mentions_prev": 0,
+      "velocity": 2.0,
+      "engagement": 2,
+      "first_seen_at": "2026-12-17T07:17:36Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/ACryend/status/2133461656697270642",
+          "author": "ACryend",
+          "text": "14x on $Anthropic 2s97sGiqH7dao4XjS6ZR1MA6kfBV9B1sdE7QfL836Zrx #Solana #SolanaMemecoins #Memecoin #fomo https://t.co/5t6PSpmOMW https://t.co/8SGGoAp9iM",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-17T07:17:51Z"
+        },
+        {
+          "url": "https://x.com/ACryend/status/2133461594948710882",
+          "author": "ACryend",
+          "text": "$Anthropic 2s97sGiqH7dao4XjS6ZR1MA6kfBV9B1sdE7QfL836Zrx #Solana #SolanaMemecoins #Memecoin #fomo https://t.co/WfEwMRvxao",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-17T07:17:36Z"
+        }
+      ]
+    },
     {
       "symbol": "PQC",
       "mint": "4ABYVsSbLq7gHLVo7xtDnqF9HG2bXFYPELytMCzbpump",
       "mentions": 5,
-      "mentions_prev": 0,
-      "velocity": 5.0,
+      "mentions_prev": 5,
+      "velocity": 1.0,
       "engagement": 5,
       "first_seen_at": "2026-12-17T07:12:27Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/MuskEraAlpnpw/status/2133460623098892651",
@@ -39,114 +103,14 @@
       ]
     },
     {
-      "symbol": "RIKO",
-      "mint": "BqLeFhWuXEdnrwNzo7sKUoFvyiU5Uaq3QqyFAPzPpump",
-      "mentions": 4,
-      "mentions_prev": 0,
-      "velocity": 4.0,
-      "engagement": 4,
-      "first_seen_at": "2026-12-17T07:11:03Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/MuskEraAlpnpw/status/2133460237630029884",
-          "author": "MuskEraAlpnpw",
-          "text": "7x from my call $RIKO BqLeFhWuXEdnrwNzo7sKUoFvyiU5Uaq3QqyFAPzPpump #Solana #SolanaMemecoins #Memecoin #fomo https://t.co/kLRJIC2Koa https://t.co/pWf9AcLP1L",
-          "likes": 1,
-          "reposts": 0,
-          "created_at": "2026-12-17T07:12:13Z"
-        },
-        {
-          "url": "https://x.com/MuskEraAlpnpw/status/2133460173058437451",
-          "author": "MuskEraAlpnpw",
-          "text": "6x from my call $RIKO BqLeFhWuXEdnrwNzo7sKUoFvyiU5Uaq3QqyFAPzPpump #Solana #SolanaMemecoins #Memecoin #fomo https://t.co/OhMmyvquP7 https://t.co/pWf9AcLhcd",
-          "likes": 1,
-          "reposts": 0,
-          "created_at": "2026-12-17T07:11:57Z"
-        },
-        {
-          "url": "https://x.com/MuskEraAlpnpw/status/2133460092649390388",
-          "author": "MuskEraAlpnpw",
-          "text": "5x from my call $RIKO BqLeFhWuXEdnrwNzo7sKUoFvyiU5Uaq3QqyFAPzPpump #Solana #SolanaMemecoins #Memecoin #fomo https://t.co/lxMuV7Ew7o https://t.co/pWf9AcLhcd",
-          "likes": 1,
-          "reposts": 0,
-          "created_at": "2026-12-17T07:11:38Z"
-        }
-      ]
-    },
-    {
-      "symbol": "BROKEBTC",
-      "mint": "FipaxjcrHW4JAXmVua6coN8F9qfNsTCBDoGNRTCepump",
-      "mentions": 2,
-      "mentions_prev": 0,
-      "velocity": 2.0,
-      "engagement": 2,
-      "first_seen_at": "2026-12-17T07:09:51Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/MuskEraAlpnpw/status/2133459888743309410",
-          "author": "MuskEraAlpnpw",
-          "text": "350x on $BROKEBTC FipaxjcrHW4JAXmVua6coN8F9qfNsTCBDoGNRTCepump #Solana #SolanaMemecoins #Memecoin #fomo https://t.co/HWE3pP4lec https://t.co/Zp18aOz2WH",
-          "likes": 1,
-          "reposts": 0,
-          "created_at": "2026-12-17T07:10:49Z"
-        },
-        {
-          "url": "https://x.com/MuskEraAlpnpw/status/2133459644387348873",
-          "author": "MuskEraAlpnpw",
-          "text": "300x on $BROKEBTC FipaxjcrHW4JAXmVua6coN8F9qfNsTCBDoGNRTCepump #Solana #SolanaMemecoins #Memecoin #fomo https://t.co/6W5zff2KY3 https://t.co/Zp18aOz2WH",
-          "likes": 1,
-          "reposts": 0,
-          "created_at": "2026-12-17T07:09:51Z"
-        }
-      ]
-    },
-    {
-      "symbol": "IU",
-      "mint": null,
-      "mentions": 6,
-      "mentions_prev": 4,
-      "velocity": 1.5,
-      "engagement": 0,
-      "first_seen_at": "2026-12-17T06:55:21Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/solCallermike_/status/2133460831903821934",
-          "author": "solCallermike_",
-          "text": "244X up on my call $IU Jieun #Solana #SolanaMemecoins #Memecoin #fomo https://t.co/GoW2HpxHul https://t.co/r3zUjKwmwF",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-17T07:14:34Z"
-        },
-        {
-          "url": "https://x.com/solCallermike_/status/2133460711216976275",
-          "author": "solCallermike_",
-          "text": "222X up on my call $IU Jieun #Solana #SolanaMemecoins #Memecoin #fomo https://t.co/DW7lxfCjCs https://t.co/r3zUjKwmwF",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-17T07:14:05Z"
-        },
-        {
-          "url": "https://x.com/solCallermike_/status/2133460421906510148",
-          "author": "solCallermike_",
-          "text": "211X up on my call $IU Jieun #Solana #SolanaMemecoins #Memecoin #fomo https://t.co/cbKk21orG1 https://t.co/r3zUjKwmwF",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-17T07:12:57Z"
-        }
-      ]
-    },
-    {
       "symbol": "PUNCH",
       "mint": null,
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 1,
       "first_seen_at": "2026-12-17T07:13:08Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/VoiceOfTheNut/status/2133460469931270145",
@@ -159,22 +123,22 @@
       ]
     },
     {
-      "symbol": "FST",
-      "mint": "DggLL6qnzTXArrugtB7x72KEa8tR2a9mdz7cjRdEGisP",
+      "symbol": "LOOT",
+      "mint": "E5zTAfCtH1LADYc8DRPADcdtEByZhka9nHCVCjXjpump",
       "mentions": 1,
       "mentions_prev": 0,
       "velocity": 1.0,
-      "engagement": 1,
-      "first_seen_at": "2026-12-17T07:10:11Z",
+      "engagement": 0,
+      "first_seen_at": "2026-12-17T07:18:22Z",
       "is_new": true,
       "sample_posts": [
         {
-          "url": "https://x.com/DeFiFemmeX/status/2133459728969642424",
-          "author": "DeFiFemmeX",
-          "text": "$𝗙𝗦𝗧: 𝗔 𝗩𝗜𝗦𝗜𝗢𝗡 𝗧𝗛𝗔𝗧 𝗚𝗢𝗘𝗦 𝗕𝗘𝗬𝗢𝗡𝗗 𝗠𝗘𝗠𝗘𝗖𝗢𝗜𝗡 𝗦𝗣𝗘𝗖𝗨𝗟𝗔𝗧𝗜𝗢𝗡 One thing that makes @FrancoStancoFst interesting is its approach to building an ecosystem around intellectual property. The vision follows a simp…",
-          "likes": 1,
+          "url": "https://x.com/CoinBullRun1/status/2133461785793474738",
+          "author": "CoinBullRun1",
+          "text": "$LOOT is skyrocketing 🚀🚀 printing massive profits on my alpha telegram group 🚀📈🏆💥 Had you joined my TG group, your copy trading would have the same profits I currently have. 💎 Ca: E5zTAfCtH1LADYc8DRP…",
+          "likes": 0,
           "reposts": 0,
-          "created_at": "2026-12-17T07:10:11Z"
+          "created_at": "2026-12-17T07:18:22Z"
         }
       ]
     },
@@ -182,11 +146,11 @@
       "symbol": "FP",
       "mint": "3d1R4wng9AF1Aa4DVmL4PipqFsdrg6JZ3it2TwWHpump",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-17T07:13:11Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/platotek/status/2133460482476458242",
@@ -195,6 +159,46 @@
           "likes": 0,
           "reposts": 0,
           "created_at": "2026-12-17T07:13:11Z"
+        }
+      ]
+    },
+    {
+      "symbol": "CRAZY",
+      "mint": "HmjrTGcHRDYgx1oxeys7JvmLAfbocvSCrXdZTXRKpump",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-17T07:15:57Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Eternal_HeroS/status/2133461177019548100",
+          "author": "Eternal_HeroS",
+          "text": "$Crazy and $DonkMagic are riding the rocket together – full meme energy. Different chains. Same vision. Pure community vibes. 🔺 $Crazy | Avalanche X: @Crazy0x12 Telegram: https://t.co/3QsxS5irwN Cont…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-17T07:15:57Z"
+        }
+      ]
+    },
+    {
+      "symbol": "DONKMAGIC",
+      "mint": "HmjrTGcHRDYgx1oxeys7JvmLAfbocvSCrXdZTXRKpump",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-17T07:15:57Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Eternal_HeroS/status/2133461177019548100",
+          "author": "Eternal_HeroS",
+          "text": "$Crazy and $DonkMagic are riding the rocket together – full meme energy. Different chains. Same vision. Pure community vibes. 🔺 $Crazy | Avalanche X: @Crazy0x12 Telegram: https://t.co/3QsxS5irwN Cont…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-17T07:15:57Z"
         }
       ]
     },
@@ -219,42 +223,22 @@
       ]
     },
     {
-      "symbol": "PINO",
-      "mint": "6d9fD5SxvN4DAG4SHQD8pebm8TM6XeSbYezPDjdapump",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-17T07:10:55Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/Sol_b33y/status/2133459910461472944",
-          "author": "Sol_b33y",
-          "text": "Impressive 124x up on my call $PINO TG massively printing 🔥 Dm for entry🍀 6d9fD5SxvN4DAG4SHQD8pebm8TM6XeSbYezPDjdapump #solana #memecoin #memecoin1000x https://t.co/Dv7Y0s85JY https://t.co/jtsUNOH3C3",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-17T07:10:55Z"
-        }
-      ]
-    },
-    {
-      "symbol": "HERMES",
+      "symbol": "GRINCH",
       "mint": null,
       "mentions": 1,
       "mentions_prev": 0,
       "velocity": 1.0,
       "engagement": 0,
-      "first_seen_at": "2026-12-17T07:09:22Z",
+      "first_seen_at": "2026-12-17T07:18:16Z",
       "is_new": true,
       "sample_posts": [
         {
-          "url": "https://x.com/skyrooster303/status/2133459522962268655",
-          "author": "skyrooster303",
-          "text": "I did a deep on-chain dive on the $HERMES dev. I traced him from his original funding source, through every cross-chain hop, to the first block of launch. Here's what I found. The launch: - On Dec 6,…",
+          "url": "https://x.com/fomorich/status/2133461762615681352",
+          "author": "fomorich",
+          "text": "The Grinch didn’t steal Christmas. He just launched a coin. $GRINCH is live. You’re either on the naughty list… or early. Dropping at 3 am on @Pumpfun",
           "likes": 0,
           "reposts": 0,
-          "created_at": "2026-12-17T07:09:22Z"
+          "created_at": "2026-12-17T07:18:16Z"
         }
       ]
     },
@@ -262,11 +246,11 @@
       "symbol": "BULLTRON",
       "mint": null,
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-17T07:12:26Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/PumpBullTron/status/2133460293011624184",
@@ -277,28 +261,139 @@
           "created_at": "2026-12-17T07:12:26Z"
         }
       ]
+    },
+    {
+      "symbol": "IU",
+      "mint": "7eSWXSw6Re9tFsBUJ3tK3vniy9gDcsmbzgTfxA8zVsQQ",
+      "mentions": 5,
+      "mentions_prev": 6,
+      "velocity": 0.83,
+      "engagement": 0,
+      "first_seen_at": "2026-12-17T06:55:21Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/milesmorales12/status/2133461707599069435",
+          "author": "milesmorales12",
+          "text": "🔥 $IU JIEUM — $1.7M MC 🚀 $IU JIEUM is making serious moves and attracting fresh attention! 👀 The momentum is building. Who's keeping this one on their radar? 💎 DM me for more early calls! 📩 CA: 7eSWX…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-17T07:18:03Z"
+        },
+        {
+          "url": "https://x.com/solCallermike_/status/2133460831903821934",
+          "author": "solCallermike_",
+          "text": "244X up on my call $IU Jieun #Solana #SolanaMemecoins #Memecoin #fomo https://t.co/GoW2HpxHul https://t.co/r3zUjKwmwF",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-17T07:14:34Z"
+        },
+        {
+          "url": "https://x.com/solCallermike_/status/2133460711216976275",
+          "author": "solCallermike_",
+          "text": "222X up on my call $IU Jieun #Solana #SolanaMemecoins #Memecoin #fomo https://t.co/DW7lxfCjCs https://t.co/r3zUjKwmwF",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-17T07:14:05Z"
+        }
+      ]
+    },
+    {
+      "symbol": "RIKO",
+      "mint": "BqLeFhWuXEdnrwNzo7sKUoFvyiU5Uaq3QqyFAPzPpump",
+      "mentions": 1,
+      "mentions_prev": 4,
+      "velocity": 0.25,
+      "engagement": 1,
+      "first_seen_at": "2026-12-17T07:11:03Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/MuskEraAlpnpw/status/2133460237630029884",
+          "author": "MuskEraAlpnpw",
+          "text": "7x from my call $RIKO BqLeFhWuXEdnrwNzo7sKUoFvyiU5Uaq3QqyFAPzPpump #Solana #SolanaMemecoins #Memecoin #fomo https://t.co/kLRJIC2Koa https://t.co/pWf9AcLP1L",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-17T07:12:13Z"
+        }
+      ]
     }
   ],
   "topics": [
     {
       "phrase": "SolanaMemecoins",
-      "mentions": 17,
-      "sample_post_url": "https://x.com/solCallermike_/status/2133460831903821934"
+      "mentions": 15,
+      "sample_post_url": "https://x.com/ACryend/status/2133461872494203132"
     },
     {
       "phrase": "fomo",
-      "mentions": 17,
-      "sample_post_url": "https://x.com/solCallermike_/status/2133460831903821934"
+      "mentions": 15,
+      "sample_post_url": "https://x.com/ACryend/status/2133461872494203132"
     },
     {
       "phrase": "pumpfun",
-      "mentions": 7,
-      "sample_post_url": "https://x.com/themunchPF/status/2133460758629589458"
+      "mentions": 9,
+      "sample_post_url": "https://x.com/CoinBullRun1/status/2133461785793474738"
+    },
+    {
+      "phrase": "EarlyCalls",
+      "mentions": 4,
+      "sample_post_url": "https://x.com/milesmorales12/status/2133461707599069435"
+    },
+    {
+      "phrase": "CryptoViral",
+      "mentions": 4,
+      "sample_post_url": "https://x.com/milesmorales12/status/2133461707599069435"
+    },
+    {
+      "phrase": "Cryptocurrency",
+      "mentions": 4,
+      "sample_post_url": "https://x.com/milesmorales12/status/2133461707599069435"
+    },
+    {
+      "phrase": "CryptoTrading",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/CoinBullRun1/status/2133461785793474738"
+    },
+    {
+      "phrase": "bbvipks5",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/CoinBullRun1/status/2133461785793474738"
     },
     {
       "phrase": "contract address",
-      "mentions": 2,
+      "mentions": 1,
       "sample_post_url": "https://x.com/jaehnig01/status/2133460508355199233"
+    },
+    {
+      "phrase": "IUJIEUM",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/milesmorales12/status/2133461707599069435"
+    },
+    {
+      "phrase": "Degen",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/SOLANACHAD0009/status/2133461461876040048"
+    },
+    {
+      "phrase": "Crazy",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/Eternal_HeroS/status/2133461177019548100"
+    },
+    {
+      "phrase": "DonkMagic",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/Eternal_HeroS/status/2133461177019548100"
+    },
+    {
+      "phrase": "AVAX",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/Eternal_HeroS/status/2133461177019548100"
+    },
+    {
+      "phrase": "CryptoCommunity",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/Eternal_HeroS/status/2133461177019548100"
     },
     {
       "phrase": "TESLA",
@@ -306,49 +401,14 @@
       "sample_post_url": "https://x.com/milesmorales12/status/2133460753248075928"
     },
     {
-      "phrase": "EarlyCalls",
+      "phrase": "just launched",
       "mentions": 1,
-      "sample_post_url": "https://x.com/milesmorales12/status/2133460753248075928"
+      "sample_post_url": "https://x.com/fomorich/status/2133461762615681352"
     },
     {
-      "phrase": "CryptoViral",
+      "phrase": "fair launch",
       "mentions": 1,
-      "sample_post_url": "https://x.com/milesmorales12/status/2133460753248075928"
-    },
-    {
-      "phrase": "Cryptocurrency",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/milesmorales12/status/2133460753248075928"
-    },
-    {
-      "phrase": "memecoin1000x",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/Sol_b33y/status/2133459910461472944"
-    },
-    {
-      "phrase": "FrancoStanco",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/DeFiFemmeX/status/2133459728969642424"
-    },
-    {
-      "phrase": "FST",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/DeFiFemmeX/status/2133459728969642424"
-    },
-    {
-      "phrase": "FrancoLab",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/DeFiFemmeX/status/2133459728969642424"
-    },
-    {
-      "phrase": "Underdogs",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/DeFiFemmeX/status/2133459728969642424"
-    },
-    {
-      "phrase": "Base",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/DeFiFemmeX/status/2133459728969642424"
+      "sample_post_url": "https://x.com/CryptoNOwl/status/2133461201883656369"
     },
     {
       "phrase": "BullTron",
@@ -357,6 +417,34 @@
     }
   ],
   "new_launches": [
+    {
+      "symbol": "LOOT",
+      "mint": "E5zTAfCtH1LADYc8DRPADcdtEByZhka9nHCVCjXjpump",
+      "post_url": "https://x.com/CoinBullRun1/status/2133461785793474738",
+      "author": "CoinBullRun1",
+      "created_at": "2026-12-17T07:18:22Z"
+    },
+    {
+      "symbol": "MEME",
+      "mint": "CvzicAdRXQwkDuwbW2VtMztUYYU93be3JLbMeNVpump",
+      "post_url": "https://x.com/ACryend/status/2133461718630281416",
+      "author": "ACryend",
+      "created_at": "2026-12-17T07:18:06Z"
+    },
+    {
+      "symbol": null,
+      "mint": "GNLJSf6MVpwWovTUxiC8noBTFJCio537Wm4QaGuspump",
+      "post_url": "https://x.com/SOLANACHAD0009/status/2133461461876040048",
+      "author": "SOLANACHAD0009",
+      "created_at": "2026-12-17T07:17:04Z"
+    },
+    {
+      "symbol": "CRAZY",
+      "mint": "HmjrTGcHRDYgx1oxeys7JvmLAfbocvSCrXdZTXRKpump",
+      "post_url": "https://x.com/Eternal_HeroS/status/2133461177019548100",
+      "author": "Eternal_HeroS",
+      "created_at": "2026-12-17T07:15:57Z"
+    },
     {
       "symbol": "FP",
       "mint": "3d1R4wng9AF1Aa4DVmL4PipqFsdrg6JZ3it2TwWHpump",
@@ -374,23 +462,9 @@
     {
       "symbol": "RIKO",
       "mint": "BqLeFhWuXEdnrwNzo7sKUoFvyiU5Uaq3QqyFAPzPpump",
-      "post_url": "https://x.com/MuskEraAlpnpw/status/2133459944972107949",
+      "post_url": "https://x.com/MuskEraAlpnpw/status/2133460237630029884",
       "author": "MuskEraAlpnpw",
-      "created_at": "2026-12-17T07:11:03Z"
-    },
-    {
-      "symbol": "PINO",
-      "mint": "6d9fD5SxvN4DAG4SHQD8pebm8TM6XeSbYezPDjdapump",
-      "post_url": "https://x.com/Sol_b33y/status/2133459910461472944",
-      "author": "Sol_b33y",
-      "created_at": "2026-12-17T07:10:55Z"
-    },
-    {
-      "symbol": "BROKEBTC",
-      "mint": "FipaxjcrHW4JAXmVua6coN8F9qfNsTCBDoGNRTCepump",
-      "post_url": "https://x.com/MuskEraAlpnpw/status/2133459644387348873",
-      "author": "MuskEraAlpnpw",
-      "created_at": "2026-12-17T07:09:51Z"
+      "created_at": "2026-12-17T07:12:13Z"
     }
   ]
 }
