@@ -1,16 +1,112 @@
 {
-  "updated_at": "2026-12-17T01:45:31Z",
+  "updated_at": "2026-12-17T01:47:28Z",
   "window_minutes": 5,
   "tickers": [
     {
-      "symbol": "DOOMSDAY",
-      "mint": "2mnrQgUja3vQBpLRU6jV84Z6aRN3uSQp7BSWAWhzpump",
+      "symbol": "PUMP",
+      "mint": "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn",
+      "mentions": 2,
+      "mentions_prev": 1,
+      "velocity": 2.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-17T01:41:50Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/MergeSamura1/status/2133378255344267296",
+          "author": "MergeSamura1",
+          "text": "See what your $PUMP holding could mean for your estimated allocation 💥 Review your eligible token holdings and history to see an estimated $PUMP allocation. 👑 CA: pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-17T01:46:26Z"
+        },
+        {
+          "url": "https://x.com/MergeSamura1/status/2133377096097714554",
+          "author": "MergeSamura1",
+          "text": "Your $PUMP holdings could count — check your allocation! 🌕 CA: pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn #PUMP #BullRun #PumpFun Review your $PUMP allocation: https://t.co/xMNV7QAZ8f",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-17T01:41:50Z"
+        }
+      ]
+    },
+    {
+      "symbol": "AGENTWO",
+      "mint": null,
+      "mentions": 2,
+      "mentions_prev": 1,
+      "velocity": 2.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-17T01:37:33Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/21Huncho_sol/status/2133378186318626894",
+          "author": "21Huncho_sol",
+          "text": "$agentwo is printing nicely on my Alpha TG Big congrats to Team Alpha #Solana #memecoin #CryptoTrading https://t.co/RioKvcNb1V https://t.co/YL9fWqjKfM",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-17T01:46:10Z"
+        },
+        {
+          "url": "https://x.com/21Huncho_sol/status/2133377980453843246",
+          "author": "21Huncho_sol",
+          "text": "💎 Aped $agentwo at $42k mcap → currently $318k mcap in my alpha TG That’s a solid 7.5x gain 🚀🚀 📩 DM if you want to join my alpha TG 🔥📉 ⛓️ #Solana #memecoin #CryptoTrading https://t.co/pInnOPwCGH",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-17T01:45:21Z"
+        }
+      ]
+    },
+    {
+      "symbol": "BI",
+      "mint": "EcuqMJ3d56KhArgYaFt8XmacEgV7Hg8jQyHgDEPWpump",
+      "mentions": 1,
+      "mentions_prev": 1,
+      "velocity": 1.0,
+      "engagement": 1,
+      "first_seen_at": "2026-12-17T01:36:22Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/MrTitanBull/status/2133378359233040614",
+          "author": "MrTitanBull",
+          "text": "Another move worth noting. $BI $26K → $179K MCAP 6.8X ROI. Keep your eyes open for the next play. #solana #degen #memecoin Ca- EcuqMJ3d56KhArgYaFt8XmacEgV7Hg8jQyHgDEPWpump https://t.co/X3pnGX5QXS",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-17T01:46:51Z"
+        }
+      ]
+    },
+    {
+      "symbol": "WHALE",
+      "mint": "76e82AeE59hPAA68jStcXkGpsNC1C4Cog4EvL9f1pump",
       "mentions": 1,
       "mentions_prev": 0,
       "velocity": 1.0,
       "engagement": 1,
-      "first_seen_at": "2026-12-17T01:42:34Z",
+      "first_seen_at": "2026-12-17T01:45:31Z",
       "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/SOLANACHAD0009/status/2133378023961534520",
+          "author": "SOLANACHAD0009",
+          "text": "8x profits up from my call on $WHALE Ca&gt;&gt; 76e82AeE59hPAA68jStcXkGpsNC1C4Cog4EvL9f1pump #solana #memecoin #Degen https://t.co/KBSjIVn7fb https://t.co/sf1x1pA7CO",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-17T01:45:31Z"
+        }
+      ]
+    },
+    {
+      "symbol": "DOOMSDAY",
+      "mint": "2mnrQgUja3vQBpLRU6jV84Z6aRN3uSQp7BSWAWhzpump",
+      "mentions": 1,
+      "mentions_prev": 1,
+      "velocity": 1.0,
+      "engagement": 1,
+      "first_seen_at": "2026-12-17T01:42:34Z",
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/Alphamegaups/status/2133377278658728388",
@@ -23,122 +119,42 @@
       ]
     },
     {
-      "symbol": "DMR",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 1,
-      "first_seen_at": "2026-12-17T01:39:45Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/Blipege/status/2133376570563711128",
-          "author": "Blipege",
-          "text": "ini kenapa lu wajib cek holder map sebelum aping memecoin dev wallet $DMR ternyata dapet dana dari KOL pumpfun, ada wallet yang ngesnipe pas launch, terus snipernya pakai mixer biar ga ketauan kalau…",
-          "likes": 1,
-          "reposts": 0,
-          "created_at": "2026-12-17T01:39:45Z"
-        }
-      ]
-    },
-    {
-      "symbol": "PUMP",
-      "mint": "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn",
+      "symbol": "GIB",
+      "mint": "JAGnQeYG7XtEZCWmeskBkZdfPoy1cobSJjRHAiZbNgib",
       "mentions": 1,
       "mentions_prev": 0,
       "velocity": 1.0,
       "engagement": 0,
-      "first_seen_at": "2026-12-17T01:41:50Z",
+      "first_seen_at": "2026-12-17T01:46:35Z",
       "is_new": true,
       "sample_posts": [
         {
-          "url": "https://x.com/MergeSamura1/status/2133377096097714554",
+          "url": "https://x.com/ChinaLunc/status/2133378292086690197",
+          "author": "ChinaLunc",
+          "text": "New ticker showed up $gib CA: JAGnQeYG7XtEZCWmeskBkZdfPoy1cobSJjRHAiZbNgib #Solana #Memecoin #SOL https://t.co/qnxfoXgAm1",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-17T01:46:35Z"
+        }
+      ]
+    },
+    {
+      "symbol": "BUN",
+      "mint": "HkLmW2gMNcdRXTJUraMveE6JN7HepnsyAbMfJcz3pump",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-17T01:45:52Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/MergeSamura1/status/2133378112171688078",
           "author": "MergeSamura1",
-          "text": "Your $PUMP holdings could count — check your allocation! 🌕 CA: pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn #PUMP #BullRun #PumpFun Review your $PUMP allocation: https://t.co/xMNV7QAZ8f",
+          "text": "Check your estimated $BUN rewards on pump fun 🌕 Review your eligible token holdings and history to see an estimated $BUN allocation. 👑 CA: HkLmW2gMNcdRXTJUraMveE6JN7HepnsyAbMfJcz3pump #BUN #SolanaSea…",
           "likes": 0,
           "reposts": 0,
-          "created_at": "2026-12-17T01:41:50Z"
-        }
-      ]
-    },
-    {
-      "symbol": "HODL",
-      "mint": "Hh3oTaqDCKKfdBgsQEvxp9sUwyNf8x9qmKqEMLBWpump",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-17T01:40:03Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/MergeSamura1/status/2133376648204705922",
-          "author": "MergeSamura1",
-          "text": "Check your $HODL allocation 🔥 👀 CA: Hh3oTaqDCKKfdBgsQEvxp9sUwyNf8x9qmKqEMLBWpump #HODL #CryptoCommunity #PumpFun See your estimated rewards ⬇️ https://t.co/N4SvEvBE6W",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-17T01:40:03Z"
-        }
-      ]
-    },
-    {
-      "symbol": "BITCOINS",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-17T01:39:09Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/EveryBibi/status/2133376420470821032",
-          "author": "EveryBibi",
-          "text": "@Mintcondish369 @HopiumPapi @Pumpfun And I’ll send you some free $CA because $CA give you passive Bitcoin and as a man who identifies as a Sproto you can never have enough $bitcoins right? https://t.…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-17T01:39:09Z"
-        }
-      ]
-    },
-    {
-      "symbol": "AGENTWO",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 1,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-17T01:37:33Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/COSBYOFCRYPTO/status/2133376332578832622",
-          "author": "COSBYOFCRYPTO",
-          "text": "$AgenTWO Is maxing good on my alpha tg Congrats Team alpha 👏 ⛓️ #Solana #memecoin #Altcoins #CryptoTrading #bbvipks4 https://t.co/OVRcRVrpWN https://t.co/HchElLER4N",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-17T01:38:48Z"
-        }
-      ]
-    },
-    {
-      "symbol": "BI",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 1,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-17T01:36:22Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/SolTokenScan/status/2133376569653510540",
-          "author": "SolTokenScan",
-          "text": "⚡️ CTO ALPHA BREAKOUT ⚡️ 🔥 Token: Butthole Intelligence ($BI) 📍 Venue: Pump Fun (pump_amm) 📊 MARKET METRICS: • Peak MC: $167.2K • Liquidity: $30.7K • Total Holders: 2249 🔒 RISK METRIC SUMMARY: • Team…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-17T01:39:45Z"
+          "created_at": "2026-12-17T01:45:52Z"
         }
       ]
     }
@@ -146,28 +162,28 @@
   "topics": [
     {
       "phrase": "pumpfun",
-      "mentions": 7,
+      "mentions": 3,
       "sample_post_url": "https://x.com/MergeSamura1/status/2133377096097714554"
     },
     {
       "phrase": "PUMP",
-      "mentions": 1,
+      "mentions": 2,
       "sample_post_url": "https://x.com/MergeSamura1/status/2133377096097714554"
+    },
+    {
+      "phrase": "degen",
+      "mentions": 2,
+      "sample_post_url": "https://x.com/MrTitanBull/status/2133378359233040614"
+    },
+    {
+      "phrase": "CryptoTrading",
+      "mentions": 2,
+      "sample_post_url": "https://x.com/21Huncho_sol/status/2133378186318626894"
     },
     {
       "phrase": "BullRun",
       "mentions": 1,
       "sample_post_url": "https://x.com/MergeSamura1/status/2133377096097714554"
-    },
-    {
-      "phrase": "HODL",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/MergeSamura1/status/2133376648204705922"
-    },
-    {
-      "phrase": "CryptoCommunity",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/MergeSamura1/status/2133376648204705922"
     },
     {
       "phrase": "JupCat",
@@ -190,22 +206,70 @@
       "sample_post_url": "https://x.com/theSatoshisGoat/status/2133376946059047136"
     },
     {
-      "phrase": "Altcoins",
+      "phrase": "Trending",
       "mentions": 1,
-      "sample_post_url": "https://x.com/COSBYOFCRYPTO/status/2133376332578832622"
+      "sample_post_url": "https://x.com/MergeSamura1/status/2133378255344267296"
     },
     {
-      "phrase": "CryptoTrading",
+      "phrase": "Gems",
       "mentions": 1,
-      "sample_post_url": "https://x.com/COSBYOFCRYPTO/status/2133376332578832622"
+      "sample_post_url": "https://x.com/MergeSamura1/status/2133378255344267296"
     },
     {
-      "phrase": "bbvipks4",
+      "phrase": "SolanaGems",
       "mentions": 1,
-      "sample_post_url": "https://x.com/COSBYOFCRYPTO/status/2133376332578832622"
+      "sample_post_url": "https://x.com/MergeSamura1/status/2133378255344267296"
+    },
+    {
+      "phrase": "BUN",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/MergeSamura1/status/2133378112171688078"
+    },
+    {
+      "phrase": "SolanaSeason",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/MergeSamura1/status/2133378112171688078"
+    },
+    {
+      "phrase": "FOMO",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/MergeSamura1/status/2133378112171688078"
+    },
+    {
+      "phrase": "Binance",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/MergeSamura1/status/2133378112171688078"
     }
   ],
   "new_launches": [
+    {
+      "symbol": "BI",
+      "mint": "EcuqMJ3d56KhArgYaFt8XmacEgV7Hg8jQyHgDEPWpump",
+      "post_url": "https://x.com/MrTitanBull/status/2133378359233040614",
+      "author": "MrTitanBull",
+      "created_at": "2026-12-17T01:46:51Z"
+    },
+    {
+      "symbol": "GIB",
+      "mint": "JAGnQeYG7XtEZCWmeskBkZdfPoy1cobSJjRHAiZbNgib",
+      "post_url": "https://x.com/ChinaLunc/status/2133378292086690197",
+      "author": "ChinaLunc",
+      "created_at": "2026-12-17T01:46:35Z"
+    },
+    {
+      "symbol": "BUN",
+      "mint": "HkLmW2gMNcdRXTJUraMveE6JN7HepnsyAbMfJcz3pump",
+      "post_url": "https://x.com/MergeSamura1/status/2133378112171688078",
+      "author": "MergeSamura1",
+      "created_at": "2026-12-17T01:45:52Z"
+    },
+    {
+      "symbol": "WHALE",
+      "mint": "76e82AeE59hPAA68jStcXkGpsNC1C4Cog4EvL9f1pump",
+      "post_url": "https://x.com/SOLANACHAD0009/status/2133378023961534520",
+      "author": "SOLANACHAD0009",
+      "created_at": "2026-12-17T01:45:31Z"
+    },
     {
       "symbol": null,
       "mint": "776MQswohpXtE8pYqw9cqwM6x4YwqMdnAxLuB6KQpump",
@@ -219,20 +283,6 @@
       "post_url": "https://x.com/Alphamegaups/status/2133377278658728388",
       "author": "Alphamegaups",
       "created_at": "2026-12-17T01:42:34Z"
-    },
-    {
-      "symbol": "HODL",
-      "mint": "Hh3oTaqDCKKfdBgsQEvxp9sUwyNf8x9qmKqEMLBWpump",
-      "post_url": "https://x.com/MergeSamura1/status/2133376648204705922",
-      "author": "MergeSamura1",
-      "created_at": "2026-12-17T01:40:03Z"
-    },
-    {
-      "symbol": null,
-      "mint": "Doq1AFjvCAGMTUq448vebxQWktDmhrqSooawqZmipump",
-      "post_url": "https://x.com/mrjberlin/status/2133376542008820200",
-      "author": "mrjberlin",
-      "created_at": "2026-12-17T01:39:38Z"
     }
   ]
 }
