@@ -1,644 +1,144 @@
 {
-  "updated_at": "2026-12-17T15:40:34Z",
+  "updated_at": "2026-12-17T15:42:54Z",
   "window_minutes": 5,
   "tickers": [
     {
-      "symbol": "PNUT",
-      "mint": "3Crcy9aonL9pnu7TULJfzAzLwANcQkw3wiqyLAXMr9zV",
-      "mentions": 3,
+      "symbol": "PINO",
+      "mint": null,
+      "mentions": 1,
       "mentions_prev": 1,
-      "velocity": 3.0,
-      "engagement": 67,
-      "first_seen_at": "2026-12-17T15:25:12Z",
+      "velocity": 1.0,
+      "engagement": 36,
+      "first_seen_at": "2026-12-17T15:37:21Z",
       "is_new": false,
       "sample_posts": [
         {
-          "url": "https://x.com/Theblackbullxxx/status/2133587164474527861",
-          "author": "Theblackbullxxx",
-          "text": "🚨 AgenC Capital is LIVE on Solana at $10K MCAP! The original AgenC ran to $5M on SOL before dipping—this is your second chance if you missed it. Targeting that exact same run. CA: 3Crcy9aonL9pnu7TULJ…",
-          "likes": 17,
-          "reposts": 17,
-          "created_at": "2026-12-17T15:36:34Z"
-        },
-        {
           "url": "https://x.com/Theblackbullxxx/status/2133587359635533856",
           "author": "Theblackbullxxx",
           "text": "@speedyswimmerr shilled $AgenC it did 10x, $PINO it did 66x, $BROK it did 23x, $TWO it did 101x . Now he is at it again? THE PLAY: • Token: $AgenC • Chain: Solana ($SOL) ⚡ • Status: LIVE on PumpSwap…",
-          "likes": 16,
-          "reposts": 16,
-          "created_at": "2026-12-17T15:37:21Z"
-        },
-        {
-          "url": "https://x.com/caller_fredd9/status/2133586945246626052",
-          "author": "caller_fredd9",
-          "text": "5.8x on my TG call on $PNUT Early ca always on TG Join our VIP group to get early alpha calls on trending memecoins before they take off 23FGSWoSu4btCULQUutnM7kn2UQBfHfoiGLQZGt3pump Dm now let's get…",
-          "likes": 1,
-          "reposts": 0,
-          "created_at": "2026-12-17T15:35:42Z"
-        }
-      ]
-    },
-    {
-      "symbol": "AGENC",
-      "mint": "3Crcy9aonL9pnu7TULJfzAzLwANcQkw3wiqyLAXMr9zV",
-      "mentions": 2,
-      "mentions_prev": 0,
-      "velocity": 2.0,
-      "engagement": 66,
-      "first_seen_at": "2026-12-17T15:36:34Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/Theblackbullxxx/status/2133587164474527861",
-          "author": "Theblackbullxxx",
-          "text": "🚨 AgenC Capital is LIVE on Solana at $10K MCAP! The original AgenC ran to $5M on SOL before dipping—this is your second chance if you missed it. Targeting that exact same run. CA: 3Crcy9aonL9pnu7TULJ…",
-          "likes": 17,
-          "reposts": 17,
-          "created_at": "2026-12-17T15:36:34Z"
-        },
-        {
-          "url": "https://x.com/Theblackbullxxx/status/2133587359635533856",
-          "author": "Theblackbullxxx",
-          "text": "@speedyswimmerr shilled $AgenC it did 10x, $PINO it did 66x, $BROK it did 23x, $TWO it did 101x . Now he is at it again? THE PLAY: • Token: $AgenC • Chain: Solana ($SOL) ⚡ • Status: LIVE on PumpSwap…",
-          "likes": 16,
-          "reposts": 16,
-          "created_at": "2026-12-17T15:37:21Z"
-        }
-      ]
-    },
-    {
-      "symbol": "TWO",
-      "mint": "3Crcy9aonL9pnu7TULJfzAzLwANcQkw3wiqyLAXMr9zV",
-      "mentions": 2,
-      "mentions_prev": 0,
-      "velocity": 2.0,
-      "engagement": 66,
-      "first_seen_at": "2026-12-17T15:36:34Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/Theblackbullxxx/status/2133587164474527861",
-          "author": "Theblackbullxxx",
-          "text": "🚨 AgenC Capital is LIVE on Solana at $10K MCAP! The original AgenC ran to $5M on SOL before dipping—this is your second chance if you missed it. Targeting that exact same run. CA: 3Crcy9aonL9pnu7TULJ…",
-          "likes": 17,
-          "reposts": 17,
-          "created_at": "2026-12-17T15:36:34Z"
-        },
-        {
-          "url": "https://x.com/Theblackbullxxx/status/2133587359635533856",
-          "author": "Theblackbullxxx",
-          "text": "@speedyswimmerr shilled $AgenC it did 10x, $PINO it did 66x, $BROK it did 23x, $TWO it did 101x . Now he is at it again? THE PLAY: • Token: $AgenC • Chain: Solana ($SOL) ⚡ • Status: LIVE on PumpSwap…",
-          "likes": 16,
-          "reposts": 16,
-          "created_at": "2026-12-17T15:37:21Z"
-        }
-      ]
-    },
-    {
-      "symbol": "JELLYJELLY",
-      "mint": "3Crcy9aonL9pnu7TULJfzAzLwANcQkw3wiqyLAXMr9zV",
-      "mentions": 2,
-      "mentions_prev": 0,
-      "velocity": 2.0,
-      "engagement": 66,
-      "first_seen_at": "2026-12-17T15:36:34Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/Theblackbullxxx/status/2133587164474527861",
-          "author": "Theblackbullxxx",
-          "text": "🚨 AgenC Capital is LIVE on Solana at $10K MCAP! The original AgenC ran to $5M on SOL before dipping—this is your second chance if you missed it. Targeting that exact same run. CA: 3Crcy9aonL9pnu7TULJ…",
-          "likes": 17,
-          "reposts": 17,
-          "created_at": "2026-12-17T15:36:34Z"
-        },
-        {
-          "url": "https://x.com/Theblackbullxxx/status/2133587359635533856",
-          "author": "Theblackbullxxx",
-          "text": "@speedyswimmerr shilled $AgenC it did 10x, $PINO it did 66x, $BROK it did 23x, $TWO it did 101x . Now he is at it again? THE PLAY: • Token: $AgenC • Chain: Solana ($SOL) ⚡ • Status: LIVE on PumpSwap…",
-          "likes": 16,
-          "reposts": 16,
-          "created_at": "2026-12-17T15:37:21Z"
-        }
-      ]
-    },
-    {
-      "symbol": "STONK",
-      "mint": "3Crcy9aonL9pnu7TULJfzAzLwANcQkw3wiqyLAXMr9zV",
-      "mentions": 2,
-      "mentions_prev": 0,
-      "velocity": 2.0,
-      "engagement": 66,
-      "first_seen_at": "2026-12-17T15:36:34Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/Theblackbullxxx/status/2133587164474527861",
-          "author": "Theblackbullxxx",
-          "text": "🚨 AgenC Capital is LIVE on Solana at $10K MCAP! The original AgenC ran to $5M on SOL before dipping—this is your second chance if you missed it. Targeting that exact same run. CA: 3Crcy9aonL9pnu7TULJ…",
-          "likes": 17,
-          "reposts": 17,
-          "created_at": "2026-12-17T15:36:34Z"
-        },
-        {
-          "url": "https://x.com/Theblackbullxxx/status/2133587359635533856",
-          "author": "Theblackbullxxx",
-          "text": "@speedyswimmerr shilled $AgenC it did 10x, $PINO it did 66x, $BROK it did 23x, $TWO it did 101x . Now he is at it again? THE PLAY: • Token: $AgenC • Chain: Solana ($SOL) ⚡ • Status: LIVE on PumpSwap…",
-          "likes": 16,
-          "reposts": 16,
-          "created_at": "2026-12-17T15:37:21Z"
-        }
-      ]
-    },
-    {
-      "symbol": "CARDS",
-      "mint": "3Crcy9aonL9pnu7TULJfzAzLwANcQkw3wiqyLAXMr9zV",
-      "mentions": 2,
-      "mentions_prev": 0,
-      "velocity": 2.0,
-      "engagement": 66,
-      "first_seen_at": "2026-12-17T15:36:34Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/Theblackbullxxx/status/2133587164474527861",
-          "author": "Theblackbullxxx",
-          "text": "🚨 AgenC Capital is LIVE on Solana at $10K MCAP! The original AgenC ran to $5M on SOL before dipping—this is your second chance if you missed it. Targeting that exact same run. CA: 3Crcy9aonL9pnu7TULJ…",
-          "likes": 17,
-          "reposts": 17,
-          "created_at": "2026-12-17T15:36:34Z"
-        },
-        {
-          "url": "https://x.com/Theblackbullxxx/status/2133587359635533856",
-          "author": "Theblackbullxxx",
-          "text": "@speedyswimmerr shilled $AgenC it did 10x, $PINO it did 66x, $BROK it did 23x, $TWO it did 101x . Now he is at it again? THE PLAY: • Token: $AgenC • Chain: Solana ($SOL) ⚡ • Status: LIVE on PumpSwap…",
-          "likes": 16,
-          "reposts": 16,
-          "created_at": "2026-12-17T15:37:21Z"
-        }
-      ]
-    },
-    {
-      "symbol": "ETCHY",
-      "mint": "3Crcy9aonL9pnu7TULJfzAzLwANcQkw3wiqyLAXMr9zV",
-      "mentions": 2,
-      "mentions_prev": 0,
-      "velocity": 2.0,
-      "engagement": 66,
-      "first_seen_at": "2026-12-17T15:36:34Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/Theblackbullxxx/status/2133587164474527861",
-          "author": "Theblackbullxxx",
-          "text": "🚨 AgenC Capital is LIVE on Solana at $10K MCAP! The original AgenC ran to $5M on SOL before dipping—this is your second chance if you missed it. Targeting that exact same run. CA: 3Crcy9aonL9pnu7TULJ…",
-          "likes": 17,
-          "reposts": 17,
-          "created_at": "2026-12-17T15:36:34Z"
-        },
-        {
-          "url": "https://x.com/Theblackbullxxx/status/2133587359635533856",
-          "author": "Theblackbullxxx",
-          "text": "@speedyswimmerr shilled $AgenC it did 10x, $PINO it did 66x, $BROK it did 23x, $TWO it did 101x . Now he is at it again? THE PLAY: • Token: $AgenC • Chain: Solana ($SOL) ⚡ • Status: LIVE on PumpSwap…",
-          "likes": 16,
-          "reposts": 16,
-          "created_at": "2026-12-17T15:37:21Z"
-        }
-      ]
-    },
-    {
-      "symbol": "CASHCAT",
-      "mint": "3Crcy9aonL9pnu7TULJfzAzLwANcQkw3wiqyLAXMr9zV",
-      "mentions": 2,
-      "mentions_prev": 0,
-      "velocity": 2.0,
-      "engagement": 66,
-      "first_seen_at": "2026-12-17T15:36:34Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/Theblackbullxxx/status/2133587164474527861",
-          "author": "Theblackbullxxx",
-          "text": "🚨 AgenC Capital is LIVE on Solana at $10K MCAP! The original AgenC ran to $5M on SOL before dipping—this is your second chance if you missed it. Targeting that exact same run. CA: 3Crcy9aonL9pnu7TULJ…",
-          "likes": 17,
-          "reposts": 17,
-          "created_at": "2026-12-17T15:36:34Z"
-        },
-        {
-          "url": "https://x.com/Theblackbullxxx/status/2133587359635533856",
-          "author": "Theblackbullxxx",
-          "text": "@speedyswimmerr shilled $AgenC it did 10x, $PINO it did 66x, $BROK it did 23x, $TWO it did 101x . Now he is at it again? THE PLAY: • Token: $AgenC • Chain: Solana ($SOL) ⚡ • Status: LIVE on PumpSwap…",
-          "likes": 16,
-          "reposts": 16,
-          "created_at": "2026-12-17T15:37:21Z"
-        }
-      ]
-    },
-    {
-      "symbol": "USELESS",
-      "mint": "3Crcy9aonL9pnu7TULJfzAzLwANcQkw3wiqyLAXMr9zV",
-      "mentions": 2,
-      "mentions_prev": 0,
-      "velocity": 2.0,
-      "engagement": 66,
-      "first_seen_at": "2026-12-17T15:36:34Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/Theblackbullxxx/status/2133587164474527861",
-          "author": "Theblackbullxxx",
-          "text": "🚨 AgenC Capital is LIVE on Solana at $10K MCAP! The original AgenC ran to $5M on SOL before dipping—this is your second chance if you missed it. Targeting that exact same run. CA: 3Crcy9aonL9pnu7TULJ…",
-          "likes": 17,
-          "reposts": 17,
-          "created_at": "2026-12-17T15:36:34Z"
-        },
-        {
-          "url": "https://x.com/Theblackbullxxx/status/2133587359635533856",
-          "author": "Theblackbullxxx",
-          "text": "@speedyswimmerr shilled $AgenC it did 10x, $PINO it did 66x, $BROK it did 23x, $TWO it did 101x . Now he is at it again? THE PLAY: • Token: $AgenC • Chain: Solana ($SOL) ⚡ • Status: LIVE on PumpSwap…",
-          "likes": 16,
-          "reposts": 16,
-          "created_at": "2026-12-17T15:37:21Z"
-        }
-      ]
-    },
-    {
-      "symbol": "AI",
-      "mint": "3Crcy9aonL9pnu7TULJfzAzLwANcQkw3wiqyLAXMr9zV",
-      "mentions": 2,
-      "mentions_prev": 0,
-      "velocity": 2.0,
-      "engagement": 66,
-      "first_seen_at": "2026-12-17T15:36:34Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/Theblackbullxxx/status/2133587164474527861",
-          "author": "Theblackbullxxx",
-          "text": "🚨 AgenC Capital is LIVE on Solana at $10K MCAP! The original AgenC ran to $5M on SOL before dipping—this is your second chance if you missed it. Targeting that exact same run. CA: 3Crcy9aonL9pnu7TULJ…",
-          "likes": 17,
-          "reposts": 17,
-          "created_at": "2026-12-17T15:36:34Z"
-        },
-        {
-          "url": "https://x.com/Theblackbullxxx/status/2133587359635533856",
-          "author": "Theblackbullxxx",
-          "text": "@speedyswimmerr shilled $AgenC it did 10x, $PINO it did 66x, $BROK it did 23x, $TWO it did 101x . Now he is at it again? THE PLAY: • Token: $AgenC • Chain: Solana ($SOL) ⚡ • Status: LIVE on PumpSwap…",
-          "likes": 16,
-          "reposts": 16,
-          "created_at": "2026-12-17T15:37:21Z"
-        }
-      ]
-    },
-    {
-      "symbol": "FARTCOIN",
-      "mint": "3Crcy9aonL9pnu7TULJfzAzLwANcQkw3wiqyLAXMr9zV",
-      "mentions": 2,
-      "mentions_prev": 0,
-      "velocity": 2.0,
-      "engagement": 66,
-      "first_seen_at": "2026-12-17T15:36:34Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/Theblackbullxxx/status/2133587164474527861",
-          "author": "Theblackbullxxx",
-          "text": "🚨 AgenC Capital is LIVE on Solana at $10K MCAP! The original AgenC ran to $5M on SOL before dipping—this is your second chance if you missed it. Targeting that exact same run. CA: 3Crcy9aonL9pnu7TULJ…",
-          "likes": 17,
-          "reposts": 17,
-          "created_at": "2026-12-17T15:36:34Z"
-        },
-        {
-          "url": "https://x.com/Theblackbullxxx/status/2133587359635533856",
-          "author": "Theblackbullxxx",
-          "text": "@speedyswimmerr shilled $AgenC it did 10x, $PINO it did 66x, $BROK it did 23x, $TWO it did 101x . Now he is at it again? THE PLAY: • Token: $AgenC • Chain: Solana ($SOL) ⚡ • Status: LIVE on PumpSwap…",
-          "likes": 16,
-          "reposts": 16,
-          "created_at": "2026-12-17T15:37:21Z"
-        }
-      ]
-    },
-    {
-      "symbol": "CLAUDIA",
-      "mint": "3Crcy9aonL9pnu7TULJfzAzLwANcQkw3wiqyLAXMr9zV",
-      "mentions": 2,
-      "mentions_prev": 0,
-      "velocity": 2.0,
-      "engagement": 66,
-      "first_seen_at": "2026-12-17T15:36:34Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/Theblackbullxxx/status/2133587164474527861",
-          "author": "Theblackbullxxx",
-          "text": "🚨 AgenC Capital is LIVE on Solana at $10K MCAP! The original AgenC ran to $5M on SOL before dipping—this is your second chance if you missed it. Targeting that exact same run. CA: 3Crcy9aonL9pnu7TULJ…",
-          "likes": 17,
-          "reposts": 17,
-          "created_at": "2026-12-17T15:36:34Z"
-        },
-        {
-          "url": "https://x.com/Theblackbullxxx/status/2133587359635533856",
-          "author": "Theblackbullxxx",
-          "text": "@speedyswimmerr shilled $AgenC it did 10x, $PINO it did 66x, $BROK it did 23x, $TWO it did 101x . Now he is at it again? THE PLAY: • Token: $AgenC • Chain: Solana ($SOL) ⚡ • Status: LIVE on PumpSwap…",
-          "likes": 16,
-          "reposts": 16,
-          "created_at": "2026-12-17T15:37:21Z"
-        }
-      ]
-    },
-    {
-      "symbol": "SKYNET",
-      "mint": "3Crcy9aonL9pnu7TULJfzAzLwANcQkw3wiqyLAXMr9zV",
-      "mentions": 2,
-      "mentions_prev": 0,
-      "velocity": 2.0,
-      "engagement": 66,
-      "first_seen_at": "2026-12-17T15:36:34Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/Theblackbullxxx/status/2133587164474527861",
-          "author": "Theblackbullxxx",
-          "text": "🚨 AgenC Capital is LIVE on Solana at $10K MCAP! The original AgenC ran to $5M on SOL before dipping—this is your second chance if you missed it. Targeting that exact same run. CA: 3Crcy9aonL9pnu7TULJ…",
-          "likes": 17,
-          "reposts": 17,
-          "created_at": "2026-12-17T15:36:34Z"
-        },
-        {
-          "url": "https://x.com/Theblackbullxxx/status/2133587359635533856",
-          "author": "Theblackbullxxx",
-          "text": "@speedyswimmerr shilled $AgenC it did 10x, $PINO it did 66x, $BROK it did 23x, $TWO it did 101x . Now he is at it again? THE PLAY: • Token: $AgenC • Chain: Solana ($SOL) ⚡ • Status: LIVE on PumpSwap…",
-          "likes": 16,
-          "reposts": 16,
-          "created_at": "2026-12-17T15:37:21Z"
-        }
-      ]
-    },
-    {
-      "symbol": "PUNCH",
-      "mint": "3Crcy9aonL9pnu7TULJfzAzLwANcQkw3wiqyLAXMr9zV",
-      "mentions": 2,
-      "mentions_prev": 0,
-      "velocity": 2.0,
-      "engagement": 66,
-      "first_seen_at": "2026-12-17T15:36:34Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/Theblackbullxxx/status/2133587164474527861",
-          "author": "Theblackbullxxx",
-          "text": "🚨 AgenC Capital is LIVE on Solana at $10K MCAP! The original AgenC ran to $5M on SOL before dipping—this is your second chance if you missed it. Targeting that exact same run. CA: 3Crcy9aonL9pnu7TULJ…",
-          "likes": 17,
-          "reposts": 17,
-          "created_at": "2026-12-17T15:36:34Z"
-        },
-        {
-          "url": "https://x.com/Theblackbullxxx/status/2133587359635533856",
-          "author": "Theblackbullxxx",
-          "text": "@speedyswimmerr shilled $AgenC it did 10x, $PINO it did 66x, $BROK it did 23x, $TWO it did 101x . Now he is at it again? THE PLAY: • Token: $AgenC • Chain: Solana ($SOL) ⚡ • Status: LIVE on PumpSwap…",
-          "likes": 16,
-          "reposts": 16,
-          "created_at": "2026-12-17T15:37:21Z"
-        }
-      ]
-    },
-    {
-      "symbol": "ANSEM",
-      "mint": "3Crcy9aonL9pnu7TULJfzAzLwANcQkw3wiqyLAXMr9zV",
-      "mentions": 2,
-      "mentions_prev": 0,
-      "velocity": 2.0,
-      "engagement": 66,
-      "first_seen_at": "2026-12-17T15:36:34Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/Theblackbullxxx/status/2133587164474527861",
-          "author": "Theblackbullxxx",
-          "text": "🚨 AgenC Capital is LIVE on Solana at $10K MCAP! The original AgenC ran to $5M on SOL before dipping—this is your second chance if you missed it. Targeting that exact same run. CA: 3Crcy9aonL9pnu7TULJ…",
-          "likes": 17,
-          "reposts": 17,
-          "created_at": "2026-12-17T15:36:34Z"
-        },
-        {
-          "url": "https://x.com/Theblackbullxxx/status/2133587359635533856",
-          "author": "Theblackbullxxx",
-          "text": "@speedyswimmerr shilled $AgenC it did 10x, $PINO it did 66x, $BROK it did 23x, $TWO it did 101x . Now he is at it again? THE PLAY: • Token: $AgenC • Chain: Solana ($SOL) ⚡ • Status: LIVE on PumpSwap…",
-          "likes": 16,
-          "reposts": 16,
-          "created_at": "2026-12-17T15:37:21Z"
-        }
-      ]
-    },
-    {
-      "symbol": "CHUMP",
-      "mint": "3Crcy9aonL9pnu7TULJfzAzLwANcQkw3wiqyLAXMr9zV",
-      "mentions": 2,
-      "mentions_prev": 0,
-      "velocity": 2.0,
-      "engagement": 66,
-      "first_seen_at": "2026-12-17T15:36:34Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/Theblackbullxxx/status/2133587164474527861",
-          "author": "Theblackbullxxx",
-          "text": "🚨 AgenC Capital is LIVE on Solana at $10K MCAP! The original AgenC ran to $5M on SOL before dipping—this is your second chance if you missed it. Targeting that exact same run. CA: 3Crcy9aonL9pnu7TULJ…",
-          "likes": 17,
-          "reposts": 17,
-          "created_at": "2026-12-17T15:36:34Z"
-        },
-        {
-          "url": "https://x.com/Theblackbullxxx/status/2133587359635533856",
-          "author": "Theblackbullxxx",
-          "text": "@speedyswimmerr shilled $AgenC it did 10x, $PINO it did 66x, $BROK it did 23x, $TWO it did 101x . Now he is at it again? THE PLAY: • Token: $AgenC • Chain: Solana ($SOL) ⚡ • Status: LIVE on PumpSwap…",
-          "likes": 16,
-          "reposts": 16,
-          "created_at": "2026-12-17T15:37:21Z"
-        }
-      ]
-    },
-    {
-      "symbol": "TROLL",
-      "mint": "3Crcy9aonL9pnu7TULJfzAzLwANcQkw3wiqyLAXMr9zV",
-      "mentions": 2,
-      "mentions_prev": 0,
-      "velocity": 2.0,
-      "engagement": 66,
-      "first_seen_at": "2026-12-17T15:36:34Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/Theblackbullxxx/status/2133587164474527861",
-          "author": "Theblackbullxxx",
-          "text": "🚨 AgenC Capital is LIVE on Solana at $10K MCAP! The original AgenC ran to $5M on SOL before dipping—this is your second chance if you missed it. Targeting that exact same run. CA: 3Crcy9aonL9pnu7TULJ…",
-          "likes": 17,
-          "reposts": 17,
-          "created_at": "2026-12-17T15:36:34Z"
-        },
-        {
-          "url": "https://x.com/Theblackbullxxx/status/2133587359635533856",
-          "author": "Theblackbullxxx",
-          "text": "@speedyswimmerr shilled $AgenC it did 10x, $PINO it did 66x, $BROK it did 23x, $TWO it did 101x . Now he is at it again? THE PLAY: • Token: $AgenC • Chain: Solana ($SOL) ⚡ • Status: LIVE on PumpSwap…",
-          "likes": 16,
-          "reposts": 16,
-          "created_at": "2026-12-17T15:37:21Z"
-        }
-      ]
-    },
-    {
-      "symbol": "ZCAT",
-      "mint": "3Crcy9aonL9pnu7TULJfzAzLwANcQkw3wiqyLAXMr9zV",
-      "mentions": 2,
-      "mentions_prev": 0,
-      "velocity": 2.0,
-      "engagement": 66,
-      "first_seen_at": "2026-12-17T15:36:34Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/Theblackbullxxx/status/2133587164474527861",
-          "author": "Theblackbullxxx",
-          "text": "🚨 AgenC Capital is LIVE on Solana at $10K MCAP! The original AgenC ran to $5M on SOL before dipping—this is your second chance if you missed it. Targeting that exact same run. CA: 3Crcy9aonL9pnu7TULJ…",
-          "likes": 17,
-          "reposts": 17,
-          "created_at": "2026-12-17T15:36:34Z"
-        },
-        {
-          "url": "https://x.com/Theblackbullxxx/status/2133587359635533856",
-          "author": "Theblackbullxxx",
-          "text": "@speedyswimmerr shilled $AgenC it did 10x, $PINO it did 66x, $BROK it did 23x, $TWO it did 101x . Now he is at it again? THE PLAY: • Token: $AgenC • Chain: Solana ($SOL) ⚡ • Status: LIVE on PumpSwap…",
-          "likes": 16,
-          "reposts": 16,
-          "created_at": "2026-12-17T15:37:21Z"
-        }
-      ]
-    },
-    {
-      "symbol": "CIN",
-      "mint": null,
-      "mentions": 2,
-      "mentions_prev": 0,
-      "velocity": 2.0,
-      "engagement": 2,
-      "first_seen_at": "2026-12-17T15:36:00Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/CINC0IN/status/2133587140269248701",
-          "author": "CINC0IN",
-          "text": "Doctor Doom can't stop the $CIN incursion. Everyone's watching #AvengersDoomsday while early buyers grab $CIN on Solana. https://t.co/6NFCMoi7ei #Doomsday #Marvel #MCU #Solana #memecoin #CIN https://…",
-          "likes": 1,
-          "reposts": 1,
-          "created_at": "2026-12-17T15:36:29Z"
-        },
-        {
-          "url": "https://x.com/DavisCincire/status/2133587022468301093",
-          "author": "DavisCincire",
-          "text": "Doctor Doom can't stop the $CIN incursion. Everyone's watching #AvengersDoomsday while early buyers grab $CIN on Solana. https://t.co/MDDzHpbQuT #Doomsday #Marvel #MCU #Solana #memecoin #CIN https://…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-17T15:36:00Z"
-        }
-      ]
-    },
-    {
-      "symbol": "PINO",
-      "mint": "3Crcy9aonL9pnu7TULJfzAzLwANcQkw3wiqyLAXMr9zV",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 32,
-      "first_seen_at": "2026-12-17T15:37:21Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/Theblackbullxxx/status/2133587359635533856",
-          "author": "Theblackbullxxx",
-          "text": "@speedyswimmerr shilled $AgenC it did 10x, $PINO it did 66x, $BROK it did 23x, $TWO it did 101x . Now he is at it again? THE PLAY: • Token: $AgenC • Chain: Solana ($SOL) ⚡ • Status: LIVE on PumpSwap…",
-          "likes": 16,
-          "reposts": 16,
+          "likes": 18,
+          "reposts": 18,
           "created_at": "2026-12-17T15:37:21Z"
         }
       ]
     },
     {
       "symbol": "BROK",
-      "mint": "3Crcy9aonL9pnu7TULJfzAzLwANcQkw3wiqyLAXMr9zV",
+      "mint": null,
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
-      "engagement": 32,
+      "engagement": 36,
       "first_seen_at": "2026-12-17T15:37:21Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/Theblackbullxxx/status/2133587359635533856",
           "author": "Theblackbullxxx",
           "text": "@speedyswimmerr shilled $AgenC it did 10x, $PINO it did 66x, $BROK it did 23x, $TWO it did 101x . Now he is at it again? THE PLAY: • Token: $AgenC • Chain: Solana ($SOL) ⚡ • Status: LIVE on PumpSwap…",
-          "likes": 16,
-          "reposts": 16,
+          "likes": 18,
+          "reposts": 18,
           "created_at": "2026-12-17T15:37:21Z"
         }
       ]
     },
     {
-      "symbol": "BEAT",
+      "symbol": "CT",
       "mint": null,
       "mentions": 1,
       "mentions_prev": 0,
       "velocity": 1.0,
-      "engagement": 2,
-      "first_seen_at": "2026-12-17T15:33:48Z",
+      "engagement": 3,
+      "first_seen_at": "2026-12-17T15:41:00Z",
       "is_new": true,
       "sample_posts": [
         {
-          "url": "https://x.com/Jaycvdickerson/status/2133586466852798946",
-          "author": "Jaycvdickerson",
-          "text": "💰Token : $BEAT 📊Entry: $17k 📈Peak: $3.6m 🔥Gain: 211.7x Profit No hype — just early calls, sharp entries, serious profits and solid insider info Dm for the invite link to my Alpha telegram Channel now…",
+          "url": "https://x.com/TJR_crypt/status/2133588280172069023",
+          "author": "TJR_crypt",
+          "text": "🚨 NEW GEN CT IS HERE 🚨 The old guard is done. Scammers are getting stepped on. Real ones are locking in. $CT isn’t just another pump. It’s the token for the people who actually show up. Culture first…",
           "likes": 2,
-          "reposts": 0,
-          "created_at": "2026-12-17T15:33:48Z"
+          "reposts": 1,
+          "created_at": "2026-12-17T15:41:00Z"
         }
       ]
     },
     {
-      "symbol": "TOYS",
+      "symbol": "BINU",
       "mint": null,
       "mentions": 1,
       "mentions_prev": 0,
       "velocity": 1.0,
-      "engagement": 1,
-      "first_seen_at": "2026-12-17T15:35:25Z",
+      "engagement": 0,
+      "first_seen_at": "2026-12-17T15:42:07Z",
       "is_new": true,
       "sample_posts": [
         {
-          "url": "https://x.com/Jaycvdickerson/status/2133586875147563159",
+          "url": "https://x.com/Jaycvdickerson/status/2133588560733155339",
           "author": "Jaycvdickerson",
-          "text": "💰Token : $TOYS 📊Entry: $18k 📈Peak: $386k 🔥Gain: 21.4x Profit No hype — just early calls, sharp entries, serious profits and solid insider info Dm for the invite link to my Alpha telegram Channel now…",
-          "likes": 1,
+          "text": "💰Token : $Binu 📊Entry: $7.9k 📈Peak: $78k 🔥Gain: 9.8x Profit No hype — just early calls, sharp entries, serious profits and solid insider info Dm for the invite link to my Alpha telegram Channel now 🔗…",
+          "likes": 0,
           "reposts": 0,
-          "created_at": "2026-12-17T15:35:25Z"
+          "created_at": "2026-12-17T15:42:07Z"
         }
       ]
     },
     {
-      "symbol": "SI",
+      "symbol": "RAUL",
       "mint": null,
       "mentions": 1,
       "mentions_prev": 0,
       "velocity": 1.0,
-      "engagement": 1,
-      "first_seen_at": "2026-12-17T15:34:32Z",
+      "engagement": 0,
+      "first_seen_at": "2026-12-17T15:41:27Z",
       "is_new": true,
       "sample_posts": [
         {
-          "url": "https://x.com/Jaycvdickerson/status/2133586651569946968",
+          "url": "https://x.com/Jaycvdickerson/status/2133588393594363969",
           "author": "Jaycvdickerson",
-          "text": "💰Token : $SI 📊Entry: $21k 📈Peak: $215k 🔥Gain: 10.2x Profit No hype — just early calls, sharp entries, serious profits and solid insider info Dm for the invite link to my Alpha telegram Channel now 🔗…",
-          "likes": 1,
+          "text": "💰Token : $Raul 📊Entry: $9.3k 📈Peak: $54k 🔥Gain: 5.8x Profit No hype — just early calls, sharp entries, serious profits and solid insider info Dm for the invite link to my Alpha telegram Channel now 🔗…",
+          "likes": 0,
           "reposts": 0,
-          "created_at": "2026-12-17T15:34:32Z"
+          "created_at": "2026-12-17T15:41:27Z"
+        }
+      ]
+    },
+    {
+      "symbol": "SHIBU",
+      "mint": "7HTwXEv4o6iNzFgkhVGnR14QwtWaL2dwSdVLmdN1pump",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-17T15:41:20Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/solblender99/status/2133588362728800746",
+          "author": "solblender99",
+          "text": "$SHIBU 8.8X $17K $149K MC 👀💎 Early call in my private 📉 TG first before publishing on X. CA&gt; 7HTwXEv4o6iNzFgkhVGnR14QwtWaL2dwSdVLmdN1pump #Solana #Memecoin #CryptoAlpha https://t.co/sxDe88wqMW htt…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-17T15:41:20Z"
+        }
+      ]
+    },
+    {
+      "symbol": "ACHIMAS",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-17T15:40:27Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Jaycvdickerson/status/2133588140896231913",
+          "author": "Jaycvdickerson",
+          "text": "💰Token : $Achimas 📊Entry: $5.6k 📈Peak: $331k 🔥Gain: 59.1x Profit No hype — just early calls, sharp entries, serious profits and solid insider info Dm for the invite link to my Alpha telegram Channel…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-17T15:40:27Z"
         }
       ]
     },
@@ -646,11 +146,11 @@
       "symbol": "MATRIOSHKA",
       "mint": null,
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-17T15:38:59Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/SILLYGOOSExe/status/2133587772602454465",
@@ -666,11 +166,11 @@
       "symbol": "PABLITO",
       "mint": null,
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-17T15:38:56Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/Jaycvdickerson/status/2133587760015618223",
@@ -686,11 +186,11 @@
       "symbol": "QUOTA",
       "mint": null,
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-17T15:37:59Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/Jaycvdickerson/status/2133587518193058172",
@@ -706,11 +206,11 @@
       "symbol": "ASSTRA",
       "mint": null,
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-17T15:37:15Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/Jaycvdickerson/status/2133587333786030240",
@@ -726,11 +226,11 @@
       "symbol": "POICHONK",
       "mint": null,
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-17T15:36:27Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/Jaycvdickerson/status/2133587135496179808",
@@ -746,11 +246,11 @@
       "symbol": "JFE",
       "mint": "8oo7xJGgByaX2xdbXzT9vSRbuLWT6FKx9JHDhc97pump",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-17T15:36:15Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/JusticeForElves/status/2133587081909936330",
@@ -763,14 +263,34 @@
       ]
     },
     {
-      "symbol": "GTAI",
+      "symbol": "CBBTC",
       "mint": null,
       "mentions": 1,
       "mentions_prev": 0,
       "velocity": 1.0,
       "engagement": 0,
-      "first_seen_at": "2026-12-17T15:36:03Z",
+      "first_seen_at": "2026-12-17T15:42:04Z",
       "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/IvanM10529875/status/2133588547852554385",
+          "author": "IvanM10529875",
+          "text": "👉 @NolusProtocol has launched its new Borrow product on Solana, allowing users to unlock liquidity while keeping the assets they believe in. 🚀 Users can now deposit almost any supported asset as coll…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-17T15:42:04Z"
+        }
+      ]
+    },
+    {
+      "symbol": "GTAI",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 1,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-17T15:36:03Z",
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/Kol5Diamond/status/2133587033041907775",
@@ -786,11 +306,11 @@
       "symbol": "BTW",
       "mint": null,
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-17T15:36:03Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/Kol5Diamond/status/2133587033041907775",
@@ -801,111 +321,178 @@
           "created_at": "2026-12-17T15:36:03Z"
         }
       ]
+    },
+    {
+      "symbol": "AGENC",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 2,
+      "velocity": 0.5,
+      "engagement": 36,
+      "first_seen_at": "2026-12-17T15:36:34Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2133587359635533856",
+          "author": "Theblackbullxxx",
+          "text": "@speedyswimmerr shilled $AgenC it did 10x, $PINO it did 66x, $BROK it did 23x, $TWO it did 101x . Now he is at it again? THE PLAY: • Token: $AgenC • Chain: Solana ($SOL) ⚡ • Status: LIVE on PumpSwap…",
+          "likes": 18,
+          "reposts": 18,
+          "created_at": "2026-12-17T15:37:21Z"
+        }
+      ]
+    },
+    {
+      "symbol": "TWO",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 2,
+      "velocity": 0.5,
+      "engagement": 36,
+      "first_seen_at": "2026-12-17T15:36:34Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2133587359635533856",
+          "author": "Theblackbullxxx",
+          "text": "@speedyswimmerr shilled $AgenC it did 10x, $PINO it did 66x, $BROK it did 23x, $TWO it did 101x . Now he is at it again? THE PLAY: • Token: $AgenC • Chain: Solana ($SOL) ⚡ • Status: LIVE on PumpSwap…",
+          "likes": 18,
+          "reposts": 18,
+          "created_at": "2026-12-17T15:37:21Z"
+        }
+      ]
+    },
+    {
+      "symbol": "CIN",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 2,
+      "velocity": 0.5,
+      "engagement": 2,
+      "first_seen_at": "2026-12-17T15:36:00Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/CINC0IN/status/2133587140269248701",
+          "author": "CINC0IN",
+          "text": "Doctor Doom can't stop the $CIN incursion. Everyone's watching #AvengersDoomsday while early buyers grab $CIN on Solana. https://t.co/6NFCMoi7ei #Doomsday #Marvel #MCU #Solana #memecoin #CIN https://…",
+          "likes": 1,
+          "reposts": 1,
+          "created_at": "2026-12-17T15:36:29Z"
+        }
+      ]
     }
   ],
   "topics": [
     {
       "phrase": "cryptoTrading",
       "mentions": 7,
-      "sample_post_url": "https://x.com/Jaycvdickerson/status/2133587760015618223"
+      "sample_post_url": "https://x.com/Jaycvdickerson/status/2133588560733155339"
     },
     {
       "phrase": "pumpfun",
+      "mentions": 5,
+      "sample_post_url": "https://x.com/williammorphy1/status/2133588703381750037"
+    },
+    {
+      "phrase": "Dewtee",
       "mentions": 3,
-      "sample_post_url": "https://x.com/SniffforX/status/2133586712949670382"
+      "sample_post_url": "https://x.com/Zaragenz/status/2133588552629772446"
     },
     {
-      "phrase": "Altcoins",
-      "mentions": 2,
-      "sample_post_url": "https://x.com/Theblackbullxxx/status/2133587359635533856"
+      "phrase": "helevier",
+      "mentions": 3,
+      "sample_post_url": "https://x.com/Zaragenz/status/2133588552629772446"
     },
     {
-      "phrase": "SolanaGems",
+      "phrase": "memecoin1000x",
       "mentions": 2,
-      "sample_post_url": "https://x.com/Theblackbullxxx/status/2133587359635533856"
+      "sample_post_url": "https://x.com/Solwhale1000X/status/2133588602538140072"
     },
     {
-      "phrase": "CryptoSignal",
+      "phrase": "DOOMSDAY",
       "mentions": 2,
-      "sample_post_url": "https://x.com/Theblackbullxxx/status/2133587359635533856"
+      "sample_post_url": "https://x.com/d00msday18/status/2133588454693093677"
+    },
+    {
+      "phrase": "CryptoAlpha",
+      "mentions": 2,
+      "sample_post_url": "https://x.com/solblender99/status/2133588362728800746"
     },
     {
       "phrase": "SolanaMemecoins",
       "mentions": 2,
-      "sample_post_url": "https://x.com/Apex_Gms021/status/2133587204538818885"
+      "sample_post_url": "https://x.com/crypto_war05/status/2133588356881580257"
     },
     {
-      "phrase": "fomo",
-      "mentions": 2,
-      "sample_post_url": "https://x.com/Apex_Gms021/status/2133587204538818885"
-    },
-    {
-      "phrase": "AvengersDoomsday",
-      "mentions": 2,
-      "sample_post_url": "https://x.com/CINC0IN/status/2133587140269248701"
-    },
-    {
-      "phrase": "Doomsday",
-      "mentions": 2,
-      "sample_post_url": "https://x.com/CINC0IN/status/2133587140269248701"
-    },
-    {
-      "phrase": "Marvel",
-      "mentions": 2,
-      "sample_post_url": "https://x.com/CINC0IN/status/2133587140269248701"
-    },
-    {
-      "phrase": "MCU",
-      "mentions": 2,
-      "sample_post_url": "https://x.com/CINC0IN/status/2133587140269248701"
-    },
-    {
-      "phrase": "CIN",
-      "mentions": 2,
-      "sample_post_url": "https://x.com/CINC0IN/status/2133587140269248701"
-    },
-    {
-      "phrase": "CryptoAlpha",
+      "phrase": "DOOM",
       "mentions": 1,
-      "sample_post_url": "https://x.com/solblender99/status/2133587877543972941"
-    },
-    {
-      "phrase": "AgenCCapital",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/Theblackbullxxx/status/2133587164474527861"
-    },
-    {
-      "phrase": "LowCapGem",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/Theblackbullxxx/status/2133587164474527861"
-    },
-    {
-      "phrase": "degen",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/caller_fredd9/status/2133586945246626052"
+      "sample_post_url": "https://x.com/d00msday18/status/2133588454693093677"
     },
     {
       "phrase": "bbvipks5",
       "mentions": 1,
-      "sample_post_url": "https://x.com/solcaller01/status/2133586651213381816"
+      "sample_post_url": "https://x.com/crypto_war05/status/2133588356881580257"
     },
     {
-      "phrase": "contract address",
+      "phrase": "PONZOO",
       "mentions": 1,
-      "sample_post_url": "https://x.com/EkiPipihdp6/status/2133586944546439307"
+      "sample_post_url": "https://x.com/Ponzoocoin/status/2133588203433246889"
     },
     {
-      "phrase": "BTCUSD",
+      "phrase": "ToTheMoon",
       "mentions": 1,
-      "sample_post_url": "https://x.com/SpotSignalHub/status/2133586674487869758"
+      "sample_post_url": "https://x.com/Ponzoocoin/status/2133588203433246889"
     },
     {
-      "phrase": "cryptocurrency",
+      "phrase": "fomo",
       "mentions": 1,
-      "sample_post_url": "https://x.com/SpotSignalHub/status/2133586674487869758"
+      "sample_post_url": "https://x.com/Apex_Gms021/status/2133587204538818885"
+    },
+    {
+      "phrase": "AvengersDoomsday",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/CINC0IN/status/2133587140269248701"
+    },
+    {
+      "phrase": "Marvel",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/CINC0IN/status/2133587140269248701"
+    },
+    {
+      "phrase": "MCU",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/CINC0IN/status/2133587140269248701"
+    },
+    {
+      "phrase": "CIN",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/CINC0IN/status/2133587140269248701"
+    },
+    {
+      "phrase": "Nolus",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/IvanM10529875/status/2133588547852554385"
+    },
+    {
+      "phrase": "NolusProtocol",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/IvanM10529875/status/2133588547852554385"
+    },
+    {
+      "phrase": "DeFi",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/IvanM10529875/status/2133588547852554385"
     }
   ],
   "new_launches": [
+    {
+      "symbol": null,
+      "mint": "EwXfC9aqRcoWcViAYoXZ28UZgHX6xhqNn1NSFPmdpump",
+      "post_url": "https://x.com/crypto_war05/status/2133588356881580257",
+      "author": "crypto_war05",
+      "created_at": "2026-12-17T15:41:19Z"
+    },
     {
       "symbol": null,
       "mint": "7HTwXEv4o6iNzFgkhVGnR14QwtWaL2dwSdVLmdN1pump",
@@ -919,13 +506,6 @@
       "post_url": "https://x.com/JusticeForElves/status/2133587081909936330",
       "author": "JusticeForElves",
       "created_at": "2026-12-17T15:36:15Z"
-    },
-    {
-      "symbol": "PNUT",
-      "mint": "23FGSWoSu4btCULQUutnM7kn2UQBfHfoiGLQZGt3pump",
-      "post_url": "https://x.com/caller_fredd9/status/2133586945246626052",
-      "author": "caller_fredd9",
-      "created_at": "2026-12-17T15:35:42Z"
     }
   ]
 }
