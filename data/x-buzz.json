@@ -1,44 +1,16 @@
 {
-  "updated_at": "2026-12-18T02:05:25Z",
+  "updated_at": "2026-12-18T02:07:05Z",
   "window_minutes": 5,
   "tickers": [
-    {
-      "symbol": "COGENT",
-      "mint": "9YQkfjedA5ppshn1CeFXajXSFGqVL8yrScAhGdDVpump",
-      "mentions": 2,
-      "mentions_prev": 0,
-      "velocity": 2.0,
-      "engagement": 1,
-      "first_seen_at": "2026-12-18T01:59:28Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/MEMECHAD004/status/2133743921033248786",
-          "author": "MEMECHAD004",
-          "text": "COOL 3x profit up on my call on $COGENT Ca... 9YQkfjedA5ppshn1CeFXajXSFGqVL8yrScAhGdDVpump #memecoin #solana #Degen https://t.co/yq1Mlj3dSo https://t.co/bWuDFy1Xsp",
-          "likes": 1,
-          "reposts": 0,
-          "created_at": "2026-12-18T01:59:28Z"
-        },
-        {
-          "url": "https://x.com/SOLANACHAD0009/status/2133744221735522587",
-          "author": "SOLANACHAD0009",
-          "text": "3x profits up from my calls on $COGENT Ca&gt;&gt; 9YQkfjedA5ppshn1CeFXajXSFGqVL8yrScAhGdDVpump #Solana #Memecoin #Degen https://t.co/GyxWfVCggz https://t.co/0URf7mOtAq",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-18T02:00:40Z"
-        }
-      ]
-    },
     {
       "symbol": "DONKMAGIC",
       "mint": null,
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-18T02:03:30Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/Eternal_HeroS/status/2133744938055582012",
@@ -54,11 +26,11 @@
       "symbol": "RUGK9",
       "mint": null,
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-18T02:00:20Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/LygNugs/status/2133744137245782171",
@@ -74,11 +46,11 @@
       "symbol": "AAVE",
       "mint": null,
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-18T02:02:46Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/coinmagx/status/2133744751765557303",
@@ -89,28 +61,88 @@
           "created_at": "2026-12-18T02:02:46Z"
         }
       ]
+    },
+    {
+      "symbol": "COGENT",
+      "mint": "9YQkfjedA5ppshn1CeFXajXSFGqVL8yrScAhGdDVpump",
+      "mentions": 1,
+      "mentions_prev": 2,
+      "velocity": 0.5,
+      "engagement": 1,
+      "first_seen_at": "2026-12-18T01:59:28Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/SOLANACHAD0009/status/2133744221735522587",
+          "author": "SOLANACHAD0009",
+          "text": "3x profits up from my calls on $COGENT Ca&gt;&gt; 9YQkfjedA5ppshn1CeFXajXSFGqVL8yrScAhGdDVpump #Solana #Memecoin #Degen https://t.co/GyxWfVCggz https://t.co/0URf7mOtAq",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-18T02:00:40Z"
+        }
+      ]
     }
   ],
   "topics": [
     {
       "phrase": "pumpfun",
-      "mentions": 8,
+      "mentions": 7,
       "sample_post_url": "https://x.com/PEETEE1SEE/status/2133745338683207729"
     },
     {
       "phrase": "POMMY",
-      "mentions": 7,
+      "mentions": 6,
       "sample_post_url": "https://x.com/PEETEE1SEE/status/2133745338683207729"
     },
     {
       "phrase": "POMMYARMY",
-      "mentions": 7,
+      "mentions": 6,
       "sample_post_url": "https://x.com/PEETEE1SEE/status/2133745338683207729"
     },
     {
       "phrase": "Degen",
-      "mentions": 4,
-      "sample_post_url": "https://x.com/SOLANACHAD0009/status/2133745152665502185"
+      "mentions": 2,
+      "sample_post_url": "https://x.com/SOLANACHAD0009/status/2133745418441744637"
+    },
+    {
+      "phrase": "Tezos",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/KarthiCrypto/status/2133745715595862199"
+    },
+    {
+      "phrase": "CRO",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/KarthiCrypto/status/2133745715595862199"
+    },
+    {
+      "phrase": "Robinhood",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/popmemecoin/status/2133745153219481892"
+    },
+    {
+      "phrase": "DexScreener",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/popmemecoin/status/2133745153219481892"
+    },
+    {
+      "phrase": "TwitterAlpha",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/popmemecoin/status/2133745153219481892"
+    },
+    {
+      "phrase": "InsidePredict",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/popmemecoin/status/2133745153219481892"
+    },
+    {
+      "phrase": "DONKSTRIBE",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/Eternal_HeroS/status/2133744938055582012"
+    },
+    {
+      "phrase": "DonkMagic",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/Eternal_HeroS/status/2133744938055582012"
     },
     {
       "phrase": "fair launch",
@@ -133,69 +165,47 @@
       "sample_post_url": "https://x.com/real_beeter/status/2133744270851109224"
     },
     {
-      "phrase": "CHRISTMAS",
+      "phrase": "Web3AI",
       "mentions": 1,
-      "sample_post_url": "https://x.com/memeversetradez/status/2133744060036944210"
+      "sample_post_url": "https://x.com/TheAionikAge/status/2133745647660433540"
     },
     {
-      "phrase": "XMAS",
+      "phrase": "AgentEconomy",
       "mentions": 1,
-      "sample_post_url": "https://x.com/memeversetradez/status/2133744060036944210"
+      "sample_post_url": "https://x.com/TheAionikAge/status/2133745647660433540"
     },
     {
-      "phrase": "memes",
+      "phrase": "contract address",
       "mentions": 1,
-      "sample_post_url": "https://x.com/memeversetradez/status/2133744060036944210"
+      "sample_post_url": "https://x.com/TheAionikAge/status/2133745647660433540"
     },
     {
       "phrase": "Base",
       "mentions": 1,
       "sample_post_url": "https://x.com/coinmagx/status/2133744751765557303"
-    },
-    {
-      "phrase": "Coinbase",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/coinmagx/status/2133744751765557303"
-    },
-    {
-      "phrase": "TRON",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/skinnydefi/status/2133745126090367302"
-    },
-    {
-      "phrase": "TRONEcoStar",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/skinnydefi/status/2133745126090367302"
     }
   ],
   "new_launches": [
     {
       "symbol": null,
-      "mint": "623uFCzV2Lj7ABr185cwVpPKjd9j67rBS3NqtTYXpump",
-      "post_url": "https://x.com/SOLANACHAD0009/status/2133745152665502185",
+      "mint": "BqfTfd6E5MafeyQDzNtC15QZzx5K34DXMAymLr2hpump",
+      "post_url": "https://x.com/SOLANACHAD0009/status/2133745418441744637",
       "author": "SOLANACHAD0009",
-      "created_at": "2026-12-18T02:04:22Z"
-    },
-    {
-      "symbol": null,
-      "mint": "GUckM2kMsnYcqcXtrDtFFufAK754wq6atf5bQ4EJpump",
-      "post_url": "https://x.com/memeversetradez/status/2133744060036944210",
-      "author": "memeversetradez",
-      "created_at": "2026-12-18T02:00:01Z"
+      "created_at": "2026-12-18T02:05:25Z"
     },
     {
       "symbol": null,
       "mint": "4zNeDakfioEjZrQJ5sm9YMdLHkeSyu9opFnKAWpump",
-      "post_url": "https://x.com/PEETEE1SEE/status/2133743914138083606",
+      "post_url": "https://x.com/PEETEE1SEE/status/2133744233312030771",
       "author": "PEETEE1SEE",
-      "created_at": "2026-12-18T01:59:26Z"
+      "created_at": "2026-12-18T02:00:42Z"
     },
     {
-      "symbol": null,
+      "symbol": "COGENT",
       "mint": "9YQkfjedA5ppshn1CeFXajXSFGqVL8yrScAhGdDVpump",
-      "post_url": "https://x.com/MEMECHAD004/status/2133743677344194827",
-      "author": "MEMECHAD004",
-      "created_at": "2026-12-18T01:58:30Z"
+      "post_url": "https://x.com/SOLANACHAD0009/status/2133744221735522587",
+      "author": "SOLANACHAD0009",
+      "created_at": "2026-12-18T02:00:40Z"
     }
   ]
 }
