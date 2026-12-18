@@ -1,136 +1,456 @@
 {
-  "updated_at": "2026-12-18T07:11:33Z",
+  "updated_at": "2026-12-18T07:17:06Z",
   "window_minutes": 5,
   "tickers": [
     {
+      "symbol": "AVT",
+      "mint": null,
+      "mentions": 4,
+      "mentions_prev": 0,
+      "velocity": 4.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-18T07:16:31Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/ShaneStoffm3/status/2133823798655037850",
+          "author": "ShaneStoffm3",
+          "text": "@MINHxDYNASTY Buy $avt Aventus Network on Coinbase!!!!! @AventusNetwork to $10 aventus network $sol $zec $hype $btc $bnb $xrp #ripple #ai #Crypto #ChatGPT #chat #nba #ufc #nfl #dario $ant #Memecoin #…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-18T07:16:52Z"
+        },
+        {
+          "url": "https://x.com/ShaneStoffm3/status/2133823762344951898",
+          "author": "ShaneStoffm3",
+          "text": "@coinbase Buy $avt Aventus Network on Coinbase!!!!! @AventusNetwork to $10 aventus network $sol $zec $hype $btc $bnb $xrp #ripple #ai #Crypto #ChatGPT #chat #nba #ufc #nfl #dario $ant #Memecoin #meme…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-18T07:16:44Z"
+        },
+        {
+          "url": "https://x.com/ShaneStoffm3/status/2133823731038605625",
+          "author": "ShaneStoffm3",
+          "text": "@TechwithNova @moomoo Buy $avt Aventus Network on Coinbase!!!!! @AventusNetwork to $10 aventus network $sol $zec $hype $btc $bnb $xrp #ripple #ai #Crypto #ChatGPT #chat #nba #ufc #nfl #dario $ant #Me…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-18T07:16:36Z"
+        }
+      ]
+    },
+    {
+      "symbol": "ZEC",
+      "mint": null,
+      "mentions": 4,
+      "mentions_prev": 0,
+      "velocity": 4.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-18T07:16:31Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/ShaneStoffm3/status/2133823798655037850",
+          "author": "ShaneStoffm3",
+          "text": "@MINHxDYNASTY Buy $avt Aventus Network on Coinbase!!!!! @AventusNetwork to $10 aventus network $sol $zec $hype $btc $bnb $xrp #ripple #ai #Crypto #ChatGPT #chat #nba #ufc #nfl #dario $ant #Memecoin #…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-18T07:16:52Z"
+        },
+        {
+          "url": "https://x.com/ShaneStoffm3/status/2133823762344951898",
+          "author": "ShaneStoffm3",
+          "text": "@coinbase Buy $avt Aventus Network on Coinbase!!!!! @AventusNetwork to $10 aventus network $sol $zec $hype $btc $bnb $xrp #ripple #ai #Crypto #ChatGPT #chat #nba #ufc #nfl #dario $ant #Memecoin #meme…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-18T07:16:44Z"
+        },
+        {
+          "url": "https://x.com/ShaneStoffm3/status/2133823731038605625",
+          "author": "ShaneStoffm3",
+          "text": "@TechwithNova @moomoo Buy $avt Aventus Network on Coinbase!!!!! @AventusNetwork to $10 aventus network $sol $zec $hype $btc $bnb $xrp #ripple #ai #Crypto #ChatGPT #chat #nba #ufc #nfl #dario $ant #Me…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-18T07:16:36Z"
+        }
+      ]
+    },
+    {
+      "symbol": "HYPE",
+      "mint": null,
+      "mentions": 4,
+      "mentions_prev": 0,
+      "velocity": 4.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-18T07:16:31Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/ShaneStoffm3/status/2133823798655037850",
+          "author": "ShaneStoffm3",
+          "text": "@MINHxDYNASTY Buy $avt Aventus Network on Coinbase!!!!! @AventusNetwork to $10 aventus network $sol $zec $hype $btc $bnb $xrp #ripple #ai #Crypto #ChatGPT #chat #nba #ufc #nfl #dario $ant #Memecoin #…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-18T07:16:52Z"
+        },
+        {
+          "url": "https://x.com/ShaneStoffm3/status/2133823762344951898",
+          "author": "ShaneStoffm3",
+          "text": "@coinbase Buy $avt Aventus Network on Coinbase!!!!! @AventusNetwork to $10 aventus network $sol $zec $hype $btc $bnb $xrp #ripple #ai #Crypto #ChatGPT #chat #nba #ufc #nfl #dario $ant #Memecoin #meme…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-18T07:16:44Z"
+        },
+        {
+          "url": "https://x.com/ShaneStoffm3/status/2133823731038605625",
+          "author": "ShaneStoffm3",
+          "text": "@TechwithNova @moomoo Buy $avt Aventus Network on Coinbase!!!!! @AventusNetwork to $10 aventus network $sol $zec $hype $btc $bnb $xrp #ripple #ai #Crypto #ChatGPT #chat #nba #ufc #nfl #dario $ant #Me…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-18T07:16:36Z"
+        }
+      ]
+    },
+    {
+      "symbol": "ANT",
+      "mint": null,
+      "mentions": 4,
+      "mentions_prev": 0,
+      "velocity": 4.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-18T07:16:31Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/ShaneStoffm3/status/2133823798655037850",
+          "author": "ShaneStoffm3",
+          "text": "@MINHxDYNASTY Buy $avt Aventus Network on Coinbase!!!!! @AventusNetwork to $10 aventus network $sol $zec $hype $btc $bnb $xrp #ripple #ai #Crypto #ChatGPT #chat #nba #ufc #nfl #dario $ant #Memecoin #…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-18T07:16:52Z"
+        },
+        {
+          "url": "https://x.com/ShaneStoffm3/status/2133823762344951898",
+          "author": "ShaneStoffm3",
+          "text": "@coinbase Buy $avt Aventus Network on Coinbase!!!!! @AventusNetwork to $10 aventus network $sol $zec $hype $btc $bnb $xrp #ripple #ai #Crypto #ChatGPT #chat #nba #ufc #nfl #dario $ant #Memecoin #meme…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-18T07:16:44Z"
+        },
+        {
+          "url": "https://x.com/ShaneStoffm3/status/2133823731038605625",
+          "author": "ShaneStoffm3",
+          "text": "@TechwithNova @moomoo Buy $avt Aventus Network on Coinbase!!!!! @AventusNetwork to $10 aventus network $sol $zec $hype $btc $bnb $xrp #ripple #ai #Crypto #ChatGPT #chat #nba #ufc #nfl #dario $ant #Me…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-18T07:16:36Z"
+        }
+      ]
+    },
+    {
+      "symbol": "PUMP",
+      "mint": null,
+      "mentions": 4,
+      "mentions_prev": 0,
+      "velocity": 4.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-18T07:16:31Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/ShaneStoffm3/status/2133823798655037850",
+          "author": "ShaneStoffm3",
+          "text": "@MINHxDYNASTY Buy $avt Aventus Network on Coinbase!!!!! @AventusNetwork to $10 aventus network $sol $zec $hype $btc $bnb $xrp #ripple #ai #Crypto #ChatGPT #chat #nba #ufc #nfl #dario $ant #Memecoin #…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-18T07:16:52Z"
+        },
+        {
+          "url": "https://x.com/ShaneStoffm3/status/2133823762344951898",
+          "author": "ShaneStoffm3",
+          "text": "@coinbase Buy $avt Aventus Network on Coinbase!!!!! @AventusNetwork to $10 aventus network $sol $zec $hype $btc $bnb $xrp #ripple #ai #Crypto #ChatGPT #chat #nba #ufc #nfl #dario $ant #Memecoin #meme…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-18T07:16:44Z"
+        },
+        {
+          "url": "https://x.com/ShaneStoffm3/status/2133823731038605625",
+          "author": "ShaneStoffm3",
+          "text": "@TechwithNova @moomoo Buy $avt Aventus Network on Coinbase!!!!! @AventusNetwork to $10 aventus network $sol $zec $hype $btc $bnb $xrp #ripple #ai #Crypto #ChatGPT #chat #nba #ufc #nfl #dario $ant #Me…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-18T07:16:36Z"
+        }
+      ]
+    },
+    {
+      "symbol": "MRNA",
+      "mint": null,
+      "mentions": 4,
+      "mentions_prev": 0,
+      "velocity": 4.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-18T07:16:31Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/ShaneStoffm3/status/2133823798655037850",
+          "author": "ShaneStoffm3",
+          "text": "@MINHxDYNASTY Buy $avt Aventus Network on Coinbase!!!!! @AventusNetwork to $10 aventus network $sol $zec $hype $btc $bnb $xrp #ripple #ai #Crypto #ChatGPT #chat #nba #ufc #nfl #dario $ant #Memecoin #…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-18T07:16:52Z"
+        },
+        {
+          "url": "https://x.com/ShaneStoffm3/status/2133823762344951898",
+          "author": "ShaneStoffm3",
+          "text": "@coinbase Buy $avt Aventus Network on Coinbase!!!!! @AventusNetwork to $10 aventus network $sol $zec $hype $btc $bnb $xrp #ripple #ai #Crypto #ChatGPT #chat #nba #ufc #nfl #dario $ant #Memecoin #meme…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-18T07:16:44Z"
+        },
+        {
+          "url": "https://x.com/ShaneStoffm3/status/2133823731038605625",
+          "author": "ShaneStoffm3",
+          "text": "@TechwithNova @moomoo Buy $avt Aventus Network on Coinbase!!!!! @AventusNetwork to $10 aventus network $sol $zec $hype $btc $bnb $xrp #ripple #ai #Crypto #ChatGPT #chat #nba #ufc #nfl #dario $ant #Me…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-18T07:16:36Z"
+        }
+      ]
+    },
+    {
+      "symbol": "NVDA",
+      "mint": null,
+      "mentions": 4,
+      "mentions_prev": 0,
+      "velocity": 4.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-18T07:16:31Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/ShaneStoffm3/status/2133823798655037850",
+          "author": "ShaneStoffm3",
+          "text": "@MINHxDYNASTY Buy $avt Aventus Network on Coinbase!!!!! @AventusNetwork to $10 aventus network $sol $zec $hype $btc $bnb $xrp #ripple #ai #Crypto #ChatGPT #chat #nba #ufc #nfl #dario $ant #Memecoin #…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-18T07:16:52Z"
+        },
+        {
+          "url": "https://x.com/ShaneStoffm3/status/2133823762344951898",
+          "author": "ShaneStoffm3",
+          "text": "@coinbase Buy $avt Aventus Network on Coinbase!!!!! @AventusNetwork to $10 aventus network $sol $zec $hype $btc $bnb $xrp #ripple #ai #Crypto #ChatGPT #chat #nba #ufc #nfl #dario $ant #Memecoin #meme…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-18T07:16:44Z"
+        },
+        {
+          "url": "https://x.com/ShaneStoffm3/status/2133823731038605625",
+          "author": "ShaneStoffm3",
+          "text": "@TechwithNova @moomoo Buy $avt Aventus Network on Coinbase!!!!! @AventusNetwork to $10 aventus network $sol $zec $hype $btc $bnb $xrp #ripple #ai #Crypto #ChatGPT #chat #nba #ufc #nfl #dario $ant #Me…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-18T07:16:36Z"
+        }
+      ]
+    },
+    {
+      "symbol": "ARUNIKA",
+      "mint": "ByMS9y2nee85wFi8H1iFLebY5YZDrnQZqutjSTQnpump",
+      "mentions": 3,
+      "mentions_prev": 0,
+      "velocity": 3.0,
+      "engagement": 2,
+      "first_seen_at": "2026-12-18T07:14:27Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/VeltrixCapital_/status/2133823364242227609",
+          "author": "VeltrixCapital_",
+          "text": "#🚀 $ARUNIKA | $1.5K → $240K MCAP That’s approximately 160× growth from our entry. What a move! 📈🔥 CA: ByMS9y2nee85wFi8H1iFLebY5YZDrnQZqutjSTQnpump #Solana #SolanaMemecoins #Memecoin https://t.co/fcvq…",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-18T07:15:09Z"
+        },
+        {
+          "url": "https://x.com/VeltrixCapital_/status/2133823189096837220",
+          "author": "VeltrixCapital_",
+          "text": "#👀 $ARUNIKA spotted at $1.5K! Watching this one closely. Let’s see how it plays out. 🚀📈 CA: ByMS9y2nee85wFi8H1iFLebY5YZDrnQZqutjSTQnpump #Solana #CryptoAlpha #Memecoin #Degen https://t.co/AYmZLCof8O",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-18T07:14:27Z"
+        },
+        {
+          "url": "https://x.com/ZachAurum/status/2133823631708885270",
+          "author": "ZachAurum",
+          "text": "📡 Meme Radar｜12/18 15:00 (UTC+8) Post-BOJ rate hike volume crunch — only 1 real pool passes, hot memes on watch 3 signals this round 👇 1️⃣ $ARUNIKA holds the only passing real pool on pullback 2️⃣ Mu…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-18T07:16:12Z"
+        }
+      ]
+    },
+    {
+      "symbol": "PIXEL",
+      "mint": "7yV9JzdVQoE5NA6A9fpU82kHoZhYJ5YV7ejuND6Kpump",
+      "mentions": 2,
+      "mentions_prev": 0,
+      "velocity": 2.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-18T07:13:49Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/VazAlphQ/status/2133823342817734815",
+          "author": "VazAlphQ",
+          "text": "🔥 $pixel [11.5x] ├ VazAlpha └ 17.6K → 203.3K (12h) 7yV9JzdVQoE5NA6A9fpU82kHoZhYJ5YV7ejuND6Kpump #solana #memecoin #memecoin1000x https://t.co/m8DWCZeTPb",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-18T07:15:04Z"
+        },
+        {
+          "url": "https://x.com/MemCoinsRadar/status/2133823030853828804",
+          "author": "MemCoinsRadar",
+          "text": "$pixel 10.6x 🔥 $19.8K → $209.8K in 12h 23m Spotted by MemCoinsRadar right at migration. Free rug check: paste any CA into our bot 🔎 https://t.co/F2Nf7B3JG9 📱 iOS app: https://t.co/NjV5FvovST CA: 7yV9…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-18T07:13:49Z"
+        }
+      ]
+    },
+    {
       "symbol": "AH",
       "mint": "Ck9GN2bVMaXUHYo7tXFsPYt6YqW7ceJ1XBT1E6WFpump",
-      "mentions": 3,
-      "mentions_prev": 1,
-      "velocity": 3.0,
+      "mentions": 5,
+      "mentions_prev": 3,
+      "velocity": 1.67,
       "engagement": 5,
       "first_seen_at": "2026-12-18T07:04:40Z",
       "is_new": false,
       "sample_posts": [
         {
-          "url": "https://x.com/Alphaprofit1/status/2133820727228792996",
-          "author": "Alphaprofit1",
-          "text": "61x up on my tg on $AH-DAI Dm to join my VIP tg on https://t.co/P8GHEBtXKW Ck9GN2bVMaXUHYo7tXFsPYt6YqW7ceJ1XBT1E6WFpump #Solana #CryptoAlpha #Memecoin #Degen #bbvpicks4 https://t.co/xRicg1233e https:…",
-          "likes": 2,
-          "reposts": 1,
-          "created_at": "2026-12-18T07:04:40Z"
-        },
-        {
-          "url": "https://x.com/Alphaprofit1/status/2133821413249413371",
-          "author": "Alphaprofit1",
-          "text": "78x up on my tg on $AH-DAI Dm to join my VIP tg on https://t.co/P8GHEBuvAu Ck9GN2bVMaXUHYo7tXFsPYt6YqW7ceJ1XBT1E6WFpump #Solana #CryptoAlpha #Memecoin #Degen #bbvpicks4 https://t.co/TLJgasn0Yo https:…",
-          "likes": 1,
-          "reposts": 1,
-          "created_at": "2026-12-18T07:07:24Z"
-        },
-        {
           "url": "https://x.com/Alphaprofit1/status/2133822177807941688",
           "author": "Alphaprofit1",
           "text": "84x up on my tg on $AH-DAI Dm to join my VIP tg on https://t.co/P8GHEBtXKW Ck9GN2bVMaXUHYo7tXFsPYt6YqW7ceJ1XBT1E6WFpump #Solana #CryptoAlpha #Memecoin #Degen #bbvpicks4 https://t.co/rO9tTcCiIn https:…",
-          "likes": 0,
-          "reposts": 0,
+          "likes": 2,
+          "reposts": 1,
           "created_at": "2026-12-18T07:10:26Z"
+        },
+        {
+          "url": "https://x.com/Strong69107/status/2133823418122276947",
+          "author": "Strong69107",
+          "text": "🔥 $Ah-Dai — $78K MC 👀 From $22K → $78K MC on the early call. 🚀📈 Momentum is building, and I’m keeping a close eye on the next moves. 📩 DM “JOIN” FOR VIP ACCESS 🔗 TG: https://t.co/6KlAQ5LwVc CA: Ck9GN…",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-18T07:15:22Z"
+        },
+        {
+          "url": "https://x.com/Strong69107/status/2133823053947679171",
+          "author": "Strong69107",
+          "text": "Watching $Ah-Dai $22K MC Ca; Ck9GN2bVMaXUHYo7tXFsPYt6YqW7ceJ1XBT1E6WFpump #Solana #Memecoin https://t.co/wzvjeAQknY",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-18T07:13:55Z"
         }
       ]
     },
     {
-      "symbol": "GTA",
-      "mint": "DC6876uRpF489JLYLrYwWLuj2EdP6Y5YyVgCJvSXc83b",
-      "mentions": 17,
-      "mentions_prev": 9,
-      "velocity": 1.89,
-      "engagement": 4,
-      "first_seen_at": "2026-12-18T06:54:28Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/apx_gmso2I/status/2133820989188218925",
-          "author": "apx_gmso2I",
-          "text": "9x from my call $GTA DC6876uRpF489JLYLrYwWLuj2EdP6Y5YyVgCJvSXc83b #Solana #Memecoin #fomo https://t.co/cRQdXzpSMw https://t.co/1T8dhxrzzZ",
-          "likes": 1,
-          "reposts": 0,
-          "created_at": "2026-12-18T07:05:42Z"
-        },
-        {
-          "url": "https://x.com/apx_gmso2I/status/2133820901200150632",
-          "author": "apx_gmso2I",
-          "text": "7x from my call $GTA DC6876uRpF489JLYLrYwWLuj2EdP6Y5YyVgCJvSXc83b #Solana #Memecoin #fomo https://t.co/fzlSzxf6tE https://t.co/1T8dhxrzzZ",
-          "likes": 1,
-          "reposts": 0,
-          "created_at": "2026-12-18T07:05:21Z"
-        },
-        {
-          "url": "https://x.com/Apex_Gms021/status/2133820778843881861",
-          "author": "Apex_Gms021",
-          "text": "9x from my call $GTA DC6876uRpF489JLYLrYwWLuj2EdP6Y5YyVgCJvSXc83b #Solana #SolanaMemecoins #Memecoin #fomo https://t.co/mi1TBuP4SN https://t.co/eMAMidPFbo",
-          "likes": 1,
-          "reposts": 0,
-          "created_at": "2026-12-18T07:04:52Z"
-        }
-      ]
-    },
-    {
-      "symbol": "BUNVILLAIN",
-      "mint": "5KSndwCC3M16y8oebBTCRLxsASjH6tB2TuU8ia9A2HbB",
+      "symbol": "DECIDER",
+      "mint": "Ap6AzKqaUjxF1wUAfTpj7b6ypGbZ3zAHoz7Ye3JApump",
       "mentions": 1,
-      "mentions_prev": 1,
+      "mentions_prev": 0,
       "velocity": 1.0,
       "engagement": 0,
-      "first_seen_at": "2026-12-18T07:05:11Z",
-      "is_new": false,
+      "first_seen_at": "2026-12-18T07:16:35Z",
+      "is_new": true,
       "sample_posts": [
         {
-          "url": "https://x.com/daddwild/status/2133820855767502875",
-          "author": "daddwild",
-          "text": "the lair is officially open. telegram is live for the $BUNVILLAIN crew — memes, raids, late night plotting. pull up before the bun locks the door. TG: https://t.co/XqXTRaRmHC CA: 5KSndwCC3M16y8oebBTC…",
+          "url": "https://x.com/Strong69107/status/2133823727968116779",
+          "author": "Strong69107",
+          "text": "Watch your entry on $Decider $12K MC Ca&gt; Ap6AzKqaUjxF1wUAfTpj7b6ypGbZ3zAHoz7Ye3JApump #Solana #Memecoin https://t.co/kFM5NlQPkz",
           "likes": 0,
           "reposts": 0,
-          "created_at": "2026-12-18T07:05:11Z"
+          "created_at": "2026-12-18T07:16:35Z"
         }
       ]
     },
     {
-      "symbol": "BOOPA",
+      "symbol": "PALLAS",
       "mint": null,
       "mentions": 1,
       "mentions_prev": 0,
       "velocity": 1.0,
       "engagement": 0,
-      "first_seen_at": "2026-12-18T07:07:57Z",
+      "first_seen_at": "2026-12-18T07:15:26Z",
       "is_new": true,
       "sample_posts": [
         {
-          "url": "https://x.com/Grinch7777/status/2133821554618241127",
-          "author": "Grinch7777",
-          "text": "gm. nobody: Boopa on Friday morning: \"one quick chart check\" while his coffee goes cold. be honest, how many tabs are open right now? 👇 $BOOPA #gm #Solana #SOL #memecoin #cryptomemes #SolanaMemecoins…",
+          "url": "https://x.com/PeepRadars/status/2133823438305267876",
+          "author": "PeepRadars",
+          "text": "🟢 $PALLAS ·TVmn — Pallas 💰 5 smart wallets just bought · Solana 🐟 Arbitrager · +$1K 30d ❔ AreOnSol ❔ Arbitrager +2 more 📊 MCap $16K · Liq $8K · Price $1.67e-5 📈 Vol $31K 🚀 launched on ray_launchpad ⚠…",
           "likes": 0,
           "reposts": 0,
-          "created_at": "2026-12-18T07:07:57Z"
+          "created_at": "2026-12-18T07:15:26Z"
         }
       ]
     },
     {
-      "symbol": "MIND",
+      "symbol": "BROK",
       "mint": null,
       "mentions": 1,
       "mentions_prev": 0,
       "velocity": 1.0,
       "engagement": 0,
-      "first_seen_at": "2026-12-18T07:08:21Z",
+      "first_seen_at": "2026-12-18T07:12:57Z",
       "is_new": true,
       "sample_posts": [
         {
-          "url": "https://x.com/PumpMindAi/status/2133821654283235739",
-          "author": "PumpMindAi",
-          "text": "@JupiterExchange @jupiter_earn Collector cards + on-chain tokens is honestly the most fun combo on Solana right now. We just launched 200 illustrated collector cards for $MIND and watching people rip…",
+          "url": "https://x.com/Fibonacci69/status/2133822809742639404",
+          "author": "Fibonacci69",
+          "text": "Gorilla calls out Tetsuo for launching a rival $BROK coin just to make more money and control the narrative \"There's drama this morning around the Brol coin. Brok, which was at $4 million, is now dow…",
           "likes": 0,
           "reposts": 0,
-          "created_at": "2026-12-18T07:08:21Z"
+          "created_at": "2026-12-18T07:12:57Z"
+        }
+      ]
+    },
+    {
+      "symbol": "AGENC",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-18T07:12:57Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Fibonacci69/status/2133822809742639404",
+          "author": "Fibonacci69",
+          "text": "Gorilla calls out Tetsuo for launching a rival $BROK coin just to make more money and control the narrative \"There's drama this morning around the Brol coin. Brok, which was at $4 million, is now dow…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-18T07:12:57Z"
+        }
+      ]
+    },
+    {
+      "symbol": "TWO",
+      "mint": "ByMS9y2nee85wFi8H1iFLebY5YZDrnQZqutjSTQnpump",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-18T07:16:12Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/ZachAurum/status/2133823631708885270",
+          "author": "ZachAurum",
+          "text": "📡 Meme Radar｜12/18 15:00 (UTC+8) Post-BOJ rate hike volume crunch — only 1 real pool passes, hot memes on watch 3 signals this round 👇 1️⃣ $ARUNIKA holds the only passing real pool on pullback 2️⃣ Mu…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-18T07:16:12Z"
         }
       ]
     },
@@ -138,11 +458,11 @@
       "symbol": "STARBUCKS",
       "mint": "CiBLxgN5fVWyNEo52FyZVXRsXHYqF8DTZaJooH44dEoF",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-18T07:10:41Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/SolanaTren59241/status/2133822242509435192",
@@ -155,38 +475,38 @@
       ]
     },
     {
-      "symbol": "BLASTOFF",
-      "mint": null,
-      "mentions": 10,
-      "mentions_prev": 24,
-      "velocity": 0.42,
+      "symbol": "GTA",
+      "mint": "DC6876uRpF489JLYLrYwWLuj2EdP6Y5YyVgCJvSXc83b",
+      "mentions": 3,
+      "mentions_prev": 17,
+      "velocity": 0.18,
       "engagement": 0,
-      "first_seen_at": "2026-12-18T06:48:33Z",
+      "first_seen_at": "2026-12-18T06:54:28Z",
       "is_new": false,
       "sample_posts": [
         {
-          "url": "https://x.com/ElectricB111/status/2133821458447311336",
-          "author": "ElectricB111",
-          "text": "@RealSteby Launching 24th, pumpfun, SOLANA coin, token electricblast, ticker $BLASTOFF /// check page for more details /// telegram has 200+ members active https://t.co/2lUgrDTii1",
+          "url": "https://x.com/_kraven_sol/status/2133823451953545662",
+          "author": "_kraven_sol",
+          "text": "Watch your entry on $GTA High Risk Gamble 💸 CA DC6876uRpF489JLYLrYwWLuj2EdP6Y5YyVgCJvSXc83b #memecoin #CryptoAlpha #helevier #Solana #memecoin1000x #Eth https://t.co/5cicSwtjHi",
           "likes": 0,
           "reposts": 0,
-          "created_at": "2026-12-18T07:07:34Z"
+          "created_at": "2026-12-18T07:15:30Z"
         },
         {
-          "url": "https://x.com/ElectricB111/status/2133821292696760802",
-          "author": "ElectricB111",
-          "text": "@Dionisselami Launching 24th, pumpfun, SOLANA coin, token electricblast, ticker $BLASTOFF /// check page for more details /// telegram has 200+ members active https://t.co/07qnOrc2Y9",
+          "url": "https://x.com/_Shonsol/status/2133822933139362120",
+          "author": "_Shonsol",
+          "text": "Sweet 4x up on my call $GTA TG eating massively Dm for entry DC6876uRpF489JLYLrYwWLuj2EdP6Y5YyVgCJvSXc83b #Solana #memecoin #Memecoin1000x https://t.co/E8PzTConCi https://t.co/HWElNTFIqW",
           "likes": 0,
           "reposts": 0,
-          "created_at": "2026-12-18T07:06:55Z"
+          "created_at": "2026-12-18T07:13:26Z"
         },
         {
-          "url": "https://x.com/ElectricB111/status/2133821192243220595",
-          "author": "ElectricB111",
-          "text": "@mitchiesol_ Launching 24th, pumpfun, SOLANA coin, token electricblast, ticker $BLASTOFF /// check page for more details /// telegram has 200+ members active https://t.co/7Yrarfd5Pe",
+          "url": "https://x.com/_hillscaller/status/2133822112519553276",
+          "author": "_hillscaller",
+          "text": "9x profit on $GTA DC6876uRpF489JLYLrYwWLuj2EdP6Y5YyVgCJvSXc83b Entry still ongoing 🖨️🖨️🖨️ #Solana #SolanaMemecoins #Memecoin #fomo https://t.co/6GKy9VYwyf https://t.co/yJWXswRtym",
           "likes": 0,
           "reposts": 0,
-          "created_at": "2026-12-18T07:06:31Z"
+          "created_at": "2026-12-18T07:10:10Z"
         }
       ]
     }
@@ -194,104 +514,147 @@
   "topics": [
     {
       "phrase": "pumpfun",
-      "mentions": 12,
-      "sample_post_url": "https://x.com/daddwild/status/2133820855767502875"
-    },
-    {
-      "phrase": "fomo",
-      "mentions": 12,
-      "sample_post_url": "https://x.com/_hillscaller/status/2133822112519553276"
-    },
-    {
-      "phrase": "SolanaMemecoins",
-      "mentions": 11,
-      "sample_post_url": "https://x.com/MemeAlpha_/status/2133822232296038834"
+      "mentions": 6,
+      "sample_post_url": "https://x.com/Nancecati/status/2133822662371938763"
     },
     {
       "phrase": "CryptoAlpha",
       "mentions": 5,
-      "sample_post_url": "https://x.com/VeltrixCapital_/status/2133822385107448138"
+      "sample_post_url": "https://x.com/_kraven_sol/status/2133823451953545662"
+    },
+    {
+      "phrase": "SolanaMemecoins",
+      "mentions": 5,
+      "sample_post_url": "https://x.com/VeltrixCapital_/status/2133823364242227609"
     },
     {
       "phrase": "Degen",
-      "mentions": 5,
-      "sample_post_url": "https://x.com/VeltrixCapital_/status/2133822385107448138"
-    },
-    {
-      "phrase": "PumpSwap",
       "mentions": 4,
-      "sample_post_url": "https://x.com/OnchainGhokn/status/2133822060640014376"
+      "sample_post_url": "https://x.com/VeltrixCapital_/status/2133823189096837220"
     },
     {
-      "phrase": "USA",
+      "phrase": "ripple",
       "mentions": 4,
-      "sample_post_url": "https://x.com/OnchainGhokn/status/2133822060640014376"
+      "sample_post_url": "https://x.com/ShaneStoffm3/status/2133823798655037850"
     },
     {
-      "phrase": "altcoins",
+      "phrase": "ai",
       "mentions": 4,
-      "sample_post_url": "https://x.com/OnchainGhokn/status/2133822060640014376"
+      "sample_post_url": "https://x.com/ShaneStoffm3/status/2133823798655037850"
     },
     {
-      "phrase": "bbvpicks4",
+      "phrase": "ChatGPT",
+      "mentions": 4,
+      "sample_post_url": "https://x.com/ShaneStoffm3/status/2133823798655037850"
+    },
+    {
+      "phrase": "chat",
+      "mentions": 4,
+      "sample_post_url": "https://x.com/ShaneStoffm3/status/2133823798655037850"
+    },
+    {
+      "phrase": "nba",
+      "mentions": 4,
+      "sample_post_url": "https://x.com/ShaneStoffm3/status/2133823798655037850"
+    },
+    {
+      "phrase": "ufc",
+      "mentions": 4,
+      "sample_post_url": "https://x.com/ShaneStoffm3/status/2133823798655037850"
+    },
+    {
+      "phrase": "nfl",
+      "mentions": 4,
+      "sample_post_url": "https://x.com/ShaneStoffm3/status/2133823798655037850"
+    },
+    {
+      "phrase": "dario",
+      "mentions": 4,
+      "sample_post_url": "https://x.com/ShaneStoffm3/status/2133823798655037850"
+    },
+    {
+      "phrase": "meme",
+      "mentions": 4,
+      "sample_post_url": "https://x.com/ShaneStoffm3/status/2133823798655037850"
+    },
+    {
+      "phrase": "memes",
+      "mentions": 4,
+      "sample_post_url": "https://x.com/ShaneStoffm3/status/2133823798655037850"
+    },
+    {
+      "phrase": "tiktok",
+      "mentions": 4,
+      "sample_post_url": "https://x.com/ShaneStoffm3/status/2133823798655037850"
+    },
+    {
+      "phrase": "pfizer",
+      "mentions": 4,
+      "sample_post_url": "https://x.com/ShaneStoffm3/status/2133823798655037850"
+    },
+    {
+      "phrase": "Nvidia",
+      "mentions": 4,
+      "sample_post_url": "https://x.com/ShaneStoffm3/status/2133823798655037850"
+    },
+    {
+      "phrase": "CryptoGems",
       "mentions": 3,
-      "sample_post_url": "https://x.com/Alphaprofit1/status/2133822177807941688"
+      "sample_post_url": "https://x.com/coinexperttt/status/2133823710037696967"
     },
     {
-      "phrase": "BUNVILLAIN",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/daddwild/status/2133820855767502875"
+      "phrase": "Altcoins",
+      "mentions": 3,
+      "sample_post_url": "https://x.com/coinexperttt/status/2133823710037696967"
     },
     {
-      "phrase": "cryptomemes",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/Grinch7777/status/2133821554618241127"
-    },
-    {
-      "phrase": "Memecoin1000x",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/_Shonsol/status/2133821183028298066"
-    },
-    {
-      "phrase": "just launched",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/PumpMindAi/status/2133821654283235739"
-    },
-    {
-      "phrase": "DeFi",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/DexRadarAicom/status/2133821335537115473"
-    },
-    {
-      "phrase": "DEXScreener",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/DexRadarAicom/status/2133821335537115473"
-    },
-    {
-      "phrase": "DexRadarAI",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/DexRadarAicom/status/2133821335537115473"
-    },
-    {
-      "phrase": "RugCheck",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/DexRadarAicom/status/2133821335537115473"
+      "phrase": "DEXGems",
+      "mentions": 3,
+      "sample_post_url": "https://x.com/coinexperttt/status/2133823710037696967"
     }
   ],
   "new_launches": [
     {
+      "symbol": "DECIDER",
+      "mint": "Ap6AzKqaUjxF1wUAfTpj7b6ypGbZ3zAHoz7Ye3JApump",
+      "post_url": "https://x.com/Strong69107/status/2133823727968116779",
+      "author": "Strong69107",
+      "created_at": "2026-12-18T07:16:35Z"
+    },
+    {
+      "symbol": "ARUNIKA",
+      "mint": "ByMS9y2nee85wFi8H1iFLebY5YZDrnQZqutjSTQnpump",
+      "post_url": "https://x.com/VeltrixCapital_/status/2133823189096837220",
+      "author": "VeltrixCapital_",
+      "created_at": "2026-12-18T07:14:27Z"
+    },
+    {
+      "symbol": "PIXEL",
+      "mint": "7yV9JzdVQoE5NA6A9fpU82kHoZhYJ5YV7ejuND6Kpump",
+      "post_url": "https://x.com/MemCoinsRadar/status/2133823030853828804",
+      "author": "MemCoinsRadar",
+      "created_at": "2026-12-18T07:13:49Z"
+    },
+    {
+      "symbol": null,
+      "mint": "4M8X2FAp93cAzMrV1744aBgTjjqvuBkBwbr5TSJKpump",
+      "post_url": "https://x.com/Nancecati/status/2133822662371938763",
+      "author": "Nancecati",
+      "created_at": "2026-12-18T07:12:21Z"
+    },
+    {
       "symbol": null,
       "mint": "2FW6N66hr2LkN6ZFcb1Vw3DivZwwt6ooDGuD7KkJpump",
-      "post_url": "https://x.com/MemeAlpha_/status/2133822053585146270",
+      "post_url": "https://x.com/MemeAlpha_/status/2133822232296038834",
       "author": "MemeAlpha_",
-      "created_at": "2026-12-18T07:09:56Z"
+      "created_at": "2026-12-18T07:10:39Z"
     },
     {
       "symbol": "AH",
       "mint": "Ck9GN2bVMaXUHYo7tXFsPYt6YqW7ceJ1XBT1E6WFpump",
-      "post_url": "https://x.com/Alphaprofit1/status/2133820727228792996",
+      "post_url": "https://x.com/Alphaprofit1/status/2133822177807941688",
       "author": "Alphaprofit1",
-      "created_at": "2026-12-18T07:04:40Z"
+      "created_at": "2026-12-18T07:10:26Z"
     }
   ]
 }
