@@ -1,17 +1,25 @@
 {
-  "updated_at": "2026-12-18T23:22:32Z",
+  "updated_at": "2026-12-18T23:27:50Z",
   "window_minutes": 5,
   "tickers": [
     {
       "symbol": "FROG",
       "mint": "4X5uYN9fgMZEPnFf9JQsTmAN1kW2m8JeGm2TLKKXpump",
       "mentions": 2,
-      "mentions_prev": 0,
-      "velocity": 2.0,
-      "engagement": 1,
+      "mentions_prev": 2,
+      "velocity": 1.0,
+      "engagement": 2,
       "first_seen_at": "2026-12-18T23:19:41Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
+        {
+          "url": "https://x.com/Alphamegaups/status/2134067626154365373",
+          "author": "Alphamegaups",
+          "text": "Pure alpha for the chads who listen. $FROG is tearing up the market right now, we don't miss. Follow and DM to join the alpha TG. 4X5uYN9fgMZEPnFf9JQsTmAN1kW2m8JeGm2TLKKXpump #Memecoin #Solana #PumpF…",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-18T23:25:45Z"
+        },
         {
           "url": "https://x.com/Alphamegaups/status/2134066532254978548",
           "author": "Alphamegaups",
@@ -19,262 +27,226 @@
           "likes": 1,
           "reposts": 0,
           "created_at": "2026-12-18T23:21:24Z"
-        },
-        {
-          "url": "https://x.com/DegenWar01/status/2134066099092373520",
-          "author": "DegenWar01",
-          "text": "Massive 7x Profit up on my call on $FROG Ca..... 4X5uYN9fgMZEPnFf9JQsTmAN1kW2m8JeGm2TLKKXpump #memecoin #solana #Degen https://t.co/2RVsqfroyp https://t.co/uHWCuHAU9N",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-18T23:19:41Z"
-        }
-      ]
-    },
-    {
-      "symbol": "NUKO",
-      "mint": "CmQYVotMH6JFtud7RzmPWvbew3h4BkhPoEiyCvgKpump",
-      "mentions": 2,
-      "mentions_prev": 0,
-      "velocity": 2.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-18T23:19:21Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/solana_scout/status/2134066265824063850",
-          "author": "solana_scout",
-          "text": "Detected PAID DEXScreener: $NUKO Nuko CHAIN: PUMPFUN SOLANA Created: NaN days ago CA: CmQYVotMH6JFtud7RzmPWvbew3h4BkhPoEiyCvgKpump Txns: ├ Buys 5M: 39 | Sells 5M: 32 ├ Buys 24H: 323 | Sells 24H: 229…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-18T23:20:21Z"
-        },
-        {
-          "url": "https://x.com/dex_kolwatcher/status/2134066013344068066",
-          "author": "dex_kolwatcher",
-          "text": "Detect PAID DEXScreener: $NUKO 👇 PUMPFUN SOLANA CA: CmQYVotMH6JFtud7RzmPWvbew3h4BkhPoEiyCvgKpump VolumeBuy 24H: $9,590 | VolumSell 24H: $7,398 Liquid: $0 | MC: $8,375 Check Chart Buy 👉",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-18T23:19:21Z"
-        }
-      ]
-    },
-    {
-      "symbol": "LINKR",
-      "mint": "GDdTS7fDTi36hjHTjuGL1qQgHfjEpfRycByUCj6Nb88j",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-18T23:19:59Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/onlinkrxyz/status/2134066174623113297",
-          "author": "onlinkrxyz",
-          "text": "$LINKR is live on @Pumpfun Linkr is a launchpad where a coin's creator fees go to the people spreading it on X. Share more, reach more people, take a bigger part. Paid through X Money. CA: GDdTS7fDTi…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-18T23:19:59Z"
-        }
-      ]
-    },
-    {
-      "symbol": "PUMPMAS",
-      "mint": "EwUVBpdM5vw1CJHRMSLywzVjyQSJZpy6qboxEPBKpump",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-18T23:21:56Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/FixitCanada/status/2134066665583522007",
-          "author": "FixitCanada",
-          "text": "🧩 PumpMas $PumpMas verify the Solana crypto coin, memecoin token and any airdrop announcements. Verify independently. CA=EwUVBpdM5vw1CJHRMSLywzVjyQSJZpy6qboxEPBKpump https://t.co/6j22BdMubF",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-18T23:21:56Z"
         }
       ]
     },
     {
       "symbol": "TRD",
-      "mint": null,
+      "mint": "Dzsv2RBKoJBa67VqxjXuPjfERz8AWCb3RWQdEGsjpump",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
-      "engagement": 0,
+      "engagement": 2,
       "first_seen_at": "2026-12-18T23:21:52Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
-          "url": "https://x.com/sol_prof1/status/2134066647606427892",
-          "author": "sol_prof1",
-          "text": "💰Token : $TRD 📊Entry: $5.8k 📈Peak: $136k 🔥Gain: 23.4x Profit No hype — just early calls, sharp entries, serious profits and solid insider info Dm for the invite link to my Alpha telegram Channel now…",
-          "likes": 0,
+          "url": "https://x.com/TOTAL_MEMEGAINS/status/2134067245890367776",
+          "author": "TOTAL_MEMEGAINS",
+          "text": "$TRD 🚨 ANOTHER LOW-CAP RUN! 💰 $23k MC → $124K MC 🚀 5.2X MOVE ⚡ EARLY TG CALL. BIG PRICE ACTION. 🎯 TIMING IS EVERYTHING 📩 DM TO JOIN TG! #solana #memecoin #crypto Dzsv2RBKoJBa67VqxjXuPjfERz8AWCb3RWQdE…",
+          "likes": 2,
           "reposts": 0,
-          "created_at": "2026-12-18T23:21:52Z"
+          "created_at": "2026-12-18T23:24:15Z"
         }
       ]
     },
     {
-      "symbol": "SADCAT",
-      "mint": "4YQ4sjcFKdBDX6oJrfUkgDeeDuR4n8mCexSFfRyzpump",
+      "symbol": "DEXTER",
+      "mint": "EfPoo4wWgxKVToit7yX5VtXXBrhao4G8L7vrbKy6pump",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 1,
+      "first_seen_at": "2026-12-18T23:25:30Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/solblender99/status/2134067559955874284",
+          "author": "solblender99",
+          "text": "$Dexter 5K MC 👀💎 Early call in my private 📉 TG first before publishing on X. CA&gt; EfPoo4wWgxKVToit7yX5VtXXBrhao4G8L7vrbKy6pump #Solana #Memecoin #CryptoAlpha https://t.co/qz5S7clRHH",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-18T23:25:30Z"
+        }
+      ]
+    },
+    {
+      "symbol": "CONTEXT",
+      "mint": "3K4uTivUcfETe4DH39HL8BHoVLm1X4Lp2RRrueLQpump",
       "mentions": 1,
       "mentions_prev": 0,
       "velocity": 1.0,
       "engagement": 0,
-      "first_seen_at": "2026-12-18T23:21:47Z",
+      "first_seen_at": "2026-12-18T23:23:15Z",
       "is_new": true,
       "sample_posts": [
         {
-          "url": "https://x.com/FixitCanada/status/2134066626861428836",
+          "url": "https://x.com/contextonfun/status/2134066995494813829",
+          "author": "contextonfun",
+          "text": "$CONTEXT is live on Pumpfun CA: 3K4uTivUcfETe4DH39HL8BHoVLm1X4Lp2RRrueLQpump Every AI has a context window. It only remembers so much, and the rest is gone. Most coins pay the biggest bags or nobody…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-18T23:23:15Z"
+        }
+      ]
+    },
+    {
+      "symbol": "NORI",
+      "mint": "HWpTmfAmzD8VSNjGhbdv7Rp146iYq7pXLYQcFjbCpump",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-18T23:27:27Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/FixitCanada/status/2134068051972919303",
           "author": "FixitCanada",
-          "text": "📍 Following Sadcat $SADCAT Check Solana crypto coin data, memecoin token and airdrop information. Check the details. CA=4YQ4sjcFKdBDX6oJrfUkgDeeDuR4n8mCexSFfRyzpump https://t.co/ZKcMzsJaqh",
+          "text": "🧩 nori $nori verify the Solana crypto coin, memecoin token and any airdrop announcements. Research before acting. CA=HWpTmfAmzD8VSNjGhbdv7Rp146iYq7pXLYQcFjbCpump https://t.co/GWYdQqXK1L",
           "likes": 0,
           "reposts": 0,
-          "created_at": "2026-12-18T23:21:47Z"
+          "created_at": "2026-12-18T23:27:27Z"
         }
       ]
     },
     {
-      "symbol": "QI",
-      "mint": "8TiMkgvsrat9tM2esko8zVTt99LZLpefUM4SnZaziXaQ",
+      "symbol": "COWORKER",
+      "mint": "DZfGSNrEgLyrreUMMF7uYvLPosPVtY7xbEimBwc8pump",
       "mentions": 1,
       "mentions_prev": 0,
       "velocity": 1.0,
       "engagement": 0,
-      "first_seen_at": "2026-12-18T23:21:39Z",
+      "first_seen_at": "2026-12-18T23:27:19Z",
       "is_new": true,
       "sample_posts": [
         {
-          "url": "https://x.com/FixitCanada/status/2134066593818628317",
-          "author": "FixitCanada",
-          "text": "💡 Quantum Inu $QI on Solana: verify the crypto token, memecoin coin and possible airdrop updates. Verify independently. CA=8TiMkgvsrat9tM2esko8zVTt99LZLpefUM4SnZaziXaQ https://t.co/SI8ab4ZtiL",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-18T23:21:39Z"
-        }
-      ]
-    },
-    {
-      "symbol": "SATOSHI",
-      "mint": "ARN36appEFL3o7x93bhsEL24Wdtkb6jCM7RUyBbuETCH",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-18T23:21:24Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/SOLORACLE8s/status/2134066528244973766",
-          "author": "SOLORACLE8s",
-          "text": "2.82X 🚀🔥 on my $SATOSHI call! Caught it early. Momentum came through strong! 📈💰 Dm to join my TG CA: ARN36appEFL3o7x93bhsEL24Wdtkb6jCM7RUyBbuETCH #Solana #SolanaMemecoins #Memecoin https://t.co/WOqEg…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-18T23:21:24Z"
-        }
-      ]
-    },
-    {
-      "symbol": "INTERN",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-18T23:21:15Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/OT_INTERN/status/2134066492274536572",
-          "author": "OT_INTERN",
-          "text": "meet your new intern. 🤖☕ underpaid. overworked. overcaffeinated. 24/7 meme deployment. zero vacation days. questionable decision making. his only job is to keep the timeline alive. clocked in FOREVER…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-18T23:21:15Z"
-        }
-      ]
-    },
-    {
-      "symbol": "DD",
-      "mint": "GgVeJehA6qdN6cVrZSS4NfvAAYTmTausrthiyA4Spump",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-18T23:21:08Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/enfermeria_y/status/2134066462721450401",
+          "url": "https://x.com/enfermeria_y/status/2134068020662169742",
           "author": "enfermeria_y",
-          "text": "💡 Digital Dinar $DD on Solana: verify the crypto token, memecoin coin and possible airdrop updates. CA=GgVeJehA6qdN6cVrZSS4NfvAAYTmTausrthiyA4Spump https://t.co/CdPQ35XMmK",
+          "text": "📍 Following coworker $COWORKER Check Solana crypto coin data, memecoin token and airdrop information. Verify independently. CA=DZfGSNrEgLyrreUMMF7uYvLPosPVtY7xbEimBwc8pump https://t.co/0SbfJuvs6S",
           "likes": 0,
           "reposts": 0,
-          "created_at": "2026-12-18T23:21:08Z"
+          "created_at": "2026-12-18T23:27:19Z"
         }
       ]
     },
     {
-      "symbol": "BUN",
-      "mint": "HkLmW2gMNcdRXTJUraMveE6JN7HepnsyAbMfJcz3pump",
+      "symbol": "VOID",
+      "mint": "9PiG7wNVVxfhe7F7feVn8LRm9dH75U4Lt5cfdSx8void",
       "mentions": 1,
       "mentions_prev": 0,
       "velocity": 1.0,
       "engagement": 0,
-      "first_seen_at": "2026-12-18T23:21:02Z",
+      "first_seen_at": "2026-12-18T23:27:15Z",
       "is_new": true,
       "sample_posts": [
         {
-          "url": "https://x.com/FixitCanada/status/2134066435907563586",
+          "url": "https://x.com/FixitCanada/status/2134068001297027436",
           "author": "FixitCanada",
-          "text": "🌐 Discover bun $bun on Solana. Verify this crypto memecoin token, coin and airdrop info. Research before acting. CA=HkLmW2gMNcdRXTJUraMveE6JN7HepnsyAbMfJcz3pump https://t.co/3S6i6dumYp",
+          "text": "📌 Research VOID $VOID a Solana token. Review this crypto memecoin coin and its airdrop status. CA=9PiG7wNVVxfhe7F7feVn8LRm9dH75U4Lt5cfdSx8void https://t.co/hiFReLWaw1",
           "likes": 0,
           "reposts": 0,
-          "created_at": "2026-12-18T23:21:02Z"
+          "created_at": "2026-12-18T23:27:15Z"
         }
       ]
     },
     {
-      "symbol": "PINO",
-      "mint": "6d9fD5SxvN4DAG4SHQD8pebm8TM6XeSbYezPDjdapump",
+      "symbol": "TWO",
+      "mint": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
       "mentions": 1,
       "mentions_prev": 0,
       "velocity": 1.0,
       "engagement": 0,
-      "first_seen_at": "2026-12-18T23:21:01Z",
+      "first_seen_at": "2026-12-18T23:26:37Z",
       "is_new": true,
       "sample_posts": [
         {
-          "url": "https://x.com/enfermeria_y/status/2134066431713300773",
+          "url": "https://x.com/enfermeria_y/status/2134067843792589195",
           "author": "enfermeria_y",
-          "text": "🔍 Look into Pino $PINO Check its Solana memecoin token, crypto coin and airdrop information. Research before acting. CA=6d9fD5SxvN4DAG4SHQD8pebm8TM6XeSbYezPDjdapump https://t.co/zvse3OS7Me",
+          "text": "🔍 Look into TwoStrangers $TWO Check its Solana memecoin token, crypto coin and airdrop information. CA=7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump https://t.co/Dy9nLEpA1d",
           "likes": 0,
           "reposts": 0,
-          "created_at": "2026-12-18T23:21:01Z"
+          "created_at": "2026-12-18T23:26:37Z"
         }
       ]
     },
     {
-      "symbol": "ATTENTION",
-      "mint": null,
+      "symbol": "PQC",
+      "mint": "7K52aYQW9rWGjwZmQ7o2d1P6E7bji6hSMsqaLy5EcxLh",
       "mentions": 1,
       "mentions_prev": 0,
       "velocity": 1.0,
       "engagement": 0,
-      "first_seen_at": "2026-12-18T23:20:55Z",
+      "first_seen_at": "2026-12-18T23:26:35Z",
       "is_new": true,
       "sample_posts": [
         {
-          "url": "https://x.com/COSBYOFCRYPTO/status/2134066408916963735",
-          "author": "COSBYOFCRYPTO",
-          "text": "$ATTENTION Is maxing good on my alpha tg Congrats Team alpha 👏 ⛓️ #Solana #memecoin #CryptoTrading #bbvipks4 https://t.co/oVlY5ga91V https://t.co/Tmx6cgdABO",
+          "url": "https://x.com/FixitCanada/status/2134067835911757844",
+          "author": "FixitCanada",
+          "text": "🧭 Tracking pqc market $PQC Review the Solana token, crypto memecoin coin and airdrop status. No airdrop assumed. CA=7K52aYQW9rWGjwZmQ7o2d1P6E7bji6hSMsqaLy5EcxLh https://t.co/FNQOtb5emY",
           "likes": 0,
           "reposts": 0,
-          "created_at": "2026-12-18T23:20:55Z"
+          "created_at": "2026-12-18T23:26:35Z"
+        }
+      ]
+    },
+    {
+      "symbol": "MOGMAS",
+      "mint": "Cocrz7BR2xE2sgKn3VbmaTXH6HTVgCiVFWTVWmyTpump",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-18T23:26:31Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/enfermeria_y/status/2134067818165592257",
+          "author": "enfermeria_y",
+          "text": "🪙 Exploring Mogmas $Mogmas Verify the Solana memecoin token, crypto coin and any airdrop news. Verify independently. CA=Cocrz7BR2xE2sgKn3VbmaTXH6HTVgCiVFWTVWmyTpump https://t.co/ctzmyEh8wQ",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-18T23:26:31Z"
+        }
+      ]
+    },
+    {
+      "symbol": "BEANCAT",
+      "mint": "3gVoT2jMFisyEWMrrpZQRA4m7gsRPZgFpU7gdqrkpump",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-18T23:26:18Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/enfermeria_y/status/2134067764478501268",
+          "author": "enfermeria_y",
+          "text": "🌐 Discover BEAN CAT $BEANCAT on Solana. Verify this crypto memecoin token, coin and airdrop info. Verify independently. CA=3gVoT2jMFisyEWMrrpZQRA4m7gsRPZgFpU7gdqrkpump https://t.co/IcT4SWSRpv",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-18T23:26:18Z"
+        }
+      ]
+    },
+    {
+      "symbol": "ARMY",
+      "mint": "ARMYxiiNbzToMCrhH6dNE5rb5oq2v8iGZUx6uHfcopQh",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-18T23:25:55Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/enfermeria_y/status/2134067668009312441",
+          "author": "enfermeria_y",
+          "text": "🔎 ARMY $ARMY is a Solana crypto token. Check this memecoin coin and its airdrop status. Check the details. CA=ARMYxiiNbzToMCrhH6dNE5rb5oq2v8iGZUx6uHfcopQh https://t.co/gctRRMM6K5",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-18T23:25:55Z"
         }
       ]
     },
@@ -282,199 +254,199 @@
       "symbol": "ETCHY",
       "mint": "GM8EysYT8NRSsoULdeYShbRsUdhoUoiB9EN4eW3YETCH",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-18T23:20:47Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
-          "url": "https://x.com/enfermeria_y/status/2134066374498746720",
-          "author": "enfermeria_y",
-          "text": "💡 Etchy $ETCHY on Solana: verify the crypto token, memecoin coin and possible airdrop updates. No airdrop assumed. CA=GM8EysYT8NRSsoULdeYShbRsUdhoUoiB9EN4eW3YETCH https://t.co/WqgWcd4jQT",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-18T23:20:47Z"
-        }
-      ]
-    },
-    {
-      "symbol": "STONKINU",
-      "mint": "6XhzSy3VTTkwqMUSQsStM3ncGy6ozcPnzLVmv4HZ64cC",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-18T23:20:32Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/FixitCanada/status/2134066313785934163",
+          "url": "https://x.com/FixitCanada/status/2134067651143925851",
           "author": "FixitCanada",
-          "text": "📌 Research Stonk Inu $STONKINU a Solana token. Review this crypto memecoin coin and its airdrop status. CA=6XhzSy3VTTkwqMUSQsStM3ncGy6ozcPnzLVmv4HZ64cC https://t.co/2Z9Z8cynQc",
+          "text": "🛡️ Before exploring Etchy $ETCHY verify its Solana crypto token, memecoin coin and airdrop claims. Info first. CA=GM8EysYT8NRSsoULdeYShbRsUdhoUoiB9EN4eW3YETCH https://t.co/xehV2xRR6C",
           "likes": 0,
           "reposts": 0,
-          "created_at": "2026-12-18T23:20:32Z"
+          "created_at": "2026-12-18T23:25:51Z"
         }
       ]
     },
     {
-      "symbol": "VIBE",
-      "mint": "5yMZyuVhepaQWV7q8qezkEPm51yBdwjYgFddyb3Ypump",
+      "symbol": "SMOOTH",
+      "mint": "GRApsJGp5GX9YNihrWLrW29QH1KLKdLd58uGqrriBAGS",
       "mentions": 1,
       "mentions_prev": 0,
       "velocity": 1.0,
       "engagement": 0,
-      "first_seen_at": "2026-12-18T23:20:32Z",
+      "first_seen_at": "2026-12-18T23:25:14Z",
       "is_new": true,
       "sample_posts": [
         {
-          "url": "https://x.com/SOLORACLE8s/status/2134066312691277927",
-          "author": "SOLORACLE8s",
-          "text": "1.35X 🚀🔥 on my $vibe call! Spotted it early. The momentum is building! 📈💰 Dm to join my TG CA: 5yMZyuVhepaQWV7q8qezkEPm51yBdwjYgFddyb3Ypump #Solana #SolanaMemecoins #Memecoin https://t.co/LuLUGqMSbp",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-18T23:20:32Z"
-        }
-      ]
-    },
-    {
-      "symbol": "BCAT",
-      "mint": "AVgi5hmrcp5Qb1VS5tWgqc3i7v51DySWPqRSa1cQETCH",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-18T23:20:26Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/enfermeria_y/status/2134066286137409875",
+          "url": "https://x.com/enfermeria_y/status/2134067493454987654",
           "author": "enfermeria_y",
-          "text": "⚡ See Mine Cat $BCAT on Solana. Research the crypto token, memecoin coin and airdrop information. Info first. CA=AVgi5hmrcp5Qb1VS5tWgqc3i7v51DySWPqRSa1cQETCH https://t.co/2SESkDd8YW",
+          "text": "🗂️ Add Smooth Brain Capital $SMOOTH to your research. Solana crypto token, memecoin coin and airdrop details to check. CA=GRApsJGp5GX9YNihrWLrW29QH1KLKdLd58uGqrriBAGS https://t.co/CpJsRLe6nT",
           "likes": 0,
           "reposts": 0,
-          "created_at": "2026-12-18T23:20:26Z"
+          "created_at": "2026-12-18T23:25:14Z"
         }
       ]
     },
     {
-      "symbol": "FAKE",
-      "mint": "6yQ8NDLdX7rgeVWakBngvwnmSNM7oFqkebSUfqsaBp3",
+      "symbol": "SENDMAS",
+      "mint": "7ACq9bgHPCT33TWC6yaxLX5CfNQBbFachy9xKD7Spump",
       "mentions": 1,
       "mentions_prev": 0,
       "velocity": 1.0,
       "engagement": 0,
-      "first_seen_at": "2026-12-18T23:20:16Z",
+      "first_seen_at": "2026-12-18T23:25:12Z",
       "is_new": true,
       "sample_posts": [
         {
-          "url": "https://x.com/FixitCanada/status/2134066244437602462",
+          "url": "https://x.com/FixitCanada/status/2134067487889367350",
           "author": "FixitCanada",
-          "text": "🛡️ Before exploring Fake $FAKE verify its Solana crypto token, memecoin coin and airdrop claims. Research before acting. CA=6yQ8NDLdX7rgeVWakBngvwnmSNM7oFqkebSUfqsaBp3 https://t.co/IXKJ4VUcXm",
+          "text": "🌐 Discover $SENDMAS $XMAS on Solana. Verify this crypto memecoin token, coin and airdrop info. Verify independently. CA=7ACq9bgHPCT33TWC6yaxLX5CfNQBbFachy9xKD7Spump https://t.co/w6n6XVN8Oi",
           "likes": 0,
           "reposts": 0,
-          "created_at": "2026-12-18T23:20:16Z"
+          "created_at": "2026-12-18T23:25:12Z"
         }
       ]
     },
     {
-      "symbol": "COMMODITY",
-      "mint": "DHQAGhVvaoGD5ajzDwG7MwGQ77WoNMsASGRN6vydaNec",
+      "symbol": "XMAS",
+      "mint": "7ACq9bgHPCT33TWC6yaxLX5CfNQBbFachy9xKD7Spump",
       "mentions": 1,
       "mentions_prev": 0,
       "velocity": 1.0,
       "engagement": 0,
-      "first_seen_at": "2026-12-18T23:19:41Z",
+      "first_seen_at": "2026-12-18T23:25:12Z",
       "is_new": true,
       "sample_posts": [
         {
-          "url": "https://x.com/SOLORACLE8s/status/2134066096881701311",
-          "author": "SOLORACLE8s",
-          "text": "10.38X 🚀🔥 on my $Commodity call! Spotted it early. Momentum delivered big! 📈💰 Dm to join my TG CA: DHQAGhVvaoGD5ajzDwG7MwGQ77WoNMsASGRN6vydaNec #Solana #SolanaMemecoins #Memecoin https://t.co/ZNOhxN6…",
+          "url": "https://x.com/FixitCanada/status/2134067487889367350",
+          "author": "FixitCanada",
+          "text": "🌐 Discover $SENDMAS $XMAS on Solana. Verify this crypto memecoin token, coin and airdrop info. Verify independently. CA=7ACq9bgHPCT33TWC6yaxLX5CfNQBbFachy9xKD7Spump https://t.co/w6n6XVN8Oi",
           "likes": 0,
           "reposts": 0,
-          "created_at": "2026-12-18T23:19:41Z"
+          "created_at": "2026-12-18T23:25:12Z"
         }
       ]
     },
     {
-      "symbol": "HOTBOT",
-      "mint": "8nnaeWCw8mUypcGAgbmSuzAT85uWx4UN12adDrMhXrGF",
+      "symbol": "DOGEOLO",
+      "mint": "5JCM2Vyp6xxEYqc6Jeot6KS2PhicsWLkhK9yDCBwhNcS",
       "mentions": 1,
       "mentions_prev": 0,
       "velocity": 1.0,
       "engagement": 0,
-      "first_seen_at": "2026-12-18T23:19:37Z",
+      "first_seen_at": "2026-12-18T23:24:44Z",
       "is_new": true,
       "sample_posts": [
         {
-          "url": "https://x.com/enfermeria_y/status/2134066081887330658",
+          "url": "https://x.com/FixitCanada/status/2134067370281103775",
+          "author": "FixitCanada",
+          "text": "📌 Research Doge Enrico Dandolo $DOGEOLO a Solana token. Review this crypto memecoin coin and its airdrop status. Research before acting. CA=5JCM2Vyp6xxEYqc6Jeot6KS2PhicsWLkhK9yDCBwhNcS https://t.co/w…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-18T23:24:44Z"
+        }
+      ]
+    },
+    {
+      "symbol": "CLAPCAT",
+      "mint": "5BjfgmtfqvNpAWx1CnZynoWLWNMnrwHLhTFzQ81vkEc8",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-18T23:24:35Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/FixitCanada/status/2134067330204463137",
+          "author": "FixitCanada",
+          "text": "🪙 Exploring Clapping Cat $ClapCat Verify the Solana memecoin token, crypto coin and any airdrop news. Verify independently. CA=5BjfgmtfqvNpAWx1CnZynoWLWNMnrwHLhTFzQ81vkEc8 https://t.co/IAfM2uxBfa",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-18T23:24:35Z"
+        }
+      ]
+    },
+    {
+      "symbol": "HUSS",
+      "mint": "3umHFkiMHyphCkLxtbf8Aabie8r5hxn86QeBAovTpump",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-18T23:24:32Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/enfermeria_y/status/2134067317721940167",
           "author": "enfermeria_y",
-          "text": "🔔 New to Hot Bot $HOTBOT Check its Solana crypto memecoin token, coin details and airdrop status. CA=8nnaeWCw8mUypcGAgbmSuzAT85uWx4UN12adDrMhXrGF https://t.co/7NO8BtYgKK",
+          "text": "🌐 Discover HUSS $HUSS on Solana. Verify this crypto memecoin token, coin and airdrop info. Verify independently. CA=3umHFkiMHyphCkLxtbf8Aabie8r5hxn86QeBAovTpump https://t.co/W0QWhdAGJQ",
           "likes": 0,
           "reposts": 0,
-          "created_at": "2026-12-18T23:19:37Z"
+          "created_at": "2026-12-18T23:24:32Z"
         }
       ]
     },
     {
-      "symbol": "DOPE",
-      "mint": "33jENUQnjoitkMFpvNJcSHyLAHFWJuHwT6E3E8CNpump",
+      "symbol": "VLT",
+      "mint": "GAV5a9WJVLm9geL9ti8YQGzoxgmN9AGLbkEgANAHaeCy",
       "mentions": 1,
       "mentions_prev": 0,
       "velocity": 1.0,
       "engagement": 0,
-      "first_seen_at": "2026-12-18T23:19:23Z",
+      "first_seen_at": "2026-12-18T23:24:28Z",
       "is_new": true,
       "sample_posts": [
         {
-          "url": "https://x.com/enfermeria_y/status/2134066021967483130",
-          "author": "enfermeria_y",
-          "text": "💬 Heard of Doge Pepe $DOPE Review Solana crypto token data, memecoin coin and airdrop claims. Verify independently. CA=33jENUQnjoitkMFpvNJcSHyLAHFWJuHwT6E3E8CNpump https://t.co/gGUXIKURvT",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-18T23:19:23Z"
-        }
-      ]
-    },
-    {
-      "symbol": "OREY",
-      "mint": "2nB8hRZcSGKbxpfazRd749nXbWRgG27q6yQcasWcThse",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-18T23:19:08Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/FixitCanada/status/2134065958566408364",
+          "url": "https://x.com/FixitCanada/status/2134067301037314171",
           "author": "FixitCanada",
-          "text": "🗂️ Add Orrery $OREY to your research. Solana crypto token, memecoin coin and airdrop details to check. Info first. CA=2nB8hRZcSGKbxpfazRd749nXbWRgG27q6yQcasWcThse https://t.co/KlCHqYB75E",
+          "text": "📣 The Vault $VLT research the Solana crypto token, memecoin coin and airdrop availability. Check the details. CA=GAV5a9WJVLm9geL9ti8YQGzoxgmN9AGLbkEgANAHaeCy https://t.co/MaqxcMkenb",
           "likes": 0,
           "reposts": 0,
-          "created_at": "2026-12-18T23:19:08Z"
+          "created_at": "2026-12-18T23:24:28Z"
         }
       ]
     },
     {
-      "symbol": "STANK",
-      "mint": "5wsjHxT5nW5jQuVupXUNnYszF3WoWCfGGk9LMcsCJzY8",
+      "symbol": "AGI",
+      "mint": null,
       "mentions": 1,
       "mentions_prev": 0,
       "velocity": 1.0,
       "engagement": 0,
-      "first_seen_at": "2026-12-18T23:19:05Z",
+      "first_seen_at": "2026-12-18T23:24:20Z",
       "is_new": true,
       "sample_posts": [
         {
-          "url": "https://x.com/FixitCanada/status/2134065945232449953",
-          "author": "FixitCanada",
-          "text": "🔎 STANK $STANK is a Solana crypto token. Check this memecoin coin and its airdrop status. CA=5wsjHxT5nW5jQuVupXUNnYszF3WoWCfGGk9LMcsCJzY8 https://t.co/6oOjtZwdVV",
+          "url": "https://x.com/sol_prof1/status/2134067269034512499",
+          "author": "sol_prof1",
+          "text": "💰Token : $AGI 📊Entry: $11k 📈Peak: $140k 🔥Gain: 12.7x Profit No hype — just early calls, sharp entries, serious profits and solid insider info Dm for the invite link to my Alpha telegram Channel now 🔗…",
           "likes": 0,
           "reposts": 0,
-          "created_at": "2026-12-18T23:19:05Z"
+          "created_at": "2026-12-18T23:24:20Z"
+        }
+      ]
+    },
+    {
+      "symbol": "ANT",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-18T23:24:33Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/justin_onchain/status/2134067321287139641",
+          "author": "justin_onchain",
+          "text": "$818M in open interest on $ANT is absolutely insane 🤯 Now imagine turning that conviction into a memecoin. 🟢 Bullish on Anthropic? Long $ANT. 🔴 Think it's overvalued? Short $ANT. Launch on @PerpsPadf…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-18T23:24:33Z"
         }
       ]
     }
@@ -483,141 +455,125 @@
     {
       "phrase": "pumpfun",
       "mentions": 5,
-      "sample_post_url": "https://x.com/solana_scout/status/2134066265824063850"
-    },
-    {
-      "phrase": "SolanaMemecoins",
-      "mentions": 3,
-      "sample_post_url": "https://x.com/SOLORACLE8s/status/2134066528244973766"
-    },
-    {
-      "phrase": "cryptoTrading",
-      "mentions": 2,
-      "sample_post_url": "https://x.com/sol_prof1/status/2134066647606427892"
+      "sample_post_url": "https://x.com/solme_bot/status/2134067157008883820"
     },
     {
       "phrase": "solana memecoin",
-      "mentions": 2,
-      "sample_post_url": "https://x.com/Nostalgicgareth/status/2134066471441457656"
+      "mentions": 5,
+      "sample_post_url": "https://x.com/enfermeria_y/status/2134067843792589195"
     },
     {
-      "phrase": "GrokBot",
+      "phrase": "DUNESDAY",
       "mentions": 1,
-      "sample_post_url": "https://x.com/OT_INTERN/status/2134066492274536572"
+      "sample_post_url": "https://x.com/solme_bot/status/2134067157008883820"
     },
     {
-      "phrase": "grokai",
+      "phrase": "SolanaMemecoins",
       "mentions": 1,
-      "sample_post_url": "https://x.com/OT_INTERN/status/2134066492274536572"
+      "sample_post_url": "https://x.com/SOLORACLE8s/status/2134067872443887737"
     },
     {
-      "phrase": "bbvipks4",
+      "phrase": "CryptoAlpha",
       "mentions": 1,
-      "sample_post_url": "https://x.com/COSBYOFCRYPTO/status/2134066408916963735"
+      "sample_post_url": "https://x.com/solblender99/status/2134067559955874284"
     },
     {
-      "phrase": "Degen",
+      "phrase": "cryptoTrading",
       "mentions": 1,
-      "sample_post_url": "https://x.com/DegenWar01/status/2134066099092373520"
-    },
-    {
-      "phrase": "GFvip",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/dehunter01l/status/2134065986764419480"
-    },
-    {
-      "phrase": "paobc",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/dehunter01l/status/2134065986764419480"
-    },
-    {
-      "phrase": "furry",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/dehunter01l/status/2134065986764419480"
-    },
-    {
-      "phrase": "fomo",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/dehunter01l/status/2134065986764419480"
+      "sample_post_url": "https://x.com/sol_prof1/status/2134067269034512499"
     }
   ],
   "new_launches": [
     {
+      "symbol": "NORI",
+      "mint": "HWpTmfAmzD8VSNjGhbdv7Rp146iYq7pXLYQcFjbCpump",
+      "post_url": "https://x.com/FixitCanada/status/2134068051972919303",
+      "author": "FixitCanada",
+      "created_at": "2026-12-18T23:27:27Z"
+    },
+    {
+      "symbol": "COWORKER",
+      "mint": "DZfGSNrEgLyrreUMMF7uYvLPosPVtY7xbEimBwc8pump",
+      "post_url": "https://x.com/enfermeria_y/status/2134068020662169742",
+      "author": "enfermeria_y",
+      "created_at": "2026-12-18T23:27:19Z"
+    },
+    {
       "symbol": null,
       "mint": "CPDSosiow8g8WDneQbEsp6zdsQWrM2uhLomBDi3Fpump",
-      "post_url": "https://x.com/enfermeria_y/status/2134066725989843387",
-      "author": "enfermeria_y",
-      "created_at": "2026-12-18T23:22:11Z"
-    },
-    {
-      "symbol": "PUMPMAS",
-      "mint": "EwUVBpdM5vw1CJHRMSLywzVjyQSJZpy6qboxEPBKpump",
-      "post_url": "https://x.com/FixitCanada/status/2134066665583522007",
-      "author": "FixitCanada",
-      "created_at": "2026-12-18T23:21:56Z"
-    },
-    {
-      "symbol": "SADCAT",
-      "mint": "4YQ4sjcFKdBDX6oJrfUkgDeeDuR4n8mCexSFfRyzpump",
-      "post_url": "https://x.com/FixitCanada/status/2134066626861428836",
-      "author": "FixitCanada",
-      "created_at": "2026-12-18T23:21:47Z"
-    },
-    {
-      "symbol": "DD",
-      "mint": "GgVeJehA6qdN6cVrZSS4NfvAAYTmTausrthiyA4Spump",
-      "post_url": "https://x.com/enfermeria_y/status/2134066462721450401",
-      "author": "enfermeria_y",
-      "created_at": "2026-12-18T23:21:08Z"
-    },
-    {
-      "symbol": "BUN",
-      "mint": "HkLmW2gMNcdRXTJUraMveE6JN7HepnsyAbMfJcz3pump",
-      "post_url": "https://x.com/FixitCanada/status/2134066435907563586",
-      "author": "FixitCanada",
-      "created_at": "2026-12-18T23:21:02Z"
-    },
-    {
-      "symbol": "PINO",
-      "mint": "6d9fD5SxvN4DAG4SHQD8pebm8TM6XeSbYezPDjdapump",
-      "post_url": "https://x.com/enfermeria_y/status/2134066431713300773",
-      "author": "enfermeria_y",
-      "created_at": "2026-12-18T23:21:01Z"
-    },
-    {
-      "symbol": "VIBE",
-      "mint": "5yMZyuVhepaQWV7q8qezkEPm51yBdwjYgFddyb3Ypump",
-      "post_url": "https://x.com/SOLORACLE8s/status/2134066312691277927",
+      "post_url": "https://x.com/SOLORACLE8s/status/2134067872443887737",
       "author": "SOLORACLE8s",
-      "created_at": "2026-12-18T23:20:32Z"
+      "created_at": "2026-12-18T23:26:44Z"
+    },
+    {
+      "symbol": "TWO",
+      "mint": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
+      "post_url": "https://x.com/enfermeria_y/status/2134067843792589195",
+      "author": "enfermeria_y",
+      "created_at": "2026-12-18T23:26:37Z"
+    },
+    {
+      "symbol": "MOGMAS",
+      "mint": "Cocrz7BR2xE2sgKn3VbmaTXH6HTVgCiVFWTVWmyTpump",
+      "post_url": "https://x.com/enfermeria_y/status/2134067818165592257",
+      "author": "enfermeria_y",
+      "created_at": "2026-12-18T23:26:31Z"
+    },
+    {
+      "symbol": "BEANCAT",
+      "mint": "3gVoT2jMFisyEWMrrpZQRA4m7gsRPZgFpU7gdqrkpump",
+      "post_url": "https://x.com/enfermeria_y/status/2134067764478501268",
+      "author": "enfermeria_y",
+      "created_at": "2026-12-18T23:26:18Z"
+    },
+    {
+      "symbol": "DEXTER",
+      "mint": "EfPoo4wWgxKVToit7yX5VtXXBrhao4G8L7vrbKy6pump",
+      "post_url": "https://x.com/solblender99/status/2134067559955874284",
+      "author": "solblender99",
+      "created_at": "2026-12-18T23:25:30Z"
+    },
+    {
+      "symbol": "SENDMAS",
+      "mint": "7ACq9bgHPCT33TWC6yaxLX5CfNQBbFachy9xKD7Spump",
+      "post_url": "https://x.com/FixitCanada/status/2134067487889367350",
+      "author": "FixitCanada",
+      "created_at": "2026-12-18T23:25:12Z"
+    },
+    {
+      "symbol": "HUSS",
+      "mint": "3umHFkiMHyphCkLxtbf8Aabie8r5hxn86QeBAovTpump",
+      "post_url": "https://x.com/enfermeria_y/status/2134067317721940167",
+      "author": "enfermeria_y",
+      "created_at": "2026-12-18T23:24:32Z"
+    },
+    {
+      "symbol": "TRD",
+      "mint": "Dzsv2RBKoJBa67VqxjXuPjfERz8AWCb3RWQdEGsjpump",
+      "post_url": "https://x.com/TOTAL_MEMEGAINS/status/2134067245890367776",
+      "author": "TOTAL_MEMEGAINS",
+      "created_at": "2026-12-18T23:24:15Z"
+    },
+    {
+      "symbol": null,
+      "mint": "7NpGheDYchMnPHJxwn4x2EEBXZMTmeqJVGjxz1Pkpump",
+      "post_url": "https://x.com/solme_bot/status/2134067157008883820",
+      "author": "solme_bot",
+      "created_at": "2026-12-18T23:23:53Z"
+    },
+    {
+      "symbol": "CONTEXT",
+      "mint": "3K4uTivUcfETe4DH39HL8BHoVLm1X4Lp2RRrueLQpump",
+      "post_url": "https://x.com/contextonfun/status/2134066995494813829",
+      "author": "contextonfun",
+      "created_at": "2026-12-18T23:23:15Z"
     },
     {
       "symbol": "FROG",
       "mint": "4X5uYN9fgMZEPnFf9JQsTmAN1kW2m8JeGm2TLKKXpump",
-      "post_url": "https://x.com/DegenWar01/status/2134066099092373520",
-      "author": "DegenWar01",
-      "created_at": "2026-12-18T23:19:41Z"
-    },
-    {
-      "symbol": "DOPE",
-      "mint": "33jENUQnjoitkMFpvNJcSHyLAHFWJuHwT6E3E8CNpump",
-      "post_url": "https://x.com/enfermeria_y/status/2134066021967483130",
-      "author": "enfermeria_y",
-      "created_at": "2026-12-18T23:19:23Z"
-    },
-    {
-      "symbol": "NUKO",
-      "mint": "CmQYVotMH6JFtud7RzmPWvbew3h4BkhPoEiyCvgKpump",
-      "post_url": "https://x.com/dex_kolwatcher/status/2134066013344068066",
-      "author": "dex_kolwatcher",
-      "created_at": "2026-12-18T23:19:21Z"
-    },
-    {
-      "symbol": null,
-      "mint": "C4KLpyAgKL65VQB4TgsLoE1nSt8pRBb4cMRdkEe1pump",
-      "post_url": "https://x.com/dehunter01l/status/2134065986764419480",
-      "author": "dehunter01l",
-      "created_at": "2026-12-18T23:19:14Z"
+      "post_url": "https://x.com/Alphamegaups/status/2134066532254978548",
+      "author": "Alphamegaups",
+      "created_at": "2026-12-18T23:21:24Z"
     }
   ]
 }
