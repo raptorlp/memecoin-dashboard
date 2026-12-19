@@ -1,7 +1,146 @@
 {
-  "updated_at": "2026-12-19T04:06:25Z",
+  "updated_at": "2026-12-19T04:15:31Z",
   "window_minutes": 5,
-  "tickers": [],
-  "topics": [],
-  "new_launches": []
+  "tickers": [
+    {
+      "symbol": "MONKTOPUNA",
+      "mint": "6BNJLKLvcew72Hm9VvLVq1ofaB4h5VMoTX1sp7jnpump",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 1,
+      "first_seen_at": "2026-12-19T04:12:43Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Alphamegaups/status/2134139843609575451",
+          "author": "Alphamegaups",
+          "text": "$Monktopuna In: $18K Top: $142K Gain: 7.8x Don't chase green candles. Spot them at zero. Next play drops in Telegram tonight. 6BNJLKLvcew72Hm9VvLVq1ofaB4h5VMoTX1sp7jnpump #Memecoin #Solana #PumpFun #…",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-19T04:12:43Z"
+        }
+      ]
+    },
+    {
+      "symbol": "OP",
+      "mint": "EMz57UnspEnTmEDw3nCFcqFcBwjayvepFmx9d5NuToR",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-19T04:09:47Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/solana_scout/status/2134139104203833537",
+          "author": "solana_scout",
+          "text": "Detected PAID DEXScreener: $OP onionpad CHAIN: PUMPFUN SOLANA Created: NaN days ago CA: EMz57UnspEnTmEDw3nCFcqFcBwjayvepFmx9d5NuToR Txns: ├ Buys 5M: 165 | Sells 5M: 100 ├ Buys 24H: 653 | Sells 24H: 4…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-19T04:09:47Z"
+        }
+      ]
+    },
+    {
+      "symbol": "SHAREHOLDER",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-19T04:09:55Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/popmemecoin/status/2134139138853003590",
+          "author": "popmemecoin",
+          "text": "🚨 Trending DEX Twitter Alpha Alert! $shareholder (@2134100363003248963) is surging on Robinhood with strong social momentum! CA: 0x98dd1488e28eF5F7b2725322afB9609Cd8161916 📈 24h Change: +1821.0% | Ma…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-19T04:09:55Z"
+        }
+      ]
+    },
+    {
+      "symbol": "NEONMONK",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-19T04:10:45Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/SolTokenScan/status/2134139345783099468",
+          "author": "SolTokenScan",
+          "text": "🚨 PUMP AMM BREAKOUT 🚨 🔥 Token: Neon Monkey ($NEONMONK) 📍 Launch: pump_mayhem → Pump AMM 📈 PERFORMANCE & CAPACITY: • All-Time High MC: $1.07K • Total Liquidity: $9.21 • Current Holders: 24 🛡 SECURITY…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-19T04:10:45Z"
+        }
+      ]
+    }
+  ],
+  "topics": [
+    {
+      "phrase": "pumpfun",
+      "mentions": 5,
+      "sample_post_url": "https://x.com/PEETEE1SEE/status/2134139167760416904"
+    },
+    {
+      "phrase": "POMMY",
+      "mentions": 3,
+      "sample_post_url": "https://x.com/PEETEE1SEE/status/2134139167760416904"
+    },
+    {
+      "phrase": "POMMYARMY",
+      "mentions": 3,
+      "sample_post_url": "https://x.com/PEETEE1SEE/status/2134139167760416904"
+    },
+    {
+      "phrase": "CryptoMeme",
+      "mentions": 3,
+      "sample_post_url": "https://x.com/PEETEE1SEE/status/2134139167760416904"
+    },
+    {
+      "phrase": "LowCaps",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/Alphamegaups/status/2134139843609575451"
+    },
+    {
+      "phrase": "SolanaMemecoins",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/crypto_war05/status/2134139757529890942"
+    },
+    {
+      "phrase": "bbvipks5",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/crypto_war05/status/2134139757529890942"
+    }
+  ],
+  "new_launches": [
+    {
+      "symbol": "MONKTOPUNA",
+      "mint": "6BNJLKLvcew72Hm9VvLVq1ofaB4h5VMoTX1sp7jnpump",
+      "post_url": "https://x.com/Alphamegaups/status/2134139843609575451",
+      "author": "Alphamegaups",
+      "created_at": "2026-12-19T04:12:43Z"
+    },
+    {
+      "symbol": null,
+      "mint": "8vGr1eX9vfpootWiUPYa5kYoGx9bTuRy2Xc4dNMrpump",
+      "post_url": "https://x.com/AndrewJenn95999/status/2134139321183875284",
+      "author": "AndrewJenn95999",
+      "created_at": "2026-12-19T04:10:39Z"
+    },
+    {
+      "symbol": null,
+      "mint": "4zNeDakfioEjZrQJ5sm9YMdLHkeSyu9opFnKAWpump",
+      "post_url": "https://x.com/PEETEE1SEE/status/2134138817192042855",
+      "author": "PEETEE1SEE",
+      "created_at": "2026-12-19T04:08:39Z"
+    }
+  ]
 }
