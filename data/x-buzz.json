@@ -1,7 +1,177 @@
 {
-  "updated_at": "2026-12-19T01:29:35Z",
+  "updated_at": "2026-12-19T01:31:37Z",
   "window_minutes": 5,
-  "tickers": [],
-  "topics": [],
-  "new_launches": []
+  "tickers": [
+    {
+      "symbol": "CLAVICULAR",
+      "mint": "57fQwwBdUK8BfhqGgN563CKVqtQdyk5SUDK4od6v8eFC",
+      "mentions": 3,
+      "mentions_prev": 0,
+      "velocity": 3.0,
+      "engagement": 3,
+      "first_seen_at": "2026-12-19T01:25:42Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/VeltrixCapital_/status/2134098470583796129",
+          "author": "VeltrixCapital_",
+          "text": "14.3X on my $Clavicular call! 📊🚀 Spotted early. The momentum delivered💰 CA: 57fQwwBdUK8BfhqGgN563CKVqtQdyk5SUDK4od6v8eFC #Solana #SolanaMemecoins #Memecoin https://t.co/bwS0ppKr8P https://t.co/XqAieR…",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-19T01:28:19Z"
+        },
+        {
+          "url": "https://x.com/VeltrixCapital_/status/2134098304145203508",
+          "author": "VeltrixCapital_",
+          "text": "👀$Clavicular spotted at $3K!🚀 Early entry. Watching for the next move📈 CA: 57fQwwBdUK8BfhqGgN563CKVqtQdyk5SUDK4od6v8eFC #Solana #CryptoAlpha #Memecoin #Degen https://t.co/9ZqhsssfCa",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-19T01:27:39Z"
+        },
+        {
+          "url": "https://x.com/MemeAlpha_/status/2134097810186236259",
+          "author": "MemeAlpha_",
+          "text": "👀$Clavicular spotted at $3K!🚀 Early entry. Watching for the next move📈 CA: 57fQwwBdUK8BfhqGgN563CKVqtQdyk5SUDK4od6v8eFC #Solana #CryptoAlpha #Memecoin #Degen https://t.co/EYaYrtROLc",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-19T01:25:42Z"
+        }
+      ]
+    },
+    {
+      "symbol": "EOPT",
+      "mint": "C4KLpyAgKL65VQB4TgsLoE1nSt8pRBb4cMRdkEe1pump",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-19T01:29:29Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/solanavipcalls/status/2134098764738732195",
+          "author": "solanavipcalls",
+          "text": "💎 Vip call Updates. > effective optimism - #SOL 🟣 $eopt 7x From Premium call.🚨 🚀Ca: C4KLpyAgKL65VQB4TgsLoE1nSt8pRBb4cMRdkEe1pump 💹Now Marketcap: $55,484.02 To $372,972.77 📈Chart: https://t.co/kgTulZ5…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-19T01:29:29Z"
+        }
+      ]
+    },
+    {
+      "symbol": "DOOMSDAY",
+      "mint": "9c7n4g4ACcRCYeTpdJkvT13WhdMc4RPA26fcyiccpump",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-19T01:31:19Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/SOLANACHAD0009/status/2134099223733813275",
+          "author": "SOLANACHAD0009",
+          "text": "2x profits up from my call on $DOOMSDAY Ca&gt;&gt; 9c7n4g4ACcRCYeTpdJkvT13WhdMc4RPA26fcyiccpump #solana #memecoin #Degen https://t.co/Au9anrOQwr https://t.co/jLgQ2SSpiM",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-19T01:31:19Z"
+        }
+      ]
+    }
+  ],
+  "topics": [
+    {
+      "phrase": "pumpfun",
+      "mentions": 4,
+      "sample_post_url": "https://x.com/solanavipcalls/status/2134098764738732195"
+    },
+    {
+      "phrase": "Degen",
+      "mentions": 3,
+      "sample_post_url": "https://x.com/SOLANACHAD0009/status/2134099223733813275"
+    },
+    {
+      "phrase": "CryptoAlpha",
+      "mentions": 2,
+      "sample_post_url": "https://x.com/VeltrixCapital_/status/2134098304145203508"
+    },
+    {
+      "phrase": "Meteora",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/solanavipcalls/status/2134098764738732195"
+    },
+    {
+      "phrase": "LaunchLab",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/solanavipcalls/status/2134098764738732195"
+    },
+    {
+      "phrase": "Boopfun",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/solanavipcalls/status/2134098764738732195"
+    },
+    {
+      "phrase": "Vipcall",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/solanavipcalls/status/2134098764738732195"
+    },
+    {
+      "phrase": "solana memecoin",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/WHOOPZEE37/status/2134098712896889193"
+    },
+    {
+      "phrase": "LowCaps",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/Alphamegaups/status/2134098632303346095"
+    },
+    {
+      "phrase": "SolanaMemecoins",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/VeltrixCapital_/status/2134098470583796129"
+    },
+    {
+      "phrase": "MakeAWish",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/Kreggrimesdezb/status/2134098400257671465"
+    },
+    {
+      "phrase": "WISH",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/Kreggrimesdezb/status/2134098400257671465"
+    },
+    {
+      "phrase": "CryptoTwitter",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/Kreggrimesdezb/status/2134098400257671465"
+    },
+    {
+      "phrase": "Web3",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/Kreggrimesdezb/status/2134098400257671465"
+    }
+  ],
+  "new_launches": [
+    {
+      "symbol": "DOOMSDAY",
+      "mint": "9c7n4g4ACcRCYeTpdJkvT13WhdMc4RPA26fcyiccpump",
+      "post_url": "https://x.com/SOLANACHAD0009/status/2134099223733813275",
+      "author": "SOLANACHAD0009",
+      "created_at": "2026-12-19T01:31:19Z"
+    },
+    {
+      "symbol": "EOPT",
+      "mint": "C4KLpyAgKL65VQB4TgsLoE1nSt8pRBb4cMRdkEe1pump",
+      "post_url": "https://x.com/solanavipcalls/status/2134098764738732195",
+      "author": "solanavipcalls",
+      "created_at": "2026-12-19T01:29:29Z"
+    },
+    {
+      "symbol": null,
+      "mint": "49LjsnA8Ldb5VZwqmyYRjFiA5YbiD1KGaUfnBCYwpump",
+      "post_url": "https://x.com/adrianmmclose1/status/2134098320037749198",
+      "author": "adrianmmclose1",
+      "created_at": "2026-12-19T01:27:43Z"
+    }
+  ]
 }
