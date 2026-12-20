@@ -1,16 +1,56 @@
 {
-  "updated_at": "2026-12-20T03:03:15Z",
+  "updated_at": "2026-12-20T03:07:36Z",
   "window_minutes": 5,
   "tickers": [
     {
-      "symbol": "SIMPSONS",
-      "mint": "BRGyCbYYXEQjFot2i1sCqx1AC4qi4EHfYGehmThu2K22",
+      "symbol": "XBT",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 1,
+      "velocity": 1.0,
+      "engagement": 3,
+      "first_seen_at": "2026-12-20T03:03:01Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/VestNano28717/status/2134484690669371447",
+          "author": "VestNano28717",
+          "text": "$XBT AcxmYvi4QGTYBmW1nCJU7gxA43QwCf7m5Y6pj85qETCH XBT is an Etchy-launched Solana token backed 1:1 by its Bitcoin Rune. The Rune sits in a 2-of-2 custody address needing both Etchy and an independent…",
+          "likes": 2,
+          "reposts": 1,
+          "created_at": "2026-12-20T03:03:01Z"
+        }
+      ]
+    },
+    {
+      "symbol": "BONK",
+      "mint": "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263",
       "mentions": 1,
       "mentions_prev": 0,
       "velocity": 1.0,
       "engagement": 1,
-      "first_seen_at": "2026-12-20T03:01:01Z",
+      "first_seen_at": "2026-12-20T03:04:08Z",
       "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Sami_Web3X/status/2134484971565773007",
+          "author": "Sami_Web3X",
+          "text": "Checking your $BONK allocation is just a click away 💎 Eligible holdings may contribute to an estimated $BONK reward. Check your allocation. 💎 CA: DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263 #BONK #M…",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-20T03:04:08Z"
+        }
+      ]
+    },
+    {
+      "symbol": "SIMPSONS",
+      "mint": "BRGyCbYYXEQjFot2i1sCqx1AC4qi4EHfYGehmThu2K22",
+      "mentions": 1,
+      "mentions_prev": 1,
+      "velocity": 1.0,
+      "engagement": 1,
+      "first_seen_at": "2026-12-20T03:01:01Z",
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/MEMECHAD005/status/2134484184676671534",
@@ -23,82 +63,42 @@
       ]
     },
     {
-      "symbol": "COPY",
-      "mint": "C76cYHbefNrHcou8pDTVNKuSVo1XZhY3uwY4TZR6WCe5",
+      "symbol": "DOGEMAS",
+      "mint": "DoGeMaSGhwNXEEz1DZzY9V7dm5EQs5dfyb1iPzRjxdGn",
       "mentions": 1,
       "mentions_prev": 0,
       "velocity": 1.0,
       "engagement": 0,
-      "first_seen_at": "2026-12-20T02:58:14Z",
+      "first_seen_at": "2026-12-20T03:06:08Z",
       "is_new": true,
       "sample_posts": [
         {
-          "url": "https://x.com/SOLANACHAD0009/status/2134483484202913925",
-          "author": "SOLANACHAD0009",
-          "text": "8x profits up from my call on $COPY Ca&gt;&gt; C76cYHbefNrHcou8pDTVNKuSVo1XZhY3uwY4TZR6WCe5 #solana #memecoin #Degen https://t.co/LZpZ9PmHHe https://t.co/GHvwPqO6cU",
+          "url": "https://x.com/TheTrenchCrow/status/2134485475196850683",
+          "author": "TheTrenchCrow",
+          "text": "Detected PAID DEXScreener: $DOGEMAS Dogemas CHAIN: PUMPFUN SOLANA Created: NaN days ago CA: DoGeMaSGhwNXEEz1DZzY9V7dm5EQs5dfyb1iPzRjxdGn Txns: ├ Buys 5M: 249 | Sells 5M: 166 ├ Buys 24H: 1075 | Sells…",
           "likes": 0,
           "reposts": 0,
-          "created_at": "2026-12-20T02:58:14Z"
+          "created_at": "2026-12-20T03:06:08Z"
         }
       ]
     },
     {
-      "symbol": "SANTA",
-      "mint": "21XyedFgR6FmUGEBkPsrkEAU6zehNyGTqVsLxXfRpump",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-20T02:57:39Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/MEMECHAD005/status/2134483338870042722",
-          "author": "MEMECHAD005",
-          "text": "SWEET 4x Profit up on my call on $SANTA TRUMP Ca..... 21XyedFgR6FmUGEBkPsrkEAU6zehNyGTqVsLxXfRpump #memecoin #solana #Degen https://t.co/0g29lzO7JN https://t.co/FICcnQqe2A",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-20T02:57:39Z"
-        }
-      ]
-    },
-    {
-      "symbol": "NIKUMARU",
-      "mint": "3DhMm1CVK2tfd5MGAi8nB8Ssec6hswXcfEVyzvf1pump",
-      "mentions": 1,
-      "mentions_prev": 1,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-20T02:56:51Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/ChinaLunc/status/2134483139594793013",
-          "author": "ChinaLunc",
-          "text": "Sharing this new meme that just appeared. Chart is fresh with limited movement for now. $NIKUMARU CA: 3DhMm1CVK2tfd5MGAi8nB8Ssec6hswXcfEVyzvf1pump https://t.co/CbOXLHftg7 #Solana #Memecoin #Crypto",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-20T02:56:51Z"
-        }
-      ]
-    },
-    {
-      "symbol": "XBT",
+      "symbol": "ZETCHY",
       "mint": null,
       "mentions": 1,
       "mentions_prev": 0,
       "velocity": 1.0,
       "engagement": 0,
-      "first_seen_at": "2026-12-20T03:03:01Z",
+      "first_seen_at": "2026-12-20T03:05:55Z",
       "is_new": true,
       "sample_posts": [
         {
-          "url": "https://x.com/VestNano28717/status/2134484690669371447",
-          "author": "VestNano28717",
-          "text": "$XBT AcxmYvi4QGTYBmW1nCJU7gxA43QwCf7m5Y6pj85qETCH XBT is an Etchy-launched Solana token backed 1:1 by its Bitcoin Rune. The Rune sits in a 2-of-2 custody address needing both Etchy and an independent…",
+          "url": "https://x.com/zetchyonsol/status/2134485420557664363",
+          "author": "zetchyonsol",
+          "text": "$Zetchy is launching on @Pumpfun A ZEC-denominated launchpad on Solana. • Launch runes with a single signature • Unique names and engraved symbols • First buy in SOL • Trading pairs quoted in ZEC One…",
           "likes": 0,
           "reposts": 0,
-          "created_at": "2026-12-20T03:03:01Z"
+          "created_at": "2026-12-20T03:05:55Z"
         }
       ]
     }
@@ -106,13 +106,23 @@
   "topics": [
     {
       "phrase": "pumpfun",
-      "mentions": 4,
-      "sample_post_url": "https://x.com/miner_bazzuko/status/2134484089755546083"
+      "mentions": 8,
+      "sample_post_url": "https://x.com/TheTrenchCrow/status/2134485475196850683"
     },
     {
-      "phrase": "Degen",
-      "mentions": 3,
-      "sample_post_url": "https://x.com/MEMECHAD005/status/2134484184676671534"
+      "phrase": "BONK",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/Sami_Web3X/status/2134484971565773007"
+    },
+    {
+      "phrase": "Moonshot",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/Sami_Web3X/status/2134484971565773007"
+    },
+    {
+      "phrase": "Binance",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/Sami_Web3X/status/2134484971565773007"
     },
     {
       "phrase": "Bazzuko",
@@ -135,14 +145,14 @@
       "sample_post_url": "https://x.com/sjs999sharma/status/2134484551279972772"
     },
     {
-      "phrase": "CHIRP",
+      "phrase": "Degen",
       "mentions": 1,
-      "sample_post_url": "https://x.com/Chirpbirdsol/status/2134483677782356406"
+      "sample_post_url": "https://x.com/MEMECHAD005/status/2134484184676671534"
     },
     {
-      "phrase": "Ad",
+      "phrase": "TRONEcoStar",
       "mentions": 1,
-      "sample_post_url": "https://x.com/official_emmyjn/status/2134483608463446385"
+      "sample_post_url": "https://x.com/alexanderxq__/status/2134484855337435330"
     }
   ],
   "new_launches": [
@@ -152,20 +162,6 @@
       "post_url": "https://x.com/miner_bazzuko/status/2134484089755546083",
       "author": "miner_bazzuko",
       "created_at": "2026-12-20T03:00:38Z"
-    },
-    {
-      "symbol": "SANTA",
-      "mint": "21XyedFgR6FmUGEBkPsrkEAU6zehNyGTqVsLxXfRpump",
-      "post_url": "https://x.com/MEMECHAD005/status/2134483338870042722",
-      "author": "MEMECHAD005",
-      "created_at": "2026-12-20T02:57:39Z"
-    },
-    {
-      "symbol": "NIKUMARU",
-      "mint": "3DhMm1CVK2tfd5MGAi8nB8Ssec6hswXcfEVyzvf1pump",
-      "post_url": "https://x.com/ChinaLunc/status/2134483139594793013",
-      "author": "ChinaLunc",
-      "created_at": "2026-12-20T02:56:51Z"
     }
   ]
 }
