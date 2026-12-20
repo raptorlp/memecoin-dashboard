@@ -1,16 +1,44 @@
 {
-  "updated_at": "2026-12-20T05:45:11Z",
+  "updated_at": "2026-12-20T05:47:33Z",
   "window_minutes": 5,
   "tickers": [
+    {
+      "symbol": "INSTAR",
+      "mint": "9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump",
+      "mentions": 2,
+      "mentions_prev": 0,
+      "velocity": 2.0,
+      "engagement": 1,
+      "first_seen_at": "2026-12-20T05:45:16Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/ANDYCALLS1/status/2134525519911698832",
+          "author": "ANDYCALLS1",
+          "text": "Watch your entry on $INSTAR CA&gt;&gt; 9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump #memecoin #Dewtee #helevier #Solana #memecoin1000x #Eth https://t.co/wStAdpLSRR",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-20T05:45:16Z"
+        },
+        {
+          "url": "https://x.com/ANDYCALLS1/status/2134526027221114925",
+          "author": "ANDYCALLS1",
+          "text": "Tg members arrived 76x profit from my call on $INSTAR Dm https://t.co/xAk4MngHca for access entry into my tg channel #memecoin #Dewtee #helevier #Solana #memecoin1000x #Eth https://t.co/iwL109mx4O ht…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-20T05:47:17Z"
+        }
+      ]
+    },
     {
       "symbol": "VEIL",
       "mint": null,
       "mentions": 2,
-      "mentions_prev": 0,
-      "velocity": 2.0,
+      "mentions_prev": 2,
+      "velocity": 1.0,
       "engagement": 4,
       "first_seen_at": "2026-12-20T05:41:57Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/Veiltool/status/2134524686444683494",
@@ -31,14 +59,34 @@
       ]
     },
     {
-      "symbol": "CATFI",
-      "mint": null,
+      "symbol": "PEPEMAS",
+      "mint": "9TnTCDFrZCeWVr7cucS9kaddaBgBt4Dp8dMEiJWZpump",
       "mentions": 1,
       "mentions_prev": 0,
       "velocity": 1.0,
       "engagement": 1,
-      "first_seen_at": "2026-12-20T05:43:28Z",
+      "first_seen_at": "2026-12-20T05:45:56Z",
       "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/SOLANACHAD0009/status/2134525688631697579",
+          "author": "SOLANACHAD0009",
+          "text": "2x profits up from my call on $PEPEMAS Ca&gt;&gt; 9TnTCDFrZCeWVr7cucS9kaddaBgBt4Dp8dMEiJWZpump #solana #memecoin #Degen https://t.co/k2CbrJ5H9K https://t.co/cEzNTCHl00",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-20T05:45:56Z"
+        }
+      ]
+    },
+    {
+      "symbol": "CATFI",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 1,
+      "velocity": 1.0,
+      "engagement": 1,
+      "first_seen_at": "2026-12-20T05:43:28Z",
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/thisisksa/status/2134525069179375987",
@@ -91,14 +139,34 @@
       ]
     },
     {
-      "symbol": "NPDEGEN",
+      "symbol": "AI",
       "mint": null,
       "mentions": 1,
       "mentions_prev": 0,
       "velocity": 1.0,
       "engagement": 0,
-      "first_seen_at": "2026-12-20T05:41:13Z",
+      "first_seen_at": "2026-12-20T05:47:16Z",
       "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/miazl_/status/2134526022984876511",
+          "author": "miazl_",
+          "text": "Any Inu $AI the first multichain memecoin will make Multiverse pump https://t.co/QILShfX8Bb",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-20T05:47:16Z"
+        }
+      ]
+    },
+    {
+      "symbol": "NPDEGEN",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 1,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-20T05:41:13Z",
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/Potatos686/status/2134524503954956733",
@@ -118,6 +186,56 @@
       "sample_post_url": "https://x.com/RexNFTz/status/2134525426139832815"
     },
     {
+      "phrase": "memecoin1000x",
+      "mentions": 3,
+      "sample_post_url": "https://x.com/ANDYCALLS1/status/2134526027221114925"
+    },
+    {
+      "phrase": "Dewtee",
+      "mentions": 2,
+      "sample_post_url": "https://x.com/ANDYCALLS1/status/2134526027221114925"
+    },
+    {
+      "phrase": "helevier",
+      "mentions": 2,
+      "sample_post_url": "https://x.com/ANDYCALLS1/status/2134526027221114925"
+    },
+    {
+      "phrase": "PEPECASH",
+      "mentions": 2,
+      "sample_post_url": "https://x.com/PEPECASHVU/status/2134525109004353597"
+    },
+    {
+      "phrase": "Pepe",
+      "mentions": 2,
+      "sample_post_url": "https://x.com/PEPECASHVU/status/2134525109004353597"
+    },
+    {
+      "phrase": "Robinhood",
+      "mentions": 2,
+      "sample_post_url": "https://x.com/PEPECASHVU/status/2134525109004353597"
+    },
+    {
+      "phrase": "RobinhoodChain",
+      "mentions": 2,
+      "sample_post_url": "https://x.com/PEPECASHVU/status/2134525109004353597"
+    },
+    {
+      "phrase": "HOOD",
+      "mentions": 2,
+      "sample_post_url": "https://x.com/PEPECASHVU/status/2134525109004353597"
+    },
+    {
+      "phrase": "BullRun",
+      "mentions": 2,
+      "sample_post_url": "https://x.com/PEPECASHVU/status/2134525109004353597"
+    },
+    {
+      "phrase": "DiamondHands",
+      "mentions": 2,
+      "sample_post_url": "https://x.com/PEPECASHVU/status/2134525109004353597"
+    },
+    {
       "phrase": "just launched",
       "mentions": 2,
       "sample_post_url": "https://x.com/PEPECASHVU/status/2134525109004353597"
@@ -131,6 +249,11 @@
       "phrase": "bbvipks5",
       "mentions": 1,
       "sample_post_url": "https://x.com/CoinBullRun1/status/2134524347947602115"
+    },
+    {
+      "phrase": "Degen",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/SOLANACHAD0009/status/2134525688631697579"
     },
     {
       "phrase": "AIDIOT",
@@ -153,17 +276,26 @@
       "sample_post_url": "https://x.com/_ZYNKO/status/2134524457326694525"
     },
     {
-      "phrase": "memecoin1000x",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/_ZYNKO/status/2134524457326694525"
-    },
-    {
       "phrase": "fomo",
       "mentions": 1,
       "sample_post_url": "https://x.com/Potatos686/status/2134524503954956733"
     }
   ],
   "new_launches": [
+    {
+      "symbol": "PEPEMAS",
+      "mint": "9TnTCDFrZCeWVr7cucS9kaddaBgBt4Dp8dMEiJWZpump",
+      "post_url": "https://x.com/SOLANACHAD0009/status/2134525688631697579",
+      "author": "SOLANACHAD0009",
+      "created_at": "2026-12-20T05:45:56Z"
+    },
+    {
+      "symbol": "INSTAR",
+      "mint": "9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump",
+      "post_url": "https://x.com/ANDYCALLS1/status/2134525519911698832",
+      "author": "ANDYCALLS1",
+      "created_at": "2026-12-20T05:45:16Z"
+    },
     {
       "symbol": null,
       "mint": "655MQLuAYMfTYasaDsQsd1hVQMZs8hvGx8KvNfsQF8o9",
