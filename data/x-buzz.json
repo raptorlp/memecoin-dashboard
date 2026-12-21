@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-21T15:37:34Z",
+  "updated_at": "2026-12-21T15:39:43Z",
   "window_minutes": 5,
   "tickers": [
     {
       "symbol": "CI",
       "mint": null,
       "mentions": 2,
-      "mentions_prev": 0,
-      "velocity": 2.0,
+      "mentions_prev": 2,
+      "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-21T15:35:15Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/ASTRAsol4/status/2135036881112866881",
@@ -31,22 +31,102 @@
       ]
     },
     {
+      "symbol": "BOYS",
+      "mint": "GN3DDKktZiygtE3dzcp2bMvt5gx7W3oZWcYoCpapump",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-21T15:38:21Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/T1000Intel/status/2135037162236039340",
+          "author": "T1000Intel",
+          "text": "The Boys Christmas Club $BOYS CA: GN3DDKktZiygtE3dzcp2bMvt5gx7W3oZWcYoCpapump ✅ GREEN: passed market, holder and forensic checks 🟢 Mint authority absent 🟢 Top 10 excluding venues hold 11.9% 🟢 Largest…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-21T15:38:21Z"
+        }
+      ]
+    },
+    {
       "symbol": "CATCORE",
       "mint": "Fcz517Nk4kB4913FVTAArAYXrzKtMqs7ypFuKSTupump",
       "mentions": 1,
       "mentions_prev": 1,
       "velocity": 1.0,
-      "engagement": 1,
+      "engagement": 0,
       "first_seen_at": "2026-12-21T15:32:16Z",
       "is_new": false,
       "sample_posts": [
         {
-          "url": "https://x.com/SolTokenScan/status/2135035632355532994",
-          "author": "SolTokenScan",
-          "text": "🟢 PUMP MIGRATION SPOTTED $CATCORE — CatCore 💧 Liq: $8.14K | 👥 Holders: 310 CTO: ❌ | DEX: ❌ | Burn: ✅ ⚠️ Top10: 10.6% | Rug: 0% CA: Fcz517Nk4kB4913FVTAArAYXrzKtMqs7ypFuKSTupump 🚀 Trade Token: https://…",
-          "likes": 1,
+          "url": "https://x.com/MemCoinsRadar/status/2135036963430232560",
+          "author": "MemCoinsRadar",
+          "text": "$CATCORE 2.09x 🚀 $16.8K → $35.1K in 4 min Spotted by MemCoinsRadar right at migration. Free rug check: paste any CA into our bot 🔎 https://t.co/F2Nf7B3JG9 📱 iOS app: https://t.co/NjV5FvovST CA: Fcz51…",
+          "likes": 0,
           "reposts": 0,
-          "created_at": "2026-12-21T15:32:16Z"
+          "created_at": "2026-12-21T15:37:33Z"
+        }
+      ]
+    },
+    {
+      "symbol": "BUTTCOIN",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-21T15:39:18Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Coinmaster100x/status/2135037401487847845",
+          "author": "Coinmaster100x",
+          "text": "Many people ask why i'm so confident that $BUTTCOIN will be the next $DOGE / $PEPE type runner the reasons are in the meme itself : - the original bitcoin parody from 2011 - the official token launch…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-21T15:39:18Z"
+        }
+      ]
+    },
+    {
+      "symbol": "PEPE",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-21T15:39:18Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Coinmaster100x/status/2135037401487847845",
+          "author": "Coinmaster100x",
+          "text": "Many people ask why i'm so confident that $BUTTCOIN will be the next $DOGE / $PEPE type runner the reasons are in the meme itself : - the original bitcoin parody from 2011 - the official token launch…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-21T15:39:18Z"
+        }
+      ]
+    },
+    {
+      "symbol": "PATA",
+      "mint": "5Qfrf7Gr3S5t661Mq35CuZcKD2exucxJPurnF9Pfpump",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-21T15:37:48Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/HexZenith/status/2135037024344391991",
+          "author": "HexZenith",
+          "text": "I launched $PATA on Solana, an independent community token inspired by SIMD-0567. It has no role in the upgrade or affiliation with the proposal authors. CA: 5Qfrf7Gr3S5t661Mq35CuZcKD2exucxJPurnF9Pfp…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-21T15:37:48Z"
         }
       ]
     }
@@ -55,7 +135,7 @@
     {
       "phrase": "pumpfun",
       "mentions": 9,
-      "sample_post_url": "https://x.com/WhaleHunterReal/status/2135036165032194426"
+      "sample_post_url": "https://x.com/T1000Intel/status/2135037162236039340"
     },
     {
       "phrase": "SolanaMemecoins",
@@ -68,14 +148,34 @@
       "sample_post_url": "https://x.com/ASTRAsol4/status/2135036881112866881"
     },
     {
+      "phrase": "T1000",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/T1000Intel/status/2135037162236039340"
+    },
+    {
       "phrase": "SantaClau",
       "mentions": 1,
       "sample_post_url": "https://x.com/solme_bot/status/2135035796230963704"
     },
     {
+      "phrase": "santa",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/SantaSweeny/status/2135037234290241795"
+    },
+    {
+      "phrase": "sydney",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/SantaSweeny/status/2135037234290241795"
+    },
+    {
       "phrase": "meme",
       "mentions": 1,
-      "sample_post_url": "https://x.com/Ermal4575216015/status/2135035165806137367"
+      "sample_post_url": "https://x.com/SantaSweeny/status/2135037234290241795"
+    },
+    {
+      "phrase": "trend",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/SantaSweeny/status/2135037234290241795"
     },
     {
       "phrase": "NUTS",
@@ -88,37 +188,33 @@
       "sample_post_url": "https://x.com/NUTRONAUTNUTS/status/2135036162180051031"
     },
     {
-      "phrase": "Dewtee",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/moonrunner001/status/2135035375307362498"
-    },
-    {
-      "phrase": "helevier",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/moonrunner001/status/2135035375307362498"
-    },
-    {
-      "phrase": "UNCLAIMED",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/UN__CLAiMED/status/2135035314464784409"
-    },
-    {
-      "phrase": "CryptoHistory",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/UN__CLAiMED/status/2135035314464784409"
-    },
-    {
-      "phrase": "LostCrypto",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/UN__CLAiMED/status/2135035314464784409"
-    },
-    {
       "phrase": "contract address",
       "mentions": 1,
-      "sample_post_url": "https://x.com/lophineysol/status/2135035426272354626"
+      "sample_post_url": "https://x.com/tildensol/status/2135037269979406830"
     }
   ],
   "new_launches": [
+    {
+      "symbol": "BOYS",
+      "mint": "GN3DDKktZiygtE3dzcp2bMvt5gx7W3oZWcYoCpapump",
+      "post_url": "https://x.com/T1000Intel/status/2135037162236039340",
+      "author": "T1000Intel",
+      "created_at": "2026-12-21T15:38:21Z"
+    },
+    {
+      "symbol": "PATA",
+      "mint": "5Qfrf7Gr3S5t661Mq35CuZcKD2exucxJPurnF9Pfpump",
+      "post_url": "https://x.com/HexZenith/status/2135037024344391991",
+      "author": "HexZenith",
+      "created_at": "2026-12-21T15:37:48Z"
+    },
+    {
+      "symbol": "CATCORE",
+      "mint": "Fcz517Nk4kB4913FVTAArAYXrzKtMqs7ypFuKSTupump",
+      "post_url": "https://x.com/MemCoinsRadar/status/2135036963430232560",
+      "author": "MemCoinsRadar",
+      "created_at": "2026-12-21T15:37:33Z"
+    },
     {
       "symbol": null,
       "mint": "2D1DwmLATHnRbXVUxEvREtFZcz6y39MsguaxkV7Fpump",
@@ -134,18 +230,11 @@
       "created_at": "2026-12-21T15:33:14Z"
     },
     {
-      "symbol": "CATCORE",
-      "mint": "Fcz517Nk4kB4913FVTAArAYXrzKtMqs7ypFuKSTupump",
-      "post_url": "https://x.com/SolTokenScan/status/2135035632355532994",
-      "author": "SolTokenScan",
-      "created_at": "2026-12-21T15:32:16Z"
-    },
-    {
       "symbol": null,
       "mint": "C2GQcBz69LihQs3wfUVd56Z6FRgBYW1WJFxPEW7hpump",
-      "post_url": "https://x.com/Ermal4575216015/status/2135035165806137367",
-      "author": "Ermal4575216015",
-      "created_at": "2026-12-21T15:30:25Z"
+      "post_url": "https://x.com/Whale_WatcherB/status/2135035855689470115",
+      "author": "Whale_WatcherB",
+      "created_at": "2026-12-21T15:33:09Z"
     }
   ]
 }
