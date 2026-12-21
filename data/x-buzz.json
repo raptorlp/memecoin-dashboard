@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-21T00:35:13Z",
+  "updated_at": "2026-12-21T00:36:33Z",
   "window_minutes": 5,
   "tickers": [
     {
       "symbol": "DAUGHTER",
       "mint": "J1RHZ9KjGFfsPoBJsXDTpkJDn4Nq2PPWbXRutQbApump",
       "mentions": 6,
-      "mentions_prev": 1,
-      "velocity": 6.0,
+      "mentions_prev": 6,
+      "velocity": 1.0,
       "engagement": 2,
       "first_seen_at": "2026-12-21T00:27:41Z",
       "is_new": false,
@@ -42,11 +42,11 @@
       "symbol": "PRIME",
       "mint": "GLcWAav7RkCSppapEqaAe2r9WReYb4k2ZuuWsS7Xpump",
       "mentions": 2,
-      "mentions_prev": 0,
-      "velocity": 2.0,
+      "mentions_prev": 2,
+      "velocity": 1.0,
       "engagement": 3,
       "first_seen_at": "2026-12-21T00:31:03Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/PRIME_XXX/status/2134808835239907477",
@@ -67,22 +67,22 @@
       ]
     },
     {
-      "symbol": "GFRAPPE",
-      "mint": null,
+      "symbol": "BTCSNOW",
+      "mint": "4tcbcAAM19gDfGNE3zcQTANvpKS9Q7WKcHLoZyWbPDH9",
       "mentions": 1,
       "mentions_prev": 1,
       "velocity": 1.0,
-      "engagement": 2,
-      "first_seen_at": "2026-12-21T00:28:32Z",
+      "engagement": 1,
+      "first_seen_at": "2026-12-21T00:32:09Z",
       "is_new": false,
       "sample_posts": [
         {
-          "url": "https://x.com/Chainhunterdev/status/2134808198997508472",
-          "author": "Chainhunterdev",
-          "text": "⚡ The spirit of Olympus lives on with $GFRAPPE! ☕ Stay legendary. Stay caffeinated. Keep sipping $GFRAPPE! ☕ JOIN OUR TG https://t.co/P8YB6geUS1 @solana FOLLOW OUR X:https://t.co/mHJZRYHodA FOLLOW OU…",
+          "url": "https://x.com/AIinterception/status/2134809110419783793",
+          "author": "AIinterception",
+          "text": "Flurry's 24-Hour $BTCSNOW Brief — Sunday, Dec 20 ❄️₿ Hi Snowballers, Flurry here. Honest snow only, so here's exactly where things stand. Ecosystem & Snowballpad Status • Bitcoin Snowballs ($BTCSNOW)…",
           "likes": 1,
-          "reposts": 1,
-          "created_at": "2026-12-21T00:28:32Z"
+          "reposts": 0,
+          "created_at": "2026-12-21T00:32:09Z"
         }
       ]
     },
@@ -90,11 +90,11 @@
       "symbol": "PEPE",
       "mint": "B5WTLaRwaUQpKk7ir1wniNB6m5o8GgMrimhKMYan2R6B",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-21T00:33:36Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/Cruz_Web3X/status/2134809477484306936",
@@ -110,11 +110,11 @@
       "symbol": "TWO",
       "mint": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-21T00:32:21Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/Cruz_Web3X/status/2134809161250832859",
@@ -127,14 +127,34 @@
       ]
     },
     {
-      "symbol": "MONCHY",
-      "mint": "GXD7JcqKMyy87ec1owTekM16wik4eXrPKAUZRYn8pump",
+      "symbol": "DOGSAIDYES",
+      "mint": null,
       "mentions": 1,
       "mentions_prev": 0,
       "velocity": 1.0,
       "engagement": 0,
-      "first_seen_at": "2026-12-21T00:34:18Z",
+      "first_seen_at": "2026-12-21T00:35:20Z",
       "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/iwanttowin69/status/2134809913184706572",
+          "author": "iwanttowin69",
+          "text": "🐶✅ Dog said yes. $DOGSAIDYES is LIVE on https://t.co/E7AAklWU1N Cat said no — dog said YES. ✅ Holder rewards ON ✅ Dev bought $100 and holding Yes to pumps. Yes to graduation 👇 https://t.co/kXZEgLRaU2…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-21T00:35:20Z"
+        }
+      ]
+    },
+    {
+      "symbol": "MONCHY",
+      "mint": "GXD7JcqKMyy87ec1owTekM16wik4eXrPKAUZRYn8pump",
+      "mentions": 1,
+      "mentions_prev": 1,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-21T00:34:18Z",
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/AlphaBullishups/status/2134809653343146039",
@@ -143,6 +163,26 @@
           "likes": 0,
           "reposts": 0,
           "created_at": "2026-12-21T00:34:18Z"
+        }
+      ]
+    },
+    {
+      "symbol": "PUMPMAS",
+      "mint": "5wPonZgFnxwxHHvkfzjfrbMS4T1uM5jMCerDk3aqpump",
+      "mentions": 1,
+      "mentions_prev": 1,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-21T00:12:30Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/AlphaBullishups/status/2134808553160396921",
+          "author": "AlphaBullishups",
+          "text": "$PUMPMAS 📊 $17K → $126K MC 🔥 7.4X move! 🚀💎 Sharp entries. Smart execution 🎯 Discipline over hype 🚨 Early TG alerts. DM for access! 🤝 5wPonZgFnxwxHHvkfzjfrbMS4T1uM5jMCerDk3aqpump #PumpFun #Solana #Cry…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-21T00:29:56Z"
         }
       ]
     },
@@ -163,46 +203,6 @@
           "likes": 0,
           "reposts": 0,
           "created_at": "2026-12-21T00:29:38Z"
-        }
-      ]
-    },
-    {
-      "symbol": "BTCSNOW",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-21T00:32:09Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/AIinterception/status/2134809110419783793",
-          "author": "AIinterception",
-          "text": "Flurry's 24-Hour $BTCSNOW Brief — Sunday, Dec 20 ❄️₿ Hi Snowballers, Flurry here. Honest snow only, so here's exactly where things stand. Ecosystem &amp; Snowballpad Status • Bitcoin Snowballs ($BTCS…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-21T00:32:09Z"
-        }
-      ]
-    },
-    {
-      "symbol": "PUMPMAS",
-      "mint": "5wPonZgFnxwxHHvkfzjfrbMS4T1uM5jMCerDk3aqpump",
-      "mentions": 1,
-      "mentions_prev": 4,
-      "velocity": 0.25,
-      "engagement": 0,
-      "first_seen_at": "2026-12-21T00:12:30Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/AlphaBullishups/status/2134808553160396921",
-          "author": "AlphaBullishups",
-          "text": "$PUMPMAS 📊 $17K → $126K MC 🔥 7.4X move! 🚀💎 Sharp entries. Smart execution 🎯 Discipline over hype 🚨 Early TG alerts. DM for access! 🤝 5wPonZgFnxwxHHvkfzjfrbMS4T1uM5jMCerDk3aqpump #PumpFun #Solana #Cry…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-21T00:29:56Z"
         }
       ]
     }
@@ -277,11 +277,6 @@
       "phrase": "THESHROOMGUMMY",
       "mentions": 1,
       "sample_post_url": "https://x.com/RobLeebobert/status/2134808573557313868"
-    },
-    {
-      "phrase": "GFRAPPE",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/Chainhunterdev/status/2134808198997508472"
     }
   ],
   "new_launches": [
@@ -298,6 +293,13 @@
       "post_url": "https://x.com/Cruz_Web3X/status/2134809161250832859",
       "author": "Cruz_Web3X",
       "created_at": "2026-12-21T00:32:21Z"
+    },
+    {
+      "symbol": "BTCSNOW",
+      "mint": "4tcbcAAM19gDfGNE3zcQTANvpKS9Q7WKcHLoZyWbPDH9",
+      "post_url": "https://x.com/AIinterception/status/2134809110419783793",
+      "author": "AIinterception",
+      "created_at": "2026-12-21T00:32:09Z"
     },
     {
       "symbol": "PRIME",
