@@ -1,16 +1,44 @@
 {
-  "updated_at": "2026-12-21T03:30:50Z",
+  "updated_at": "2026-12-21T03:33:16Z",
   "window_minutes": 5,
   "tickers": [
     {
-      "symbol": "SLOP",
-      "mint": "H5RXFYMdwYTjkCkv2MgUnB7jQEuZWsSJuqofRdJBpump",
+      "symbol": "LIMITLESS",
+      "mint": "F3ep7mPYLBVsR2DWxuyT6RoeawGfaUkuZYTJ8yvWZ4bD",
       "mentions": 2,
       "mentions_prev": 0,
       "velocity": 2.0,
       "engagement": 0,
-      "first_seen_at": "2026-12-21T03:26:29Z",
+      "first_seen_at": "2026-12-21T03:30:48Z",
       "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/limitlessinu/status/2134854614847795222",
+          "author": "limitlessinu",
+          "text": "@satoshiPDA You brought the frog, we brought the dog 🐾 We’re the team behind $LIMITLESS, a StonkFun memecoin about a Shiba who gets his paws on NZT-48. Solana CA F3ep7mPYLBVsR2DWxuyT6RoeawGfaUkuZYTJ8…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-21T03:32:58Z"
+        },
+        {
+          "url": "https://x.com/limitlessinu/status/2134854068837457986",
+          "author": "limitlessinu",
+          "text": "@CZwhaleX We launched $LIMITLESS on StonkFun. Our Shiba learned six languages on the way to floor 48 and still barks at the elevator 💊 Solana CA F3ep7mPYLBVsR2DWxuyT6RoeawGfaUkuZYTJ8yvWZ4bD",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-21T03:30:48Z"
+        }
+      ]
+    },
+    {
+      "symbol": "SLOP",
+      "mint": "H5RXFYMdwYTjkCkv2MgUnB7jQEuZWsSJuqofRdJBpump",
+      "mentions": 2,
+      "mentions_prev": 2,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-21T03:26:29Z",
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/MoonSniper__/status/2134853258170560944",
@@ -31,34 +59,14 @@
       ]
     },
     {
-      "symbol": "AUTISM",
-      "mint": "J3vD1shPaJcRHxLhZrypxw6ph6oc6StRHpdVnSjQpump",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 1,
-      "first_seen_at": "2026-12-21T03:24:34Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/eHave1DFacts/status/2134852499601588719",
-          "author": "eHave1DFacts",
-          "text": "🚀 $24K → $213K MC = 8.88X GAINS! 🔥💎 My $AUTISM call keeps delivering! 🎯 Spotted early. Momentum exploded. 📈 Another impressive run! Stay sharp — the next gem could be even bigger. 👀 📋 CA: J3vD1shPaJc…",
-          "likes": 1,
-          "reposts": 0,
-          "created_at": "2026-12-21T03:24:34Z"
-        }
-      ]
-    },
-    {
       "symbol": "GOLD",
       "mint": null,
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-21T03:29:15Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/HJhzzj/status/2134853679564173346",
@@ -74,11 +82,11 @@
       "symbol": "PROBE",
       "mint": "6SQsiiAzdRw2psHMBX4Xq1asXXuYi1mwG4YZYGAhpump",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-21T03:26:58Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/Apex_Gms021/status/2134853106655486268",
@@ -91,54 +99,14 @@
       ]
     },
     {
-      "symbol": "RENTR",
-      "mint": "5vWk32i6wnWGp2cUrZeTLj5zUtNgaLjb5SdkYesDvV8w",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-21T03:25:43Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/EvansOnSolana/status/2134852791835189479",
-          "author": "EvansOnSolana",
-          "text": "Watch your entry on $Rentr CA: 5vWk32i6wnWGp2cUrZeTLj5zUtNgaLjb5SdkYesDvV8w #Solana #Memecoin #Crypto https://t.co/Ea86o6Rkws",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-21T03:25:43Z"
-        }
-      ]
-    },
-    {
-      "symbol": "TRUSTME",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-21T03:24:00Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/TRUSTMEtoken999/status/2134852357129195738",
-          "author": "TRUSTMEtoken999",
-          "text": "Pulled a 1st-edition holographic dev: HP 9999, immune to rug pulls, and 0 dev dumps. ✨🃏 ​$TRUSTME is launching soon—lock in with the community. 🚀 ​#TRUSTME #Solana #Crypto #MemeCoin https://t.co/9eDM…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-21T03:24:00Z"
-        }
-      ]
-    },
-    {
       "symbol": "SOLC",
       "mint": null,
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-21T03:29:31Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/OnBlockCrypto_/status/2134853747813593168",
@@ -147,26 +115,6 @@
           "likes": 0,
           "reposts": 0,
           "created_at": "2026-12-21T03:29:31Z"
-        }
-      ]
-    },
-    {
-      "symbol": "JOKER",
-      "mint": "Vz52z4iSZzhnMDjJusWLYXAAffKLfLLVmUVQSuX2Gza",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-21T03:24:37Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/JohnCryptopeow/status/2134852515438944526",
-          "author": "JohnCryptopeow",
-          "text": "📊 PUMP MIGRATION INTEL | $JOKER Why so serious CA: Vz52z4iSZzhnMDjJusWLYXAAffKLfLLVmUVQSuX2Gza 🚀 Launch: Pump Fun → Pump AMM CTO: ❌ | DEX Updated: ❌ 💧 Liq: $9.20K | Holders: 203 Migration MC: 410.84…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-21T03:24:37Z"
         }
       ]
     }
@@ -178,9 +126,19 @@
       "sample_post_url": "https://x.com/MoonSniper__/status/2134853258170560944"
     },
     {
-      "phrase": "pumpfun",
+      "phrase": "NUTS",
       "mentions": 1,
-      "sample_post_url": "https://x.com/TrenchersTK/status/2134852796620939376"
+      "sample_post_url": "https://x.com/NUTRONAUTNUTS/status/2134854313382162475"
+    },
+    {
+      "phrase": "CryptoGiveaway",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/NUTRONAUTNUTS/status/2134854313382162475"
+    },
+    {
+      "phrase": "solana memecoin",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/solana_daily/status/2134854100848382203"
     },
     {
       "phrase": "GOLDDOG",
@@ -191,19 +149,16 @@
       "phrase": "fomo",
       "mentions": 1,
       "sample_post_url": "https://x.com/Apex_Gms021/status/2134853106655486268"
-    },
-    {
-      "phrase": "SolanaMemecoins",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/eHave1DFacts/status/2134852499601588719"
-    },
-    {
-      "phrase": "TRUSTME",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/TRUSTMEtoken999/status/2134852357129195738"
     }
   ],
   "new_launches": [
+    {
+      "symbol": "LIMITLESS",
+      "mint": "F3ep7mPYLBVsR2DWxuyT6RoeawGfaUkuZYTJ8yvWZ4bD",
+      "post_url": "https://x.com/limitlessinu/status/2134854068837457986",
+      "author": "limitlessinu",
+      "created_at": "2026-12-21T03:30:48Z"
+    },
     {
       "symbol": "SLOP",
       "mint": "H5RXFYMdwYTjkCkv2MgUnB7jQEuZWsSJuqofRdJBpump",
@@ -217,13 +172,6 @@
       "post_url": "https://x.com/Apex_Gms021/status/2134853106655486268",
       "author": "Apex_Gms021",
       "created_at": "2026-12-21T03:26:58Z"
-    },
-    {
-      "symbol": "AUTISM",
-      "mint": "J3vD1shPaJcRHxLhZrypxw6ph6oc6StRHpdVnSjQpump",
-      "post_url": "https://x.com/eHave1DFacts/status/2134852499601588719",
-      "author": "eHave1DFacts",
-      "created_at": "2026-12-21T03:24:34Z"
     }
   ]
 }
