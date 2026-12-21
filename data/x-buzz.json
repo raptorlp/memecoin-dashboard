@@ -1,7 +1,35 @@
 {
-  "updated_at": "2026-12-21T15:39:43Z",
+  "updated_at": "2026-12-21T15:41:55Z",
   "window_minutes": 5,
   "tickers": [
+    {
+      "symbol": "DEEP",
+      "mint": "DpyVL7crxmDAgKuCZ6heGVkPzGAWyx7fkRDRrASadeep",
+      "mentions": 2,
+      "mentions_prev": 0,
+      "velocity": 2.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-21T15:40:38Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/CryptoAdam007/status/2135037930041118973",
+          "author": "CryptoAdam007",
+          "text": "Introducing DEEP Protocol @LaunchOnDL ($DEEP).RN JUST 600K MC An operational Solana AMM with its own built-in launchpad, engineered around one of the biggest challenges in crypto: liquidity. Think Pu…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-21T15:41:24Z"
+        },
+        {
+          "url": "https://x.com/CryptoAdam007/status/2135037736134348827",
+          "author": "CryptoAdam007",
+          "text": "Introducing DEEP Protocol @LaunchOnDL ($DEEP).RN JUST 600K MC An operational Solana AMM with its own built-in launchpad, engineered around one of the biggest challenges in crypto: liquidity. Think ht…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-21T15:40:38Z"
+        }
+      ]
+    },
     {
       "symbol": "CI",
       "mint": null,
@@ -31,14 +59,54 @@
       ]
     },
     {
+      "symbol": "BUTTCOIN",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 1,
+      "velocity": 1.0,
+      "engagement": 3,
+      "first_seen_at": "2026-12-21T15:39:18Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Coinmaster100x/status/2135037401487847845",
+          "author": "Coinmaster100x",
+          "text": "Many people ask why i'm so confident that $BUTTCOIN will be the next $DOGE / $PEPE type runner the reasons are in the meme itself : - the original bitcoin parody from 2011 - the official token launch…",
+          "likes": 2,
+          "reposts": 1,
+          "created_at": "2026-12-21T15:39:18Z"
+        }
+      ]
+    },
+    {
+      "symbol": "PEPE",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 1,
+      "velocity": 1.0,
+      "engagement": 3,
+      "first_seen_at": "2026-12-21T15:39:18Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Coinmaster100x/status/2135037401487847845",
+          "author": "Coinmaster100x",
+          "text": "Many people ask why i'm so confident that $BUTTCOIN will be the next $DOGE / $PEPE type runner the reasons are in the meme itself : - the original bitcoin parody from 2011 - the official token launch…",
+          "likes": 2,
+          "reposts": 1,
+          "created_at": "2026-12-21T15:39:18Z"
+        }
+      ]
+    },
+    {
       "symbol": "BOYS",
       "mint": "GN3DDKktZiygtE3dzcp2bMvt5gx7W3oZWcYoCpapump",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-21T15:38:21Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/T1000Intel/status/2135037162236039340",
@@ -47,6 +115,26 @@
           "likes": 0,
           "reposts": 0,
           "created_at": "2026-12-21T15:38:21Z"
+        }
+      ]
+    },
+    {
+      "symbol": "SC",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-21T15:39:58Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/lyricalBG/status/2135037568924131398",
+          "author": "lyricalBG",
+          "text": "$SC just ripped 108.09x 🚀 📈 $2.1K ➜ $227K MCAP 🔥 I drop my highest-conviction Solana memecoin plays early in my private Alpha TG — before they go parabolic. DM now to lock in the next run. https://t.…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-21T15:39:58Z"
         }
       ]
     },
@@ -71,54 +159,14 @@
       ]
     },
     {
-      "symbol": "BUTTCOIN",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-21T15:39:18Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/Coinmaster100x/status/2135037401487847845",
-          "author": "Coinmaster100x",
-          "text": "Many people ask why i'm so confident that $BUTTCOIN will be the next $DOGE / $PEPE type runner the reasons are in the meme itself : - the original bitcoin parody from 2011 - the official token launch…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-21T15:39:18Z"
-        }
-      ]
-    },
-    {
-      "symbol": "PEPE",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-21T15:39:18Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/Coinmaster100x/status/2135037401487847845",
-          "author": "Coinmaster100x",
-          "text": "Many people ask why i'm so confident that $BUTTCOIN will be the next $DOGE / $PEPE type runner the reasons are in the meme itself : - the original bitcoin parody from 2011 - the official token launch…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-21T15:39:18Z"
-        }
-      ]
-    },
-    {
       "symbol": "PATA",
       "mint": "5Qfrf7Gr3S5t661Mq35CuZcKD2exucxJPurnF9Pfpump",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-21T15:37:48Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/HexZenith/status/2135037024344391991",
@@ -129,13 +177,93 @@
           "created_at": "2026-12-21T15:37:48Z"
         }
       ]
+    },
+    {
+      "symbol": "PUMP",
+      "mint": "DpyVL7crxmDAgKuCZ6heGVkPzGAWyx7fkRDRrASadeep",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-21T15:40:38Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/CryptoAdam007/status/2135037736134348827",
+          "author": "CryptoAdam007",
+          "text": "Introducing DEEP Protocol @LaunchOnDL ($DEEP).RN JUST 600K MC An operational Solana AMM with its own built-in launchpad, engineered around one of the biggest challenges in crypto: liquidity. Think ht…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-21T15:40:38Z"
+        }
+      ]
+    },
+    {
+      "symbol": "RAY",
+      "mint": "DpyVL7crxmDAgKuCZ6heGVkPzGAWyx7fkRDRrASadeep",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-21T15:40:38Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/CryptoAdam007/status/2135037736134348827",
+          "author": "CryptoAdam007",
+          "text": "Introducing DEEP Protocol @LaunchOnDL ($DEEP).RN JUST 600K MC An operational Solana AMM with its own built-in launchpad, engineered around one of the biggest challenges in crypto: liquidity. Think ht…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-21T15:40:38Z"
+        }
+      ]
+    },
+    {
+      "symbol": "MET",
+      "mint": "DpyVL7crxmDAgKuCZ6heGVkPzGAWyx7fkRDRrASadeep",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-21T15:40:38Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/CryptoAdam007/status/2135037736134348827",
+          "author": "CryptoAdam007",
+          "text": "Introducing DEEP Protocol @LaunchOnDL ($DEEP).RN JUST 600K MC An operational Solana AMM with its own built-in launchpad, engineered around one of the biggest challenges in crypto: liquidity. Think ht…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-21T15:40:38Z"
+        }
+      ]
+    },
+    {
+      "symbol": "ORCA",
+      "mint": "DpyVL7crxmDAgKuCZ6heGVkPzGAWyx7fkRDRrASadeep",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-21T15:40:38Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/CryptoAdam007/status/2135037736134348827",
+          "author": "CryptoAdam007",
+          "text": "Introducing DEEP Protocol @LaunchOnDL ($DEEP).RN JUST 600K MC An operational Solana AMM with its own built-in launchpad, engineered around one of the biggest challenges in crypto: liquidity. Think ht…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-21T15:40:38Z"
+        }
+      ]
     }
   ],
   "topics": [
     {
       "phrase": "pumpfun",
-      "mentions": 9,
-      "sample_post_url": "https://x.com/T1000Intel/status/2135037162236039340"
+      "mentions": 3,
+      "sample_post_url": "https://x.com/CryptoAdam007/status/2135037930041118973"
     },
     {
       "phrase": "SolanaMemecoins",
@@ -148,14 +276,9 @@
       "sample_post_url": "https://x.com/ASTRAsol4/status/2135036881112866881"
     },
     {
-      "phrase": "T1000",
+      "phrase": "solana memecoin",
       "mentions": 1,
-      "sample_post_url": "https://x.com/T1000Intel/status/2135037162236039340"
-    },
-    {
-      "phrase": "SantaClau",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/solme_bot/status/2135035796230963704"
+      "sample_post_url": "https://x.com/lyricalBG/status/2135037568924131398"
     },
     {
       "phrase": "santa",
@@ -176,21 +299,6 @@
       "phrase": "trend",
       "mentions": 1,
       "sample_post_url": "https://x.com/SantaSweeny/status/2135037234290241795"
-    },
-    {
-      "phrase": "NUTS",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/NUTRONAUTNUTS/status/2135036162180051031"
-    },
-    {
-      "phrase": "CommunityDriven",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/NUTRONAUTNUTS/status/2135036162180051031"
-    },
-    {
-      "phrase": "contract address",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/tildensol/status/2135037269979406830"
     }
   ],
   "new_launches": [
@@ -217,24 +325,17 @@
     },
     {
       "symbol": null,
+      "mint": "C2GQcBz69LihQs3wfUVd56Z6FRgBYW1WJFxPEW7hpump",
+      "post_url": "https://x.com/DrWhaleReal/status/2135036924100551125",
+      "author": "DrWhaleReal",
+      "created_at": "2026-12-21T15:37:24Z"
+    },
+    {
+      "symbol": null,
       "mint": "2D1DwmLATHnRbXVUxEvREtFZcz6y39MsguaxkV7Fpump",
       "post_url": "https://x.com/ShortStories000/status/2135036392665399800",
       "author": "ShortStories000",
       "created_at": "2026-12-21T15:35:17Z"
-    },
-    {
-      "symbol": null,
-      "mint": "39GCJHF1WpwvYZ8VqdBXiNAvyu7oYwZtWthxSiMPpump",
-      "post_url": "https://x.com/pricelessmeme/status/2135035876568666526",
-      "author": "pricelessmeme",
-      "created_at": "2026-12-21T15:33:14Z"
-    },
-    {
-      "symbol": null,
-      "mint": "C2GQcBz69LihQs3wfUVd56Z6FRgBYW1WJFxPEW7hpump",
-      "post_url": "https://x.com/Whale_WatcherB/status/2135035855689470115",
-      "author": "Whale_WatcherB",
-      "created_at": "2026-12-21T15:33:09Z"
     }
   ]
 }
