@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-21T03:00:40Z",
+  "updated_at": "2026-12-21T03:01:55Z",
   "window_minutes": 5,
   "tickers": [
     {
       "symbol": "FROGBOY",
       "mint": null,
       "mentions": 3,
-      "mentions_prev": 0,
-      "velocity": 3.0,
+      "mentions_prev": 3,
+      "velocity": 1.0,
       "engagement": 2,
       "first_seen_at": "2026-12-21T02:56:18Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/AxisAlpha_/status/2134845646607933949",
@@ -42,11 +42,11 @@
       "symbol": "ORBIT",
       "mint": "9viBtcN8p3pU9qs6HMLWJtwZEy4nSwoccpqgptffpump",
       "mentions": 2,
-      "mentions_prev": 0,
-      "velocity": 2.0,
+      "mentions_prev": 2,
+      "velocity": 1.0,
       "engagement": 1,
       "first_seen_at": "2026-12-21T02:56:03Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/Great_Meme02/status/2134845426725478846",
@@ -70,8 +70,8 @@
       "symbol": "SLOP",
       "mint": "H5RXFYMdwYTjkCkv2MgUnB7jQEuZWsSJuqofRdJBpump",
       "mentions": 2,
-      "mentions_prev": 1,
-      "velocity": 2.0,
+      "mentions_prev": 2,
+      "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-21T02:42:21Z",
       "is_new": false,
@@ -98,11 +98,11 @@
       "symbol": "PRIME",
       "mint": "GLcWAav7RkCSppapEqaAe2r9WReYb4k2ZuuWsS7Xpump",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 1,
       "first_seen_at": "2026-12-21T02:57:10Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/TITANN_coin/status/2134845604748755351",
@@ -118,11 +118,11 @@
       "symbol": "CHEESE",
       "mint": "5kMez1eEsZ8FVTaukwrn2vyuGLEXGBCpfK5SRkqPpump",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-21T02:57:57Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/BullishCallsSol/status/2134845804120605096",
@@ -138,11 +138,11 @@
       "symbol": "MISANTHROPIC",
       "mint": "BRCgfoHZxkqcayiL9BBCmPZp7sGCYRWJMBg5xKehpump",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-21T03:00:06Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/MemeXBT7/status/2134846342514028936",
@@ -156,13 +156,13 @@
     },
     {
       "symbol": "IMPEACH",
-      "mint": "F2xQeTCTqnczXxXQaBWAfDpUnpxn4wQHRPSqvUYJpump",
+      "mint": null,
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-21T03:00:05Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/Bull_Insider/status/2134846338453975164",
@@ -173,34 +173,9 @@
           "created_at": "2026-12-21T03:00:05Z"
         }
       ]
-    },
-    {
-      "symbol": "SOLC",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 1,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-21T02:40:59Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/Maximus8Max/status/2134844899950477670",
-          "author": "Maximus8Max",
-          "text": "The project recently launched mainnet (still running on a single validator), a dedicated wallet, 1:1 SOLC bridge, launchpad, AMM and explorer at https://t.co/H6sOMIM6Ty, and is actively seeking addit…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-21T02:54:22Z"
-        }
-      ]
     }
   ],
   "topics": [
-    {
-      "phrase": "pumpfun",
-      "mentions": 3,
-      "sample_post_url": "https://x.com/BullishCallsSol/status/2134845804120605096"
-    },
     {
       "phrase": "DYOR",
       "mentions": 3,
@@ -222,6 +197,11 @@
       "sample_post_url": "https://x.com/BullishCallsSol/status/2134845804120605096"
     },
     {
+      "phrase": "pumpfun",
+      "mentions": 2,
+      "sample_post_url": "https://x.com/BullishCallsSol/status/2134845804120605096"
+    },
+    {
       "phrase": "solanagem",
       "mentions": 1,
       "sample_post_url": "https://x.com/BullishCallsSol/status/2134845804120605096"
@@ -230,6 +210,26 @@
       "phrase": "moonshot",
       "mentions": 1,
       "sample_post_url": "https://x.com/BullishCallsSol/status/2134845804120605096"
+    },
+    {
+      "phrase": "trending",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/TrendingMemeCns/status/2134846652875686349"
+    },
+    {
+      "phrase": "trendingmemecoins",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/TrendingMemeCns/status/2134846652875686349"
+    },
+    {
+      "phrase": "REG",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/reeggiesh/status/2134846480766685496"
+    },
+    {
+      "phrase": "Reggie",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/reeggiesh/status/2134846480766685496"
     },
     {
       "phrase": "solana memecoin",
@@ -264,13 +264,6 @@
       "post_url": "https://x.com/MemeXBT7/status/2134846342514028936",
       "author": "MemeXBT7",
       "created_at": "2026-12-21T03:00:06Z"
-    },
-    {
-      "symbol": "IMPEACH",
-      "mint": "F2xQeTCTqnczXxXQaBWAfDpUnpxn4wQHRPSqvUYJpump",
-      "post_url": "https://x.com/Bull_Insider/status/2134846338453975164",
-      "author": "Bull_Insider",
-      "created_at": "2026-12-21T03:00:05Z"
     },
     {
       "symbol": "CHEESE",
