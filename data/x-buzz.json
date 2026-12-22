@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-22T03:05:14Z",
+  "updated_at": "2026-12-22T03:07:47Z",
   "window_minutes": 5,
   "tickers": [
     {
       "symbol": "SWEENY",
       "mint": "GPQDTzYRoAWVCwEQKGc6MGVjUY2s1g1xASE1LvoEpump",
       "mentions": 2,
-      "mentions_prev": 0,
-      "velocity": 2.0,
+      "mentions_prev": 2,
+      "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-22T03:01:12Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/popmemecoin/status/2135209398406631775",
@@ -31,14 +31,34 @@
       ]
     },
     {
-      "symbol": "SONNY",
-      "mint": null,
+      "symbol": "CRYMAS",
+      "mint": "3BxyxMQBAm8gs7JrJ742sZWHJCuYnPEh4Hw6e7QRpump",
       "mentions": 1,
       "mentions_prev": 0,
       "velocity": 1.0,
       "engagement": 0,
-      "first_seen_at": "2026-12-22T03:04:38Z",
+      "first_seen_at": "2026-12-22T03:07:17Z",
       "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/MindIchMsignals/status/2135210538154233983",
+          "author": "MindIchMsignals",
+          "text": "🛒 WE BOUGHT $CRYMAS — MANUAL CA: 3BxyxMQBAm8gs7JrJ742sZWHJCuYnPEh4Hw6e7QRpump Entry: bought by hand, MC ≈ $1.8k. Why: by hand. Stake: $10.00. 📣 Live calls: https://t.co/3mGoWEvCYA 🧪 Risk: LOW https:/…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-22T03:07:17Z"
+        }
+      ]
+    },
+    {
+      "symbol": "SONNY",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 1,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-22T03:04:38Z",
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/WhaleWatchTerm/status/2135209872656626009",
@@ -51,14 +71,34 @@
       ]
     },
     {
-      "symbol": "RUBY",
-      "mint": null,
+      "symbol": "STAN",
+      "mint": "2bmzJWpUjxER84EFn1cCy56ZvUhjhvNVmppJnVZPpump",
       "mentions": 1,
       "mentions_prev": 0,
       "velocity": 1.0,
       "engagement": 0,
-      "first_seen_at": "2026-12-22T03:01:00Z",
+      "first_seen_at": "2026-12-22T03:06:33Z",
       "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/ASTRAsol4/status/2135210353197732118",
+          "author": "ASTRAsol4",
+          "text": "26.5x big move on $stan 2bmzJWpUjxER84EFn1cCy56ZvUhjhvNVmppJnVZPpump #Solana #SolanaMemecoins #Memecoin #FOMO https://t.co/EDHMeYvE5n https://t.co/8cbbbt09vg",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-22T03:06:33Z"
+        }
+      ]
+    },
+    {
+      "symbol": "RUBY",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 1,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-22T03:01:00Z",
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/popmemecoin/status/2135208959212437805",
@@ -74,13 +114,23 @@
   "topics": [
     {
       "phrase": "pumpfun",
-      "mentions": 7,
-      "sample_post_url": "https://x.com/WhaleWatchTerm/status/2135209872656626009"
+      "mentions": 5,
+      "sample_post_url": "https://x.com/MindIchMsignals/status/2135210538154233983"
     },
     {
-      "phrase": "OnChain",
-      "mentions": 2,
-      "sample_post_url": "https://x.com/PresidentNoble_/status/2135208299708486074"
+      "phrase": "CRYMAS",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/MindIchMsignals/status/2135210538154233983"
+    },
+    {
+      "phrase": "SolanaMemecoins",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/ASTRAsol4/status/2135210353197732118"
+    },
+    {
+      "phrase": "FOMO",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/ASTRAsol4/status/2135210353197732118"
     },
     {
       "phrase": "trending",
@@ -91,32 +141,29 @@
       "phrase": "trendingmemecoins",
       "mentions": 1,
       "sample_post_url": "https://x.com/TrendingMemeCns/status/2135209015680352708"
-    },
-    {
-      "phrase": "SolanaMemecoins",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/ASTRAsol4/status/2135208263339651228"
-    },
-    {
-      "phrase": "FOMO",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/ASTRAsol4/status/2135208263339651228"
     }
   ],
   "new_launches": [
+    {
+      "symbol": "CRYMAS",
+      "mint": "3BxyxMQBAm8gs7JrJ742sZWHJCuYnPEh4Hw6e7QRpump",
+      "post_url": "https://x.com/MindIchMsignals/status/2135210538154233983",
+      "author": "MindIchMsignals",
+      "created_at": "2026-12-22T03:07:17Z"
+    },
+    {
+      "symbol": "STAN",
+      "mint": "2bmzJWpUjxER84EFn1cCy56ZvUhjhvNVmppJnVZPpump",
+      "post_url": "https://x.com/ASTRAsol4/status/2135210353197732118",
+      "author": "ASTRAsol4",
+      "created_at": "2026-12-22T03:06:33Z"
+    },
     {
       "symbol": "SWEENY",
       "mint": "GPQDTzYRoAWVCwEQKGc6MGVjUY2s1g1xASE1LvoEpump",
       "post_url": "https://x.com/dex_kolwatcher/status/2135209010358002134",
       "author": "dex_kolwatcher",
       "created_at": "2026-12-22T03:01:12Z"
-    },
-    {
-      "symbol": null,
-      "mint": "9692Tcj1wgpH7uz1V4djBLHRQXb31BfbkWjdt8X4pump",
-      "post_url": "https://x.com/ASTRAsol4/status/2135208263339651228",
-      "author": "ASTRAsol4",
-      "created_at": "2026-12-22T02:58:14Z"
     }
   ]
 }
