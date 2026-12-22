@@ -1,16 +1,44 @@
 {
-  "updated_at": "2026-12-22T17:04:54Z",
+  "updated_at": "2026-12-22T17:06:46Z",
   "window_minutes": 5,
   "tickers": [
     {
+      "symbol": "SCORE",
+      "mint": null,
+      "mentions": 2,
+      "mentions_prev": 1,
+      "velocity": 2.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-22T17:03:09Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/solCallermike_/status/2135421600220545535",
+          "author": "solCallermike_",
+          "text": "21X up on my call $SCORE #Solana #SolanaMemecoins #Memecoin #fomo https://t.co/JyaiPWYzR7 https://t.co/GuJoxAyhvx",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-22T17:05:58Z"
+        },
+        {
+          "url": "https://x.com/solCallermike_/status/2135420890737185011",
+          "author": "solCallermike_",
+          "text": "18X up on my call $SCORE #Solana #SolanaMemecoins #Memecoin #fomo https://t.co/Q1XflXjILT https://t.co/GuJoxAyhvx",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-22T17:03:09Z"
+        }
+      ]
+    },
+    {
       "symbol": "USERZERO",
       "mint": "5zqj7o6umSxDA5DK9UZGed66W63hgtwMEVGNM8Ykpump",
-      "mentions": 4,
-      "mentions_prev": 0,
-      "velocity": 4.0,
+      "mentions": 5,
+      "mentions_prev": 4,
+      "velocity": 1.25,
       "engagement": 1,
       "first_seen_at": "2026-12-22T17:01:30Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/Sollegacy01/status/2135420475714969792",
@@ -21,20 +49,20 @@
           "created_at": "2026-12-22T17:01:30Z"
         },
         {
+          "url": "https://x.com/solCallermike_/status/2135421449468879303",
+          "author": "solCallermike_",
+          "text": "8X up on my call $USERZERO #Solana #SolanaMemecoins #Memecoin #fomo https://t.co/Kmq53fbGdQ https://t.co/zKifMVf4ZT",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-22T17:05:22Z"
+        },
+        {
           "url": "https://x.com/MemCoinsRadar/status/2135421203405844915",
           "author": "MemCoinsRadar",
           "text": "$USERZERO 3.03x 🚀 $21.4K → $64.9K in 9 min Spotted by MemCoinsRadar right at migration. Free rug check: paste any CA into our bot 🔎 https://t.co/F2Nf7B3JG9 📱 iOS app: https://t.co/NjV5FvovST CA: 5zqj…",
           "likes": 0,
           "reposts": 0,
           "created_at": "2026-12-22T17:04:23Z"
-        },
-        {
-          "url": "https://x.com/MemCoinsRadar/status/2135421082907623605",
-          "author": "MemCoinsRadar",
-          "text": "$USERZERO 2.54x 🚀 $21.4K → $54.4K in 7 min Spotted by MemCoinsRadar right at migration. Free rug check: paste any CA into our bot 🔎 https://t.co/F2Nf7B3JG9 📱 iOS app: https://t.co/NjV5FvovST CA: 5zqj…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-22T17:03:55Z"
         }
       ]
     },
@@ -42,11 +70,11 @@
       "symbol": "SKYAI",
       "mint": null,
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 3,
       "first_seen_at": "2026-12-22T17:03:23Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/Shashwat_web3/status/2135420949369700767",
@@ -59,14 +87,34 @@
       ]
     },
     {
+      "symbol": "GLURP",
+      "mint": "9zb4ceMXbBsE3fYk2MQQqiu5i94dbTWNR3PsK6T2pump",
+      "mentions": 1,
+      "mentions_prev": 1,
+      "velocity": 1.0,
+      "engagement": 2,
+      "first_seen_at": "2026-12-22T17:04:08Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/pizzabasedev1x/status/2135421140965175584",
+          "author": "pizzabasedev1x",
+          "text": "$Glurp is here to stay. #lastfrogonsolana -clean distro -clean bubble maps -0% buy/sell tax -organic original character outside of crypto -fair launch -buyback and burn started -small dev vest Come c…",
+          "likes": 1,
+          "reposts": 1,
+          "created_at": "2026-12-22T17:04:08Z"
+        }
+      ]
+    },
+    {
       "symbol": "AIEX",
       "mint": null,
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 2,
       "first_seen_at": "2026-12-22T17:01:20Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/aiex_sol/status/2135420432748794269",
@@ -82,11 +130,11 @@
       "symbol": "GFRAPPE",
       "mint": null,
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 1,
       "first_seen_at": "2026-12-22T17:01:22Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/JaxPrime0/status/2135420442227671415",
@@ -102,11 +150,11 @@
       "symbol": "TIMEGPT",
       "mint": null,
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 1,
       "first_seen_at": "2026-12-22T17:01:23Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/0xred_9/status/2135420447424750002",
@@ -122,16 +170,16 @@
       "symbol": "CHOOMAH",
       "mint": "296ajhUjvmSc3Qq7P4uk9w8jgDsDo8rFywijqeDYpump",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-22T17:00:52Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/dex_kolwatcher/status/2135420316260475262",
           "author": "dex_kolwatcher",
-          "text": "Detect PAID DEXScreener: $choomah 👇 PUMPFUN SOLANA CA: 296ajhUjvmSc3Qq7P4uk9w8jgDsDo8rFywijqeDYpump VolumeBuy 24H: $4,502 | VolumSell 24H: $3,217 Liquid: $0 | MC: $4,929 Check Chart Buy 👉 https://t.c…",
+          "text": "Detect PAID DEXScreener: $choomah 👇 PUMPFUN SOLANA CA: 296ajhUjvmSc3Qq7P4uk9w8jgDsDo8rFywijqeDYpump VolumeBuy 24H: $4,502 | VolumSell 24H: $3,217 Liquid: $0 | MC: $4,929 Check Chart Buy 👉",
           "likes": 0,
           "reposts": 0,
           "created_at": "2026-12-22T17:00:52Z"
@@ -139,34 +187,14 @@
       ]
     },
     {
-      "symbol": "GLURP",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-22T17:04:08Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/pizzabasedev1x/status/2135421140965175584",
-          "author": "pizzabasedev1x",
-          "text": "$Glurp is here to stay. #lastfrogonsolana -clean distro -clean bubble maps -0% buy/sell tax -organic original character outside of crypto -fair launch -buyback and burn started -small dev vest Come c…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-22T17:04:08Z"
-        }
-      ]
-    },
-    {
       "symbol": "OMBRYX",
       "mint": null,
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-22T17:03:56Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/ombryxcoin/status/2135421089522282979",
@@ -179,74 +207,14 @@
       ]
     },
     {
-      "symbol": "SCORE",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-22T17:03:09Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/solCallermike_/status/2135420890737185011",
-          "author": "solCallermike_",
-          "text": "18X up on my call $SCORE #Solana #SolanaMemecoins #Memecoin #fomo https://t.co/Q1XflXjILT https://t.co/GuJoxAyhvx",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-22T17:03:09Z"
-        }
-      ]
-    },
-    {
-      "symbol": "SHIBELLE",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-22T16:58:36Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/shibellecoin/status/2135419745931563374",
-          "author": "shibellecoin",
-          "text": "[BUY SHIBELLE LIVE ON DEX] ✨ 👑 Small Shiba, BIG royal energy! 🐕🔥 $SHIBELLE is bringing the queen's attitude to Solana! 💖 The kingdom is just getting started! HODL LIKE A QUEEN! 👑 #SHIBELLE #Solana #M…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-22T16:58:36Z"
-        }
-      ]
-    },
-    {
-      "symbol": "CLASSICINU",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-22T16:58:02Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/ClassicInuSol/status/2135419606047313952",
-          "author": "ClassicInuSol",
-          "text": "🚀 ClassicInu is here. The classic Shiba energy, now on Solana Lean Classic. Clean. Strong. Community-driven. $CLASSICINU launching soon on the Solana Lean Classic Launchpad. Join the pack. Stay class…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-22T16:58:02Z"
-        }
-      ]
-    },
-    {
       "symbol": "NVDAX",
       "mint": null,
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-22T17:00:01Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/SolanaHub_/status/2135420101495308767",
@@ -257,18 +225,88 @@
           "created_at": "2026-12-22T17:00:01Z"
         }
       ]
+    },
+    {
+      "symbol": "PUMP",
+      "mint": "8T3suJtKUGrWRytVNKe7RLV81AumvmBPQfEkyeHtpump",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-22T17:06:31Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/edinsoncode/status/2135421740796854676",
+          "author": "edinsoncode",
+          "text": "Most tokens on Solana have a 15 minute history. Viainti started in 2011. Back when Tuenti was huge in Spain and Sonico was everywhere in Argentina, we built Viainti from scratch in Peru on a PHP fram…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-22T17:06:31Z"
+        }
+      ]
+    },
+    {
+      "symbol": "SHIB",
+      "mint": "8T3suJtKUGrWRytVNKe7RLV81AumvmBPQfEkyeHtpump",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-22T17:06:31Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/edinsoncode/status/2135421740796854676",
+          "author": "edinsoncode",
+          "text": "Most tokens on Solana have a 15 minute history. Viainti started in 2011. Back when Tuenti was huge in Spain and Sonico was everywhere in Argentina, we built Viainti from scratch in Peru on a PHP fram…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-22T17:06:31Z"
+        }
+      ]
+    },
+    {
+      "symbol": "GOOPER",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-22T17:05:42Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/SolanaTren59241/status/2135421533095186595",
+          "author": "SolanaTren59241",
+          "text": "🚨 PUMP AMM BREAKOUT 🚨 🔥 Token: GOOP HEAD ($GOOPER) 📍 Launch: pump_mayhem → Pump AMM 📈 PERFORMANCE & CAPACITY: • All-Time High MC: $6.15K • Total Liquidity: $1.65 • Current Holders: 21 🛡 SECURITY SNAP…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-22T17:05:42Z"
+        }
+      ]
     }
   ],
   "topics": [
     {
       "phrase": "pumpfun",
-      "mentions": 5,
-      "sample_post_url": "https://x.com/dex_kolwatcher/status/2135420316260475262"
+      "mentions": 8,
+      "sample_post_url": "https://x.com/BullishCallsSol/status/2135421549570142431"
     },
     {
       "phrase": "SolanaMemecoins",
+      "mentions": 5,
+      "sample_post_url": "https://x.com/solCallermike_/status/2135421600220545535"
+    },
+    {
+      "phrase": "fomo",
       "mentions": 3,
-      "sample_post_url": "https://x.com/Sollegacy01/status/2135420913734566037"
+      "sample_post_url": "https://x.com/solCallermike_/status/2135421600220545535"
+    },
+    {
+      "phrase": "contract address",
+      "mentions": 3,
+      "sample_post_url": "https://x.com/usedormersol/status/2135421662049001887"
     },
     {
       "phrase": "bbvipks5",
@@ -281,7 +319,27 @@
       "sample_post_url": "https://x.com/JaxPrime0/status/2135420442227671415"
     },
     {
+      "phrase": "solanatrading",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/BullishCallsSol/status/2135421549570142431"
+    },
+    {
+      "phrase": "gem",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/BullishCallsSol/status/2135421549570142431"
+    },
+    {
       "phrase": "lastfrogonsolana",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/pizzabasedev1x/status/2135421140965175584"
+    },
+    {
+      "phrase": "glurp",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/pizzabasedev1x/status/2135421140965175584"
+    },
+    {
+      "phrase": "BullRun",
       "mentions": 1,
       "sample_post_url": "https://x.com/pizzabasedev1x/status/2135421140965175584"
     },
@@ -289,11 +347,6 @@
       "phrase": "fair launch",
       "mentions": 1,
       "sample_post_url": "https://x.com/pizzabasedev1x/status/2135421140965175584"
-    },
-    {
-      "phrase": "fomo",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/solCallermike_/status/2135420890737185011"
     },
     {
       "phrase": "trending",
@@ -306,39 +359,9 @@
       "sample_post_url": "https://x.com/TrendingMemeCns/status/2135420201118076990"
     },
     {
-      "phrase": "SHIBELLE",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/shibellecoin/status/2135419745931563374"
-    },
-    {
-      "phrase": "CryptoCommunity",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/shibellecoin/status/2135419745931563374"
-    },
-    {
-      "phrase": "ClassicInu",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/ClassicInuSol/status/2135419606047313952"
-    },
-    {
-      "phrase": "ShibaInu",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/ClassicInuSol/status/2135419606047313952"
-    },
-    {
-      "phrase": "SolanaLeanClassic",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/ClassicInuSol/status/2135419606047313952"
-    },
-    {
       "phrase": "just launched",
       "mentions": 1,
       "sample_post_url": "https://x.com/TomVW216529/status/2135421032202633607"
-    },
-    {
-      "phrase": "contract address",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/0xred_9/status/2135420447424750002"
     },
     {
       "phrase": "philanthropists",
@@ -351,17 +374,36 @@
       "sample_post_url": "https://x.com/Tanveer964/status/2135421219088527594"
     },
     {
-      "phrase": "Covenchain",
+      "phrase": "LearnKaroCryptoKaro",
       "mentions": 1,
-      "sample_post_url": "https://x.com/Tensor_Verse/status/2135420102720024652"
+      "sample_post_url": "https://x.com/Shashwat_web3/status/2135420949369700767"
     },
     {
-      "phrase": "jolly",
+      "phrase": "TRONEcoStar",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/beecrypto_68/status/2135420666270937556"
+    },
+    {
+      "phrase": "Covenchain",
       "mentions": 1,
       "sample_post_url": "https://x.com/Tensor_Verse/status/2135420102720024652"
     }
   ],
   "new_launches": [
+    {
+      "symbol": "PUMP",
+      "mint": "8T3suJtKUGrWRytVNKe7RLV81AumvmBPQfEkyeHtpump",
+      "post_url": "https://x.com/edinsoncode/status/2135421740796854676",
+      "author": "edinsoncode",
+      "created_at": "2026-12-22T17:06:31Z"
+    },
+    {
+      "symbol": "GLURP",
+      "mint": "9zb4ceMXbBsE3fYk2MQQqiu5i94dbTWNR3PsK6T2pump",
+      "post_url": "https://x.com/pizzabasedev1x/status/2135421140965175584",
+      "author": "pizzabasedev1x",
+      "created_at": "2026-12-22T17:04:08Z"
+    },
     {
       "symbol": "USERZERO",
       "mint": "5zqj7o6umSxDA5DK9UZGed66W63hgtwMEVGNM8Ykpump",
