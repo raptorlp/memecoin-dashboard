@@ -1,14 +1,50 @@
 {
-  "updated_at": "2026-12-22T02:55:44Z",
+  "updated_at": "2026-12-22T02:59:15Z",
   "window_minutes": 5,
   "tickers": [
+    {
+      "symbol": "MCINU",
+      "mint": null,
+      "mentions": 3,
+      "mentions_prev": 0,
+      "velocity": 3.0,
+      "engagement": 1,
+      "first_seen_at": "2026-12-22T02:55:37Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/MOONCATINU/status/2135208088357769366",
+          "author": "MOONCATINU",
+          "text": "Settle it: is Mooncat more cat or more shiba? Wrong answers only. 🐾 $MCINU @pumpfun #Solana #memecoin #pumpfun",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-22T02:57:33Z"
+        },
+        {
+          "url": "https://x.com/MOONCATINU/status/2135207921222922671",
+          "author": "MOONCATINU",
+          "text": "Mooncat's Christmas list: 1. More flags 2. A bigger moon 3. That's it. 🎄🌕 $MCINU @pumpfun #Christmas #Solana #memecoin",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-22T02:56:53Z"
+        },
+        {
+          "url": "https://x.com/MOONCATINU/status/2135207603969929496",
+          "author": "MOONCATINU",
+          "text": "Day 2 on the moon. Still no sign of the dogs. 🇺🇸🌕 $MCINU @pumpfun #Solana #memecoin #MCINU",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-22T02:55:37Z"
+        }
+      ]
+    },
     {
       "symbol": "SOLC",
       "mint": null,
       "mentions": 2,
-      "mentions_prev": 1,
-      "velocity": 2.0,
-      "engagement": 0,
+      "mentions_prev": 2,
+      "velocity": 1.0,
+      "engagement": 2,
       "first_seen_at": "2026-12-22T02:45:11Z",
       "is_new": false,
       "sample_posts": [
@@ -16,8 +52,8 @@
           "url": "https://x.com/signalcalls/status/2135207537603477743",
           "author": "signalcalls",
           "text": "$SOLC I thought Solana Classic was a decent idea until I found out Yokai, the dev behind Maneki, was backing it. His track record hasn’t exactly inspired confidence. He’s launched multiple projects l…",
-          "likes": 0,
-          "reposts": 0,
+          "likes": 1,
+          "reposts": 1,
           "created_at": "2026-12-22T02:55:21Z"
         },
         {
@@ -31,54 +67,14 @@
       ]
     },
     {
-      "symbol": "THOR",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 1,
-      "first_seen_at": "2026-12-22T02:52:04Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/AxisAlpha_/status/2135206711741091993",
-          "author": "AxisAlpha_",
-          "text": "$THOR → 5X profit 🔥 Called at $10K MC Ran to $53k MC. Early as usual. don’t miss the next call Live Solana entries + updates: link on my bio 🔝🔝 #memecoin #DYOR #NFA #HODL https://t.co/91vJb3mImI http…",
-          "likes": 1,
-          "reposts": 0,
-          "created_at": "2026-12-22T02:52:04Z"
-        }
-      ]
-    },
-    {
-      "symbol": "XMASTREE",
-      "mint": "AJifGrodC5NRUcAcUsQt4MtoNjnuFzykcnLJ4ANrJH9H",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 1,
-      "first_seen_at": "2026-12-22T02:51:33Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/SOLANACHAD0009/status/2135206578328358947",
-          "author": "SOLANACHAD0009",
-          "text": "8x profits from my calls in my tg on $XMASTREE Ca&gt;&gt; AJifGrodC5NRUcAcUsQt4MtoNjnuFzykcnLJ4ANrJH9H #Solana #Memecoin #Degen https://t.co/lmr3OKV4kG https://t.co/WaLg6Vtu4I",
-          "likes": 1,
-          "reposts": 0,
-          "created_at": "2026-12-22T02:51:33Z"
-        }
-      ]
-    },
-    {
       "symbol": "CANDLES",
       "mint": "67fSUJzr6HZw9fYZYJBUSzYZbXYj3agjG4NG94Tpump",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-22T02:53:44Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/solana_scout/status/2135207131179544735",
@@ -94,11 +90,11 @@
       "symbol": "PILLY",
       "mint": "DvdmEnztCmXwBnAbedD48XVGZJSxq31zNvnyftXdpump",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-22T02:52:19Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/miladystonk/status/2135206772742992247",
@@ -111,14 +107,34 @@
       ]
     },
     {
+      "symbol": "XMASTREE",
+      "mint": "2v76N4afCqzdMfT39pJcTYPUWb2d2Z8dZ3AdgRd4pump",
+      "mentions": 1,
+      "mentions_prev": 1,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-22T02:51:33Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/MEMECHAD005/status/2135207995566882949",
+          "author": "MEMECHAD005",
+          "text": "SWEET 4x Profit up on my call on $XMASTREE Ca..... 2v76N4afCqzdMfT39pJcTYPUWb2d2Z8dZ3AdgRd4pump #memecoin #solana #Degen https://t.co/S1kgqkYW0E https://t.co/crT4OHlssr",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-22T02:57:11Z"
+        }
+      ]
+    },
+    {
       "symbol": "NOVA",
       "mint": null,
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-22T02:55:14Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/NovaToken01/status/2135207505919623625",
@@ -129,48 +145,58 @@
           "created_at": "2026-12-22T02:55:14Z"
         }
       ]
-    },
-    {
-      "symbol": "SPEPE",
-      "mint": "CRxXPR17Tuyo63ALQvedTa6LWxp4wc2bCfHzonH4Krc6",
-      "mentions": 1,
-      "mentions_prev": 2,
-      "velocity": 0.5,
-      "engagement": 0,
-      "first_seen_at": "2026-12-22T02:47:55Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/BullishCallsSol/status/2135206318692569544",
-          "author": "BullishCallsSol",
-          "text": "👀 $SPEPE update: 5.2X Called around $15.1K Now around $78.5K CA: CRxXPR17Tuyo63ALQvedTa6LWxp4wc2bCfHzonH4Krc6 #SOLANA #pump #solanatrading #cryptotrading #memecoin https://t.co/LCutTuESSK",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-22T02:50:31Z"
-        }
-      ]
     }
   ],
   "topics": [
     {
       "phrase": "pumpfun",
-      "mentions": 5,
+      "mentions": 12,
       "sample_post_url": "https://x.com/solana_scout/status/2135207131179544735"
     },
     {
-      "phrase": "Degen",
-      "mentions": 2,
-      "sample_post_url": "https://x.com/SOLANACHAD0009/status/2135207041790582815"
+      "phrase": "OnChain",
+      "mentions": 6,
+      "sample_post_url": "https://x.com/PresidentNoble_/status/2135208299708486074"
     },
     {
       "phrase": "FOMO",
-      "mentions": 2,
-      "sample_post_url": "https://x.com/ASTRAsol4/status/2135206869765439825"
+      "mentions": 4,
+      "sample_post_url": "https://x.com/ASTRAsol4/status/2135208263339651228"
+    },
+    {
+      "phrase": "SolanaMemecoins",
+      "mentions": 3,
+      "sample_post_url": "https://x.com/ASTRAsol4/status/2135208263339651228"
+    },
+    {
+      "phrase": "Degen",
+      "mentions": 3,
+      "sample_post_url": "https://x.com/MEMECHAD005/status/2135207995566882949"
     },
     {
       "phrase": "memecoin1000x",
       "mentions": 2,
-      "sample_post_url": "https://x.com/_hillscaller/status/2135206813859725588"
+      "sample_post_url": "https://x.com/Sol_b33y/status/2135207715332886717"
+    },
+    {
+      "phrase": "ZUMPIQ",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/Zumpiqcoin/status/2135207925014532541"
+    },
+    {
+      "phrase": "ZUMPIQAI",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/Zumpiqcoin/status/2135207925014532541"
+    },
+    {
+      "phrase": "Christmas",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/MOONCATINU/status/2135207921222922671"
+    },
+    {
+      "phrase": "MCINU",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/MOONCATINU/status/2135207603969929496"
     },
     {
       "phrase": "NOVA",
@@ -186,44 +212,16 @@
       "phrase": "LowCaps",
       "mentions": 1,
       "sample_post_url": "https://x.com/Alphamegaups/status/2135206897406063018"
-    },
-    {
-      "phrase": "SolanaMemecoins",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/ASTRAsol4/status/2135206869765439825"
-    },
-    {
-      "phrase": "DYOR",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/AxisAlpha_/status/2135206711741091993"
-    },
-    {
-      "phrase": "NFA",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/AxisAlpha_/status/2135206711741091993"
-    },
-    {
-      "phrase": "HODL",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/AxisAlpha_/status/2135206711741091993"
-    },
-    {
-      "phrase": "pump",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/BullishCallsSol/status/2135206318692569544"
-    },
-    {
-      "phrase": "solanatrading",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/BullishCallsSol/status/2135206318692569544"
-    },
-    {
-      "phrase": "cryptotrading",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/BullishCallsSol/status/2135206318692569544"
     }
   ],
   "new_launches": [
+    {
+      "symbol": "XMASTREE",
+      "mint": "2v76N4afCqzdMfT39pJcTYPUWb2d2Z8dZ3AdgRd4pump",
+      "post_url": "https://x.com/MEMECHAD005/status/2135207995566882949",
+      "author": "MEMECHAD005",
+      "created_at": "2026-12-22T02:57:11Z"
+    },
     {
       "symbol": "CANDLES",
       "mint": "67fSUJzr6HZw9fYZYJBUSzYZbXYj3agjG4NG94Tpump",
@@ -232,18 +230,18 @@
       "created_at": "2026-12-22T02:53:44Z"
     },
     {
+      "symbol": null,
+      "mint": "9692Tcj1wgpH7uz1V4djBLHRQXb31BfbkWjdt8X4pump",
+      "post_url": "https://x.com/ASTRAsol4/status/2135206869765439825",
+      "author": "ASTRAsol4",
+      "created_at": "2026-12-22T02:52:42Z"
+    },
+    {
       "symbol": "PILLY",
       "mint": "DvdmEnztCmXwBnAbedD48XVGZJSxq31zNvnyftXdpump",
       "post_url": "https://x.com/miladystonk/status/2135206772742992247",
       "author": "miladystonk",
       "created_at": "2026-12-22T02:52:19Z"
-    },
-    {
-      "symbol": null,
-      "mint": "9692Tcj1wgpH7uz1V4djBLHRQXb31BfbkWjdt8X4pump",
-      "post_url": "https://x.com/_Shonsol/status/2135206259573842366",
-      "author": "_Shonsol",
-      "created_at": "2026-12-22T02:50:17Z"
     }
   ]
 }
