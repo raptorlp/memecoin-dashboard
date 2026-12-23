@@ -165,28 +165,42 @@ def metrics(p: dict) -> tuple[int, int]:
     return likes, reposts
 
 
+def _collect_envelope(obj: dict, rows: list, users: dict[str, dict]) -> bool:
+    """If obj is a response envelope, collect its users and posts and return True."""
+    if isinstance(obj.get("includes"), dict):
+        for u in obj["includes"].get("users") or []:
+            if isinstance(u, dict) and u.get("id"):
+                users[str(u["id"])] = u
+    if isinstance(obj.get("data"), list):
+        rows.extend(obj["data"])
+        return True
+    if isinstance(obj.get("posts"), list):
+        rows.extend(obj["posts"])
+        return True
+    if isinstance(obj.get("data"), dict) and isinstance(obj["data"].get("data"), list):
+        inner = obj["data"]
+        if isinstance(inner.get("includes"), dict):
+            for u in inner["includes"].get("users") or []:
+                if isinstance(u, dict) and u.get("id"):
+                    users[str(u["id"])] = u
+        rows.extend(inner["data"])
+        return True
+    if "meta" in obj and not post_text(obj) and not obj.get("id"):
+        # Empty X API search envelope (e.g. {"meta": {"result_count": 0}})
+        return True
+    return False
+
+
 def normalize_posts(raw: Any) -> list[dict]:
     users: dict[str, dict] = {}
     rows: list = []
     if isinstance(raw, list):
-        rows = raw
+        for item in raw:
+            if isinstance(item, dict) and _collect_envelope(item, rows, users):
+                continue
+            rows.append(item)
     elif isinstance(raw, dict):
-        if isinstance(raw.get("includes"), dict):
-            for u in raw["includes"].get("users") or []:
-                if u.get("id"):
-                    users[str(u["id"])] = u
-        if isinstance(raw.get("data"), list):
-            rows = raw["data"]
-        elif isinstance(raw.get("posts"), list):
-            rows = raw["posts"]
-        elif isinstance(raw.get("data"), dict) and isinstance(raw["data"].get("data"), list):
-            # wrapped connector envelope
-            inner = raw["data"]
-            if isinstance(inner.get("includes"), dict):
-                for u in inner["includes"].get("users") or []:
-                    if u.get("id"):
-                        users[str(u["id"])] = u
-            rows = inner["data"]
+        _collect_envelope(raw, rows, users)
     else:
         raise SystemExit("Raw posts JSON must be a list or an object with data/posts")
 
