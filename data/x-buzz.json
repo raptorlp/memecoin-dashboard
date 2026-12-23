@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-23T07:54:41Z",
+  "updated_at": "2026-12-23T07:56:08Z",
   "window_minutes": 5,
   "tickers": [
     {
       "symbol": "SOLG",
       "mint": null,
       "mentions": 3,
-      "mentions_prev": 0,
-      "velocity": 3.0,
+      "mentions_prev": 3,
+      "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-23T07:50:54Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/Kinscaller/status/2135644435245625569",
@@ -42,11 +42,11 @@
       "symbol": "BTCC",
       "mint": "7U1x6vRB67XJvXefLygFpURJHQph3L1MDRttHaXpump",
       "mentions": 2,
-      "mentions_prev": 0,
-      "velocity": 2.0,
+      "mentions_prev": 2,
+      "velocity": 1.0,
       "engagement": 1,
       "first_seen_at": "2026-12-23T07:53:22Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/Alpha_Grinder_/status/2135644922787045516",
@@ -70,11 +70,11 @@
       "symbol": "MONKEY",
       "mint": "56GLyLm9Aix4b55PxoYM6uhY51WPjUYLmjXkNPLepump",
       "mentions": 2,
-      "mentions_prev": 0,
-      "velocity": 2.0,
+      "mentions_prev": 2,
+      "velocity": 1.0,
       "engagement": 1,
       "first_seen_at": "2026-12-23T07:52:41Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/Kinscaller/status/2135644748811505727",
@@ -95,14 +95,74 @@
       ]
     },
     {
-      "symbol": "BLIZZARD",
-      "mint": "H5XqmkxGAgMBVB2CQHn3u65RvqYexpBZz8QQLm6pump",
+      "symbol": "MEOWI",
+      "mint": "Bwwc9n2mPn1k5rGv6UjAudiPPYmQpSzYevddjdmHpump",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 1,
+      "first_seen_at": "2026-12-23T07:55:38Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Kinscaller/status/2135645491182330195",
+          "author": "Kinscaller",
+          "text": "$MEOWI CA Bwwc9n2mPn1k5rGv6UjAudiPPYmQpSzYevddjdmHpump #Solana #SolanaMemecoins #Memecoin #bbvipks5 https://t.co/9esPTA904c",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-23T07:55:38Z"
+        }
+      ]
+    },
+    {
+      "symbol": "BARKLEY",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 1,
+      "velocity": 1.0,
+      "engagement": 1,
+      "first_seen_at": "2026-12-23T07:53:43Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Dominikz177/status/2135645008883540215",
+          "author": "Dominikz177",
+          "text": "An 800K follower KOL publicly claimed \"I don't deploy shit\" while secretly running a 14,244 token factory that turned his own copy traders into exit liquidity. On December 21, @bubblemaps exposed the…",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-23T07:53:43Z"
+        }
+      ]
+    },
+    {
+      "symbol": "FCR",
+      "mint": "uFXk2XvXtxjL57E18dLQhkVHUKEKdNYMDw9WTqtpump",
       "mentions": 1,
       "mentions_prev": 0,
       "velocity": 1.0,
       "engagement": 0,
-      "first_seen_at": "2026-12-23T07:53:15Z",
+      "first_seen_at": "2026-12-23T07:55:52Z",
       "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/dyoradar/status/2135645549881598147",
+          "author": "dyoradar",
+          "text": "🟡 DEV HOLDS 100% OF SUPPLY: $FCR 📊 MC $85.3M (x3511 grad cap) · 10 holders · top-10 hold 100% 🚀 Launch: curve filled instantly (same block) — coordinated launch, not a crowd · yellows this fast (unde…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-23T07:55:52Z"
+        }
+      ]
+    },
+    {
+      "symbol": "BLIZZARD",
+      "mint": "H5XqmkxGAgMBVB2CQHn3u65RvqYexpBZz8QQLm6pump",
+      "mentions": 1,
+      "mentions_prev": 1,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-23T07:53:15Z",
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/AlphaPips0/status/2135644892676129218",
@@ -118,11 +178,11 @@
       "symbol": "POMMY",
       "mint": "4zNeDakfioEjZrQJ5sm9YMdLHkeSyu9opFnKAWpump",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-23T07:50:42Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/PEETEE1SEE/status/2135644252218466513",
@@ -135,34 +195,14 @@
       ]
     },
     {
-      "symbol": "PUMPILLIONS",
-      "mint": "FeyC1kmxxz1frKvRqWV8NRRH17wnVs5TK8YDyKk4pump",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-23T07:48:22Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/AlphaPips0/status/2135643665074720787",
-          "author": "AlphaPips0",
-          "text": "Most saw $PUMPILLIONS at $134K Mcap My members got in at $14K MC. That’s the difference between chasing and printing. 🚀 Follow + DM to join the TG 🔥 Ca: FeyC1kmxxz1frKvRqWV8NRRH17wnVs5TK8YDyKk4pump #…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-23T07:48:22Z"
-        }
-      ]
-    },
-    {
       "symbol": "GFRAPPE",
       "mint": null,
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-23T07:51:24Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/JaxPrime0/status/2135644427393679398",
@@ -178,11 +218,11 @@
       "symbol": "LTL",
       "mint": "9Ye6KUY7drKk36Lq2eXuvZa2A3W2RsKfkfm1YF6apump",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-23T07:50:21Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/JaxPrime0/status/2135644163374719249",
@@ -191,26 +231,6 @@
           "likes": 0,
           "reposts": 0,
           "created_at": "2026-12-23T07:50:21Z"
-        }
-      ]
-    },
-    {
-      "symbol": "BARKLEY",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-23T07:53:43Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/Dominikz177/status/2135645008883540215",
-          "author": "Dominikz177",
-          "text": "An 800K follower KOL publicly claimed \"I don't deploy shit\" while secretly running a 14,244 token factory that turned his own copy traders into exit liquidity. On December 21, @bubblemaps exposed the…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-23T07:53:43Z"
         }
       ]
     }
@@ -223,22 +243,22 @@
     },
     {
       "phrase": "SolanaMemecoins",
-      "mentions": 6,
-      "sample_post_url": "https://x.com/Alpha_Grinder_/status/2135645069113720969"
+      "mentions": 7,
+      "sample_post_url": "https://x.com/Kinscaller/status/2135645491182330195"
     },
     {
       "phrase": "pumpfun",
-      "mentions": 5,
-      "sample_post_url": "https://x.com/AlphaPips0/status/2135644892676129218"
+      "mentions": 4,
+      "sample_post_url": "https://x.com/dyoradar/status/2135645549881598147"
     },
     {
       "phrase": "memecoin1000x",
-      "mentions": 3,
+      "mentions": 2,
       "sample_post_url": "https://x.com/JaxPrime0/status/2135644427393679398"
     },
     {
       "phrase": "lowcaps",
-      "mentions": 2,
+      "mentions": 1,
       "sample_post_url": "https://x.com/AlphaPips0/status/2135644892676129218"
     },
     {
@@ -290,19 +310,23 @@
       "phrase": "DIA",
       "mentions": 1,
       "sample_post_url": "https://x.com/brut_decode/status/2135644706155479491"
-    },
-    {
-      "phrase": "philanthropists",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/Tanveer964/status/2135643615699575148"
-    },
-    {
-      "phrase": "meme",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/Tanveer964/status/2135643615699575148"
     }
   ],
   "new_launches": [
+    {
+      "symbol": "FCR",
+      "mint": "uFXk2XvXtxjL57E18dLQhkVHUKEKdNYMDw9WTqtpump",
+      "post_url": "https://x.com/dyoradar/status/2135645549881598147",
+      "author": "dyoradar",
+      "created_at": "2026-12-23T07:55:52Z"
+    },
+    {
+      "symbol": "MEOWI",
+      "mint": "Bwwc9n2mPn1k5rGv6UjAudiPPYmQpSzYevddjdmHpump",
+      "post_url": "https://x.com/Kinscaller/status/2135645491182330195",
+      "author": "Kinscaller",
+      "created_at": "2026-12-23T07:55:38Z"
+    },
     {
       "symbol": "BTCC",
       "mint": "7U1x6vRB67XJvXefLygFpURJHQph3L1MDRttHaXpump",
@@ -344,13 +368,6 @@
       "post_url": "https://x.com/JaxPrime0/status/2135644163374719249",
       "author": "JaxPrime0",
       "created_at": "2026-12-23T07:50:21Z"
-    },
-    {
-      "symbol": "PUMPILLIONS",
-      "mint": "FeyC1kmxxz1frKvRqWV8NRRH17wnVs5TK8YDyKk4pump",
-      "post_url": "https://x.com/AlphaPips0/status/2135643665074720787",
-      "author": "AlphaPips0",
-      "created_at": "2026-12-23T07:48:22Z"
     }
   ]
 }
