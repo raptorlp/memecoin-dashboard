@@ -1,40 +1,84 @@
 {
-  "updated_at": "2026-12-23T04:14:26Z",
+  "updated_at": "2026-12-23T04:19:22Z",
   "window_minutes": 5,
   "tickers": [
     {
-      "symbol": "ZEPE",
+      "symbol": "DMR",
+      "mint": "63hc4n3M1wjJCie9Ri1t78971Ky51uH3MBkr1dYBpump",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 1,
+      "first_seen_at": "2026-12-23T04:14:41Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/chemodan_crypto/status/2135589887923609813",
+          "author": "chemodan_crypto",
+          "text": "This token has had enough time to consolidate and is ripe for a breakout. Behind solana:63hc4n3M1wjJCie9Ri1t78971Ky51uH3MBkr1dYBpump is the story of the first memecoin launched using Neuralink. it’s…",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-23T04:14:41Z"
+        }
+      ]
+    },
+    {
+      "symbol": "SOLG",
       "mint": null,
-      "mentions": 5,
-      "mentions_prev": 2,
-      "velocity": 2.5,
+      "mentions": 1,
+      "mentions_prev": 1,
+      "velocity": 1.0,
       "engagement": 0,
-      "first_seen_at": "2026-12-23T03:51:54Z",
+      "first_seen_at": "2026-12-23T02:18:32Z",
       "is_new": false,
       "sample_posts": [
         {
-          "url": "https://x.com/milesmorales12/status/2135589741030756367",
-          "author": "milesmorales12",
-          "text": "💥 $ZEPE — $358K MC! 🦎 $10K to $358K — this journey is getting harder to ignore! More attention is gathering around $ZEPE, with $400K now looking like the next milestone to watch. 👀 Are you still foll…",
+          "url": "https://x.com/Kinscaller/status/2135590902168973383",
+          "author": "Kinscaller",
+          "text": "24X win on $SOLG #Solana #SolanaMemecoins #Memecoin #bbvipks5 https://t.co/dudPq0UNtk https://t.co/p7fA6V9CC8",
           "likes": 0,
           "reposts": 0,
-          "created_at": "2026-12-23T04:14:06Z"
-        },
+          "created_at": "2026-12-23T04:18:43Z"
+        }
+      ]
+    },
+    {
+      "symbol": "SLOG",
+      "mint": "GBrutL3SuQDybAhd8qgJjw3csKuYnkUh81hmENVcpump",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-23T04:18:22Z",
+      "is_new": true,
+      "sample_posts": [
         {
-          "url": "https://x.com/milesmorales12/status/2135588915826585661",
-          "author": "milesmorales12",
-          "text": "🦎 $ZEPE — $352K MC! 🚀 Another milestone added! $ZEPE has climbed from $10K to $352K, and the growing attention is hard to miss. 👀 Is $400K within reach? Let's hear your prediction! Stay plugged into…",
+          "url": "https://x.com/Kinscaller/status/2135590815661425084",
+          "author": "Kinscaller",
+          "text": "23X on $SLOG CA GBrutL3SuQDybAhd8qgJjw3csKuYnkUh81hmENVcpump #Solana #SolanaMemecoins #Memecoin #bbvipks5 https://t.co/OcjWjeiDw8 https://t.co/p7fA6V9CC8",
           "likes": 0,
           "reposts": 0,
-          "created_at": "2026-12-23T04:10:49Z"
-        },
+          "created_at": "2026-12-23T04:18:22Z"
+        }
+      ]
+    },
+    {
+      "symbol": "ZCAT",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-23T04:15:12Z",
+      "is_new": true,
+      "sample_posts": [
         {
-          "url": "https://x.com/milesmorales12/status/2135588881429065857",
-          "author": "milesmorales12",
-          "text": "🔥 $ZEPE — $332K MC! 🦎 The climb isn't going unnoticed! $ZEPE has surged from $10K to $332K, putting it firmly on the radar. 👀 Who's been following this journey? Could $400K be the next milestone? Joi…",
+          "url": "https://x.com/ScanDogeee/status/2135590018240692623",
+          "author": "ScanDogeee",
+          "text": "🔎 SCANDOGE TOKEN WATCH: $ZCAT 📈 +31% in 24h 🔥 $1.6M trading volume 💧 $232K liquidity Momentum alone doesn't guarantee safety. Scan before you trade. 🌐 https://t.co/YWC7EgCdas #SCANDOGE #ZCAT #Solana…",
           "likes": 0,
           "reposts": 0,
-          "created_at": "2026-12-23T04:10:41Z"
+          "created_at": "2026-12-23T04:15:12Z"
         }
       ]
     },
@@ -42,11 +86,11 @@
       "symbol": "DOUGH",
       "mint": "H9yaab4xL3FEm2ftiG3vBt7LLE8KpRtUU9ZX5LxauFKZ",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-23T04:13:21Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/SolanaMemesScan/status/2135589554841145440",
@@ -59,84 +103,77 @@
       ]
     },
     {
-      "symbol": "FREDDY",
-      "mint": "DZbvwTyg3hEc8MiznhitEsFxEFUv7dNinN7LgZpwpump",
-      "mentions": 2,
-      "mentions_prev": 3,
-      "velocity": 0.67,
-      "engagement": 0,
-      "first_seen_at": "2026-12-23T04:04:18Z",
+      "symbol": "ZEPE",
+      "mint": "AN9ueLD6PrfSH7XmREs27kqU9WY6hgxZjXe7Ybnzpump",
+      "mentions": 4,
+      "mentions_prev": 5,
+      "velocity": 0.8,
+      "engagement": 9,
+      "first_seen_at": "2026-12-23T03:51:54Z",
       "is_new": false,
       "sample_posts": [
         {
-          "url": "https://x.com/NoPullMafia/status/2135588282146693467",
-          "author": "NoPullMafia",
-          "text": "@ShaoBNB DON’T SLEEP. 🩸 $FREDDY is live and still moving. CA: DZbvwTyg3hEc8MiznhitEsFxEFUv7dNinN7LgZpwpump The ones who understand the first hour are already in. Everyone else is still deciding. Tele…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-23T04:08:18Z"
+          "url": "https://x.com/milesmorales12/status/2135590482084565280",
+          "author": "milesmorales12",
+          "text": "🦎 $ZEPE — $417K MC! 🚀 Still moving! $ZEPE has advanced from $10K to $417K, keeping the spotlight firmly on this project. 👀 With $400K behind it, what milestone are you watching next? Drop your predic…",
+          "likes": 2,
+          "reposts": 2,
+          "created_at": "2026-12-23T04:17:02Z"
         },
         {
-          "url": "https://x.com/NoPullMafia/status/2135588160994250994",
-          "author": "NoPullMafia",
-          "text": "@Whale_WatcherB DON’T SLEEP. 🩸 $FREDDY is live and still moving. CA: DZbvwTyg3hEc8MiznhitEsFxEFUv7dNinN7LgZpwpump The ones who understand the first hour are already in. Everyone else is still decidin…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-23T04:07:49Z"
-        }
-      ]
-    },
-    {
-      "symbol": "SOLG",
-      "mint": "GBrutL3SuQDybAhd8qgJjw3csKuYnkUh81hmENVcpump",
-      "mentions": 1,
-      "mentions_prev": 2,
-      "velocity": 0.5,
-      "engagement": 0,
-      "first_seen_at": "2026-12-23T02:18:32Z",
-      "is_new": false,
-      "sample_posts": [
+          "url": "https://x.com/milesmorales12/status/2135590349599117650",
+          "author": "milesmorales12",
+          "text": "🚀 $ZEPE — $414K MC! 🔥 $ZEPE has officially crossed the $400K mark, moving from $10K to $414K! That's a major milestone worth talking about. 👀 Who had this one on their radar early? Share your thought…",
+          "likes": 2,
+          "reposts": 1,
+          "created_at": "2026-12-23T04:16:31Z"
+        },
         {
-          "url": "https://x.com/Sol_95X/status/2135588929197969487",
-          "author": "Sol_95X",
-          "text": "84.4x up from my call on $SOLG Best early entry’s on telegram 🖨️🖨️🖨️🖨️ GBrutL3SuQDybAhd8qgJjw3csKuYnkUh81hmENVcpump #solana #Memecoin #eth #Memecoin1000x https://t.co/0DQz2amZpW https://t.co/J4Z6QAtw…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-23T04:10:52Z"
+          "url": "https://x.com/milesmorales12/status/2135589741030756367",
+          "author": "milesmorales12",
+          "text": "💥 $ZEPE — $358K MC! 🦎 $10K to $358K — this journey is getting harder to ignore! More attention is gathering around $ZEPE, with $400K now looking like the next milestone to watch. 👀 Are you still foll…",
+          "likes": 1,
+          "reposts": 1,
+          "created_at": "2026-12-23T04:14:06Z"
         }
       ]
     }
   ],
   "topics": [
     {
-      "phrase": "pumpfun",
+      "phrase": "ZEPE",
       "mentions": 3,
+      "sample_post_url": "https://x.com/milesmorales12/status/2135590482084565280"
+    },
+    {
+      "phrase": "EarlyCalls",
+      "mentions": 3,
+      "sample_post_url": "https://x.com/milesmorales12/status/2135590482084565280"
+    },
+    {
+      "phrase": "CryptoViral",
+      "mentions": 3,
+      "sample_post_url": "https://x.com/milesmorales12/status/2135590482084565280"
+    },
+    {
+      "phrase": "Cryptocurrency",
+      "mentions": 3,
+      "sample_post_url": "https://x.com/milesmorales12/status/2135590482084565280"
+    },
+    {
+      "phrase": "pumpfun",
+      "mentions": 2,
       "sample_post_url": "https://x.com/unknowninu_/status/2135589709170540998"
     },
     {
-      "phrase": "FreddyCoin",
+      "phrase": "SolanaMemecoins",
       "mentions": 2,
-      "sample_post_url": "https://x.com/NoPullMafia/status/2135588282146693467"
+      "sample_post_url": "https://x.com/Kinscaller/status/2135590902168973383"
     },
     {
-      "phrase": "Degen",
+      "phrase": "bbvipks5",
       "mentions": 2,
-      "sample_post_url": "https://x.com/NoPullMafia/status/2135588282146693467"
-    },
-    {
-      "phrase": "Altcoins",
-      "mentions": 2,
-      "sample_post_url": "https://x.com/COSBYOFCRYPTO/status/2135588765657649403"
-    },
-    {
-      "phrase": "CryptoTrading",
-      "mentions": 2,
-      "sample_post_url": "https://x.com/COSBYOFCRYPTO/status/2135588765657649403"
-    },
-    {
-      "phrase": "bbvipks4",
-      "mentions": 2,
-      "sample_post_url": "https://x.com/COSBYOFCRYPTO/status/2135588765657649403"
+      "sample_post_url": "https://x.com/Kinscaller/status/2135590902168973383"
     },
     {
       "phrase": "UnknownInu",
@@ -144,37 +181,54 @@
       "sample_post_url": "https://x.com/unknowninu_/status/2135589709170540998"
     },
     {
-      "phrase": "Memecoin1000x",
+      "phrase": "cryptoTrading",
       "mentions": 1,
-      "sample_post_url": "https://x.com/Sol_95X/status/2135588929197969487"
+      "sample_post_url": "https://x.com/_ZYNKO/status/2135590903200752001"
     },
     {
-      "phrase": "ZEPE",
+      "phrase": "memecoin1000x",
       "mentions": 1,
-      "sample_post_url": "https://x.com/milesmorales12/status/2135588915826585661"
+      "sample_post_url": "https://x.com/_ZYNKO/status/2135590903200752001"
+    },
+    {
+      "phrase": "SCANDOGE",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/ScanDogeee/status/2135590018240692623"
+    },
+    {
+      "phrase": "ZCAT",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/ScanDogeee/status/2135590018240692623"
     }
   ],
   "new_launches": [
+    {
+      "symbol": "SLOG",
+      "mint": "GBrutL3SuQDybAhd8qgJjw3csKuYnkUh81hmENVcpump",
+      "post_url": "https://x.com/Kinscaller/status/2135590815661425084",
+      "author": "Kinscaller",
+      "created_at": "2026-12-23T04:18:22Z"
+    },
+    {
+      "symbol": "DMR",
+      "mint": "63hc4n3M1wjJCie9Ri1t78971Ky51uH3MBkr1dYBpump",
+      "post_url": "https://x.com/chemodan_crypto/status/2135589887923609813",
+      "author": "chemodan_crypto",
+      "created_at": "2026-12-23T04:14:41Z"
+    },
+    {
+      "symbol": "ZEPE",
+      "mint": "AN9ueLD6PrfSH7XmREs27kqU9WY6hgxZjXe7Ybnzpump",
+      "post_url": "https://x.com/milesmorales12/status/2135589741030756367",
+      "author": "milesmorales12",
+      "created_at": "2026-12-23T04:14:06Z"
+    },
     {
       "symbol": null,
       "mint": "BNNMwjLxTEfTYhm2hxuQYWQodTBXG9gsxSjVvpB2pump",
       "post_url": "https://x.com/unknowninu_/status/2135589709170540998",
       "author": "unknowninu_",
       "created_at": "2026-12-23T04:13:58Z"
-    },
-    {
-      "symbol": "SOLG",
-      "mint": "GBrutL3SuQDybAhd8qgJjw3csKuYnkUh81hmENVcpump",
-      "post_url": "https://x.com/Sol_95X/status/2135588929197969487",
-      "author": "Sol_95X",
-      "created_at": "2026-12-23T04:10:52Z"
-    },
-    {
-      "symbol": "FREDDY",
-      "mint": "DZbvwTyg3hEc8MiznhitEsFxEFUv7dNinN7LgZpwpump",
-      "post_url": "https://x.com/NoPullMafia/status/2135588160994250994",
-      "author": "NoPullMafia",
-      "created_at": "2026-12-23T04:07:49Z"
     }
   ]
 }
