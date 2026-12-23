@@ -1,16 +1,44 @@
 {
-  "updated_at": "2026-12-23T22:25:48Z",
+  "updated_at": "2026-12-23T22:27:10Z",
   "window_minutes": 5,
   "tickers": [
+    {
+      "symbol": "QBTC",
+      "mint": "FNgFwfkiJ53UNgoMrQWvPnKP3cjHUbpuKVDCh7V1pump",
+      "mentions": 2,
+      "mentions_prev": 1,
+      "velocity": 2.0,
+      "engagement": 1,
+      "first_seen_at": "2026-12-23T22:22:48Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/MemeAlpha_/status/2135864581235093894",
+          "author": "MemeAlpha_",
+          "text": "👀$QBTC caught at $3.6K!🔥 Early call. Keeping a close eye on this one📈🚀 CA: FNgFwfkiJ53UNgoMrQWvPnKP3cjHUbpuKVDCh7V1pump #Solana #CryptoAlpha #Memecoin #Degen https://t.co/CX6gEOlXBE",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-23T22:26:13Z"
+        },
+        {
+          "url": "https://x.com/BullishCallsSol/status/2135863720559431934",
+          "author": "BullishCallsSol",
+          "text": "🚨 $QBTC reached a new milestone 2.1X | $55.1K → $115.7K Network: SOLANA CA: FNgFwfkiJ53UNgoMrQWvPnKP3cjHUbpuKVDCh7V1pump #SOLANA #pumpfun #solanagem #crypto #cryptotrading https://t.co/5vNUSj6P2I",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-23T22:22:48Z"
+        }
+      ]
+    },
     {
       "symbol": "UPSWORKER",
       "mint": null,
       "mentions": 3,
-      "mentions_prev": 0,
-      "velocity": 3.0,
+      "mentions_prev": 3,
+      "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-23T22:21:21Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/XxCryptonianxX/status/2135863534344929548",
@@ -39,22 +67,22 @@
       ]
     },
     {
-      "symbol": "INJ",
+      "symbol": "PONZOO",
       "mint": null,
       "mentions": 1,
       "mentions_prev": 1,
       "velocity": 1.0,
-      "engagement": 6,
-      "first_seen_at": "2026-12-23T22:19:39Z",
+      "engagement": 2,
+      "first_seen_at": "2026-12-23T22:25:17Z",
       "is_new": false,
       "sample_posts": [
         {
-          "url": "https://x.com/InjectiveLounge/status/2135862928368865494",
-          "author": "InjectiveLounge",
-          "text": "2026 is coming to an end, and @injective made the most of it. Some monthly achievements: 1. $INJ issuance cut (INJ Supply Squeeze). 2. AI agents trade (Made possible by Injective's MCP Server). 3. In…",
-          "likes": 4,
-          "reposts": 2,
-          "created_at": "2026-12-23T22:19:39Z"
+          "url": "https://x.com/Ponzoocoin/status/2135864346680979657",
+          "author": "Ponzoocoin",
+          "text": "🎡🐶 PONZOO is here to make life more fun! 🐾💖 Big smiles, crazy adventures, and unforgettable moments! 🚀 The PONZOO journey is just getting started. Come join the fun! 👑🐾 $PONZOO | #Solana #Crypto #PON…",
+          "likes": 2,
+          "reposts": 0,
+          "created_at": "2026-12-23T22:25:17Z"
         }
       ]
     },
@@ -62,11 +90,11 @@
       "symbol": "OLLIE",
       "mint": "Az8u8yBpY2mgch5DH4sQd1RFgTRg6eabKwtDPK5Vpump",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 1,
       "first_seen_at": "2026-12-23T22:25:14Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/Laro__eth/status/2135864335461134627",
@@ -79,34 +107,14 @@
       ]
     },
     {
-      "symbol": "PONZOO",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 1,
-      "first_seen_at": "2026-12-23T22:25:17Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/Ponzoocoin/status/2135864346680979657",
-          "author": "Ponzoocoin",
-          "text": "🎡🐶 PONZOO is here to make life more fun! 🐾💖 Big smiles, crazy adventures, and unforgettable moments! 🚀 The PONZOO journey is just getting started. Come join the fun! 👑🐾 $PONZOO | #Solana #Crypto #PON…",
-          "likes": 1,
-          "reposts": 0,
-          "created_at": "2026-12-23T22:25:17Z"
-        }
-      ]
-    },
-    {
       "symbol": "KM",
       "mint": "5d9CSrF6G3yaEy6rV6VDKaqeCMfq8RUw26mAeRbppump",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 1,
       "first_seen_at": "2026-12-23T22:23:46Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/eHave1DFacts/status/2135863965703917805",
@@ -142,11 +150,11 @@
       "symbol": "ELEPHANTIDAE",
       "mint": "E9tNYh1TNPiuParN4h56T38LAkdE5xSxiAaDQYmkpump",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 1,
       "first_seen_at": "2026-12-23T22:22:39Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/eHave1DFacts/status/2135863684438397004",
@@ -162,11 +170,11 @@
       "symbol": "ASSTHROPIC",
       "mint": "6EEd5FL8Ajhia88cSdcUqWLQzKPCMdubV9c8kDNepump",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 1,
       "first_seen_at": "2026-12-23T22:21:51Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/eHave1DFacts/status/2135863482343952532",
@@ -182,11 +190,11 @@
       "symbol": "MONKEY",
       "mint": "7ytLAaDwAuGcH3qebhX6TNmFvUUF25kYYfH9EYkVpump",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 1,
       "first_seen_at": "2026-12-23T22:21:04Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/eHave1DFacts/status/2135863288223412728",
@@ -219,22 +227,22 @@
       ]
     },
     {
-      "symbol": "QBTC",
-      "mint": "FNgFwfkiJ53UNgoMrQWvPnKP3cjHUbpuKVDCh7V1pump",
+      "symbol": "SINGULARITY",
+      "mint": "92qcsw2SDMN46NSgojZgNQTh6aySkwWUjZzu6NDkTwYh",
       "mentions": 1,
       "mentions_prev": 0,
       "velocity": 1.0,
       "engagement": 0,
-      "first_seen_at": "2026-12-23T22:22:48Z",
+      "first_seen_at": "2026-12-23T22:26:42Z",
       "is_new": true,
       "sample_posts": [
         {
-          "url": "https://x.com/BullishCallsSol/status/2135863720559431934",
+          "url": "https://x.com/BullishCallsSol/status/2135864702567608816",
           "author": "BullishCallsSol",
-          "text": "🚨 $QBTC reached a new milestone 2.1X | $55.1K → $115.7K Network: SOLANA CA: FNgFwfkiJ53UNgoMrQWvPnKP3cjHUbpuKVDCh7V1pump #SOLANA #pumpfun #solanagem #crypto #cryptotrading https://t.co/5vNUSj6P2I",
+          "text": "🔥 Another Bullish Calls mover $SINGULARITY is now 8.3X MC: $46.6K → $386.8K CA: 92qcsw2SDMN46NSgojZgNQTh6aySkwWUjZzu6NDkTwYh #SOLANA #solanagem #pumpfun #cryptotrading #crypto https://t.co/gfIbgEJnHn",
           "likes": 0,
           "reposts": 0,
-          "created_at": "2026-12-23T22:22:48Z"
+          "created_at": "2026-12-23T22:26:42Z"
         }
       ]
     },
@@ -242,11 +250,11 @@
       "symbol": "DATA",
       "mint": null,
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-23T22:25:13Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/19creed91/status/2135864331724276135",
@@ -262,11 +270,11 @@
       "symbol": "UNZIP",
       "mint": "3NA5LpiR1GVsDtSh2NZHTZhW2iNR41BXsJJ3f4NTpump",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-23T22:23:21Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/westcalls0/status/2135863860783411645",
@@ -279,14 +287,34 @@
       ]
     },
     {
+      "symbol": "LADDER",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 1,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-23T21:54:46Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/COSBYOFCRYPTO/status/2135863660040044636",
+          "author": "COSBYOFCRYPTO",
+          "text": "$Ladder Is maxing good on my alpha tg Congrats Team alpha 👏 ⛓️ #Solana #memecoin #CryptoTrading #bbvipks4 https://t.co/PFhoQE81k9 https://t.co/jPIq217eQv",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-23T22:22:33Z"
+        }
+      ]
+    },
+    {
       "symbol": "PLAY",
       "mint": null,
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-23T22:21:11Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/memecoins_trade/status/2135863317478392308",
@@ -302,11 +330,11 @@
       "symbol": "DAWAE",
       "mint": "9K438vQ1fKELZ9Y5KtR9NvyQY5q6qoTxvDN2UEr7pump",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-23T22:20:47Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/TokenPulse_1/status/2135863215129026671",
@@ -315,26 +343,6 @@
           "likes": 0,
           "reposts": 0,
           "created_at": "2026-12-23T22:20:47Z"
-        }
-      ]
-    },
-    {
-      "symbol": "ETCHD",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-23T22:25:23Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/noxbags/status/2135864372945674361",
-          "author": "noxbags",
-          "text": "introducing etchd, the launchpad where every coin gets its own rune on zcash. the first thing people do with a new coin is click on the wallet that made it. ten seconds later they know what you hold,…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-23T22:25:23Z"
         }
       ]
     },
@@ -361,21 +369,13 @@
     {
       "symbol": "SOLANA",
       "mint": "98kpvUM4PkKVN1HryCVVtLgHALgtjAgReZTZDSW9pump",
-      "mentions": 4,
-      "mentions_prev": 5,
-      "velocity": 0.8,
-      "engagement": 1,
+      "mentions": 3,
+      "mentions_prev": 4,
+      "velocity": 0.75,
+      "engagement": 0,
       "first_seen_at": "2026-12-23T22:03:48Z",
       "is_new": false,
       "sample_posts": [
-        {
-          "url": "https://x.com/MEMECHAD005/status/2135863207482835040",
-          "author": "MEMECHAD005",
-          "text": "SWEET 5x profit up on my call on $SOLANA Ca ... 98kpvUM4PkKVN1HryCVVtLgHALgtjAgReZTZDSW9pump #memecoin #solana #Degen https://t.co/Ex6KpGsOAq https://t.co/TNiaexEdvP",
-          "likes": 1,
-          "reposts": 0,
-          "created_at": "2026-12-23T22:20:45Z"
-        },
         {
           "url": "https://x.com/TokenPulse_1/status/2135863534223266140",
           "author": "TokenPulse_1",
@@ -391,26 +391,14 @@
           "likes": 0,
           "reposts": 0,
           "created_at": "2026-12-23T22:21:59Z"
-        }
-      ]
-    },
-    {
-      "symbol": "LADDER",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 2,
-      "velocity": 0.5,
-      "engagement": 0,
-      "first_seen_at": "2026-12-23T21:54:46Z",
-      "is_new": false,
-      "sample_posts": [
+        },
         {
-          "url": "https://x.com/COSBYOFCRYPTO/status/2135863660040044636",
-          "author": "COSBYOFCRYPTO",
-          "text": "$Ladder Is maxing good on my alpha tg Congrats Team alpha 👏 ⛓️ #Solana #memecoin #CryptoTrading #bbvipks4 https://t.co/PFhoQE81k9 https://t.co/jPIq217eQv",
+          "url": "https://x.com/callerfiona11/status/2135863323287572772",
+          "author": "callerfiona11",
+          "text": "12x up on my call $SOLANA 9Ai6dotmAMrrTsweS9b2Mwg9EPKva2mf9sWv8yEZpump #solana #memecoin #Memecoin1000x https://t.co/2rOqJyvOtY https://t.co/ERVGCORQ4w",
           "likes": 0,
           "reposts": 0,
-          "created_at": "2026-12-23T22:22:33Z"
+          "created_at": "2026-12-23T22:21:13Z"
         }
       ]
     }
@@ -418,13 +406,18 @@
   "topics": [
     {
       "phrase": "pumpfun",
-      "mentions": 8,
-      "sample_post_url": "https://x.com/Laro__eth/status/2135864335461134627"
+      "mentions": 7,
+      "sample_post_url": "https://x.com/BullishCallsSol/status/2135864702567608816"
+    },
+    {
+      "phrase": "CryptoAlpha",
+      "mentions": 6,
+      "sample_post_url": "https://x.com/MemeAlpha_/status/2135864581235093894"
     },
     {
       "phrase": "Degen",
-      "mentions": 7,
-      "sample_post_url": "https://x.com/eHave1DFacts/status/2135863965703917805"
+      "mentions": 6,
+      "sample_post_url": "https://x.com/MemeAlpha_/status/2135864581235093894"
     },
     {
       "phrase": "memecoin1000x",
@@ -432,19 +425,9 @@
       "sample_post_url": "https://x.com/moonix000/status/2135864264275501321"
     },
     {
-      "phrase": "CryptoAlpha",
-      "mentions": 5,
-      "sample_post_url": "https://x.com/eHave1DFacts/status/2135863965703917805"
-    },
-    {
       "phrase": "cryptotrading",
-      "mentions": 3,
-      "sample_post_url": "https://x.com/BullishCallsSol/status/2135863720559431934"
-    },
-    {
-      "phrase": "fomo",
-      "mentions": 3,
-      "sample_post_url": "https://x.com/Crypt_mil/status/2135862868092268888"
+      "mentions": 4,
+      "sample_post_url": "https://x.com/BullishCallsSol/status/2135864702567608816"
     },
     {
       "phrase": "UPSWORKER",
@@ -452,14 +435,24 @@
       "sample_post_url": "https://x.com/XxCryptonianxX/status/2135863534344929548"
     },
     {
+      "phrase": "solanagem",
+      "mentions": 2,
+      "sample_post_url": "https://x.com/BullishCallsSol/status/2135864702567608816"
+    },
+    {
+      "phrase": "fomo",
+      "mentions": 2,
+      "sample_post_url": "https://x.com/Crypt_mil/status/2135864092313129381"
+    },
+    {
       "phrase": "helevier",
       "mentions": 2,
       "sample_post_url": "https://x.com/TokenPulse_1/status/2135863534223266140"
     },
     {
-      "phrase": "solanagem",
+      "phrase": "Community",
       "mentions": 1,
-      "sample_post_url": "https://x.com/BullishCallsSol/status/2135863720559431934"
+      "sample_post_url": "https://x.com/26token_sol/status/2135864555507191826"
     },
     {
       "phrase": "PONZOO",
@@ -490,11 +483,6 @@
       "phrase": "MONKEY",
       "mentions": 1,
       "sample_post_url": "https://x.com/eHave1DFacts/status/2135863288223412728"
-    },
-    {
-      "phrase": "bonding curve",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/MichaelZogot/status/2135863235580506546"
     }
   ],
   "new_launches": [
@@ -541,6 +529,13 @@
       "created_at": "2026-12-23T22:22:39Z"
     },
     {
+      "symbol": "SOLANA",
+      "mint": "98kpvUM4PkKVN1HryCVVtLgHALgtjAgReZTZDSW9pump",
+      "post_url": "https://x.com/DegenWar01/status/2135863517672608209",
+      "author": "DegenWar01",
+      "created_at": "2026-12-23T22:21:59Z"
+    },
+    {
       "symbol": "ASSTHROPIC",
       "mint": "6EEd5FL8Ajhia88cSdcUqWLQzKPCMdubV9c8kDNepump",
       "post_url": "https://x.com/eHave1DFacts/status/2135863482343952532",
@@ -567,20 +562,6 @@
       "post_url": "https://x.com/TokenPulse_1/status/2135863215129026671",
       "author": "TokenPulse_1",
       "created_at": "2026-12-23T22:20:47Z"
-    },
-    {
-      "symbol": null,
-      "mint": "98kpvUM4PkKVN1HryCVVtLgHALgtjAgReZTZDSW9pump",
-      "post_url": "https://x.com/DegenWar01/status/2135863197295161381",
-      "author": "DegenWar01",
-      "created_at": "2026-12-23T22:20:43Z"
-    },
-    {
-      "symbol": null,
-      "mint": "2dyqjqroYk2fT8bF2bNPWZxpb3VTQwK8PXmypidapump",
-      "post_url": "https://x.com/Catalystos_/status/2135862926284349752",
-      "author": "Catalystos_",
-      "created_at": "2026-12-23T22:19:38Z"
     }
   ]
 }
