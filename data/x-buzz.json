@@ -1,17 +1,25 @@
 {
-  "updated_at": "2026-12-23T21:45:05Z",
+  "updated_at": "2026-12-23T21:46:31Z",
   "window_minutes": 5,
   "tickers": [
     {
       "symbol": "GPRO",
       "mint": "CUHZfDRXQBF6udTRg7TxtFrS7CFaSbEsSWtVSDVNpump",
-      "mentions": 7,
-      "mentions_prev": 1,
-      "velocity": 7.0,
-      "engagement": 3,
+      "mentions": 8,
+      "mentions_prev": 7,
+      "velocity": 1.14,
+      "engagement": 5,
       "first_seen_at": "2026-12-23T21:17:35Z",
       "is_new": false,
       "sample_posts": [
+        {
+          "url": "https://x.com/milesmorales12/status/2135853496255537626",
+          "author": "milesmorales12",
+          "text": "⚡ $GPRO — $65.4K MC $GPRO is starting to make some noise in the low-cap market. The early attention is building — are you keeping this one on your radar? 👀 DM me if you want more promising early setu…",
+          "likes": 1,
+          "reposts": 1,
+          "created_at": "2026-12-23T21:42:10Z"
+        },
         {
           "url": "https://x.com/biiiiymeister/status/2135853115446378819",
           "author": "biiiiymeister",
@@ -27,23 +35,175 @@
           "likes": 1,
           "reposts": 0,
           "created_at": "2026-12-23T21:41:02Z"
-        },
+        }
+      ]
+    },
+    {
+      "symbol": "GME",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 1,
+      "velocity": 1.0,
+      "engagement": 2,
+      "first_seen_at": "2026-12-23T21:40:39Z",
+      "is_new": false,
+      "sample_posts": [
         {
-          "url": "https://x.com/Sol_95X/status/2135854089766412529",
-          "author": "Sol_95X",
-          "text": "34x up from my call on $GPRO 6jqY7DVHxwD1ap2nH2ZtUhJgZT77iT7mbJf3qHoBuddh #solana #Memecoin #eth #Memecoin1000x https://t.co/2bl36Zp1Ta https://t.co/JePLv76jCj",
+          "url": "https://x.com/biiiiymeister/status/2135853115446378819",
+          "author": "biiiiymeister",
+          "text": "biiiiymeister's update on https://t.co/tkjUPWSdM9 https://t.co/Ghk1qPGZLh So there is $GPRO token on pump , Aight ppl calling it $GME like token now , but KOL bro , it's paired with SOL. Check which…",
+          "likes": 1,
+          "reposts": 1,
+          "created_at": "2026-12-23T21:40:39Z"
+        }
+      ]
+    },
+    {
+      "symbol": "UNZIP",
+      "mint": "3NA5LpiR1GVsDtSh2NZHTZhW2iNR41BXsJJ3f4NTpump",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-23T21:44:54Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/fsa2z/status/2135854183140200615",
+          "author": "fsa2z",
+          "text": "$UNZIP | MC: $33.2K 3NA5LpiR1GVsDtSh2NZHTZhW2iNR41BXsJJ3f4NTpump UNZIP is a launchpad on Solana, built on Pump, that lets people launch coins tied to open issues in Zcash's open-source GitHub repos.…",
           "likes": 0,
           "reposts": 0,
-          "created_at": "2026-12-23T21:44:31Z"
+          "created_at": "2026-12-23T21:44:54Z"
+        }
+      ]
+    },
+    {
+      "symbol": "JYNX",
+      "mint": "23Hgu9qrgp9F7RVEmedgZvd43RApjWMKjEP3wEG5pump",
+      "mentions": 1,
+      "mentions_prev": 1,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-23T21:43:36Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/dex_kolwatcher/status/2135853858933125361",
+          "author": "dex_kolwatcher",
+          "text": "Detect PAID DEXScreener: $JYNX 👇 PUMPFUN SOLANA CA: 23Hgu9qrgp9F7RVEmedgZvd43RApjWMKjEP3wEG5pump Volume 24H: $28,534 Liquid: $0 | MC: $14,527 Check Chart Buy 👉 https://t.co/cVdQ1AcMAv",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-23T21:43:36Z"
+        }
+      ]
+    },
+    {
+      "symbol": "SOLGLITCH",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 1,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-23T21:41:52Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Solglitchfun/status/2135853421391454359",
+          "author": "Solglitchfun",
+          "text": "20 minutes until $SOLGLITCH launches on pumpfun (5:00 PM ET / 2:00 PM PT) ☀️ 50% holder SOL pot (every 30 min, 50,000 min) · 30% buyback &amp; burn · 20% project. Tools are already live. Official CA…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-23T21:41:52Z"
+        }
+      ]
+    },
+    {
+      "symbol": "LITBARB",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-23T21:45:32Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/falippie/status/2135854341965705638",
+          "author": "falippie",
+          "text": "While the trenches are sleeping, $LITBARB is building momentum. 💅🔥 Too glam to give a damn. Too lit to stay unnoticed. The Barbie takeover is just getting started. #Solana #Memecoin #LITBARB https://…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-23T21:45:32Z"
+        }
+      ]
+    },
+    {
+      "symbol": "ELEPHANTIDAE",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 1,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-23T21:41:48Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/COSBYOFCRYPTO/status/2135853406476734922",
+          "author": "COSBYOFCRYPTO",
+          "text": "If you missed $Elephantidae from $24k Mcap to $158k Mcap, don’t blame me. We made a clean 5.6x profit It was dropped early on my TG. X saw it late — as usual. 📩 DM now ✅ Follow and don’t miss the nex…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-23T21:41:48Z"
+        }
+      ]
+    },
+    {
+      "symbol": "PLAY",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 1,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-23T21:42:45Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/YDrixy/status/2135853644071256258",
+          "author": "YDrixy",
+          "text": "Narrative: $PLAY I just found a project that caught my attention. It’s called @PlayMintXYZ a mix of Roblox, https://t.co/df7S5R8GL6, and Spawn It’s a platform that lets developers publish multiplayer…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-23T21:42:45Z"
+        }
+      ]
+    },
+    {
+      "symbol": "GHOST",
+      "mint": "BSnnCkrtWm4nQXG4ZSciNYDh1epCXDUMRziBh8vCpump",
+      "mentions": 1,
+      "mentions_prev": 1,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-23T21:42:23Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/AiSolanaKols/status/2135853552883114102",
+          "author": "AiSolanaKols",
+          "text": "📊 PUMP MIGRATION INTEL | $GHOST Ghostcoin CA: BSnnCkrtWm4nQXG4ZSciNYDh1epCXDUMRziBh8vCpump 🚀 Launch: Pump Fun → Pump AMM CTO: ❌ | DEX Updated: ❌ 💧 Liq: $7.99K | Holders: 450 Migration MC: 410.84 SOL…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-23T21:42:23Z"
         }
       ]
     },
     {
       "symbol": "ELONIUS",
       "mint": "BEALaZLetsf2z2ug4vg3D11udy8ey8PPrRMP2taepump",
-      "mentions": 6,
-      "mentions_prev": 5,
-      "velocity": 1.2,
+      "mentions": 5,
+      "mentions_prev": 6,
+      "velocity": 0.83,
       "engagement": 1,
       "first_seen_at": "2026-12-23T20:39:55Z",
       "is_new": false,
@@ -75,199 +235,11 @@
       ]
     },
     {
-      "symbol": "GME",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 2,
-      "first_seen_at": "2026-12-23T21:40:39Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/biiiiymeister/status/2135853115446378819",
-          "author": "biiiiymeister",
-          "text": "biiiiymeister's update on https://t.co/tkjUPWSdM9 https://t.co/Ghk1qPGZLh So there is $GPRO token on pump , Aight ppl calling it $GME like token now , but KOL bro , it's paired with SOL. Check which…",
-          "likes": 1,
-          "reposts": 1,
-          "created_at": "2026-12-23T21:40:39Z"
-        }
-      ]
-    },
-    {
-      "symbol": "JYNX",
-      "mint": "23Hgu9qrgp9F7RVEmedgZvd43RApjWMKjEP3wEG5pump",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-23T21:43:36Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/dex_kolwatcher/status/2135853858933125361",
-          "author": "dex_kolwatcher",
-          "text": "Detect PAID DEXScreener: $JYNX 👇 PUMPFUN SOLANA CA: 23Hgu9qrgp9F7RVEmedgZvd43RApjWMKjEP3wEG5pump Volume 24H: $28,534 Liquid: $0 | MC: $14,527 Check Chart Buy 👉 https://t.co/cVdQ1AcMAv",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-23T21:43:36Z"
-        }
-      ]
-    },
-    {
-      "symbol": "SOLGLITCH",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-23T21:41:52Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/Solglitchfun/status/2135853421391454359",
-          "author": "Solglitchfun",
-          "text": "20 minutes until $SOLGLITCH launches on pumpfun (5:00 PM ET / 2:00 PM PT) ☀️ 50% holder SOL pot (every 30 min, 50,000 min) · 30% buyback &amp; burn · 20% project. Tools are already live. Official CA…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-23T21:41:52Z"
-        }
-      ]
-    },
-    {
-      "symbol": "ELEPHANTIDAE",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-23T21:41:48Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/COSBYOFCRYPTO/status/2135853406476734922",
-          "author": "COSBYOFCRYPTO",
-          "text": "If you missed $Elephantidae from $24k Mcap to $158k Mcap, don’t blame me. We made a clean 5.6x profit It was dropped early on my TG. X saw it late — as usual. 📩 DM now ✅ Follow and don’t miss the nex…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-23T21:41:48Z"
-        }
-      ]
-    },
-    {
-      "symbol": "MONKEY",
-      "mint": "7ytLAaDwAuGcH3qebhX6TNmFvUUF25kYYfH9EYkVpump",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-23T21:39:21Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/Cyb0rgg1/status/2135852786395037738",
-          "author": "Cyb0rgg1",
-          "text": "🚀 $MONKEY JUST HIT 44X FROM MY CALL! 🔥📈 The TG is eating massively! 💰 What a phenomenal run — another big milestone unlocked! 🏆👀 Who’s ready for the next runner? DM for entry! 📩 CA: 7ytLAaDwAuGcH3qeb…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-23T21:39:21Z"
-        }
-      ]
-    },
-    {
-      "symbol": "TRUMPIUS",
-      "mint": "Bb66XoabQz3CgGwdiBY5wazMx9HWwu5YVqqTL6PQpump",
-      "mentions": 1,
-      "mentions_prev": 1,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-23T21:20:19Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/milesmorales12/status/2135852538276598126",
-          "author": "milesmorales12",
-          "text": "🚀 $TRUMPIUS — $130K MC From $24K to $130K! $TRUMPIUS has gained serious ground, and more people are starting to notice. 👀 Were you watching before the move? DM me if you want updates on the next earl…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-23T21:38:22Z"
-        }
-      ]
-    },
-    {
-      "symbol": "PLAY",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-23T21:42:45Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/YDrixy/status/2135853644071256258",
-          "author": "YDrixy",
-          "text": "Narrative: $PLAY I just found a project that caught my attention. It’s called @PlayMintXYZ a mix of Roblox, https://t.co/zvo4iKiL1S, and Spawn It’s a platform that lets developers publish multiplayer…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-23T21:42:45Z"
-        }
-      ]
-    },
-    {
-      "symbol": "GHOST",
-      "mint": "BSnnCkrtWm4nQXG4ZSciNYDh1epCXDUMRziBh8vCpump",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-23T21:42:23Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/AiSolanaKols/status/2135853552883114102",
-          "author": "AiSolanaKols",
-          "text": "📊 PUMP MIGRATION INTEL | $GHOST Ghostcoin CA: BSnnCkrtWm4nQXG4ZSciNYDh1epCXDUMRziBh8vCpump 🚀 Launch: Pump Fun → Pump AMM CTO: ❌ | DEX Updated: ❌ 💧 Liq: $7.99K | Holders: 450 Migration MC: 410.84 SOL…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-23T21:42:23Z"
-        }
-      ]
-    },
-    {
-      "symbol": "KEKIUS",
-      "mint": "6JoK3xvAc9xn5Tg3yG55kAherNwhTkTER84nyUFzpump",
+      "symbol": "MRBEAST",
+      "mint": "FGDs6n2bUhsMibSsbCGv32WK7tK9VsDyu5WrXzbZpump",
       "mentions": 2,
       "mentions_prev": 3,
       "velocity": 0.67,
-      "engagement": 1,
-      "first_seen_at": "2026-12-23T21:36:26Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/AlphaPulsevw/status/2135852757315711226",
-          "author": "AlphaPulsevw",
-          "text": "🐸 $KEKIUS CHARGES UP TO $326K MC! 🚀🔥 📈 $24K → $326K — 13.58X! 💎 Now beyond 13X from its starting market cap! An impressive expansion that puts $KEKIUS firmly in the spotlight. Keep watching this one.…",
-          "likes": 1,
-          "reposts": 0,
-          "created_at": "2026-12-23T21:39:14Z"
-        },
-        {
-          "url": "https://x.com/AlphaPulsevw/status/2135852630480159106",
-          "author": "AlphaPulsevw",
-          "text": "🐸 $KEKIUS ADVANCES TO $223K MC! 🚀💎 📈 $24K → $223K — 9.29X! 🔥 Closing in on the 10X milestone from its starting cap! $KEKIUS is making a strong impression. Keep this one firmly on your radar. 👀 Want m…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-23T21:38:43Z"
-        }
-      ]
-    },
-    {
-      "symbol": "MRBEAST",
-      "mint": "FGDs6n2bUhsMibSsbCGv32WK7tK9VsDyu5WrXzbZpump",
-      "mentions": 3,
-      "mentions_prev": 8,
-      "velocity": 0.38,
       "engagement": 0,
       "first_seen_at": "2026-12-23T21:31:42Z",
       "is_new": false,
@@ -287,38 +259,45 @@
           "likes": 0,
           "reposts": 0,
           "created_at": "2026-12-23T21:41:22Z"
-        },
+        }
+      ]
+    },
+    {
+      "symbol": "KEKIUS",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 2,
+      "velocity": 0.5,
+      "engagement": 0,
+      "first_seen_at": "2026-12-23T21:36:26Z",
+      "is_new": false,
+      "sample_posts": [
         {
-          "url": "https://x.com/SniperMegaups/status/2135852630110871777",
-          "author": "SniperMegaups",
-          "text": "$MRBEAST Entered at just $10K MC 🚀 Now wait for the exit 📈 FGDs6n2bUhsMibSsbCGv32WK7tK9VsDyu5WrXzbZpump #memecoin #solana #crypto #bbvipks4 https://t.co/KxsHCvFwdM",
+          "url": "https://x.com/Chain_Phant0m_/status/2135854513852465506",
+          "author": "Chain_Phant0m_",
+          "text": "🐸 $KEKIUS — MAKING ITS SOLANA DEBUT AT $24K MC! 🚀 Another early-stage Solana discovery added to the watchlist. $KEKIUS is starting to attract attention, making it one to research and monitor as the m…",
           "likes": 0,
           "reposts": 0,
-          "created_at": "2026-12-23T21:38:43Z"
+          "created_at": "2026-12-23T21:46:13Z"
         }
       ]
     }
   ],
   "topics": [
     {
-      "phrase": "Memecoin1000x",
-      "mentions": 7,
-      "sample_post_url": "https://x.com/Sol_95X/status/2135854089766412529"
-    },
-    {
       "phrase": "pumpfun",
       "mentions": 5,
       "sample_post_url": "https://x.com/dex_kolwatcher/status/2135853858933125361"
     },
     {
-      "phrase": "bbvipks5",
-      "mentions": 4,
-      "sample_post_url": "https://x.com/solvexis_gems/status/2135853382887710950"
+      "phrase": "Memecoin1000x",
+      "mentions": 3,
+      "sample_post_url": "https://x.com/Sol_95X/status/2135854089766412529"
     },
     {
-      "phrase": "bbvipks4",
+      "phrase": "bbvipks5",
       "mentions": 3,
-      "sample_post_url": "https://x.com/SniperMegaups/status/2135853543353438611"
+      "sample_post_url": "https://x.com/solvexis_gems/status/2135853382887710950"
     },
     {
       "phrase": "GPRO",
@@ -326,14 +305,44 @@
       "sample_post_url": "https://x.com/milesmorales12/status/2135853828197027945"
     },
     {
-      "phrase": "KEKIUS",
+      "phrase": "bbvipks4",
       "mentions": 2,
-      "sample_post_url": "https://x.com/AlphaPulsevw/status/2135852757315711226"
+      "sample_post_url": "https://x.com/SniperMegaups/status/2135853543353438611"
     },
     {
-      "phrase": "CryptoCalls",
-      "mentions": 2,
-      "sample_post_url": "https://x.com/AlphaPulsevw/status/2135852757315711226"
+      "phrase": "LITBARB",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/falippie/status/2135854341965705638"
+    },
+    {
+      "phrase": "money",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/TheTJMercer/status/2135854208901370186"
+    },
+    {
+      "phrase": "forex",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/TheTJMercer/status/2135854208901370186"
+    },
+    {
+      "phrase": "investing",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/TheTJMercer/status/2135854208901370186"
+    },
+    {
+      "phrase": "stocks",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/TheTJMercer/status/2135854208901370186"
+    },
+    {
+      "phrase": "daytrading",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/TheTJMercer/status/2135854208901370186"
+    },
+    {
+      "phrase": "TJMercer",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/TheTJMercer/status/2135854208901370186"
     },
     {
       "phrase": "Altcoins",
@@ -366,11 +375,6 @@
       "sample_post_url": "https://x.com/Themoonlobstar/status/2135853296485101790"
     },
     {
-      "phrase": "SolanaMemecoins",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/Sollegacy01/status/2135853166461608388"
-    },
-    {
       "phrase": "SWAMPED",
       "mentions": 1,
       "sample_post_url": "https://x.com/Swampedfrog/status/2135852948723040461"
@@ -379,14 +383,16 @@
       "phrase": "TheToadThatNeverQuit",
       "mentions": 1,
       "sample_post_url": "https://x.com/Swampedfrog/status/2135852948723040461"
-    },
-    {
-      "phrase": "TRUMPIUS",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/milesmorales12/status/2135852538276598126"
     }
   ],
   "new_launches": [
+    {
+      "symbol": "UNZIP",
+      "mint": "3NA5LpiR1GVsDtSh2NZHTZhW2iNR41BXsJJ3f4NTpump",
+      "post_url": "https://x.com/fsa2z/status/2135854183140200615",
+      "author": "fsa2z",
+      "created_at": "2026-12-23T21:44:54Z"
+    },
     {
       "symbol": "JYNX",
       "mint": "23Hgu9qrgp9F7RVEmedgZvd43RApjWMKjEP3wEG5pump",
@@ -409,6 +415,13 @@
       "created_at": "2026-12-23T21:42:23Z"
     },
     {
+      "symbol": "MRBEAST",
+      "mint": "FGDs6n2bUhsMibSsbCGv32WK7tK9VsDyu5WrXzbZpump",
+      "post_url": "https://x.com/SniperMegaups/status/2135853543353438611",
+      "author": "SniperMegaups",
+      "created_at": "2026-12-23T21:42:21Z"
+    },
+    {
       "symbol": "GPRO",
       "mint": "CUHZfDRXQBF6udTRg7TxtFrS7CFaSbEsSWtVSDVNpump",
       "post_url": "https://x.com/solvexis_gems/status/2135853211256840424",
@@ -416,46 +429,11 @@
       "created_at": "2026-12-23T21:41:02Z"
     },
     {
-      "symbol": "MONKEY",
-      "mint": "7ytLAaDwAuGcH3qebhX6TNmFvUUF25kYYfH9EYkVpump",
-      "post_url": "https://x.com/Cyb0rgg1/status/2135852786395037738",
-      "author": "Cyb0rgg1",
-      "created_at": "2026-12-23T21:39:21Z"
-    },
-    {
-      "symbol": null,
-      "mint": "8Vud7TqhQeBFqVpKMPDN8sWddjSx1eMVKQcisWknpump",
-      "post_url": "https://x.com/tradezanon/status/2135852723493101891",
-      "author": "tradezanon",
-      "created_at": "2026-12-23T21:39:06Z"
-    },
-    {
-      "symbol": "MRBEAST",
-      "mint": "FGDs6n2bUhsMibSsbCGv32WK7tK9VsDyu5WrXzbZpump",
-      "post_url": "https://x.com/SniperMegaups/status/2135852630110871777",
-      "author": "SniperMegaups",
-      "created_at": "2026-12-23T21:38:43Z"
-    },
-    {
-      "symbol": "KEKIUS",
-      "mint": "6JoK3xvAc9xn5Tg3yG55kAherNwhTkTER84nyUFzpump",
-      "post_url": "https://x.com/AlphaPulsevw/status/2135852630480159106",
-      "author": "AlphaPulsevw",
-      "created_at": "2026-12-23T21:38:43Z"
-    },
-    {
       "symbol": "ELONIUS",
       "mint": "BEALaZLetsf2z2ug4vg3D11udy8ey8PPrRMP2taepump",
-      "post_url": "https://x.com/Cyb0rgg1/status/2135852603233988614",
+      "post_url": "https://x.com/Cyb0rgg1/status/2135853127286886669",
       "author": "Cyb0rgg1",
-      "created_at": "2026-12-23T21:38:37Z"
-    },
-    {
-      "symbol": "TRUMPIUS",
-      "mint": "Bb66XoabQz3CgGwdiBY5wazMx9HWwu5YVqqTL6PQpump",
-      "post_url": "https://x.com/milesmorales12/status/2135852538276598126",
-      "author": "milesmorales12",
-      "created_at": "2026-12-23T21:38:22Z"
+      "created_at": "2026-12-23T21:40:42Z"
     }
   ]
 }
