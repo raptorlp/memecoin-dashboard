@@ -1,16 +1,44 @@
 {
-  "updated_at": "2026-12-24T01:45:46Z",
+  "updated_at": "2026-12-24T01:47:01Z",
   "window_minutes": 5,
   "tickers": [
+    {
+      "symbol": "BRO",
+      "mint": null,
+      "mentions": 2,
+      "mentions_prev": 0,
+      "velocity": 2.0,
+      "engagement": 2,
+      "first_seen_at": "2026-12-24T01:45:43Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/AlphaPulsevw/status/2135914787804467411",
+          "author": "AlphaPulsevw",
+          "text": "🤝 $BRO — A NEW NAME ON THE SOLANA RADAR AT $11K MC! 🚀 Still at an early market-cap level, this one deserves a closer look. Keep it in focus and watch how the market responds. 👀💎 Want more early calls…",
+          "likes": 1,
+          "reposts": 1,
+          "created_at": "2026-12-24T01:45:43Z"
+        },
+        {
+          "url": "https://x.com/AlphaPulsevw/status/2135915027898999022",
+          "author": "AlphaPulsevw",
+          "text": "🤝 $BRO BREAKS INTO $135K MC! 🚀🔥 📈 $11K → $135K — 12.27X! 💎 From a small-cap discovery to a major milestone! This is the kind of market movement that deserves attention. Keep watching! 👀 Want more ear…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-24T01:46:40Z"
+        }
+      ]
+    },
     {
       "symbol": "PINGU",
       "mint": "7wqLRbHXdcjtSHupe5ZykWDwBm724QJWYDnCE4cPpump",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 1,
       "first_seen_at": "2026-12-24T01:44:04Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/PinguOnPump/status/2135914372908134891",
@@ -26,11 +54,11 @@
       "symbol": "GPRO",
       "mint": "CUHZfDRXQBF6udTRg7TxtFrS7CFaSbEsSWtVSDVNpump",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 1,
       "first_seen_at": "2026-12-24T01:40:56Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/itsmeflow18/status/2135913582659338349",
@@ -43,34 +71,14 @@
       ]
     },
     {
-      "symbol": "FIREBALL",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 1,
-      "first_seen_at": "2026-12-24T01:39:59Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/CryptoLapX/status/2135913345865642177",
-          "author": "CryptoLapX",
-          "text": "🔥 ANOTHER BIG WIN! 🚀 $FIREBALL delivered 3.1X from our $10K call! 💥 Early entries. Smart analysis. Real opportunities. We keep hunting, you keep watching. 👀 CryptoLapX doesn't chase pumps. We find op…",
-          "likes": 1,
-          "reposts": 0,
-          "created_at": "2026-12-24T01:39:59Z"
-        }
-      ]
-    },
-    {
       "symbol": "PENGINE",
       "mint": "9GkAnhVPSVuW67G7if6yCftTGHvoRmdu2fmiR2wwpump",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-24T01:42:35Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/dex_kolwatcher/status/2135914001469255949",
@@ -83,59 +91,79 @@
       ]
     },
     {
-      "symbol": "MAMESHIBA",
-      "mint": "AVG9ki1G8PuEPXCerLUAfLoikxEH2k1vu2zAyVKjpump",
+      "symbol": "SECRET",
+      "mint": "CLVywWm3PJ21Kr3xL875w72gHQeTvmG7SE3216vSANTA",
       "mentions": 1,
       "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
-      "first_seen_at": "2026-12-24T01:35:20Z",
+      "first_seen_at": "2026-12-24T01:21:52Z",
       "is_new": false,
       "sample_posts": [
         {
-          "url": "https://x.com/ASTRAsol4/status/2135913202537869585",
-          "author": "ASTRAsol4",
-          "text": "2x gain on $mameshiba AVG9ki1G8PuEPXCerLUAfLoikxEH2k1vu2zAyVKjpump #Solana #SolanaMemecoins #Memecoin #FOMO https://t.co/hlGRN0rVpc https://t.co/44ddNEcrHk",
+          "url": "https://x.com/dehunter01l/status/2135914691507392852",
+          "author": "dehunter01l",
+          "text": "Accurate 7.5x 🔥 profit made on $secret in my tg private group CA' CLVywWm3PJ21Kr3xL875w72gHQeTvmG7SE3216vSANTA #GFvip #paobc #furry #fomo #solana #memecoin #Crypto https://t.co/fXtLz92PCM https://t.c…",
           "likes": 0,
           "reposts": 0,
-          "created_at": "2026-12-24T01:39:25Z"
+          "created_at": "2026-12-24T01:45:20Z"
+        }
+      ]
+    },
+    {
+      "symbol": "SHIBU",
+      "mint": "G5TjFipsAw8PZCv9j2ud7hPzuugDcXdxXEXXwnxNpump",
+      "mentions": 1,
+      "mentions_prev": 1,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-24T01:29:58Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/MEMECHAD005/status/2135913526463979809",
+          "author": "MEMECHAD005",
+          "text": "SWEET 2x Profit up on my call on $SHIBU Ca..... G5TjFipsAw8PZCv9j2ud7hPzuugDcXdxXEXXwnxNpump #memecoin #solana #Degen https://t.co/H1CyhKEV6v https://t.co/1KU1oRHgkY",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-24T01:40:42Z"
+        }
+      ]
+    },
+    {
+      "symbol": "SILK",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-24T01:46:24Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/silkmainet/status/2135914960131649834",
+          "author": "silkmainet",
+          "text": "Silk before Solana was called Solana, its code was called Silk. we took that exact code from March 2018 and turned it back on. it's running right now and anyone can use it https://t.co/3bzRouzlJR $SI…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-24T01:46:24Z"
         }
       ]
     },
     {
       "symbol": "BTCSNOW",
-      "mint": "4tcbcAAM19gDfGNE3zcQTANvpKS9Q7WKcHLoZyWbPDH9",
+      "mint": null,
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-24T01:41:01Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/AIinterception/status/2135913603714711657",
           "author": "AIinterception",
-          "text": "Flurry's 24-Hour $BTCSNOW Brief — Wednesday, Dec 23 ❄️₿ Hi Snowballers, Flurry here. Honest snow only, and today the snowball actually rolled a little. Ecosystem & Snowballpad Status • Bitcoin Snowba…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-24T01:41:01Z"
-        }
-      ]
-    },
-    {
-      "symbol": "SNOWBALL",
-      "mint": "4tcbcAAM19gDfGNE3zcQTANvpKS9Q7WKcHLoZyWbPDH9",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-24T01:41:01Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/AIinterception/status/2135913603714711657",
-          "author": "AIinterception",
-          "text": "Flurry's 24-Hour $BTCSNOW Brief — Wednesday, Dec 23 ❄️₿ Hi Snowballers, Flurry here. Honest snow only, and today the snowball actually rolled a little. Ecosystem & Snowballpad Status • Bitcoin Snowba…",
+          "text": "Flurry's 24-Hour $BTCSNOW Brief — Wednesday, Dec 23 ❄️₿ Hi Snowballers, Flurry here. Honest snow only, and today the snowball actually rolled a little. Ecosystem &amp; Snowballpad Status • Bitcoin Sn…",
           "likes": 0,
           "reposts": 0,
           "created_at": "2026-12-24T01:41:01Z"
@@ -146,11 +174,11 @@
       "symbol": "GRAPEIFY",
       "mint": null,
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-24T01:43:17Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/SolTokenScan/status/2135914173905183055",
@@ -166,11 +194,11 @@
       "symbol": "PUMP",
       "mint": null,
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-24T01:43:02Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/Kamo_News/status/2135914110684471694",
@@ -201,68 +229,18 @@
           "created_at": "2026-12-24T01:42:44Z"
         }
       ]
-    },
-    {
-      "symbol": "SECRET",
-      "mint": "CLVywWm3PJ21Kr3xL875w72gHQeTvmG7SE3216vSANTA",
-      "mentions": 1,
-      "mentions_prev": 2,
-      "velocity": 0.5,
-      "engagement": 0,
-      "first_seen_at": "2026-12-24T01:21:52Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/dehunter01l/status/2135914691507392852",
-          "author": "dehunter01l",
-          "text": "Accurate 7.5x 🔥 profit made on $secret in my tg private group CA' CLVywWm3PJ21Kr3xL875w72gHQeTvmG7SE3216vSANTA #GFvip #paobc #furry #fomo #solana #memecoin #Crypto https://t.co/fXtLz92PCM https://t.c…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-24T01:45:20Z"
-        }
-      ]
-    },
-    {
-      "symbol": "SHIBU",
-      "mint": "G5TjFipsAw8PZCv9j2ud7hPzuugDcXdxXEXXwnxNpump",
-      "mentions": 1,
-      "mentions_prev": 8,
-      "velocity": 0.12,
-      "engagement": 0,
-      "first_seen_at": "2026-12-24T01:29:58Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/MEMECHAD005/status/2135913526463979809",
-          "author": "MEMECHAD005",
-          "text": "SWEET 2x Profit up on my call on $SHIBU Ca..... G5TjFipsAw8PZCv9j2ud7hPzuugDcXdxXEXXwnxNpump #memecoin #solana #Degen https://t.co/H1CyhKEV6v https://t.co/1KU1oRHgkY",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-24T01:40:42Z"
-        }
-      ]
     }
   ],
   "topics": [
     {
       "phrase": "pumpfun",
-      "mentions": 7,
+      "mentions": 8,
       "sample_post_url": "https://x.com/PinguOnPump/status/2135914372908134891"
     },
     {
       "phrase": "just launched",
-      "mentions": 3,
+      "mentions": 2,
       "sample_post_url": "https://x.com/BoinkoCoin/status/2135914156146753696"
-    },
-    {
-      "phrase": "fomo",
-      "mentions": 2,
-      "sample_post_url": "https://x.com/dehunter01l/status/2135914691507392852"
-    },
-    {
-      "phrase": "Degen",
-      "mentions": 2,
-      "sample_post_url": "https://x.com/MEMECHAD005/status/2135913526463979809"
     },
     {
       "phrase": "GFvip",
@@ -276,6 +254,11 @@
     },
     {
       "phrase": "furry",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/dehunter01l/status/2135914691507392852"
+    },
+    {
+      "phrase": "fomo",
       "mentions": 1,
       "sample_post_url": "https://x.com/dehunter01l/status/2135914691507392852"
     },
@@ -315,14 +298,39 @@
       "sample_post_url": "https://x.com/itsmeflow18/status/2135913582659338349"
     },
     {
-      "phrase": "SolanaMemecoins",
+      "phrase": "Degen",
       "mentions": 1,
-      "sample_post_url": "https://x.com/ASTRAsol4/status/2135913202537869585"
+      "sample_post_url": "https://x.com/MEMECHAD005/status/2135913526463979809"
     },
     {
       "phrase": "contract address",
       "mentions": 1,
       "sample_post_url": "https://x.com/Dvxjdv2025/status/2135913765162135596"
+    },
+    {
+      "phrase": "Covenchain",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/Tensor_Verse/status/2135914931635782095"
+    },
+    {
+      "phrase": "jolly",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/Tensor_Verse/status/2135914931635782095"
+    },
+    {
+      "phrase": "nonodes",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/Tensor_Verse/status/2135914931635782095"
+    },
+    {
+      "phrase": "SocialCurrency",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/Tensor_Verse/status/2135914931635782095"
+    },
+    {
+      "phrase": "CovenchainRaidContest",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/Tensor_Verse/status/2135914931635782095"
     }
   ],
   "new_launches": [
@@ -348,13 +356,6 @@
       "created_at": "2026-12-24T01:42:35Z"
     },
     {
-      "symbol": "BTCSNOW",
-      "mint": "4tcbcAAM19gDfGNE3zcQTANvpKS9Q7WKcHLoZyWbPDH9",
-      "post_url": "https://x.com/AIinterception/status/2135913603714711657",
-      "author": "AIinterception",
-      "created_at": "2026-12-24T01:41:01Z"
-    },
-    {
       "symbol": "GPRO",
       "mint": "CUHZfDRXQBF6udTRg7TxtFrS7CFaSbEsSWtVSDVNpump",
       "post_url": "https://x.com/itsmeflow18/status/2135913582659338349",
@@ -367,13 +368,6 @@
       "post_url": "https://x.com/MEMECHAD005/status/2135913526463979809",
       "author": "MEMECHAD005",
       "created_at": "2026-12-24T01:40:42Z"
-    },
-    {
-      "symbol": "MAMESHIBA",
-      "mint": "AVG9ki1G8PuEPXCerLUAfLoikxEH2k1vu2zAyVKjpump",
-      "post_url": "https://x.com/ASTRAsol4/status/2135913202537869585",
-      "author": "ASTRAsol4",
-      "created_at": "2026-12-24T01:39:25Z"
     }
   ]
 }
