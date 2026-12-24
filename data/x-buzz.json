@@ -1,13 +1,269 @@
 {
-  "updated_at": "2026-12-24T21:40:53Z",
+  "updated_at": "2026-12-24T21:42:09Z",
   "window_minutes": 5,
   "tickers": [
     {
+      "symbol": "LUCY",
+      "mint": "AK3SdAqWyR4wDm27rbarWzzP12ktpoDQcFc8nUswpump",
+      "mentions": 2,
+      "mentions_prev": 2,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-24T21:35:22Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/BullishCallsSol/status/2136214745300521449",
+          "author": "BullishCallsSol",
+          "text": "⚡ SOLANA runner: $LUCY $10.4K → $62.4K Performance from call: 6.0X CA: AK3SdAqWyR4wDm27rbarWzzP12ktpoDQcFc8nUswpump #SOLANA #pumpfun #sol #cryptogems #trading https://t.co/O1Q0enxwxl",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-24T21:37:38Z"
+        },
+        {
+          "url": "https://x.com/AiSolanaKols/status/2136214174611153232",
+          "author": "AiSolanaKols",
+          "text": "🟢 PUMP MIGRATION SPOTTED $LUCY — Lucy 💧 Liq: $9.91K | 👥 Holders: 438 CTO: ❌ | DEX: ❌ | Burn: ✅ ⚠️ Top10: 32.3% | Rug: 0% CA: AK3SdAqWyR4wDm27rbarWzzP12ktpoDQcFc8nUswpump 🚀 Trade Token: https://t.co/h…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-24T21:35:22Z"
+        }
+      ]
+    },
+    {
+      "symbol": "RYOSHI",
+      "mint": "DKTPwb7sq8nWsNzet8MwBbqW8sbgTmbr7WwEsJF3pump",
+      "mentions": 2,
+      "mentions_prev": 2,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-24T21:36:32Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/GGMCRYPTO/status/2136214636420796451",
+          "author": "GGMCRYPTO",
+          "text": "🚀 $RYOSHI: $2.5K ➜ $210K MC! 💰 Early positioning, smart entries, and another milestone for the TG fam! 🏆 Research. Timing. Execution. Stop chasing pumps. Join us for early opportunities! Follow + DM…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-24T21:37:12Z"
+        },
+        {
+          "url": "https://x.com/1000XEARLYGEMS/status/2136214465146241178",
+          "author": "1000XEARLYGEMS",
+          "text": "$RYOSHI 🚀 $2.5K ➜ $210K MC! 💰 Early entries, smart moves, and another milestone for the TG fam! 🏆 Stop chasing pumps. Stay ahead with research! Follow + DM to join! 🔥 CA: DKTPwb7sq8nWsNzet8MwBbqW8sbg…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-24T21:36:32Z"
+        }
+      ]
+    },
+    {
+      "symbol": "SI",
+      "mint": "Fr6CqWt4HqAdCgEf3eR1Q7MAq3dzeua3Gr7PTCtppump",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 1,
+      "first_seen_at": "2026-12-24T21:41:33Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/moonix000/status/2136215728420495446",
+          "author": "moonix000",
+          "text": "$SI CA&gt; Fr6CqWt4HqAdCgEf3eR1Q7MAq3dzeua3Gr7PTCtppump #solana #memecoin #memecoin1000x https://t.co/6mUOYvb0Wh",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-24T21:41:33Z"
+        }
+      ]
+    },
+    {
+      "symbol": "SOLC",
+      "mint": "9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC",
+      "mentions": 1,
+      "mentions_prev": 1,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-24T21:40:07Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Sami_Web3X/status/2136215370403033210",
+          "author": "Sami_Web3X",
+          "text": "Check your estimated $SOLC allocation on pump fun! 💎 CA: 9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC #SOLC #PumpFun #Binance Review your $SOLC allocation: https://t.co/FAwX2RIBXq",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-24T21:40:07Z"
+        }
+      ]
+    },
+    {
+      "symbol": "PUMP",
+      "mint": "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn",
+      "mentions": 1,
+      "mentions_prev": 1,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-24T21:38:20Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Sami_Web3X/status/2136214920400109860",
+          "author": "Sami_Web3X",
+          "text": "Take a look at your estimated $PUMP reward allocation 💥 Your estimated reward is based on eligible holdings and holding history. Check your allocation for $PUMP. 💥 CA: pumpCmXqMfrsAkQ5r49WcJnRayYRqmX…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-24T21:38:20Z"
+        }
+      ]
+    },
+    {
+      "symbol": "ONLYPUMP",
+      "mint": "6h1bF7yqYSrFVGLgGCFkazEx6HwNKNE8zZc71jvTpump",
+      "mentions": 1,
+      "mentions_prev": 1,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-24T21:36:35Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/BullishCallsSol/status/2136214479318761806",
+          "author": "BullishCallsSol",
+          "text": "👀 $ONLYPUMP update: 2.0X Called around $188.6K Now around $377.2K CA: 6h1bF7yqYSrFVGLgGCFkazEx6HwNKNE8zZc71jvTpump #SOLANA #solanatrading #pumpfun #100x #gem https://t.co/hzaZeb2Flu",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-24T21:36:35Z"
+        }
+      ]
+    },
+    {
+      "symbol": "CATTO",
+      "mint": "ANJFywBY2Vp29mGQfVcAPiBAozsmsWqaotLJu28Zpump",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-24T21:41:16Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/TheCattoCoin/status/2136215657268097264",
+          "author": "TheCattoCoin",
+          "text": "🎄 𝐌𝐞𝐫𝐫𝐲 𝐂𝐡𝐫𝐢𝐬𝐭𝐦𝐚𝐬 𝐄𝐯𝐞 𝐟𝐫𝐨𝐦 $𝐂𝐀𝐓𝐓𝐎! 🐱✨ Every cat is eyeing the tree, every paw is on the chart, and the purring doesn't take a holiday. 🐾🎅 Wishing the whole $CATTO crew a cozy night, bright lights, an…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-24T21:41:16Z"
+        }
+      ]
+    },
+    {
+      "symbol": "NETCHY",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-24T21:41:04Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/_hillscaller/status/2136215609603928258",
+          "author": "_hillscaller",
+          "text": "12x profit on $NETCHY 2dSSA3yXmQ2s6nWCMGVa9X2PPrbsWonLkB7MiqxFrLBv Entry still ongoing 🖨️🖨️🖨️ #solana #memecoin #memecoin1000x #fomo https://t.co/1riM8Nmr5j https://t.co/V9Vo85TRYJ",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-24T21:41:04Z"
+        }
+      ]
+    },
+    {
+      "symbol": "JENNA",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 1,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-24T21:38:28Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/popmemecoin/status/2136214953191481459",
+          "author": "popmemecoin",
+          "text": "🚨 Trending DEX Twitter Alpha Alert! $JENNA (@2136208301167972412) is surging on Robinhood with strong social momentum! CA: 0x1ea6c02bDEc7c08658B9b5331cA11421341BD993 📈 24h Change: +2237.0% | Market C…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-24T21:38:28Z"
+        }
+      ]
+    },
+    {
+      "symbol": "RESIST",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 1,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-24T21:36:01Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/BillyOnChain1/status/2136214336120951117",
+          "author": "BillyOnChain1",
+          "text": "Still fading good alpha 3.9X on my Tg call on $RESIST Join our vip group to get early alpha calls on trending memecoin before they take off 2u6j2HGmT6GvkLYNXnahSakb224FPLjThZyQfXUbznfc DM https://t.c…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-24T21:36:01Z"
+        }
+      ]
+    },
+    {
+      "symbol": "OBI",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 1,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-24T21:36:00Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/HoodInsiderHB/status/2136214332102860947",
+          "author": "HoodInsiderHB",
+          "text": "Robinhood Chain Insider Daily Recap ■ Official News @RobinhoodCrypto reported $63B+ in perps volume through Lighter on Robinhood Chain since launch. Eligible trading in Robinhood Wallet can earn up t…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-24T21:36:00Z"
+        }
+      ]
+    },
+    {
+      "symbol": "CLANKER",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-24T21:41:02Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/AiSolanaKols/status/2136215598011142341",
+          "author": "AiSolanaKols",
+          "text": "🚨 PUMP AMM BREAKOUT 🚨 🔥 Token: Clanker ($CLANKER) 📍 Launch: Pump Fun → Pump AMM 📈 PERFORMANCE &amp; CAPACITY: • All-Time High MC: $27.8K • Total Liquidity: $8.65K • Current Holders: 56 🛡 SECURITY SNA…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-24T21:41:02Z"
+        }
+      ]
+    },
+    {
       "symbol": "CL",
       "mint": "BxmCZUKHmYPAmGRg4wMtD1eFKdb2eMaeqNavcrp9pump",
-      "mentions": 4,
-      "mentions_prev": 2,
-      "velocity": 2.0,
+      "mentions": 3,
+      "mentions_prev": 4,
+      "velocity": 0.75,
       "engagement": 0,
       "first_seen_at": "2026-12-24T21:33:27Z",
       "is_new": false,
@@ -37,251 +293,32 @@
           "created_at": "2026-12-24T21:35:29Z"
         }
       ]
-    },
-    {
-      "symbol": "LUCY",
-      "mint": "AK3SdAqWyR4wDm27rbarWzzP12ktpoDQcFc8nUswpump",
-      "mentions": 2,
-      "mentions_prev": 1,
-      "velocity": 2.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-24T21:35:22Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/BullishCallsSol/status/2136214745300521449",
-          "author": "BullishCallsSol",
-          "text": "⚡ SOLANA runner: $LUCY $10.4K → $62.4K Performance from call: 6.0X CA: AK3SdAqWyR4wDm27rbarWzzP12ktpoDQcFc8nUswpump #SOLANA #pumpfun #sol #cryptogems #trading https://t.co/O1Q0enxwxl",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-24T21:37:38Z"
-        },
-        {
-          "url": "https://x.com/AiSolanaKols/status/2136214174611153232",
-          "author": "AiSolanaKols",
-          "text": "🟢 PUMP MIGRATION SPOTTED $LUCY — Lucy 💧 Liq: $9.91K | 👥 Holders: 438 CTO: ❌ | DEX: ❌ | Burn: ✅ ⚠️ Top10: 32.3% | Rug: 0% CA: AK3SdAqWyR4wDm27rbarWzzP12ktpoDQcFc8nUswpump 🚀 Trade Token: https://t.co/h…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-24T21:35:22Z"
-        }
-      ]
-    },
-    {
-      "symbol": "RYOSHI",
-      "mint": "DKTPwb7sq8nWsNzet8MwBbqW8sbgTmbr7WwEsJF3pump",
-      "mentions": 2,
-      "mentions_prev": 0,
-      "velocity": 2.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-24T21:36:32Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/GGMCRYPTO/status/2136214636420796451",
-          "author": "GGMCRYPTO",
-          "text": "🚀 $RYOSHI: $2.5K ➜ $210K MC! 💰 Early positioning, smart entries, and another milestone for the TG fam! 🏆 Research. Timing. Execution. Stop chasing pumps. Join us for early opportunities! Follow + DM…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-24T21:37:12Z"
-        },
-        {
-          "url": "https://x.com/1000XEARLYGEMS/status/2136214465146241178",
-          "author": "1000XEARLYGEMS",
-          "text": "$RYOSHI 🚀 $2.5K ➜ $210K MC! 💰 Early entries, smart moves, and another milestone for the TG fam! 🏆 Stop chasing pumps. Stay ahead with research! Follow + DM to join! 🔥 CA: DKTPwb7sq8nWsNzet8MwBbqW8sbg…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-24T21:36:32Z"
-        }
-      ]
-    },
-    {
-      "symbol": "SEALX",
-      "mint": null,
-      "mentions": 2,
-      "mentions_prev": 2,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-24T21:34:23Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/majorrngm/status/2136214008977821708",
-          "author": "majorrngm",
-          "text": "Still fading good alpha 5.7X on my Tg call on $SEALX Join our vip group to get early alpha calls on trending memecoin before they take off 7yHvbLxa4NMpifPty4MKmJH78nkuTnKdUry9PfponvSu DM https://t.co…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-24T21:34:43Z"
-        },
-        {
-          "url": "https://x.com/BillyOnChain1/status/2136213926123565165",
-          "author": "BillyOnChain1",
-          "text": "Still fading good alpha 5.7X on my Tg call on $SEALX Join our vip group to get early alpha calls on trending memecoin before they take off 7yHvbLxa4NMpifPty4MKmJH78nkuTnKdUry9PfponvSu DM https://t.co…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-24T21:34:23Z"
-        }
-      ]
-    },
-    {
-      "symbol": "SOLC",
-      "mint": "9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-24T21:40:07Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/Sami_Web3X/status/2136215370403033210",
-          "author": "Sami_Web3X",
-          "text": "Check your estimated $SOLC allocation on pump fun! 💎 CA: 9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC #SOLC #PumpFun #Binance Review your $SOLC allocation: https://t.co/FAwX2RIBXq",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-24T21:40:07Z"
-        }
-      ]
-    },
-    {
-      "symbol": "PUMP",
-      "mint": "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-24T21:38:20Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/Sami_Web3X/status/2136214920400109860",
-          "author": "Sami_Web3X",
-          "text": "Take a look at your estimated $PUMP reward allocation 💥 Your estimated reward is based on eligible holdings and holding history. Check your allocation for $PUMP. 💥 CA: pumpCmXqMfrsAkQ5r49WcJnRayYRqmX…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-24T21:38:20Z"
-        }
-      ]
-    },
-    {
-      "symbol": "ONLYPUMP",
-      "mint": "6h1bF7yqYSrFVGLgGCFkazEx6HwNKNE8zZc71jvTpump",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-24T21:36:35Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/BullishCallsSol/status/2136214479318761806",
-          "author": "BullishCallsSol",
-          "text": "👀 $ONLYPUMP update: 2.0X Called around $188.6K Now around $377.2K CA: 6h1bF7yqYSrFVGLgGCFkazEx6HwNKNE8zZc71jvTpump #SOLANA #solanatrading #pumpfun #100x #gem https://t.co/hzaZeb2Flu",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-24T21:36:35Z"
-        }
-      ]
-    },
-    {
-      "symbol": "JENNA",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-24T21:38:28Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/popmemecoin/status/2136214953191481459",
-          "author": "popmemecoin",
-          "text": "🚨 Trending DEX Twitter Alpha Alert! $JENNA (@2136208301167972412) is surging on Robinhood with strong social momentum! CA: 0x1ea6c02bDEc7c08658B9b5331cA11421341BD993 📈 24h Change: +2237.0% | Market C…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-24T21:38:28Z"
-        }
-      ]
-    },
-    {
-      "symbol": "RESIST",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-24T21:36:01Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/BillyOnChain1/status/2136214336120951117",
-          "author": "BillyOnChain1",
-          "text": "Still fading good alpha 3.9X on my Tg call on $RESIST Join our vip group to get early alpha calls on trending memecoin before they take off 2u6j2HGmT6GvkLYNXnahSakb224FPLjThZyQfXUbznfc DM https://t.c…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-24T21:36:01Z"
-        }
-      ]
-    },
-    {
-      "symbol": "OBI",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-24T21:36:00Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/HoodInsiderHB/status/2136214332102860947",
-          "author": "HoodInsiderHB",
-          "text": "Robinhood Chain Insider Daily Recap ■ Official News @RobinhoodCrypto reported $63B+ in perps volume through Lighter on Robinhood Chain since launch. Eligible trading in Robinhood Wallet can earn up t…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-24T21:36:00Z"
-        }
-      ]
-    },
-    {
-      "symbol": "MLG",
-      "mint": "8PB5igBeY4Xz6nPTG2J2rs98EMt9hyXr71ntHoGTpump",
-      "mentions": 1,
-      "mentions_prev": 2,
-      "velocity": 0.5,
-      "engagement": 2,
-      "first_seen_at": "2026-12-24T21:32:19Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/pure24kman/status/2136214069719990401",
-          "author": "pure24kman",
-          "text": "Meet Little dog G ($MLG) 🐶 A small dog with big dreams. Community meme coin on Solana, launched on https://t.co/D1Gp1qlqkt. CA: 8PB5igBeY4Xz6nPTG2J2rs98EMt9hyXr71ntHoGTpump Come hang out and follow a…",
-          "likes": 2,
-          "reposts": 0,
-          "created_at": "2026-12-24T21:34:57Z"
-        }
-      ]
     }
   ],
   "topics": [
     {
       "phrase": "pumpfun",
-      "mentions": 6,
+      "mentions": 5,
       "sample_post_url": "https://x.com/Sami_Web3X/status/2136215370403033210"
     },
     {
-      "phrase": "Memecoin1000x",
-      "mentions": 4,
-      "sample_post_url": "https://x.com/callerfiona11/status/2136215017204646051"
-    },
-    {
-      "phrase": "Degen",
-      "mentions": 4,
-      "sample_post_url": "https://x.com/majorrngm/status/2136214512424607759"
+      "phrase": "memecoin1000x",
+      "mentions": 5,
+      "sample_post_url": "https://x.com/moonix000/status/2136215728420495446"
     },
     {
       "phrase": "fomo",
-      "mentions": 4,
+      "mentions": 3,
+      "sample_post_url": "https://x.com/_hillscaller/status/2136215609603928258"
+    },
+    {
+      "phrase": "bbvipks5",
+      "mentions": 2,
+      "sample_post_url": "https://x.com/GGMCRYPTO/status/2136214636420796451"
+    },
+    {
+      "phrase": "Degen",
+      "mentions": 2,
       "sample_post_url": "https://x.com/majorrngm/status/2136214512424607759"
     },
     {
@@ -320,18 +357,50 @@
       "sample_post_url": "https://x.com/BullishCallsSol/status/2136214479318761806"
     },
     {
-      "phrase": "bbvipks5",
+      "phrase": "CATTO",
       "mentions": 1,
-      "sample_post_url": "https://x.com/1000XEARLYGEMS/status/2136214465146241178"
+      "sample_post_url": "https://x.com/TheCattoCoin/status/2136215657268097264"
+    },
+    {
+      "phrase": "SolanaMemecoin",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/TheCattoCoin/status/2136215657268097264"
+    },
+    {
+      "phrase": "Robinhood",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/popmemecoin/status/2136214953191481459"
+    },
+    {
+      "phrase": "DexScreener",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/popmemecoin/status/2136214953191481459"
+    },
+    {
+      "phrase": "TwitterAlpha",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/popmemecoin/status/2136214953191481459"
+    },
+    {
+      "phrase": "InsidePredict",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/popmemecoin/status/2136214953191481459"
     }
   ],
   "new_launches": [
     {
-      "symbol": null,
-      "mint": "7WrA2qXv5p6WAT7JBWGm74UjGv7u3v41stJwP4KUpump",
-      "post_url": "https://x.com/soltagsfun/status/2136215337511026903",
-      "author": "soltagsfun",
-      "created_at": "2026-12-24T21:40:00Z"
+      "symbol": "SI",
+      "mint": "Fr6CqWt4HqAdCgEf3eR1Q7MAq3dzeua3Gr7PTCtppump",
+      "post_url": "https://x.com/moonix000/status/2136215728420495446",
+      "author": "moonix000",
+      "created_at": "2026-12-24T21:41:33Z"
+    },
+    {
+      "symbol": "CATTO",
+      "mint": "ANJFywBY2Vp29mGQfVcAPiBAozsmsWqaotLJu28Zpump",
+      "post_url": "https://x.com/TheCattoCoin/status/2136215657268097264",
+      "author": "TheCattoCoin",
+      "created_at": "2026-12-24T21:41:16Z"
     },
     {
       "symbol": "ONLYPUMP",
@@ -348,25 +417,18 @@
       "created_at": "2026-12-24T21:36:32Z"
     },
     {
+      "symbol": "CL",
+      "mint": "BxmCZUKHmYPAmGRg4wMtD1eFKdb2eMaeqNavcrp9pump",
+      "post_url": "https://x.com/callerfiona11/status/2136214202402382149",
+      "author": "callerfiona11",
+      "created_at": "2026-12-24T21:35:29Z"
+    },
+    {
       "symbol": "LUCY",
       "mint": "AK3SdAqWyR4wDm27rbarWzzP12ktpoDQcFc8nUswpump",
       "post_url": "https://x.com/AiSolanaKols/status/2136214174611153232",
       "author": "AiSolanaKols",
       "created_at": "2026-12-24T21:35:22Z"
-    },
-    {
-      "symbol": "MLG",
-      "mint": "8PB5igBeY4Xz6nPTG2J2rs98EMt9hyXr71ntHoGTpump",
-      "post_url": "https://x.com/pure24kman/status/2136214069719990401",
-      "author": "pure24kman",
-      "created_at": "2026-12-24T21:34:57Z"
-    },
-    {
-      "symbol": "CL",
-      "mint": "BxmCZUKHmYPAmGRg4wMtD1eFKdb2eMaeqNavcrp9pump",
-      "post_url": "https://x.com/callerfiona11/status/2136214018427863273",
-      "author": "callerfiona11",
-      "created_at": "2026-12-24T21:34:45Z"
     }
   ]
 }
