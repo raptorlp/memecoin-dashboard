@@ -1,7 +1,27 @@
 {
-  "updated_at": "2026-12-24T04:24:51Z",
+  "updated_at": "2026-12-24T04:27:32Z",
   "window_minutes": 5,
   "tickers": [
+    {
+      "symbol": "GIB",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 2,
+      "first_seen_at": "2026-12-24T04:23:16Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/cooldevisback/status/2135954437784952905",
+          "author": "cooldevisback",
+          "text": "The spirit of Christmas is the shared sense of generosity, warmth, forgiveness, and community that tends to surface around the holidays so I'm going live and donating to Solana native users for chris…",
+          "likes": 2,
+          "reposts": 0,
+          "created_at": "2026-12-24T04:23:16Z"
+        }
+      ]
+    },
     {
       "symbol": "KOLMAS",
       "mint": "3hZDcUFZLUUj6wyUmharAmySu5X7NhhXdddbCXvdpump",
@@ -23,22 +43,62 @@
       ]
     },
     {
-      "symbol": "ELONIUS",
-      "mint": "BEALaZLetsf2z2ug4vg3D11udy8ey8PPrRMP2taepump",
+      "symbol": "XWORLD",
+      "mint": "EjTveWH51X7u7BzLSxM3jBRFrab2qbj5YRhUcntgpump",
       "mentions": 1,
-      "mentions_prev": 1,
+      "mentions_prev": 0,
       "velocity": 1.0,
-      "engagement": 1,
-      "first_seen_at": "2026-12-24T04:18:39Z",
-      "is_new": false,
+      "engagement": 0,
+      "first_seen_at": "2026-12-24T04:26:51Z",
+      "is_new": true,
       "sample_posts": [
         {
-          "url": "https://x.com/whale_pump_ups/status/2135953273852964900",
-          "author": "whale_pump_ups",
-          "text": "$ELONIUS just started making serious waves. My alpha only cares about profit. $90K MC → $265K MC That’s crazy speed 2.9x RIO. Let’s go. #elonius #crypto #memecoin #solana #viral BEALaZLetsf2z2ug4vg3D…",
-          "likes": 1,
+          "url": "https://x.com/fsa2z/status/2135955339715678288",
+          "author": "fsa2z",
+          "text": "$XWORLD | MC: $35.8K EjTveWH51X7u7BzLSxM3jBRFrab2qbj5YRhUcntgpump XWORLD is a website that turns the X profile pictures of people who comment into 3D characters in a shared virtual world. It says it…",
+          "likes": 0,
           "reposts": 0,
-          "created_at": "2026-12-24T04:18:39Z"
+          "created_at": "2026-12-24T04:26:51Z"
+        }
+      ]
+    },
+    {
+      "symbol": "FDCM",
+      "mint": "F8sfgTneL3vi9TDKaUqbZNCd16pRSs7LAnrGVJZ3Gb24",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-24T04:27:17Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/SOLANACHAD0009/status/2135955445953012037",
+          "author": "SOLANACHAD0009",
+          "text": "Amazing 2x Profit up on my call on $FDCM Ca..... F8sfgTneL3vi9TDKaUqbZNCd16pRSs7LAnrGVJZ3Gb24 #memecoin #solana #Degen https://t.co/TltQkzPRMP https://t.co/wgqMCfV3MR",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-24T04:27:17Z"
+        }
+      ]
+    },
+    {
+      "symbol": "NOVA",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-24T04:25:24Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/NovaToken0/status/2135954973129158882",
+          "author": "NovaToken0",
+          "text": "🚨 CALLING ALL MEMECOIN DEGENS 🚨 Who's joining the $NOVA crew? 👀 Looking for meme lovers, diamond hands, and cosmic believers! 🛸 Drop a 🚀 if you're in! #NOVA #Solana #Memecoin #Crypto #SOL #MemeSeason…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-24T04:25:24Z"
         }
       ]
     },
@@ -46,11 +106,11 @@
       "symbol": "QBTC",
       "mint": null,
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-24T04:24:25Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/COSBYOFCRYPTO/status/2135954726273306884",
@@ -66,11 +126,11 @@
       "symbol": "OLLIE",
       "mint": "2FJMuXQnmRZYmQeEc11n63wEqYozPRMMmLPdPAtqpump",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-24T04:23:58Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/1000XEARLYGEMS/status/2135954614675521611",
@@ -83,34 +143,14 @@
       ]
     },
     {
-      "symbol": "XMAS",
-      "mint": "8bKtTZQ7pMfT86u74wHhVVVhmGqrGxTB26oV8nFDpump",
+      "symbol": "AS30",
+      "mint": "4nTtYxyz8fYbnereDe4zWwABo62B3QkAR9ZDd4T6xwsY",
       "mentions": 1,
       "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
-      "first_seen_at": "2026-12-24T04:18:37Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/1000XEARLYGEMS/status/2135953265976115390",
-          "author": "1000XEARLYGEMS",
-          "text": "$XMAS Another low-cap runner delivered! $2.2K ➜ $224K MC! 🚀📈 Early positioning pays. Private TG ahead once again! 🔥 Follow + DM for exclusive TG &amp; Discord access. CA: 8bKtTZQ7pMfT86u74wHhVVVhmGqr…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-24T04:18:37Z"
-        }
-      ]
-    },
-    {
-      "symbol": "AS30",
-      "mint": "4nTtYxyz8fYbnereDe4zWwABo62B3QkAR9ZDd4T6xwsY",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
       "first_seen_at": "2026-12-24T04:23:04Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/GemChaserSOL/status/2135954388170723395",
@@ -121,63 +161,43 @@
           "created_at": "2026-12-24T04:23:04Z"
         }
       ]
-    },
-    {
-      "symbol": "NND",
-      "mint": "49RRVitdkM6xKBfVPbkUj7mKSHQUAowMjF7QRvGFY1nY",
-      "mentions": 1,
-      "mentions_prev": 1,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-24T04:18:20Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/VolumeOnMEMES/status/2135953196245827899",
-          "author": "VolumeOnMEMES",
-          "text": "📊 PUMP MIGRATION INTEL | $NND NeonDog CA: 49RRVitdkM6xKBfVPbkUj7mKSHQUAowMjF7QRvGFY1nY 🚀 Launch: pump_mayhem → Pump AMM CTO: ❌ | DEX Updated: ❌ 💧 Liq: $3.10 | Holders: 27 Migration MC: 410.84 SOL 🛡 S…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-24T04:18:20Z"
-        }
-      ]
-    },
-    {
-      "symbol": "SHAKEOUT",
-      "mint": "3eYiarFFaGEWcScatcGeaMvnmB72Ap6mTaQCZLfjpump",
-      "mentions": 1,
-      "mentions_prev": 4,
-      "velocity": 0.25,
-      "engagement": 1,
-      "first_seen_at": "2026-12-24T04:13:34Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/Alphamegaups/status/2135953089806872618",
-          "author": "Alphamegaups",
-          "text": "Early conviction pays. $SHAKEOUT In: $10K Top: $58K Gain: 5.8x The chart doesn't lie—insiders were early. Get the next radar call in the TG. 3eYiarFFaGEWcScatcGeaMvnmB72Ap6mTaQCZLfjpump #Memecoin #So…",
-          "likes": 1,
-          "reposts": 0,
-          "created_at": "2026-12-24T04:17:55Z"
-        }
-      ]
     }
   ],
   "topics": [
     {
-      "phrase": "bbvipks5",
-      "mentions": 2,
-      "sample_post_url": "https://x.com/1000XEARLYGEMS/status/2135954614675521611"
+      "phrase": "pumpfun",
+      "mentions": 5,
+      "sample_post_url": "https://x.com/fsa2z/status/2135955339715678288"
     },
     {
       "phrase": "LowCaps",
       "mentions": 2,
-      "sample_post_url": "https://x.com/Alphamegaups/status/2135954387235418294"
+      "sample_post_url": "https://x.com/Alphamegaups/status/2135955301387886823"
     },
     {
-      "phrase": "pumpfun",
-      "mentions": 2,
-      "sample_post_url": "https://x.com/Alphamegaups/status/2135954387235418294"
+      "phrase": "Degen",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/SOLANACHAD0009/status/2135955445953012037"
+    },
+    {
+      "phrase": "solana memecoin",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/divinesfomo/status/2135955194206736470"
+    },
+    {
+      "phrase": "NOVA",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/NovaToken0/status/2135954973129158882"
+    },
+    {
+      "phrase": "MemeSeason",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/NovaToken0/status/2135954973129158882"
+    },
+    {
+      "phrase": "CryptoCommunity",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/NovaToken0/status/2135954973129158882"
     },
     {
       "phrase": "Altcoins",
@@ -195,17 +215,26 @@
       "sample_post_url": "https://x.com/COSBYOFCRYPTO/status/2135954726273306884"
     },
     {
-      "phrase": "elonius",
+      "phrase": "bbvipks5",
       "mentions": 1,
-      "sample_post_url": "https://x.com/whale_pump_ups/status/2135953273852964900"
-    },
-    {
-      "phrase": "viral",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/whale_pump_ups/status/2135953273852964900"
+      "sample_post_url": "https://x.com/1000XEARLYGEMS/status/2135954614675521611"
     }
   ],
   "new_launches": [
+    {
+      "symbol": "XWORLD",
+      "mint": "EjTveWH51X7u7BzLSxM3jBRFrab2qbj5YRhUcntgpump",
+      "post_url": "https://x.com/fsa2z/status/2135955339715678288",
+      "author": "fsa2z",
+      "created_at": "2026-12-24T04:26:51Z"
+    },
+    {
+      "symbol": null,
+      "mint": "6dC6bNpqqxgsdNPofHme2cCdfAsyu2P95x3pdHtApump",
+      "post_url": "https://x.com/Alphamegaups/status/2135955301387886823",
+      "author": "Alphamegaups",
+      "created_at": "2026-12-24T04:26:42Z"
+    },
     {
       "symbol": "OLLIE",
       "mint": "2FJMuXQnmRZYmQeEc11n63wEqYozPRMMmLPdPAtqpump",
@@ -219,27 +248,6 @@
       "post_url": "https://x.com/Alphamegaups/status/2135954387235418294",
       "author": "Alphamegaups",
       "created_at": "2026-12-24T04:23:04Z"
-    },
-    {
-      "symbol": "ELONIUS",
-      "mint": "BEALaZLetsf2z2ug4vg3D11udy8ey8PPrRMP2taepump",
-      "post_url": "https://x.com/whale_pump_ups/status/2135953273852964900",
-      "author": "whale_pump_ups",
-      "created_at": "2026-12-24T04:18:39Z"
-    },
-    {
-      "symbol": "XMAS",
-      "mint": "8bKtTZQ7pMfT86u74wHhVVVhmGqrGxTB26oV8nFDpump",
-      "post_url": "https://x.com/1000XEARLYGEMS/status/2135953265976115390",
-      "author": "1000XEARLYGEMS",
-      "created_at": "2026-12-24T04:18:37Z"
-    },
-    {
-      "symbol": "SHAKEOUT",
-      "mint": "3eYiarFFaGEWcScatcGeaMvnmB72Ap6mTaQCZLfjpump",
-      "post_url": "https://x.com/Alphamegaups/status/2135953089806872618",
-      "author": "Alphamegaups",
-      "created_at": "2026-12-24T04:17:55Z"
     }
   ]
 }
