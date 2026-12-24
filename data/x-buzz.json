@@ -1,17 +1,537 @@
 {
-  "updated_at": "2026-12-24T19:16:29Z",
+  "updated_at": "2026-12-24T19:17:58Z",
   "window_minutes": 5,
   "tickers": [
     {
-      "symbol": "CI",
-      "mint": "Fv2UZHRtb8wR8BSe6ntvjDbpD5D4MFestB53s5Repump",
-      "mentions": 3,
+      "symbol": "USELESS",
+      "mint": "3BQRNyvLKnKZc8xQAahnLUr8eJLc3Bbnb9dLVjaLaA7r",
+      "mentions": 2,
+      "mentions_prev": 1,
+      "velocity": 2.0,
+      "engagement": 68,
+      "first_seen_at": "2026-12-24T19:03:53Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2136178181119877452",
+          "author": "Theblackbullxxx",
+          "text": "QSOLC II on Solana — ~10K mcap, live on PumpSwap right now. CA: 3BQRNyvLKnKZc8xQAahnLUr8eJLc3Bbnb9dLVjaLaA7r 🚀 The original QSOLC pushed to 3M mcap before pulling back. If you missed the first wave,…",
+          "likes": 17,
+          "reposts": 18,
+          "created_at": "2026-12-24T19:12:21Z"
+        },
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2136178438188757035",
+          "author": "Theblackbullxxx",
+          "text": "@speedyswimmerr shilled $USELESS it did 10x, $GIGA it did 66x, $Qavvi it did 23x, $ETCHY it did 101x . Now he is at it again? THE PLAY: • Token: $QSOLC • Chain: Solana ($SOL) ⚡ • Status: LIVE on Pump…",
+          "likes": 16,
+          "reposts": 17,
+          "created_at": "2026-12-24T19:13:22Z"
+        }
+      ]
+    },
+    {
+      "symbol": "ETCHY",
+      "mint": "3BQRNyvLKnKZc8xQAahnLUr8eJLc3Bbnb9dLVjaLaA7r",
+      "mentions": 2,
+      "mentions_prev": 1,
+      "velocity": 2.0,
+      "engagement": 68,
+      "first_seen_at": "2026-12-24T19:03:53Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2136178181119877452",
+          "author": "Theblackbullxxx",
+          "text": "QSOLC II on Solana — ~10K mcap, live on PumpSwap right now. CA: 3BQRNyvLKnKZc8xQAahnLUr8eJLc3Bbnb9dLVjaLaA7r 🚀 The original QSOLC pushed to 3M mcap before pulling back. If you missed the first wave,…",
+          "likes": 17,
+          "reposts": 18,
+          "created_at": "2026-12-24T19:12:21Z"
+        },
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2136178438188757035",
+          "author": "Theblackbullxxx",
+          "text": "@speedyswimmerr shilled $USELESS it did 10x, $GIGA it did 66x, $Qavvi it did 23x, $ETCHY it did 101x . Now he is at it again? THE PLAY: • Token: $QSOLC • Chain: Solana ($SOL) ⚡ • Status: LIVE on Pump…",
+          "likes": 16,
+          "reposts": 17,
+          "created_at": "2026-12-24T19:13:22Z"
+        }
+      ]
+    },
+    {
+      "symbol": "SOLC",
+      "mint": "3BQRNyvLKnKZc8xQAahnLUr8eJLc3Bbnb9dLVjaLaA7r",
+      "mentions": 2,
       "mentions_prev": 0,
-      "velocity": 3.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-24T19:11:13Z",
+      "velocity": 2.0,
+      "engagement": 68,
+      "first_seen_at": "2026-12-24T19:12:21Z",
       "is_new": true,
       "sample_posts": [
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2136178181119877452",
+          "author": "Theblackbullxxx",
+          "text": "QSOLC II on Solana — ~10K mcap, live on PumpSwap right now. CA: 3BQRNyvLKnKZc8xQAahnLUr8eJLc3Bbnb9dLVjaLaA7r 🚀 The original QSOLC pushed to 3M mcap before pulling back. If you missed the first wave,…",
+          "likes": 17,
+          "reposts": 18,
+          "created_at": "2026-12-24T19:12:21Z"
+        },
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2136178438188757035",
+          "author": "Theblackbullxxx",
+          "text": "@speedyswimmerr shilled $USELESS it did 10x, $GIGA it did 66x, $Qavvi it did 23x, $ETCHY it did 101x . Now he is at it again? THE PLAY: • Token: $QSOLC • Chain: Solana ($SOL) ⚡ • Status: LIVE on Pump…",
+          "likes": 16,
+          "reposts": 17,
+          "created_at": "2026-12-24T19:13:22Z"
+        }
+      ]
+    },
+    {
+      "symbol": "SKYNET",
+      "mint": "3BQRNyvLKnKZc8xQAahnLUr8eJLc3Bbnb9dLVjaLaA7r",
+      "mentions": 2,
+      "mentions_prev": 0,
+      "velocity": 2.0,
+      "engagement": 68,
+      "first_seen_at": "2026-12-24T19:12:21Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2136178181119877452",
+          "author": "Theblackbullxxx",
+          "text": "QSOLC II on Solana — ~10K mcap, live on PumpSwap right now. CA: 3BQRNyvLKnKZc8xQAahnLUr8eJLc3Bbnb9dLVjaLaA7r 🚀 The original QSOLC pushed to 3M mcap before pulling back. If you missed the first wave,…",
+          "likes": 17,
+          "reposts": 18,
+          "created_at": "2026-12-24T19:12:21Z"
+        },
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2136178438188757035",
+          "author": "Theblackbullxxx",
+          "text": "@speedyswimmerr shilled $USELESS it did 10x, $GIGA it did 66x, $Qavvi it did 23x, $ETCHY it did 101x . Now he is at it again? THE PLAY: • Token: $QSOLC • Chain: Solana ($SOL) ⚡ • Status: LIVE on Pump…",
+          "likes": 16,
+          "reposts": 17,
+          "created_at": "2026-12-24T19:13:22Z"
+        }
+      ]
+    },
+    {
+      "symbol": "STONK",
+      "mint": "3BQRNyvLKnKZc8xQAahnLUr8eJLc3Bbnb9dLVjaLaA7r",
+      "mentions": 2,
+      "mentions_prev": 0,
+      "velocity": 2.0,
+      "engagement": 68,
+      "first_seen_at": "2026-12-24T19:12:21Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2136178181119877452",
+          "author": "Theblackbullxxx",
+          "text": "QSOLC II on Solana — ~10K mcap, live on PumpSwap right now. CA: 3BQRNyvLKnKZc8xQAahnLUr8eJLc3Bbnb9dLVjaLaA7r 🚀 The original QSOLC pushed to 3M mcap before pulling back. If you missed the first wave,…",
+          "likes": 17,
+          "reposts": 18,
+          "created_at": "2026-12-24T19:12:21Z"
+        },
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2136178438188757035",
+          "author": "Theblackbullxxx",
+          "text": "@speedyswimmerr shilled $USELESS it did 10x, $GIGA it did 66x, $Qavvi it did 23x, $ETCHY it did 101x . Now he is at it again? THE PLAY: • Token: $QSOLC • Chain: Solana ($SOL) ⚡ • Status: LIVE on Pump…",
+          "likes": 16,
+          "reposts": 17,
+          "created_at": "2026-12-24T19:13:22Z"
+        }
+      ]
+    },
+    {
+      "symbol": "AI",
+      "mint": "3BQRNyvLKnKZc8xQAahnLUr8eJLc3Bbnb9dLVjaLaA7r",
+      "mentions": 2,
+      "mentions_prev": 0,
+      "velocity": 2.0,
+      "engagement": 68,
+      "first_seen_at": "2026-12-24T19:12:21Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2136178181119877452",
+          "author": "Theblackbullxxx",
+          "text": "QSOLC II on Solana — ~10K mcap, live on PumpSwap right now. CA: 3BQRNyvLKnKZc8xQAahnLUr8eJLc3Bbnb9dLVjaLaA7r 🚀 The original QSOLC pushed to 3M mcap before pulling back. If you missed the first wave,…",
+          "likes": 17,
+          "reposts": 18,
+          "created_at": "2026-12-24T19:12:21Z"
+        },
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2136178438188757035",
+          "author": "Theblackbullxxx",
+          "text": "@speedyswimmerr shilled $USELESS it did 10x, $GIGA it did 66x, $Qavvi it did 23x, $ETCHY it did 101x . Now he is at it again? THE PLAY: • Token: $QSOLC • Chain: Solana ($SOL) ⚡ • Status: LIVE on Pump…",
+          "likes": 16,
+          "reposts": 17,
+          "created_at": "2026-12-24T19:13:22Z"
+        }
+      ]
+    },
+    {
+      "symbol": "CLAUDIA",
+      "mint": "3BQRNyvLKnKZc8xQAahnLUr8eJLc3Bbnb9dLVjaLaA7r",
+      "mentions": 2,
+      "mentions_prev": 0,
+      "velocity": 2.0,
+      "engagement": 68,
+      "first_seen_at": "2026-12-24T19:12:21Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2136178181119877452",
+          "author": "Theblackbullxxx",
+          "text": "QSOLC II on Solana — ~10K mcap, live on PumpSwap right now. CA: 3BQRNyvLKnKZc8xQAahnLUr8eJLc3Bbnb9dLVjaLaA7r 🚀 The original QSOLC pushed to 3M mcap before pulling back. If you missed the first wave,…",
+          "likes": 17,
+          "reposts": 18,
+          "created_at": "2026-12-24T19:12:21Z"
+        },
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2136178438188757035",
+          "author": "Theblackbullxxx",
+          "text": "@speedyswimmerr shilled $USELESS it did 10x, $GIGA it did 66x, $Qavvi it did 23x, $ETCHY it did 101x . Now he is at it again? THE PLAY: • Token: $QSOLC • Chain: Solana ($SOL) ⚡ • Status: LIVE on Pump…",
+          "likes": 16,
+          "reposts": 17,
+          "created_at": "2026-12-24T19:13:22Z"
+        }
+      ]
+    },
+    {
+      "symbol": "CASHCAT",
+      "mint": "3BQRNyvLKnKZc8xQAahnLUr8eJLc3Bbnb9dLVjaLaA7r",
+      "mentions": 2,
+      "mentions_prev": 0,
+      "velocity": 2.0,
+      "engagement": 68,
+      "first_seen_at": "2026-12-24T19:12:21Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2136178181119877452",
+          "author": "Theblackbullxxx",
+          "text": "QSOLC II on Solana — ~10K mcap, live on PumpSwap right now. CA: 3BQRNyvLKnKZc8xQAahnLUr8eJLc3Bbnb9dLVjaLaA7r 🚀 The original QSOLC pushed to 3M mcap before pulling back. If you missed the first wave,…",
+          "likes": 17,
+          "reposts": 18,
+          "created_at": "2026-12-24T19:12:21Z"
+        },
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2136178438188757035",
+          "author": "Theblackbullxxx",
+          "text": "@speedyswimmerr shilled $USELESS it did 10x, $GIGA it did 66x, $Qavvi it did 23x, $ETCHY it did 101x . Now he is at it again? THE PLAY: • Token: $QSOLC • Chain: Solana ($SOL) ⚡ • Status: LIVE on Pump…",
+          "likes": 16,
+          "reposts": 17,
+          "created_at": "2026-12-24T19:13:22Z"
+        }
+      ]
+    },
+    {
+      "symbol": "TWO",
+      "mint": "3BQRNyvLKnKZc8xQAahnLUr8eJLc3Bbnb9dLVjaLaA7r",
+      "mentions": 2,
+      "mentions_prev": 0,
+      "velocity": 2.0,
+      "engagement": 68,
+      "first_seen_at": "2026-12-24T19:12:21Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2136178181119877452",
+          "author": "Theblackbullxxx",
+          "text": "QSOLC II on Solana — ~10K mcap, live on PumpSwap right now. CA: 3BQRNyvLKnKZc8xQAahnLUr8eJLc3Bbnb9dLVjaLaA7r 🚀 The original QSOLC pushed to 3M mcap before pulling back. If you missed the first wave,…",
+          "likes": 17,
+          "reposts": 18,
+          "created_at": "2026-12-24T19:12:21Z"
+        },
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2136178438188757035",
+          "author": "Theblackbullxxx",
+          "text": "@speedyswimmerr shilled $USELESS it did 10x, $GIGA it did 66x, $Qavvi it did 23x, $ETCHY it did 101x . Now he is at it again? THE PLAY: • Token: $QSOLC • Chain: Solana ($SOL) ⚡ • Status: LIVE on Pump…",
+          "likes": 16,
+          "reposts": 17,
+          "created_at": "2026-12-24T19:13:22Z"
+        }
+      ]
+    },
+    {
+      "symbol": "CARDS",
+      "mint": "3BQRNyvLKnKZc8xQAahnLUr8eJLc3Bbnb9dLVjaLaA7r",
+      "mentions": 2,
+      "mentions_prev": 0,
+      "velocity": 2.0,
+      "engagement": 68,
+      "first_seen_at": "2026-12-24T19:12:21Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2136178181119877452",
+          "author": "Theblackbullxxx",
+          "text": "QSOLC II on Solana — ~10K mcap, live on PumpSwap right now. CA: 3BQRNyvLKnKZc8xQAahnLUr8eJLc3Bbnb9dLVjaLaA7r 🚀 The original QSOLC pushed to 3M mcap before pulling back. If you missed the first wave,…",
+          "likes": 17,
+          "reposts": 18,
+          "created_at": "2026-12-24T19:12:21Z"
+        },
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2136178438188757035",
+          "author": "Theblackbullxxx",
+          "text": "@speedyswimmerr shilled $USELESS it did 10x, $GIGA it did 66x, $Qavvi it did 23x, $ETCHY it did 101x . Now he is at it again? THE PLAY: • Token: $QSOLC • Chain: Solana ($SOL) ⚡ • Status: LIVE on Pump…",
+          "likes": 16,
+          "reposts": 17,
+          "created_at": "2026-12-24T19:13:22Z"
+        }
+      ]
+    },
+    {
+      "symbol": "AGENC",
+      "mint": "3BQRNyvLKnKZc8xQAahnLUr8eJLc3Bbnb9dLVjaLaA7r",
+      "mentions": 2,
+      "mentions_prev": 0,
+      "velocity": 2.0,
+      "engagement": 68,
+      "first_seen_at": "2026-12-24T19:12:21Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2136178181119877452",
+          "author": "Theblackbullxxx",
+          "text": "QSOLC II on Solana — ~10K mcap, live on PumpSwap right now. CA: 3BQRNyvLKnKZc8xQAahnLUr8eJLc3Bbnb9dLVjaLaA7r 🚀 The original QSOLC pushed to 3M mcap before pulling back. If you missed the first wave,…",
+          "likes": 17,
+          "reposts": 18,
+          "created_at": "2026-12-24T19:12:21Z"
+        },
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2136178438188757035",
+          "author": "Theblackbullxxx",
+          "text": "@speedyswimmerr shilled $USELESS it did 10x, $GIGA it did 66x, $Qavvi it did 23x, $ETCHY it did 101x . Now he is at it again? THE PLAY: • Token: $QSOLC • Chain: Solana ($SOL) ⚡ • Status: LIVE on Pump…",
+          "likes": 16,
+          "reposts": 17,
+          "created_at": "2026-12-24T19:13:22Z"
+        }
+      ]
+    },
+    {
+      "symbol": "MIHAO",
+      "mint": "3BQRNyvLKnKZc8xQAahnLUr8eJLc3Bbnb9dLVjaLaA7r",
+      "mentions": 2,
+      "mentions_prev": 0,
+      "velocity": 2.0,
+      "engagement": 68,
+      "first_seen_at": "2026-12-24T19:12:21Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2136178181119877452",
+          "author": "Theblackbullxxx",
+          "text": "QSOLC II on Solana — ~10K mcap, live on PumpSwap right now. CA: 3BQRNyvLKnKZc8xQAahnLUr8eJLc3Bbnb9dLVjaLaA7r 🚀 The original QSOLC pushed to 3M mcap before pulling back. If you missed the first wave,…",
+          "likes": 17,
+          "reposts": 18,
+          "created_at": "2026-12-24T19:12:21Z"
+        },
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2136178438188757035",
+          "author": "Theblackbullxxx",
+          "text": "@speedyswimmerr shilled $USELESS it did 10x, $GIGA it did 66x, $Qavvi it did 23x, $ETCHY it did 101x . Now he is at it again? THE PLAY: • Token: $QSOLC • Chain: Solana ($SOL) ⚡ • Status: LIVE on Pump…",
+          "likes": 16,
+          "reposts": 17,
+          "created_at": "2026-12-24T19:13:22Z"
+        }
+      ]
+    },
+    {
+      "symbol": "MASK",
+      "mint": "3BQRNyvLKnKZc8xQAahnLUr8eJLc3Bbnb9dLVjaLaA7r",
+      "mentions": 2,
+      "mentions_prev": 0,
+      "velocity": 2.0,
+      "engagement": 68,
+      "first_seen_at": "2026-12-24T19:12:21Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2136178181119877452",
+          "author": "Theblackbullxxx",
+          "text": "QSOLC II on Solana — ~10K mcap, live on PumpSwap right now. CA: 3BQRNyvLKnKZc8xQAahnLUr8eJLc3Bbnb9dLVjaLaA7r 🚀 The original QSOLC pushed to 3M mcap before pulling back. If you missed the first wave,…",
+          "likes": 17,
+          "reposts": 18,
+          "created_at": "2026-12-24T19:12:21Z"
+        },
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2136178438188757035",
+          "author": "Theblackbullxxx",
+          "text": "@speedyswimmerr shilled $USELESS it did 10x, $GIGA it did 66x, $Qavvi it did 23x, $ETCHY it did 101x . Now he is at it again? THE PLAY: • Token: $QSOLC • Chain: Solana ($SOL) ⚡ • Status: LIVE on Pump…",
+          "likes": 16,
+          "reposts": 17,
+          "created_at": "2026-12-24T19:13:22Z"
+        }
+      ]
+    },
+    {
+      "symbol": "NEET",
+      "mint": "3BQRNyvLKnKZc8xQAahnLUr8eJLc3Bbnb9dLVjaLaA7r",
+      "mentions": 2,
+      "mentions_prev": 0,
+      "velocity": 2.0,
+      "engagement": 68,
+      "first_seen_at": "2026-12-24T19:12:21Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2136178181119877452",
+          "author": "Theblackbullxxx",
+          "text": "QSOLC II on Solana — ~10K mcap, live on PumpSwap right now. CA: 3BQRNyvLKnKZc8xQAahnLUr8eJLc3Bbnb9dLVjaLaA7r 🚀 The original QSOLC pushed to 3M mcap before pulling back. If you missed the first wave,…",
+          "likes": 17,
+          "reposts": 18,
+          "created_at": "2026-12-24T19:12:21Z"
+        },
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2136178438188757035",
+          "author": "Theblackbullxxx",
+          "text": "@speedyswimmerr shilled $USELESS it did 10x, $GIGA it did 66x, $Qavvi it did 23x, $ETCHY it did 101x . Now he is at it again? THE PLAY: • Token: $QSOLC • Chain: Solana ($SOL) ⚡ • Status: LIVE on Pump…",
+          "likes": 16,
+          "reposts": 17,
+          "created_at": "2026-12-24T19:13:22Z"
+        }
+      ]
+    },
+    {
+      "symbol": "GTR",
+      "mint": "3BQRNyvLKnKZc8xQAahnLUr8eJLc3Bbnb9dLVjaLaA7r",
+      "mentions": 2,
+      "mentions_prev": 0,
+      "velocity": 2.0,
+      "engagement": 68,
+      "first_seen_at": "2026-12-24T19:12:21Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2136178181119877452",
+          "author": "Theblackbullxxx",
+          "text": "QSOLC II on Solana — ~10K mcap, live on PumpSwap right now. CA: 3BQRNyvLKnKZc8xQAahnLUr8eJLc3Bbnb9dLVjaLaA7r 🚀 The original QSOLC pushed to 3M mcap before pulling back. If you missed the first wave,…",
+          "likes": 17,
+          "reposts": 18,
+          "created_at": "2026-12-24T19:12:21Z"
+        },
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2136178438188757035",
+          "author": "Theblackbullxxx",
+          "text": "@speedyswimmerr shilled $USELESS it did 10x, $GIGA it did 66x, $Qavvi it did 23x, $ETCHY it did 101x . Now he is at it again? THE PLAY: • Token: $QSOLC • Chain: Solana ($SOL) ⚡ • Status: LIVE on Pump…",
+          "likes": 16,
+          "reposts": 17,
+          "created_at": "2026-12-24T19:13:22Z"
+        }
+      ]
+    },
+    {
+      "symbol": "RINGS",
+      "mint": "3BQRNyvLKnKZc8xQAahnLUr8eJLc3Bbnb9dLVjaLaA7r",
+      "mentions": 2,
+      "mentions_prev": 0,
+      "velocity": 2.0,
+      "engagement": 68,
+      "first_seen_at": "2026-12-24T19:12:21Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2136178181119877452",
+          "author": "Theblackbullxxx",
+          "text": "QSOLC II on Solana — ~10K mcap, live on PumpSwap right now. CA: 3BQRNyvLKnKZc8xQAahnLUr8eJLc3Bbnb9dLVjaLaA7r 🚀 The original QSOLC pushed to 3M mcap before pulling back. If you missed the first wave,…",
+          "likes": 17,
+          "reposts": 18,
+          "created_at": "2026-12-24T19:12:21Z"
+        },
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2136178438188757035",
+          "author": "Theblackbullxxx",
+          "text": "@speedyswimmerr shilled $USELESS it did 10x, $GIGA it did 66x, $Qavvi it did 23x, $ETCHY it did 101x . Now he is at it again? THE PLAY: • Token: $QSOLC • Chain: Solana ($SOL) ⚡ • Status: LIVE on Pump…",
+          "likes": 16,
+          "reposts": 17,
+          "created_at": "2026-12-24T19:13:22Z"
+        }
+      ]
+    },
+    {
+      "symbol": "PNUT",
+      "mint": "3BQRNyvLKnKZc8xQAahnLUr8eJLc3Bbnb9dLVjaLaA7r",
+      "mentions": 2,
+      "mentions_prev": 0,
+      "velocity": 2.0,
+      "engagement": 68,
+      "first_seen_at": "2026-12-24T19:12:21Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2136178181119877452",
+          "author": "Theblackbullxxx",
+          "text": "QSOLC II on Solana — ~10K mcap, live on PumpSwap right now. CA: 3BQRNyvLKnKZc8xQAahnLUr8eJLc3Bbnb9dLVjaLaA7r 🚀 The original QSOLC pushed to 3M mcap before pulling back. If you missed the first wave,…",
+          "likes": 17,
+          "reposts": 18,
+          "created_at": "2026-12-24T19:12:21Z"
+        },
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2136178438188757035",
+          "author": "Theblackbullxxx",
+          "text": "@speedyswimmerr shilled $USELESS it did 10x, $GIGA it did 66x, $Qavvi it did 23x, $ETCHY it did 101x . Now he is at it again? THE PLAY: • Token: $QSOLC • Chain: Solana ($SOL) ⚡ • Status: LIVE on Pump…",
+          "likes": 16,
+          "reposts": 17,
+          "created_at": "2026-12-24T19:13:22Z"
+        }
+      ]
+    },
+    {
+      "symbol": "CHUMP",
+      "mint": "3BQRNyvLKnKZc8xQAahnLUr8eJLc3Bbnb9dLVjaLaA7r",
+      "mentions": 2,
+      "mentions_prev": 0,
+      "velocity": 2.0,
+      "engagement": 68,
+      "first_seen_at": "2026-12-24T19:12:21Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2136178181119877452",
+          "author": "Theblackbullxxx",
+          "text": "QSOLC II on Solana — ~10K mcap, live on PumpSwap right now. CA: 3BQRNyvLKnKZc8xQAahnLUr8eJLc3Bbnb9dLVjaLaA7r 🚀 The original QSOLC pushed to 3M mcap before pulling back. If you missed the first wave,…",
+          "likes": 17,
+          "reposts": 18,
+          "created_at": "2026-12-24T19:12:21Z"
+        },
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2136178438188757035",
+          "author": "Theblackbullxxx",
+          "text": "@speedyswimmerr shilled $USELESS it did 10x, $GIGA it did 66x, $Qavvi it did 23x, $ETCHY it did 101x . Now he is at it again? THE PLAY: • Token: $QSOLC • Chain: Solana ($SOL) ⚡ • Status: LIVE on Pump…",
+          "likes": 16,
+          "reposts": 17,
+          "created_at": "2026-12-24T19:13:22Z"
+        }
+      ]
+    },
+    {
+      "symbol": "CI",
+      "mint": "Fv2UZHRtb8wR8BSe6ntvjDbpD5D4MFestB53s5Repump",
+      "mentions": 5,
+      "mentions_prev": 3,
+      "velocity": 1.67,
+      "engagement": 0,
+      "first_seen_at": "2026-12-24T19:11:13Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/addamsol_999/status/2136179467718693108",
+          "author": "addamsol_999",
+          "text": "47x up on my call $CI Fv2UZHRtb8wR8BSe6ntvjDbpD5D4MFestB53s5Repump #memecoin #Dewtee #helevier #Solana #memecoin1000x #CryptoEurope https://t.co/6TNvv0h5Mt https://t.co/uO2xTsiYEa",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-24T19:17:28Z"
+        },
+        {
+          "url": "https://x.com/Sol_95X/status/2136179283752337684",
+          "author": "Sol_95X",
+          "text": "Watch your entry on $CI Fv2UZHRtb8wR8BSe6ntvjDbpD5D4MFestB53s5Repump #solana #Memecoin #eth #memecoin1000x https://t.co/b7vO7CMifb",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-24T19:16:44Z"
+        },
         {
           "url": "https://x.com/addamsol_999/status/2136178206902276331",
           "author": "addamsol_999",
@@ -19,22 +539,6 @@
           "likes": 0,
           "reposts": 0,
           "created_at": "2026-12-24T19:12:27Z"
-        },
-        {
-          "url": "https://x.com/solCallermike_/status/2136178050412740679",
-          "author": "solCallermike_",
-          "text": "48X up on my call $CI #Solana #SolanaMemecoins #Memecoin #fomo https://t.co/Q3mJXFgMcw https://t.co/bYsSf6MBOW",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-24T19:11:50Z"
-        },
-        {
-          "url": "https://x.com/solCallermike_/status/2136177896968401359",
-          "author": "solCallermike_",
-          "text": "Amazing 🚀 34X up on my call $CI #Solana #SolanaMemecoins #Memecoin #fomo https://t.co/C9unpf9P1k https://t.co/bYsSf6MBOW",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-24T19:11:13Z"
         }
       ]
     },
@@ -42,8 +546,8 @@
       "symbol": "ZECT",
       "mint": null,
       "mentions": 2,
-      "mentions_prev": 1,
-      "velocity": 2.0,
+      "mentions_prev": 2,
+      "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-24T18:40:43Z",
       "is_new": false,
@@ -68,11 +572,11 @@
     },
     {
       "symbol": "GIGA",
-      "mint": null,
+      "mint": "3BQRNyvLKnKZc8xQAahnLUr8eJLc3Bbnb9dLVjaLaA7r",
       "mentions": 1,
       "mentions_prev": 1,
       "velocity": 1.0,
-      "engagement": 29,
+      "engagement": 33,
       "first_seen_at": "2026-12-24T19:05:58Z",
       "is_new": false,
       "sample_posts": [
@@ -80,19 +584,19 @@
           "url": "https://x.com/Theblackbullxxx/status/2136178438188757035",
           "author": "Theblackbullxxx",
           "text": "@speedyswimmerr shilled $USELESS it did 10x, $GIGA it did 66x, $Qavvi it did 23x, $ETCHY it did 101x . Now he is at it again? THE PLAY: • Token: $QSOLC • Chain: Solana ($SOL) ⚡ • Status: LIVE on Pump…",
-          "likes": 14,
-          "reposts": 15,
+          "likes": 16,
+          "reposts": 17,
           "created_at": "2026-12-24T19:13:22Z"
         }
       ]
     },
     {
       "symbol": "QAVVI",
-      "mint": null,
+      "mint": "3BQRNyvLKnKZc8xQAahnLUr8eJLc3Bbnb9dLVjaLaA7r",
       "mentions": 1,
       "mentions_prev": 1,
       "velocity": 1.0,
-      "engagement": 29,
+      "engagement": 33,
       "first_seen_at": "2026-12-24T19:05:58Z",
       "is_new": false,
       "sample_posts": [
@@ -100,8 +604,28 @@
           "url": "https://x.com/Theblackbullxxx/status/2136178438188757035",
           "author": "Theblackbullxxx",
           "text": "@speedyswimmerr shilled $USELESS it did 10x, $GIGA it did 66x, $Qavvi it did 23x, $ETCHY it did 101x . Now he is at it again? THE PLAY: • Token: $QSOLC • Chain: Solana ($SOL) ⚡ • Status: LIVE on Pump…",
-          "likes": 14,
-          "reposts": 15,
+          "likes": 16,
+          "reposts": 17,
+          "created_at": "2026-12-24T19:13:22Z"
+        }
+      ]
+    },
+    {
+      "symbol": "QSOLC",
+      "mint": "3BQRNyvLKnKZc8xQAahnLUr8eJLc3Bbnb9dLVjaLaA7r",
+      "mentions": 1,
+      "mentions_prev": 1,
+      "velocity": 1.0,
+      "engagement": 33,
+      "first_seen_at": "2026-12-24T18:58:33Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2136178438188757035",
+          "author": "Theblackbullxxx",
+          "text": "@speedyswimmerr shilled $USELESS it did 10x, $GIGA it did 66x, $Qavvi it did 23x, $ETCHY it did 101x . Now he is at it again? THE PLAY: • Token: $QSOLC • Chain: Solana ($SOL) ⚡ • Status: LIVE on Pump…",
+          "likes": 16,
+          "reposts": 17,
           "created_at": "2026-12-24T19:13:22Z"
         }
       ]
@@ -110,11 +634,11 @@
       "symbol": "SA",
       "mint": "ETFrbEfEPmLiBVPNRDbRXYzDaLQrpqxDogkazWzspump",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 1,
       "first_seen_at": "2026-12-24T19:15:27Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/apx_gmso2I/status/2136178963621740719",
@@ -130,11 +654,11 @@
       "symbol": "CLARUS",
       "mint": "AJjZtSLsqVTPdVVBWnjLvEjiPxSYgNEUf3bxisWKtT5U",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 1,
       "first_seen_at": "2026-12-24T19:11:20Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/Great_Meme02/status/2136177926819426656",
@@ -147,14 +671,34 @@
       ]
     },
     {
-      "symbol": "FRESHNET",
-      "mint": "JWD8B7B8dV9NjRKRwK8JTrAQUgxvqVGJhURm4sDpump",
+      "symbol": "WOLFY",
+      "mint": "eL5fUxj2J4CiQsmW85k5FG9DvuQjjUoBHoQBi2Kpump",
       "mentions": 1,
       "mentions_prev": 0,
       "velocity": 1.0,
       "engagement": 0,
-      "first_seen_at": "2026-12-24T19:16:05Z",
+      "first_seen_at": "2026-12-24T19:16:51Z",
       "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/SteveMcGrath69/status/2136179313049256239",
+          "author": "SteveMcGrath69",
+          "text": "Bull run 2027? My Crypto Journey With UFD,Gigachad,WLFI,Pengu... 2026/12/24 Are you a PAPER MILLIONAIRE with your Solana coin? Try my FREE Paper Millionaire Calculator! https://t.co/SaAfGVSCNa Early…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-24T19:16:51Z"
+        }
+      ]
+    },
+    {
+      "symbol": "FRESHNET",
+      "mint": "JWD8B7B8dV9NjRKRwK8JTrAQUgxvqVGJhURm4sDpump",
+      "mentions": 1,
+      "mentions_prev": 1,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-24T19:16:05Z",
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/Sol_b33y/status/2136179121356964262",
@@ -170,11 +714,11 @@
       "symbol": "DINKY",
       "mint": null,
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-24T19:14:31Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/fogocoins/status/2136178726526226491",
@@ -190,11 +734,11 @@
       "symbol": "SEALX",
       "mint": "7yHvbLxa4NMpifPty4MKmJH78nkuTnKdUry9PfponvSu",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-24T19:12:18Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/SOLANACHAD0009/status/2136178168620896622",
@@ -210,11 +754,11 @@
       "symbol": "CATER",
       "mint": null,
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-24T19:15:21Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/SolanaTren59241/status/2136178935058870319",
@@ -225,98 +769,13 @@
           "created_at": "2026-12-24T19:15:21Z"
         }
       ]
-    },
-    {
-      "symbol": "USELESS",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 2,
-      "velocity": 0.5,
-      "engagement": 29,
-      "first_seen_at": "2026-12-24T19:03:53Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/Theblackbullxxx/status/2136178438188757035",
-          "author": "Theblackbullxxx",
-          "text": "@speedyswimmerr shilled $USELESS it did 10x, $GIGA it did 66x, $Qavvi it did 23x, $ETCHY it did 101x . Now he is at it again? THE PLAY: • Token: $QSOLC • Chain: Solana ($SOL) ⚡ • Status: LIVE on Pump…",
-          "likes": 14,
-          "reposts": 15,
-          "created_at": "2026-12-24T19:13:22Z"
-        }
-      ]
-    },
-    {
-      "symbol": "ETCHY",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 2,
-      "velocity": 0.5,
-      "engagement": 29,
-      "first_seen_at": "2026-12-24T19:03:53Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/Theblackbullxxx/status/2136178438188757035",
-          "author": "Theblackbullxxx",
-          "text": "@speedyswimmerr shilled $USELESS it did 10x, $GIGA it did 66x, $Qavvi it did 23x, $ETCHY it did 101x . Now he is at it again? THE PLAY: • Token: $QSOLC • Chain: Solana ($SOL) ⚡ • Status: LIVE on Pump…",
-          "likes": 14,
-          "reposts": 15,
-          "created_at": "2026-12-24T19:13:22Z"
-        }
-      ]
-    },
-    {
-      "symbol": "QSOLC",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 3,
-      "velocity": 0.33,
-      "engagement": 29,
-      "first_seen_at": "2026-12-24T18:58:33Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/Theblackbullxxx/status/2136178438188757035",
-          "author": "Theblackbullxxx",
-          "text": "@speedyswimmerr shilled $USELESS it did 10x, $GIGA it did 66x, $Qavvi it did 23x, $ETCHY it did 101x . Now he is at it again? THE PLAY: • Token: $QSOLC • Chain: Solana ($SOL) ⚡ • Status: LIVE on Pump…",
-          "likes": 14,
-          "reposts": 15,
-          "created_at": "2026-12-24T19:13:22Z"
-        }
-      ]
-    },
-    {
-      "symbol": "BANKRUPT",
-      "mint": "AbBkpmV3W7LdADZuAb5wMAps4kp2jNJJSzW4t1eZpump",
-      "mentions": 1,
-      "mentions_prev": 4,
-      "velocity": 0.25,
-      "engagement": 0,
-      "first_seen_at": "2026-12-24T18:53:57Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/addamsol_999/status/2136177581632147879",
-          "author": "addamsol_999",
-          "text": "27x up on my call $bankrupt AbBkpmV3W7LdADZuAb5wMAps4kp2jNJJSzW4t1eZpump #memecoin #Dewtee #helevier #Solana #memecoin1000x #CryptoEurope https://t.co/UQGwZcfJI7 https://t.co/shJwEONaOk",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-24T19:09:58Z"
-        }
-      ]
     }
   ],
   "topics": [
     {
-      "phrase": "contract address",
-      "mentions": 7,
-      "sample_post_url": "https://x.com/rakkocoinX/status/2136177950483501355"
-    },
-    {
       "phrase": "SolanaMemecoins",
-      "mentions": 6,
-      "sample_post_url": "https://x.com/belemradio/status/2136179075014357118"
+      "mentions": 8,
+      "sample_post_url": "https://x.com/belemradio/status/2136179502845755706"
     },
     {
       "phrase": "fomo",
@@ -324,39 +783,59 @@
       "sample_post_url": "https://x.com/apx_gmso2I/status/2136178963621740719"
     },
     {
+      "phrase": "memecoin1000x",
+      "mentions": 4,
+      "sample_post_url": "https://x.com/addamsol_999/status/2136179467718693108"
+    },
+    {
       "phrase": "pumpfun",
       "mentions": 3,
       "sample_post_url": "https://x.com/SnowmanFrost69/status/2136178143501160471"
     },
     {
-      "phrase": "memecoin1000x",
+      "phrase": "contract address",
       "mentions": 3,
-      "sample_post_url": "https://x.com/Sol_b33y/status/2136179121356964262"
-    },
-    {
-      "phrase": "Degen",
-      "mentions": 3,
-      "sample_post_url": "https://x.com/SOLANACHAD0009/status/2136178168620896622"
+      "sample_post_url": "https://x.com/rakkocoinX/status/2136177950483501355"
     },
     {
       "phrase": "CryptoAlpha",
-      "mentions": 2,
-      "sample_post_url": "https://x.com/belemradio/status/2136179075014357118"
+      "mentions": 3,
+      "sample_post_url": "https://x.com/belemradio/status/2136179502845755706"
     },
     {
       "phrase": "Dewtee",
       "mentions": 2,
-      "sample_post_url": "https://x.com/addamsol_999/status/2136178206902276331"
+      "sample_post_url": "https://x.com/addamsol_999/status/2136179467718693108"
     },
     {
       "phrase": "helevier",
       "mentions": 2,
-      "sample_post_url": "https://x.com/addamsol_999/status/2136178206902276331"
+      "sample_post_url": "https://x.com/addamsol_999/status/2136179467718693108"
     },
     {
       "phrase": "CryptoEurope",
       "mentions": 2,
-      "sample_post_url": "https://x.com/addamsol_999/status/2136178206902276331"
+      "sample_post_url": "https://x.com/addamsol_999/status/2136179467718693108"
+    },
+    {
+      "phrase": "Altcoins",
+      "mentions": 2,
+      "sample_post_url": "https://x.com/Theblackbullxxx/status/2136178438188757035"
+    },
+    {
+      "phrase": "SolanaGems",
+      "mentions": 2,
+      "sample_post_url": "https://x.com/Theblackbullxxx/status/2136178438188757035"
+    },
+    {
+      "phrase": "CryptoSignal",
+      "mentions": 2,
+      "sample_post_url": "https://x.com/Theblackbullxxx/status/2136178438188757035"
+    },
+    {
+      "phrase": "Degen",
+      "mentions": 2,
+      "sample_post_url": "https://x.com/SOLANACHAD0009/status/2136178168620896622"
     },
     {
       "phrase": "Christmas2026",
@@ -379,12 +858,29 @@
       "sample_post_url": "https://x.com/rakkocoinX/status/2136177950483501355"
     },
     {
-      "phrase": "solana memecoin",
+      "phrase": "UFD",
       "mentions": 1,
-      "sample_post_url": "https://x.com/PumperMan_/status/2136178307699708261"
+      "sample_post_url": "https://x.com/SteveMcGrath69/status/2136179313049256239"
+    },
+    {
+      "phrase": "Wolfy",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/SteveMcGrath69/status/2136179313049256239"
+    },
+    {
+      "phrase": "Toshi",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/SteveMcGrath69/status/2136179313049256239"
     }
   ],
   "new_launches": [
+    {
+      "symbol": "WOLFY",
+      "mint": "eL5fUxj2J4CiQsmW85k5FG9DvuQjjUoBHoQBi2Kpump",
+      "post_url": "https://x.com/SteveMcGrath69/status/2136179313049256239",
+      "author": "SteveMcGrath69",
+      "created_at": "2026-12-24T19:16:51Z"
+    },
     {
       "symbol": "FRESHNET",
       "mint": "JWD8B7B8dV9NjRKRwK8JTrAQUgxvqVGJhURm4sDpump",
@@ -421,6 +917,13 @@
       "created_at": "2026-12-24T19:12:27Z"
     },
     {
+      "symbol": "SOLC",
+      "mint": "3BQRNyvLKnKZc8xQAahnLUr8eJLc3Bbnb9dLVjaLaA7r",
+      "post_url": "https://x.com/Theblackbullxxx/status/2136178181119877452",
+      "author": "Theblackbullxxx",
+      "created_at": "2026-12-24T19:12:21Z"
+    },
+    {
       "symbol": null,
       "mint": "CiAttkLBdtqDa6Q21AMisTgT9UtsXbmpYgJeHWhipump",
       "post_url": "https://x.com/SnowmanFrost69/status/2136178143501160471",
@@ -430,16 +933,9 @@
     {
       "symbol": null,
       "mint": "AijQzrxz3z86hgxd43kdcvuCT3eoEBYrVL8R4hMAcoin",
-      "post_url": "https://x.com/rakkocoinX/status/2136177624724517155",
+      "post_url": "https://x.com/rakkocoinX/status/2136177950483501355",
       "author": "rakkocoinX",
-      "created_at": "2026-12-24T19:10:08Z"
-    },
-    {
-      "symbol": "BANKRUPT",
-      "mint": "AbBkpmV3W7LdADZuAb5wMAps4kp2jNJJSzW4t1eZpump",
-      "post_url": "https://x.com/addamsol_999/status/2136177581632147879",
-      "author": "addamsol_999",
-      "created_at": "2026-12-24T19:09:58Z"
+      "created_at": "2026-12-24T19:11:26Z"
     }
   ]
 }
