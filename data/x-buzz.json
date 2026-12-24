@@ -1,17 +1,53 @@
 {
-  "updated_at": "2026-12-24T23:00:45Z",
+  "updated_at": "2026-12-24T23:02:34Z",
   "window_minutes": 5,
   "tickers": [
+    {
+      "symbol": "STACK",
+      "mint": null,
+      "mentions": 2,
+      "mentions_prev": 1,
+      "velocity": 2.0,
+      "engagement": 1,
+      "first_seen_at": "2026-12-24T22:59:11Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/stackupfun/status/2136235267816112555",
+          "author": "stackupfun",
+          "text": "stackup and https://t.co/Op1v8WfNPh both charge a 1.25% base fee on the SOL curve. 64% of our fee funds buybacks and burns. 16% for the coin you traded. 48% for $STACK, our ecosystem token. pump buys…",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-24T22:59:11Z"
+        },
+        {
+          "url": "https://x.com/fsa2z/status/2136235877932433547",
+          "author": "fsa2z",
+          "text": "$STACK | MC: $40.2K 4qz4JjW7zv8mr1PT3o7szqSce72gFz8vuAaZMBQstack StackUp is a memecoin launchpad on Solana, built on Raydium LaunchLab. Creators get 0% of fees, and the fees are used to buy back and…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-24T23:01:37Z"
+        }
+      ]
+    },
     {
       "symbol": "JA",
       "mint": "C945GjMr9HvdMJoe8HhkmV7qVZNsggzwiR3PeuyXpump",
       "mentions": 11,
-      "mentions_prev": 5,
-      "velocity": 2.2,
+      "mentions_prev": 11,
+      "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-24T22:48:56Z",
       "is_new": false,
       "sample_posts": [
+        {
+          "url": "https://x.com/Crypt_mil/status/2136235632376922287",
+          "author": "Crypt_mil",
+          "text": "31x up on my call $JA C945GjMr9HvdMJoe8HhkmV7qVZNsggzwiR3PeuyXpump Tg 👉 https://t.co/6fpgX2wg6g 🍀 #Solana #pumpfun #Memecoin #fomo #Memecoin #MerryChristmas https://t.co/jlVQO6xnVO https://t.co/8T5qh…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-24T23:00:38Z"
+        },
         {
           "url": "https://x.com/Crypt_mil/status/2136235513405166023",
           "author": "Crypt_mil",
@@ -27,14 +63,6 @@
           "likes": 0,
           "reposts": 0,
           "created_at": "2026-12-24T22:59:50Z"
-        },
-        {
-          "url": "https://x.com/caller_fredd9/status/2136235172462813660",
-          "author": "caller_fredd9",
-          "text": "10.3x on my TG call on $JA Sold way to 😅💔 Early ca always on TG Join our VIP group to get early alpha calls on trending memecoins before they take off rHJwkfjYaTebh46CUGHTy5eop8wzizqcbu1waeHpump Dm n…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-24T22:58:49Z"
         }
       ]
     },
@@ -42,11 +70,11 @@
       "symbol": "PENG",
       "mint": "5cDP6YnBqUtycvveZxJ3Qd2vrGPXo81xEnLzox6ppump",
       "mentions": 2,
-      "mentions_prev": 0,
-      "velocity": 2.0,
+      "mentions_prev": 2,
+      "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-24T22:59:24Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/solme_bot/status/2136235483021615122",
@@ -67,34 +95,14 @@
       ]
     },
     {
-      "symbol": "DESK",
-      "mint": "3CtVQmRgYuQzuRi2KuM8fNRnDC9cEsJeoyr6iUs4pump",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 20,
-      "first_seen_at": "2026-12-24T22:57:21Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/get_deskfun/status/2136234804613947810",
-          "author": "get_deskfun",
-          "text": "What is Desk? Desk is the prop firm for memecoins. You trade any Solana memecoin with our capital. Up to $100,000, long or short, up to 10x. You keep 80% of the profit, paid in SOL to your wallet. No…",
-          "likes": 15,
-          "reposts": 5,
-          "created_at": "2026-12-24T22:57:21Z"
-        }
-      ]
-    },
-    {
       "symbol": "PAUL",
       "mint": "29B3xKbckRKTUbh3o7ahWWSrSajGrHfhCJqtraZJpump",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 2,
       "first_seen_at": "2026-12-24T22:58:58Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/ThePaulToken/status/2136235211881152562",
@@ -107,14 +115,34 @@
       ]
     },
     {
+      "symbol": "PUMP",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 1,
+      "velocity": 1.0,
+      "engagement": 1,
+      "first_seen_at": "2026-12-24T22:59:11Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/stackupfun/status/2136235267816112555",
+          "author": "stackupfun",
+          "text": "stackup and https://t.co/Op1v8WfNPh both charge a 1.25% base fee on the SOL curve. 64% of our fee funds buybacks and burns. 16% for the coin you traded. 48% for $STACK, our ecosystem token. pump buys…",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-24T22:59:11Z"
+        }
+      ]
+    },
+    {
       "symbol": "WINU",
       "mint": "7tW9WiH46yhgoUC17NsfUuwaJasdz54jzqp4Fuaypum",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-24T22:58:21Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/constructedMeMe/status/2136235058491236715",
@@ -127,14 +155,54 @@
       ]
     },
     {
-      "symbol": "TRUMPTY",
-      "mint": "26uqr1EAd5o9czpp3CxWGRPBgzya2733WC7faQX4mqNA",
+      "symbol": "MINDOGE",
+      "mint": "z3ScgLsPF1Tamvzg44oEKJP1HDZcaGqsVAhu9Jx7Mff",
       "mentions": 1,
       "mentions_prev": 0,
       "velocity": 1.0,
       "engagement": 0,
-      "first_seen_at": "2026-12-24T22:59:55Z",
+      "first_seen_at": "2026-12-24T23:02:17Z",
       "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/PumpMindAi/status/2136236045192544293",
+          "author": "PumpMindAi",
+          "text": "Merry Christmas from our glowing-brain Shiba! 🎄🐕 Whether you're unwrapping gifts, sipping something warm, or discovering $MINDOGE today, pull up a chair — everyone is welcome in our pack. ✨ CA: z3Scg…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-24T23:02:17Z"
+        }
+      ]
+    },
+    {
+      "symbol": "SONNY",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-24T23:00:54Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/WhaleWatchTerm/status/2136235698491686994",
+          "author": "WhaleWatchTerm",
+          "text": "🌟 3 DAYS TO $Sonny 🌟 Sonny the Whale launches Sun Dec 27 ~6:53 PM MT 🐋 0 SOL dev buy • No burn promise • Legit only ⚠️ NO CA YET — official CA only from @WhaleWatchTerm Free alerts: https://t.co/agPu…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-24T23:00:54Z"
+        }
+      ]
+    },
+    {
+      "symbol": "TRUMPTY",
+      "mint": "26uqr1EAd5o9czpp3CxWGRPBgzya2733WC7faQX4mqNA",
+      "mentions": 1,
+      "mentions_prev": 1,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-24T22:59:55Z",
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/Alicebazz1/status/2136235449395847637",
@@ -150,11 +218,11 @@
       "symbol": "ELONMAS",
       "mint": "ADZeMvLJsgRA7ftSRq9nMidcL2QtFMvX2L4ciJ6Dpump",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-24T22:59:52Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/constructedMeMe/status/2136235436536152090",
@@ -167,34 +235,14 @@
       ]
     },
     {
-      "symbol": "LITBARB",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-24T22:59:08Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/falippie/status/2136235252515287048",
-          "author": "falippie",
-          "text": "While the world is celebrating Christmas, Barbie is turning the trenches into one massive underground rave. 💅🪩 Bass up. Lights down. Heels on. No sleep. No fear. No permission needed. She's not waiti…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-24T22:59:08Z"
-        }
-      ]
-    },
-    {
       "symbol": "SJESUS",
       "mint": "EQsQVzKkveVSk261sQfMiq5LuV6Y76RRPW1KFrhgpump",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-24T22:56:11Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/SignalHQT/status/2136234511025250812",
@@ -207,51 +255,31 @@
       ]
     },
     {
-      "symbol": "STACK",
-      "mint": null,
+      "symbol": "PARROT",
+      "mint": "HvstK8RbXER1HfEYazt5QVcdjWnC41RwEtKAGvPp9ZHn",
       "mentions": 1,
       "mentions_prev": 0,
       "velocity": 1.0,
       "engagement": 0,
-      "first_seen_at": "2026-12-24T22:59:11Z",
+      "first_seen_at": "2026-12-24T23:02:13Z",
       "is_new": true,
       "sample_posts": [
         {
-          "url": "https://x.com/stackupfun/status/2136235267816112555",
-          "author": "stackupfun",
-          "text": "stackup and https://t.co/Op1v8WfNPh both charge a 1.25% base fee on the SOL curve. 64% of our fee funds buybacks and burns. 16% for the coin you traded. 48% for $STACK, our ecosystem token. pump buys…",
+          "url": "https://x.com/SolTokenScan/status/2136236027828228356",
+          "author": "SolTokenScan",
+          "text": "📊 PUMP MIGRATION INTEL | $PARROT Golden Parrot CA: HvstK8RbXER1HfEYazt5QVcdjWnC41RwEtKAGvPp9ZHn 🚀 Launch: pump_mayhem → Pump AMM CTO: ❌ | DEX Updated: ❌ 💧 Liq: $2.05 | Holders: 24 Migration MC: 410.8…",
           "likes": 0,
           "reposts": 0,
-          "created_at": "2026-12-24T22:59:11Z"
-        }
-      ]
-    },
-    {
-      "symbol": "PUMP",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-24T22:59:11Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/stackupfun/status/2136235267816112555",
-          "author": "stackupfun",
-          "text": "stackup and https://t.co/Op1v8WfNPh both charge a 1.25% base fee on the SOL curve. 64% of our fee funds buybacks and burns. 16% for the coin you traded. 48% for $STACK, our ecosystem token. pump buys…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-24T22:59:11Z"
+          "created_at": "2026-12-24T23:02:13Z"
         }
       ]
     },
     {
       "symbol": "JELLYJELLY",
       "mint": "99KrSByj1ZFcNiLZ1kEUm3qB7AUYMU36eEBdpiMkVTTR",
-      "mentions": 4,
-      "mentions_prev": 7,
-      "velocity": 0.57,
+      "mentions": 2,
+      "mentions_prev": 4,
+      "velocity": 0.5,
       "engagement": 0,
       "first_seen_at": "2026-12-24T22:43:31Z",
       "is_new": false,
@@ -271,14 +299,6 @@
           "likes": 0,
           "reposts": 0,
           "created_at": "2026-12-24T22:56:20Z"
-        },
-        {
-          "url": "https://x.com/moonix000/status/2136234465030815797",
-          "author": "moonix000",
-          "text": "27x profit up on my call $JellyJelly Early calls. Early entries. 🚀 TG frens keep printing. Don’t miss the next one: https://t.co/3e59kLdBBk CA 99KrSByj1ZFcNiLZ1kEUm3qB7AUYMU36eEBdpiMkVTTR #solana #me…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-24T22:56:00Z"
         }
       ]
     }
@@ -286,13 +306,8 @@
   "topics": [
     {
       "phrase": "pumpfun",
-      "mentions": 15,
+      "mentions": 14,
       "sample_post_url": "https://x.com/solme_bot/status/2136235483021615122"
-    },
-    {
-      "phrase": "MerryChristmas",
-      "mentions": 10,
-      "sample_post_url": "https://x.com/Crypt_mil/status/2136234426921087314"
     },
     {
       "phrase": "fomo",
@@ -300,9 +315,9 @@
       "sample_post_url": "https://x.com/Crypt_mil/status/2136234426921087314"
     },
     {
-      "phrase": "memecoin1000x",
-      "mentions": 4,
-      "sample_post_url": "https://x.com/TokenPulse_1/status/2136234572543349109"
+      "phrase": "MerryChristmas",
+      "mentions": 9,
+      "sample_post_url": "https://x.com/Crypt_mil/status/2136234426921087314"
     },
     {
       "phrase": "bbvipks4",
@@ -313,6 +328,11 @@
       "phrase": "solana memecoin",
       "mentions": 2,
       "sample_post_url": "https://x.com/Alicebazz1/status/2136235449395847637"
+    },
+    {
+      "phrase": "memecoin1000x",
+      "mentions": 2,
+      "sample_post_url": "https://x.com/TokenPulse_1/status/2136234572543349109"
     },
     {
       "phrase": "PENG",
@@ -330,6 +350,16 @@
       "sample_post_url": "https://x.com/BullishCallsSol/status/2136234375339471319"
     },
     {
+      "phrase": "SONNY",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/WhaleWatchTerm/status/2136235698491686994"
+    },
+    {
+      "phrase": "WhaleWatch",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/WhaleWatchTerm/status/2136235698491686994"
+    },
+    {
       "phrase": "TRUMPTY",
       "mentions": 1,
       "sample_post_url": "https://x.com/Alicebazz1/status/2136235449395847637"
@@ -338,11 +368,6 @@
       "phrase": "lowcaps",
       "mentions": 1,
       "sample_post_url": "https://x.com/constructedMeMe/status/2136235436536152090"
-    },
-    {
-      "phrase": "LITBARB",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/falippie/status/2136235252515287048"
     },
     {
       "phrase": "CryptoTwitter",
@@ -368,21 +393,6 @@
       "phrase": "Crypt",
       "mentions": 1,
       "sample_post_url": "https://x.com/SignalHQT/status/2136234511025250812"
-    },
-    {
-      "phrase": "HappyChristmas",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/SolWaveFun/status/2136234454498893993"
-    },
-    {
-      "phrase": "Christmas2026",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/SolWaveFun/status/2136234454498893993"
-    },
-    {
-      "phrase": "solwave",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/SolWaveFun/status/2136234454498893993"
     }
   ],
   "new_launches": [
@@ -408,18 +418,18 @@
       "created_at": "2026-12-24T22:58:58Z"
     },
     {
+      "symbol": "JA",
+      "mint": "rHJwkfjYaTebh46CUGHTy5eop8wzizqcbu1waeHpump",
+      "post_url": "https://x.com/caller_fredd9/status/2136235172462813660",
+      "author": "caller_fredd9",
+      "created_at": "2026-12-24T22:58:49Z"
+    },
+    {
       "symbol": null,
       "mint": "6E8hG4V3aHjgTXLR2qrXkQFri5KFZXfoxCrgjmx2pump",
       "post_url": "https://x.com/oSKNYo_dev/status/2136235045585334339",
       "author": "oSKNYo_dev",
       "created_at": "2026-12-24T22:58:18Z"
-    },
-    {
-      "symbol": "DESK",
-      "mint": "3CtVQmRgYuQzuRi2KuM8fNRnDC9cEsJeoyr6iUs4pump",
-      "post_url": "https://x.com/get_deskfun/status/2136234804613947810",
-      "author": "get_deskfun",
-      "created_at": "2026-12-24T22:57:21Z"
     },
     {
       "symbol": "SJESUS",
@@ -434,13 +444,6 @@
       "post_url": "https://x.com/BullishCallsSol/status/2136234375339471319",
       "author": "BullishCallsSol",
       "created_at": "2026-12-24T22:55:39Z"
-    },
-    {
-      "symbol": "JA",
-      "mint": "rHJwkfjYaTebh46CUGHTy5eop8wzizqcbu1waeHpump",
-      "post_url": "https://x.com/Crypt_mil/status/2136234221517578442",
-      "author": "Crypt_mil",
-      "created_at": "2026-12-24T22:55:02Z"
     }
   ]
 }
