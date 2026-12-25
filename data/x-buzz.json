@@ -1,16 +1,80 @@
 {
-  "updated_at": "2026-12-24T23:58:10Z",
+  "updated_at": "2026-12-25T00:01:56Z",
   "window_minutes": 5,
   "tickers": [
+    {
+      "symbol": "BOB",
+      "mint": "5GQaVsbNv3TXpp3RdVE5BRkT7CLya7tghrUxKybkpump",
+      "mentions": 4,
+      "mentions_prev": 1,
+      "velocity": 4.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-24T23:51:36Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Apex_Gms021/status/2136250923701727719",
+          "author": "Apex_Gms021",
+          "text": "$bob CA&gt;&gt; 5GQaVsbNv3TXpp3RdVE5BRkT7CLya7tghrUxKybkpump #Solana #SolanaMemecoins #Memecoin #fomo https://t.co/IExGsf1VKp",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-25T00:01:24Z"
+        },
+        {
+          "url": "https://x.com/Crypt_mil/status/2136250907201339517",
+          "author": "Crypt_mil",
+          "text": "9x up on my call $bob 5GQaVsbNv3TXpp3RdVE5BRkT7CLya7tghrUxKybkpump Tg 👉 https://t.co/6fpgX2vIgI 🍀 #Solana #pumpfun #Memecoin #fomo #Memecoin https://t.co/9NtTpQr9a9 https://t.co/0wG31tMle8",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-25T00:01:20Z"
+        },
+        {
+          "url": "https://x.com/solCallermike_/status/2136250629706166291",
+          "author": "solCallermike_",
+          "text": "7X up on my call $bob #Solana #SolanaMemecoins #Memecoin #fomo https://t.co/8gVPXJZRjI https://t.co/g8Q2I6aX92",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-25T00:00:14Z"
+        }
+      ]
+    },
+    {
+      "symbol": "JA",
+      "mint": null,
+      "mentions": 2,
+      "mentions_prev": 0,
+      "velocity": 2.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-24T23:59:10Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/solCallermike_/status/2136250504951005384",
+          "author": "solCallermike_",
+          "text": "46X up on my call $JA #Solana #SolanaMemecoins #Memecoin #fomo https://t.co/M05KyPyr66 https://t.co/M9OPl9ryJv",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-24T23:59:44Z"
+        },
+        {
+          "url": "https://x.com/solCallermike_/status/2136250363720175685",
+          "author": "solCallermike_",
+          "text": "40X up on my call $JA #Solana #SolanaMemecoins #Memecoin #fomo https://t.co/ulzSpAaKmB https://t.co/M9OPl9r0TX",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-24T23:59:10Z"
+        }
+      ]
+    },
     {
       "symbol": "WIRED",
       "mint": "BSvgDQpz7sgXacJD2htbAQZGSFu3b8joHeKAskY7pump",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 2,
       "first_seen_at": "2026-12-24T23:56:50Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/fsa2z/status/2136249774366183565",
@@ -23,14 +87,34 @@
       ]
     },
     {
-      "symbol": "SA",
-      "mint": null,
+      "symbol": "JELLYJELLY",
+      "mint": "DrxrgMFmZKghAYpuDMmgBwF5cEFbCgTF1udhTQ58pump",
       "mentions": 1,
       "mentions_prev": 0,
       "velocity": 1.0,
       "engagement": 0,
-      "first_seen_at": "2026-12-24T23:57:43Z",
+      "first_seen_at": "2026-12-25T00:01:13Z",
       "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/KingBoris_Sol/status/2136250876293705900",
+          "author": "KingBoris_Sol",
+          "text": "2.3x $JELLYJELLY /pnl DrxrgMFmZKghAYpuDMmgBwF5cEFbCgTF1udhTQ58pump #GFvip #paobc #furry #CRYPTOAI #CRYPTOCLARITYACT #MEMECOIN #CRYPTO #SOLANA #CRYPTOALPHA #USA https://t.co/xP51tUUeVs",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-25T00:01:13Z"
+        }
+      ]
+    },
+    {
+      "symbol": "SA",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 1,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-24T23:57:43Z",
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/memecoins_trade/status/2136249997473530061",
@@ -43,56 +127,76 @@
       ]
     },
     {
-      "symbol": "PILLY",
-      "mint": "5b5prUum7FHfEhbsAkv2Y5SLxNu8xsg9p6PNhJ2kpump",
+      "symbol": "DREAM",
+      "mint": "ZCv9H65QBjuQb4ELDQhd9RsBQa1X438y89gk1zrpump",
       "mentions": 1,
       "mentions_prev": 0,
       "velocity": 1.0,
       "engagement": 0,
-      "first_seen_at": "2026-12-24T23:52:10Z",
+      "first_seen_at": "2026-12-25T00:01:00Z",
       "is_new": true,
       "sample_posts": [
         {
-          "url": "https://x.com/Crypt_mil/status/2136248600388854270",
-          "author": "Crypt_mil",
-          "text": "157x up on my call $pilly 5b5prUum7FHfEhbsAkv2Y5SLxNu8xsg9p6PNhJ2kpump TG PRINTING 🔱🍀💐💸💫 🍀 Tg 👉 https://t.co/6fpgX2wg6g 🍀 #Solana #WESLEY #Memecoin #fomo https://t.co/2ACXhZpI8J https://t.co/XI0h2jpf…",
+          "url": "https://x.com/VolumeOnMEMES/status/2136250823235526885",
+          "author": "VolumeOnMEMES",
+          "text": "📊 PUMP MIGRATION INTEL | $DREAM dream big CA: ZCv9H65QBjuQb4ELDQhd9RsBQa1X438y89gk1zrpump 🚀 Launch: Pump Fun → Pump AMM CTO: ❌ | DEX Updated: ❌ 💧 Liq: $8.89K | Holders: 618 Migration MC: 410.84 SOL 🛡…",
           "likes": 0,
           "reposts": 0,
-          "created_at": "2026-12-24T23:52:10Z"
-        }
-      ]
-    },
-    {
-      "symbol": "BOB",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 1,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-24T23:51:36Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/SolanaMemesScan/status/2136248457916567958",
-          "author": "SolanaMemesScan",
-          "text": "🚨 PUMP AMM BREAKOUT 🚨 🔥 Token: Project bob ($BOB) 📍 Launch: Pump Fun → Pump AMM 📈 PERFORMANCE & CAPACITY: • All-Time High MC: $29.4K • Total Liquidity: $9.06K • Current Holders: 480 🛡 SECURITY SNAPSH…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-24T23:51:36Z"
+          "created_at": "2026-12-25T00:01:00Z"
         }
       ]
     }
   ],
   "topics": [
     {
-      "phrase": "pumpfun",
-      "mentions": 2,
-      "sample_post_url": "https://x.com/beauua_/status/2136248631426781359"
+      "phrase": "fomo",
+      "mentions": 6,
+      "sample_post_url": "https://x.com/Crypt_mil/status/2136250142768664902"
     },
     {
-      "phrase": "MGAI",
+      "phrase": "pumpfun",
+      "mentions": 4,
+      "sample_post_url": "https://x.com/dyoradar/status/2136250694470418620"
+    },
+    {
+      "phrase": "SolanaMemecoins",
+      "mentions": 4,
+      "sample_post_url": "https://x.com/Apex_Gms021/status/2136250923701727719"
+    },
+    {
+      "phrase": "GFvip",
       "mentions": 1,
-      "sample_post_url": "https://x.com/beauua_/status/2136248631426781359"
+      "sample_post_url": "https://x.com/KingBoris_Sol/status/2136250876293705900"
+    },
+    {
+      "phrase": "paobc",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/KingBoris_Sol/status/2136250876293705900"
+    },
+    {
+      "phrase": "furry",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/KingBoris_Sol/status/2136250876293705900"
+    },
+    {
+      "phrase": "CRYPTOAI",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/KingBoris_Sol/status/2136250876293705900"
+    },
+    {
+      "phrase": "CRYPTOCLARITYACT",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/KingBoris_Sol/status/2136250876293705900"
+    },
+    {
+      "phrase": "CRYPTOALPHA",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/KingBoris_Sol/status/2136250876293705900"
+    },
+    {
+      "phrase": "USA",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/KingBoris_Sol/status/2136250876293705900"
     },
     {
       "phrase": "cryptoTrading",
@@ -108,29 +212,30 @@
       "phrase": "solana memecoin",
       "mentions": 1,
       "sample_post_url": "https://x.com/Degwirex/status/2136249412842311700"
-    },
-    {
-      "phrase": "WESLEY",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/Crypt_mil/status/2136248600388854270"
-    },
-    {
-      "phrase": "fomo",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/Crypt_mil/status/2136248600388854270"
-    },
-    {
-      "phrase": "SolanaMemecoins",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/belemradio/status/2136248402249748939"
-    },
-    {
-      "phrase": "CryptoAlpha",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/belemradio/status/2136248402249748939"
     }
   ],
   "new_launches": [
+    {
+      "symbol": "JELLYJELLY",
+      "mint": "DrxrgMFmZKghAYpuDMmgBwF5cEFbCgTF1udhTQ58pump",
+      "post_url": "https://x.com/KingBoris_Sol/status/2136250876293705900",
+      "author": "KingBoris_Sol",
+      "created_at": "2026-12-25T00:01:13Z"
+    },
+    {
+      "symbol": "DREAM",
+      "mint": "ZCv9H65QBjuQb4ELDQhd9RsBQa1X438y89gk1zrpump",
+      "post_url": "https://x.com/VolumeOnMEMES/status/2136250823235526885",
+      "author": "VolumeOnMEMES",
+      "created_at": "2026-12-25T00:01:00Z"
+    },
+    {
+      "symbol": "BOB",
+      "mint": "5GQaVsbNv3TXpp3RdVE5BRkT7CLya7tghrUxKybkpump",
+      "post_url": "https://x.com/Crypt_mil/status/2136250142768664902",
+      "author": "Crypt_mil",
+      "created_at": "2026-12-24T23:58:18Z"
+    },
     {
       "symbol": null,
       "mint": "9gccJR6mohn1ZjANn3tAmgGXx7fwVgcusnV87vPepump",
@@ -144,27 +249,6 @@
       "post_url": "https://x.com/fsa2z/status/2136249774366183565",
       "author": "fsa2z",
       "created_at": "2026-12-24T23:56:50Z"
-    },
-    {
-      "symbol": null,
-      "mint": "5C4TKdtQjr1dH8T64WCYsd7dfD7cgkniMqJZG5Sspump",
-      "post_url": "https://x.com/beauua_/status/2136248631426781359",
-      "author": "beauua_",
-      "created_at": "2026-12-24T23:52:17Z"
-    },
-    {
-      "symbol": "PILLY",
-      "mint": "5b5prUum7FHfEhbsAkv2Y5SLxNu8xsg9p6PNhJ2kpump",
-      "post_url": "https://x.com/Crypt_mil/status/2136248600388854270",
-      "author": "Crypt_mil",
-      "created_at": "2026-12-24T23:52:10Z"
-    },
-    {
-      "symbol": null,
-      "mint": "DrxrgMFmZKghAYpuDMmgBwF5cEFbCgTF1udhTQ58pump",
-      "post_url": "https://x.com/belemradio/status/2136248402249748939",
-      "author": "belemradio",
-      "created_at": "2026-12-24T23:51:23Z"
     }
   ]
 }
