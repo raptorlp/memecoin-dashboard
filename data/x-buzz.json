@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T00:52:32Z",
+  "updated_at": "2026-12-25T00:56:10Z",
   "window_minutes": 5,
   "tickers": [
     {
@@ -26,11 +26,11 @@
       "symbol": "CLOWNDOG",
       "mint": "61jzNeLZ6TTLGnC1Bk57gxPmFfmb39MhHHqPBANfpump",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-25T00:49:35Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/hippopotomons69/status/2136263050906734953",
@@ -39,6 +39,66 @@
           "likes": 0,
           "reposts": 0,
           "created_at": "2026-12-25T00:49:35Z"
+        }
+      ]
+    },
+    {
+      "symbol": "PUMP",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-25T00:55:05Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/ANIMEGEMSS/status/2136264434393780578",
+          "author": "ANIMEGEMSS",
+          "text": "Memecoin Recap 🧵 $PUMP +15.9% ($1.11B mcap) — $4.78M liquidated, 88.7% shorts squeezed 🔥 $NEET +17.8% ($31M mcap) — up 57% on the week, unemployed coin leading memes 💻 $SPX +5.2% ($247M mcap) — cult…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-25T00:55:05Z"
+        }
+      ]
+    },
+    {
+      "symbol": "NEET",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-25T00:55:05Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/ANIMEGEMSS/status/2136264434393780578",
+          "author": "ANIMEGEMSS",
+          "text": "Memecoin Recap 🧵 $PUMP +15.9% ($1.11B mcap) — $4.78M liquidated, 88.7% shorts squeezed 🔥 $NEET +17.8% ($31M mcap) — up 57% on the week, unemployed coin leading memes 💻 $SPX +5.2% ($247M mcap) — cult…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-25T00:55:05Z"
+        }
+      ]
+    },
+    {
+      "symbol": "SPX",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-25T00:55:05Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/ANIMEGEMSS/status/2136264434393780578",
+          "author": "ANIMEGEMSS",
+          "text": "Memecoin Recap 🧵 $PUMP +15.9% ($1.11B mcap) — $4.78M liquidated, 88.7% shorts squeezed 🔥 $NEET +17.8% ($31M mcap) — up 57% on the week, unemployed coin leading memes 💻 $SPX +5.2% ($247M mcap) — cult…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-25T00:55:05Z"
         }
       ]
     }
@@ -50,24 +110,9 @@
       "sample_post_url": "https://x.com/solblender99/status/2136263166619435476"
     },
     {
-      "phrase": "CHECKIN",
+      "phrase": "pump.fun",
       "mentions": 1,
-      "sample_post_url": "https://x.com/CheckInPilly/status/2136262510403829969"
-    },
-    {
-      "phrase": "Pilly",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/CheckInPilly/status/2136262510403829969"
-    },
-    {
-      "phrase": "MerryChristmas",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/CheckInPilly/status/2136262510403829969"
-    },
-    {
-      "phrase": "LowCaps",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/Alphamegaups/status/2136262345056014529"
+      "sample_post_url": "https://x.com/Oyijames_/status/2136264028234068419"
     },
     {
       "phrase": "bonding curve",
@@ -94,13 +139,6 @@
       "post_url": "https://x.com/hippopotomons69/status/2136263050906734953",
       "author": "hippopotomons69",
       "created_at": "2026-12-25T00:49:35Z"
-    },
-    {
-      "symbol": null,
-      "mint": "DrxrgMFmZKghAYpuDMmgBwF5cEFbCgTF1udhTQ58pump",
-      "post_url": "https://x.com/Alphamegaups/status/2136262345056014529",
-      "author": "Alphamegaups",
-      "created_at": "2026-12-25T00:46:47Z"
     }
   ]
 }
