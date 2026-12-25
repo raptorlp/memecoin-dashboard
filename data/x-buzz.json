@@ -1,64 +1,16 @@
 {
-  "updated_at": "2026-12-25T16:26:06Z",
+  "updated_at": "2026-12-25T16:27:47Z",
   "window_minutes": 5,
   "tickers": [
-    {
-      "symbol": "DSI",
-      "mint": "3Uc8RDJb3nyeVAqXTJyGpW6DpDUomce6TdkMvXuvpump",
-      "mentions": 2,
-      "mentions_prev": 0,
-      "velocity": 2.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-25T16:20:08Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/Davek39b/status/2136497395009511646",
-          "author": "Davek39b",
-          "text": "$DSI is printing hard on my alpha tg Congrats Team Alpha 🔥 CA: 3Uc8RDJb3nyeVAqXTJyGpW6DpDUomce6TdkMvXuvpump ⛓️ #Solana #memecoin #CryptoTrading #bbvipks5 https://t.co/a81cLtJJpz https://t.co/faHaVgnn…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-25T16:20:47Z"
-        },
-        {
-          "url": "https://x.com/Davek39b/status/2136497229523194148",
-          "author": "Davek39b",
-          "text": "💰Token : $DSI 📊Entry: $25k 📈Peak: $263k 🔥Gain: 10.5x Profit No hype — just early calls, sharp entries, serious profits and solid insider info Dm for the invite link to my Alpha telegram Channel now 🔗…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-25T16:20:08Z"
-        }
-      ]
-    },
-    {
-      "symbol": "USDUC",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 4,
-      "first_seen_at": "2026-12-25T16:20:25Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/unstable0x/status/2136497300205658587",
-          "author": "unstable0x",
-          "text": "@elonmusk @EndWokeness Merry Christmas! For Christmas this year I only want 1 thing. I want Elon Musk to repost this ticker and pump my bag. $USDUC https://t.co/CNpArahxAZ",
-          "likes": 2,
-          "reposts": 2,
-          "created_at": "2026-12-25T16:20:25Z"
-        }
-      ]
-    },
     {
       "symbol": "VVV",
       "mint": null,
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 1,
       "first_seen_at": "2026-12-25T16:25:53Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/MizerXBT/status/2136498675316654161",
@@ -74,11 +26,11 @@
       "symbol": "ZEC",
       "mint": null,
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 1,
       "first_seen_at": "2026-12-25T16:25:53Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/MizerXBT/status/2136498675316654161",
@@ -91,14 +43,34 @@
       ]
     },
     {
-      "symbol": "BOOPA",
-      "mint": null,
+      "symbol": "ZCASHCAT",
+      "mint": "FKMp8PWNTnRYMGEqGgt6cp3pFS5WV8KWxCKzB3pppump",
       "mentions": 1,
       "mentions_prev": 0,
       "velocity": 1.0,
       "engagement": 0,
-      "first_seen_at": "2026-12-25T16:25:22Z",
+      "first_seen_at": "2026-12-25T16:27:05Z",
       "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/dex_kolwatcher/status/2136498980834185300",
+          "author": "dex_kolwatcher",
+          "text": "Detect Boost 10⚡ DEXScreener: $ZCASHCAT 👇 PUMPFUN SOLANA CA: FKMp8PWNTnRYMGEqGgt6cp3pFS5WV8KWxCKzB3pppump Volume 24H: $16,636 Liquid: $0 | MC: $15,489 Check Chart Buy 👉 https://t.co/NsmwrQIqrN",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-25T16:27:05Z"
+        }
+      ]
+    },
+    {
+      "symbol": "BOOPA",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 1,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-25T16:25:22Z",
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/Grinch7777/status/2136498545884545399",
@@ -114,11 +86,11 @@
       "symbol": "AIFARQ",
       "mint": null,
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-25T16:22:03Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/aifarquaad/status/2136497713407480236",
@@ -154,11 +126,11 @@
       "symbol": "LARRY",
       "mint": "2uVX6ZdfciGSKoR7XsRtLq2jaRnR6qk4YPdVdwxfpump",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-25T16:25:53Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/JohnCryptopeow/status/2136498679033041187",
@@ -171,22 +143,22 @@
       ]
     },
     {
-      "symbol": "ARRAKEEN",
-      "mint": null,
+      "symbol": "DSI",
+      "mint": "3Uc8RDJb3nyeVAqXTJyGpW6DpDUomce6TdkMvXuvpump",
       "mentions": 1,
-      "mentions_prev": 3,
-      "velocity": 0.33,
-      "engagement": 1,
-      "first_seen_at": "2026-12-25T15:47:49Z",
+      "mentions_prev": 2,
+      "velocity": 0.5,
+      "engagement": 0,
+      "first_seen_at": "2026-12-25T16:20:08Z",
       "is_new": false,
       "sample_posts": [
         {
-          "url": "https://x.com/Sol_95X/status/2136497338034340006",
-          "author": "Sol_95X",
-          "text": "14x up from my call on $ARRAKEEN Best early entry’s on telegram 🖨️💸👌 Crw9QtDuZshHmzP7Tj9tr2sETNL5VMAX6cE2tkSdcfhU #solana #usdt #Memecoin #memecoin1000x https://t.co/vLjNCBDGke https://t.co/xQtwluA5nc",
-          "likes": 1,
+          "url": "https://x.com/Davek39b/status/2136497395009511646",
+          "author": "Davek39b",
+          "text": "$DSI is printing hard on my alpha tg Congrats Team Alpha 🔥 CA: 3Uc8RDJb3nyeVAqXTJyGpW6DpDUomce6TdkMvXuvpump ⛓️ #Solana #memecoin #CryptoTrading #bbvipks5 https://t.co/a81cLtJJpz https://t.co/faHaVgnn…",
+          "likes": 0,
           "reposts": 0,
-          "created_at": "2026-12-25T16:20:34Z"
+          "created_at": "2026-12-25T16:20:47Z"
         }
       ]
     }
@@ -195,22 +167,12 @@
     {
       "phrase": "pumpfun",
       "mentions": 5,
-      "sample_post_url": "https://x.com/Pumpfundjen/status/2136497845226066238"
+      "sample_post_url": "https://x.com/dex_kolwatcher/status/2136498980834185300"
     },
     {
       "phrase": "memecoin1000x",
-      "mentions": 5,
+      "mentions": 3,
       "sample_post_url": "https://x.com/Sol_95X/status/2136497999857819985"
-    },
-    {
-      "phrase": "CryptoTrading",
-      "mentions": 2,
-      "sample_post_url": "https://x.com/Davek39b/status/2136497395009511646"
-    },
-    {
-      "phrase": "bbvipks5",
-      "mentions": 2,
-      "sample_post_url": "https://x.com/Davek39b/status/2136497395009511646"
     },
     {
       "phrase": "LEPRECOIN",
@@ -253,25 +215,30 @@
       "sample_post_url": "https://x.com/rugdolphrr/status/2136497458494775462"
     },
     {
-      "phrase": "helevier",
+      "phrase": "CryptoTrading",
       "mentions": 1,
-      "sample_post_url": "https://x.com/VazAlphQ/status/2136497297835934071"
+      "sample_post_url": "https://x.com/Davek39b/status/2136497395009511646"
+    },
+    {
+      "phrase": "bbvipks5",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/Davek39b/status/2136497395009511646"
     }
   ],
   "new_launches": [
+    {
+      "symbol": "ZCASHCAT",
+      "mint": "FKMp8PWNTnRYMGEqGgt6cp3pFS5WV8KWxCKzB3pppump",
+      "post_url": "https://x.com/dex_kolwatcher/status/2136498980834185300",
+      "author": "dex_kolwatcher",
+      "created_at": "2026-12-25T16:27:05Z"
+    },
     {
       "symbol": "LARRY",
       "mint": "2uVX6ZdfciGSKoR7XsRtLq2jaRnR6qk4YPdVdwxfpump",
       "post_url": "https://x.com/JohnCryptopeow/status/2136498679033041187",
       "author": "JohnCryptopeow",
       "created_at": "2026-12-25T16:25:53Z"
-    },
-    {
-      "symbol": null,
-      "mint": "Ap8EZfXfFJdRTjZxKkn1ZLrWk96SLTv8Tjttk8PBpump",
-      "post_url": "https://x.com/usemotsupad/status/2136497613977669843",
-      "author": "usemotsupad",
-      "created_at": "2026-12-25T16:21:40Z"
     },
     {
       "symbol": "CHIMNY",
