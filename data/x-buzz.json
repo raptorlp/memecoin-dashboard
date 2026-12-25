@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T05:09:45Z",
+  "updated_at": "2026-12-25T05:11:24Z",
   "window_minutes": 5,
   "tickers": [
     {
@@ -21,18 +21,78 @@
           "created_at": "2026-12-25T05:05:00Z"
         }
       ]
+    },
+    {
+      "symbol": "WAGE",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-25T05:10:37Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/EvansOnSolanz/status/2136328740775096479",
+          "author": "EvansOnSolanz",
+          "text": "10X on my call $WAGE Tg eating massively Dm for entry 8Jf378nAAHDdaKXRcUiFHbT5UprJABrAaCqjLbqggzjn #Solana #Memecoin #Crypto https://t.co/fyd5swMjz1 https://t.co/i5r2jiL172",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-25T05:10:37Z"
+        }
+      ]
+    },
+    {
+      "symbol": "UNI",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-25T05:07:47Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/AlphaPrimer_R/status/2136328029311766746",
+          "author": "AlphaPrimer_R",
+          "text": "𝐅𝐫𝐨𝐦 𝐚𝐧 𝐄𝐭𝐡𝐞𝐫𝐞𝐮𝐦 𝐄𝐱𝐩𝐞𝐫𝐢𝐦𝐞𝐧𝐭 𝐢𝐧 𝟐𝟎𝟏𝟖 𝐭𝐨 𝐚 $𝟔𝟗𝟎 𝐁𝐢𝐥𝐥𝐢𝐨𝐧 𝐓𝐫𝐚𝐝𝐢𝐧𝐠 𝐕𝐞𝐧𝐮𝐞: 𝐔𝐧𝐢𝐬𝐰𝐚𝐩’𝐬 𝐄𝐢𝐠𝐡𝐭-𝐘𝐞𝐚𝐫 𝐄𝐯𝐨𝐥𝐮𝐭𝐢𝐨𝐧. When @Uniswap launched in 2018, the idea that an automated market maker could compete with the wor…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-25T05:07:47Z"
+        }
+      ]
+    },
+    {
+      "symbol": "VEIL",
+      "mint": "AURfJQAiv7cdVk55vfjzRQBnXtLHAodUp1GGeBkfDAk5",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-25T05:09:47Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/omerazdiken/status/2136328530967351572",
+          "author": "omerazdiken",
+          "text": "@EcosystemCall In @RingsSOL, the “which token will pump?” problem is mostly solved. $VEIL takes trade fees, uses an autonomous AI to buy top Rings coins for holders, burns itself, and locks LP. You d…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-25T05:09:47Z"
+        }
+      ]
     }
   ],
   "topics": [
     {
       "phrase": "Fomo",
-      "mentions": 4,
+      "mentions": 5,
       "sample_post_url": "https://x.com/SOLCTYCOIN/status/2136328280647057717"
     },
     {
       "phrase": "SolanaMemecoins",
-      "mentions": 3,
-      "sample_post_url": "https://x.com/Apex_Gms021/status/2136328395277357312"
+      "mentions": 4,
+      "sample_post_url": "https://x.com/Apex_Gms021/status/2136328520657784967"
     },
     {
       "phrase": "memecoin1000x",
@@ -45,9 +105,19 @@
       "sample_post_url": "https://x.com/SOLCTYCOIN/status/2136328280647057717"
     },
     {
+      "phrase": "contract address",
+      "mentions": 2,
+      "sample_post_url": "https://x.com/Grub_Cat_Sol/status/2136328034181378121"
+    },
+    {
       "phrase": "Axiom",
       "mentions": 1,
       "sample_post_url": "https://x.com/SOLCTYCOIN/status/2136328280647057717"
+    },
+    {
+      "phrase": "solana memecoin",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/solana_daily/status/2136328682717515911"
     },
     {
       "phrase": "Telegram",
