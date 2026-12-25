@@ -1,180 +1,40 @@
 {
-  "updated_at": "2026-12-25T04:07:08Z",
+  "updated_at": "2026-12-25T04:11:38Z",
   "window_minutes": 5,
   "tickers": [
     {
-      "symbol": "PUMP",
-      "mint": null,
-      "mentions": 2,
-      "mentions_prev": 1,
-      "velocity": 2.0,
-      "engagement": 2,
-      "first_seen_at": "2026-12-25T04:00:34Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/Smart_Money/status/2136311113532780837",
-          "author": "Smart_Money",
-          "text": "🎅 SANTA RALLY BEI DEN ALTCOINS! $STRK steigt an Heiligabend um 20 Prozent, $PUMP und $ZEC um rund 15. Dahinter kommt $LIT mit gut 10, und mit etwas Abstand folgen $VET, $XTZ und $KAS. #Bitcoin schaff…",
-          "likes": 2,
-          "reposts": 0,
-          "created_at": "2026-12-25T04:00:34Z"
-        },
-        {
-          "url": "https://x.com/DyorNetCrypto/status/2136312032576106742",
-          "author": "DyorNetCrypto",
-          "text": "🟢 Top 5 Bullish Trends - USDT - 4h 1️⃣ $BROCCOLI714 — CZ’s Dog 2️⃣ $PUMP — https://t.co/NlV40o2NAw 3️⃣ $CATI — Catizen 4️⃣ $STRK — Starknet Token 5️⃣ mango-network:native — Mango Network",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-25T04:04:13Z"
-        }
-      ]
-    },
-    {
-      "symbol": "STRK",
-      "mint": null,
-      "mentions": 2,
-      "mentions_prev": 1,
-      "velocity": 2.0,
-      "engagement": 2,
-      "first_seen_at": "2026-12-25T04:00:34Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/Smart_Money/status/2136311113532780837",
-          "author": "Smart_Money",
-          "text": "🎅 SANTA RALLY BEI DEN ALTCOINS! $STRK steigt an Heiligabend um 20 Prozent, $PUMP und $ZEC um rund 15. Dahinter kommt $LIT mit gut 10, und mit etwas Abstand folgen $VET, $XTZ und $KAS. #Bitcoin schaff…",
-          "likes": 2,
-          "reposts": 0,
-          "created_at": "2026-12-25T04:00:34Z"
-        },
-        {
-          "url": "https://x.com/DyorNetCrypto/status/2136312032576106742",
-          "author": "DyorNetCrypto",
-          "text": "🟢 Top 5 Bullish Trends - USDT - 4h 1️⃣ $BROCCOLI714 — CZ’s Dog 2️⃣ $PUMP — https://t.co/NlV40o2NAw 3️⃣ $CATI — Catizen 4️⃣ $STRK — Starknet Token 5️⃣ mango-network:native — Mango Network",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-25T04:04:13Z"
-        }
-      ]
-    },
-    {
-      "symbol": "ZEC",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 1,
-      "velocity": 1.0,
-      "engagement": 2,
-      "first_seen_at": "2026-12-25T04:00:34Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/Smart_Money/status/2136311113532780837",
-          "author": "Smart_Money",
-          "text": "🎅 SANTA RALLY BEI DEN ALTCOINS! $STRK steigt an Heiligabend um 20 Prozent, $PUMP und $ZEC um rund 15. Dahinter kommt $LIT mit gut 10, und mit etwas Abstand folgen $VET, $XTZ und $KAS. #Bitcoin schaff…",
-          "likes": 2,
-          "reposts": 0,
-          "created_at": "2026-12-25T04:00:34Z"
-        }
-      ]
-    },
-    {
-      "symbol": "LIT",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 1,
-      "velocity": 1.0,
-      "engagement": 2,
-      "first_seen_at": "2026-12-25T04:00:34Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/Smart_Money/status/2136311113532780837",
-          "author": "Smart_Money",
-          "text": "🎅 SANTA RALLY BEI DEN ALTCOINS! $STRK steigt an Heiligabend um 20 Prozent, $PUMP und $ZEC um rund 15. Dahinter kommt $LIT mit gut 10, und mit etwas Abstand folgen $VET, $XTZ und $KAS. #Bitcoin schaff…",
-          "likes": 2,
-          "reposts": 0,
-          "created_at": "2026-12-25T04:00:34Z"
-        }
-      ]
-    },
-    {
-      "symbol": "VET",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 1,
-      "velocity": 1.0,
-      "engagement": 2,
-      "first_seen_at": "2026-12-25T04:00:34Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/Smart_Money/status/2136311113532780837",
-          "author": "Smart_Money",
-          "text": "🎅 SANTA RALLY BEI DEN ALTCOINS! $STRK steigt an Heiligabend um 20 Prozent, $PUMP und $ZEC um rund 15. Dahinter kommt $LIT mit gut 10, und mit etwas Abstand folgen $VET, $XTZ und $KAS. #Bitcoin schaff…",
-          "likes": 2,
-          "reposts": 0,
-          "created_at": "2026-12-25T04:00:34Z"
-        }
-      ]
-    },
-    {
-      "symbol": "XTZ",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 1,
-      "velocity": 1.0,
-      "engagement": 2,
-      "first_seen_at": "2026-12-25T04:00:34Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/Smart_Money/status/2136311113532780837",
-          "author": "Smart_Money",
-          "text": "🎅 SANTA RALLY BEI DEN ALTCOINS! $STRK steigt an Heiligabend um 20 Prozent, $PUMP und $ZEC um rund 15. Dahinter kommt $LIT mit gut 10, und mit etwas Abstand folgen $VET, $XTZ und $KAS. #Bitcoin schaff…",
-          "likes": 2,
-          "reposts": 0,
-          "created_at": "2026-12-25T04:00:34Z"
-        }
-      ]
-    },
-    {
-      "symbol": "KAS",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 1,
-      "velocity": 1.0,
-      "engagement": 2,
-      "first_seen_at": "2026-12-25T04:00:34Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/Smart_Money/status/2136311113532780837",
-          "author": "Smart_Money",
-          "text": "🎅 SANTA RALLY BEI DEN ALTCOINS! $STRK steigt an Heiligabend um 20 Prozent, $PUMP und $ZEC um rund 15. Dahinter kommt $LIT mit gut 10, und mit etwas Abstand folgen $VET, $XTZ und $KAS. #Bitcoin schaff…",
-          "likes": 2,
-          "reposts": 0,
-          "created_at": "2026-12-25T04:00:34Z"
-        }
-      ]
-    },
-    {
-      "symbol": "OMNIS",
-      "mint": "EqjTrqit1tzAiNTfUR8mmqkF9afnfybB7U9vjEpUpump",
-      "mentions": 1,
+      "symbol": "JELLYT",
+      "mint": "FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump",
+      "mentions": 3,
       "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 1,
-      "first_seen_at": "2026-12-25T04:04:12Z",
+      "velocity": 3.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-25T04:08:21Z",
       "is_new": true,
       "sample_posts": [
         {
-          "url": "https://x.com/omnisaiagent/status/2136312027211506100",
-          "author": "omnisaiagent",
-          "text": "OMNIS IS NOW LIVE. The autonomous world is here, and OMNIS is officially opening its doors. Built around AI agents, autonomous intelligence, agent networks and human oversight, OMNIS brings a new vis…",
-          "likes": 1,
+          "url": "https://x.com/Sol_95X/status/2136313726194081931",
+          "author": "Sol_95X",
+          "text": "10x up from my call on $JELLYT FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump #solana #Memecoin #eth #memecoin1000x https://t.co/qzZxqKK6cS https://t.co/Z0raXwUxwy",
+          "likes": 0,
           "reposts": 0,
-          "created_at": "2026-12-25T04:04:12Z"
+          "created_at": "2026-12-25T04:10:57Z"
+        },
+        {
+          "url": "https://x.com/Sol_95X/status/2136313247683006487",
+          "author": "Sol_95X",
+          "text": "8x up from my call on $JELLYT FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump #solana #Memecoin #eth #memecoin1000x https://t.co/BnlaAtns3b https://t.co/Z0raXwV5m6",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-25T04:09:03Z"
+        },
+        {
+          "url": "https://x.com/Sol_95X/status/2136313072197259638",
+          "author": "Sol_95X",
+          "text": "9.1x up from my call on $JELLYT FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump #solana #Memecoin #eth #memecoin1000x https://t.co/VwNI4XnSQt https://t.co/Z0raXwUxwy",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-25T04:08:21Z"
         }
       ]
     },
@@ -182,11 +42,11 @@
       "symbol": "SONNY",
       "mint": null,
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-25T04:04:41Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/WhaleWatchTerm/status/2136312147173154844",
@@ -199,74 +59,14 @@
       ]
     },
     {
-      "symbol": "SANTAKEK",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 1,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-25T04:02:45Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/lujianzm/status/2136311659698262357",
-          "author": "lujianzm",
-          "text": "Solana 打狗热度榜 12/25 12:00 ① $SANTAKEK 24h量$1.5M｜市值$549K｜+1265% ② $ZECT 24h量$1.3M｜市值$270K｜+471% ③ $Pilly 24h量$816K｜市值$973K｜+131% 币安审计无中高风险。波动极大，DYOR，非投资建议 完整 CA 见评论 👇 #Solana #Memecoin https://t.co/ASP…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-25T04:02:45Z"
-        }
-      ]
-    },
-    {
-      "symbol": "ZECT",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 1,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-25T04:02:45Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/lujianzm/status/2136311659698262357",
-          "author": "lujianzm",
-          "text": "Solana 打狗热度榜 12/25 12:00 ① $SANTAKEK 24h量$1.5M｜市值$549K｜+1265% ② $ZECT 24h量$1.3M｜市值$270K｜+471% ③ $Pilly 24h量$816K｜市值$973K｜+131% 币安审计无中高风险。波动极大，DYOR，非投资建议 完整 CA 见评论 👇 #Solana #Memecoin https://t.co/ASP…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-25T04:02:45Z"
-        }
-      ]
-    },
-    {
-      "symbol": "PILLY",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 1,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-25T04:02:45Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/lujianzm/status/2136311659698262357",
-          "author": "lujianzm",
-          "text": "Solana 打狗热度榜 12/25 12:00 ① $SANTAKEK 24h量$1.5M｜市值$549K｜+1265% ② $ZECT 24h量$1.3M｜市值$270K｜+471% ③ $Pilly 24h量$816K｜市值$973K｜+131% 币安审计无中高风险。波动极大，DYOR，非投资建议 完整 CA 见评论 👇 #Solana #Memecoin https://t.co/ASP…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-25T04:02:45Z"
-        }
-      ]
-    },
-    {
       "symbol": "BB84",
       "mint": null,
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-25T04:05:01Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/0xRyderr/status/2136312231679992108",
@@ -282,11 +82,11 @@
       "symbol": "BUNKER",
       "mint": null,
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-25T04:05:01Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/0xRyderr/status/2136312231679992108",
@@ -297,164 +97,34 @@
           "created_at": "2026-12-25T04:05:01Z"
         }
       ]
-    },
-    {
-      "symbol": "BROCCOLI714",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-25T04:04:13Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/DyorNetCrypto/status/2136312032576106742",
-          "author": "DyorNetCrypto",
-          "text": "🟢 Top 5 Bullish Trends - USDT - 4h 1️⃣ $BROCCOLI714 — CZ’s Dog 2️⃣ $PUMP — https://t.co/NlV40o2NAw 3️⃣ $CATI — Catizen 4️⃣ $STRK — Starknet Token 5️⃣ mango-network:native — Mango Network",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-25T04:04:13Z"
-        }
-      ]
-    },
-    {
-      "symbol": "CATI",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-25T04:04:13Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/DyorNetCrypto/status/2136312032576106742",
-          "author": "DyorNetCrypto",
-          "text": "🟢 Top 5 Bullish Trends - USDT - 4h 1️⃣ $BROCCOLI714 — CZ’s Dog 2️⃣ $PUMP — https://t.co/NlV40o2NAw 3️⃣ $CATI — Catizen 4️⃣ $STRK — Starknet Token 5️⃣ mango-network:native — Mango Network",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-25T04:04:13Z"
-        }
-      ]
     }
   ],
   "topics": [
     {
       "phrase": "memecoin1000x",
-      "mentions": 2,
-      "sample_post_url": "https://x.com/Sol_95X/status/2136312460613210609"
+      "mentions": 5,
+      "sample_post_url": "https://x.com/Sol_95X/status/2136313726194081931"
     },
     {
       "phrase": "SONNY",
       "mentions": 1,
       "sample_post_url": "https://x.com/WhaleWatchTerm/status/2136312147173154844"
-    },
-    {
-      "phrase": "contract address",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/omnisaiagent/status/2136312027211506100"
-    },
-    {
-      "phrase": "Covenchain",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/Tensor_Verse/status/2136311768276463706"
-    },
-    {
-      "phrase": "jolly",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/Tensor_Verse/status/2136311768276463706"
-    },
-    {
-      "phrase": "nonodes",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/Tensor_Verse/status/2136311768276463706"
-    },
-    {
-      "phrase": "SocialCurrency",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/Tensor_Verse/status/2136311768276463706"
-    },
-    {
-      "phrase": "CovenchainRaidContest",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/Tensor_Verse/status/2136311768276463706"
-    },
-    {
-      "phrase": "RaidContest",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/Tensor_Verse/status/2136311768276463706"
-    },
-    {
-      "phrase": "moonshot",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/Tensor_Verse/status/2136311768276463706"
-    },
-    {
-      "phrase": "blockchain",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/Tensor_Verse/status/2136311768276463706"
-    },
-    {
-      "phrase": "web3",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/Tensor_Verse/status/2136311768276463706"
-    },
-    {
-      "phrase": "quantum",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/Tensor_Verse/status/2136311768276463706"
-    },
-    {
-      "phrase": "cov",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/Tensor_Verse/status/2136311768276463706"
-    },
-    {
-      "phrase": "covenantblockchain",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/Tensor_Verse/status/2136311768276463706"
-    },
-    {
-      "phrase": "chatgptprompts",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/Tensor_Verse/status/2136311768276463706"
-    },
-    {
-      "phrase": "invest",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/Tensor_Verse/status/2136311768276463706"
-    },
-    {
-      "phrase": "JohnnyThunderAllen",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/Tensor_Verse/status/2136311768276463706"
-    },
-    {
-      "phrase": "satoshi",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/Tensor_Verse/status/2136311768276463706"
-    },
-    {
-      "phrase": "earnmoney",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/Tensor_Verse/status/2136311768276463706"
     }
   ],
   "new_launches": [
+    {
+      "symbol": "JELLYT",
+      "mint": "FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump",
+      "post_url": "https://x.com/Sol_95X/status/2136313072197259638",
+      "author": "Sol_95X",
+      "created_at": "2026-12-25T04:08:21Z"
+    },
     {
       "symbol": null,
       "mint": "GFDABgMvJvuaMujpUbegrWRwU9uu3iy8wXAStCgLpump",
       "post_url": "https://x.com/Sol_95X/status/2136312378010534056",
       "author": "Sol_95X",
       "created_at": "2026-12-25T04:05:36Z"
-    },
-    {
-      "symbol": "OMNIS",
-      "mint": "EqjTrqit1tzAiNTfUR8mmqkF9afnfybB7U9vjEpUpump",
-      "post_url": "https://x.com/omnisaiagent/status/2136312027211506100",
-      "author": "omnisaiagent",
-      "created_at": "2026-12-25T04:04:12Z"
     }
   ]
 }
