@@ -1,13 +1,81 @@
 {
-  "updated_at": "2026-12-25T03:47:31Z",
+  "updated_at": "2026-12-25T03:51:49Z",
   "window_minutes": 5,
   "tickers": [
     {
+      "symbol": "FJOB",
+      "mint": null,
+      "mentions": 2,
+      "mentions_prev": 0,
+      "velocity": 2.0,
+      "engagement": 2,
+      "first_seen_at": "2026-12-25T03:49:53Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/FishWithaJ0b/status/2136308627380072870",
+          "author": "FishWithaJ0b",
+          "text": "This meeting could've been an email. 🐟📊 Another day, another pointless meeting. $FJOB #FishWithAJob #Solana #Memecoin https://t.co/9ODeKtMphs",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-25T03:50:42Z"
+        },
+        {
+          "url": "https://x.com/FishWithaJ0b/status/2136308424245997736",
+          "author": "FishWithaJ0b",
+          "text": "First day. Already underwater. 🐟💼 Even fish have bills to pay. $FJOB #FishWithAJob #Solana #Memecoin https://t.co/0FUKHFWGXh",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-25T03:49:53Z"
+        }
+      ]
+    },
+    {
+      "symbol": "JELLYT",
+      "mint": "FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-25T03:48:41Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Sol_95X/status/2136308122452886000",
+          "author": "Sol_95X",
+          "text": "6.3x up from my call on $JELLYT FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump #solana #Memecoin #eth #memecoin1000x https://t.co/sEsYKIzXMu https://t.co/Z0raXwUxwy",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-25T03:48:41Z"
+        }
+      ]
+    },
+    {
+      "symbol": "KNOT",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-25T03:49:32Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/WojakWal/status/2136308336458912094",
+          "author": "WojakWal",
+          "text": "@Latuche95 @nyitarasta Yoo @Latuche95 Check this $KNOT 2KMKKTqXuaM2tQktwvBDiR2CFkAp8PatNVP6qhiBknot knot is a launchpad where your coin doesnt get stuck on one chain launch once and it opens on solan…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-25T03:49:32Z"
+        }
+      ]
+    },
+    {
       "symbol": "JESUS",
       "mint": "2CWbZQxKoGrYcodNjyPChfqpZX439jy3WL3bhR8Spump",
-      "mentions": 6,
-      "mentions_prev": 3,
-      "velocity": 2.0,
+      "mentions": 5,
+      "mentions_prev": 6,
+      "velocity": 0.83,
       "engagement": 0,
       "first_seen_at": "2026-12-25T03:29:52Z",
       "is_new": false,
@@ -37,66 +105,67 @@
           "created_at": "2026-12-25T03:46:27Z"
         }
       ]
-    },
-    {
-      "symbol": "ULTRON",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 1,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-25T03:41:37Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/Jaycvdickerson/status/2136306343518839128",
-          "author": "Jaycvdickerson",
-          "text": "💰Token : $Ultron 📊Entry: $14k 📈Peak: $119k 🔥Gain: 8.5x Profit No hype — just early calls, sharp entries, serious profits and solid insider info Dm for the invite link to my Alpha telegram Channel now…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-25T03:41:37Z"
-        }
-      ]
     }
   ],
   "topics": [
+    {
+      "phrase": "EarlyCalls",
+      "mentions": 5,
+      "sample_post_url": "https://x.com/EalySingal_Sol/status/2136308770737127922"
+    },
+    {
+      "phrase": "CryptoViral",
+      "mentions": 5,
+      "sample_post_url": "https://x.com/EalySingal_Sol/status/2136308770737127922"
+    },
+    {
+      "phrase": "Cryptocurrency",
+      "mentions": 5,
+      "sample_post_url": "https://x.com/EalySingal_Sol/status/2136308770737127922"
+    },
     {
       "phrase": "JESUS",
       "mentions": 4,
       "sample_post_url": "https://x.com/EalySingal_Sol/status/2136307697658089639"
     },
     {
-      "phrase": "EarlyCalls",
-      "mentions": 4,
-      "sample_post_url": "https://x.com/EalySingal_Sol/status/2136307697658089639"
-    },
-    {
-      "phrase": "CryptoViral",
-      "mentions": 4,
-      "sample_post_url": "https://x.com/EalySingal_Sol/status/2136307697658089639"
-    },
-    {
-      "phrase": "Cryptocurrency",
-      "mentions": 4,
-      "sample_post_url": "https://x.com/EalySingal_Sol/status/2136307697658089639"
+      "phrase": "pumpfun",
+      "mentions": 3,
+      "sample_post_url": "https://x.com/dex_kolwatcher/status/2136308541820633122"
     },
     {
       "phrase": "memecoin1000x",
-      "mentions": 4,
-      "sample_post_url": "https://x.com/Sol_95X/status/2136307682038497683"
+      "mentions": 3,
+      "sample_post_url": "https://x.com/Sol_95X/status/2136308122452886000"
     },
     {
-      "phrase": "cryptoTrading",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/Jaycvdickerson/status/2136306343518839128"
-    },
-    {
-      "phrase": "pumpfun",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/MohammedAziz90/status/2136307323635208687"
+      "phrase": "FishWithAJob",
+      "mentions": 2,
+      "sample_post_url": "https://x.com/FishWithaJ0b/status/2136308627380072870"
     }
   ],
   "new_launches": [
+    {
+      "symbol": null,
+      "mint": "6covoyDT1dD5ViRaSQ9Zt774EANAzMymMjsPamMGpump",
+      "post_url": "https://x.com/EalySingal_Sol/status/2136308770737127922",
+      "author": "EalySingal_Sol",
+      "created_at": "2026-12-25T03:51:16Z"
+    },
+    {
+      "symbol": null,
+      "mint": "HEpnawcnjTBKk1Vi5krT3S6C9waMJjp5g2rhJ2hYpump",
+      "post_url": "https://x.com/dex_kolwatcher/status/2136308541820633122",
+      "author": "dex_kolwatcher",
+      "created_at": "2026-12-25T03:50:21Z"
+    },
+    {
+      "symbol": "JELLYT",
+      "mint": "FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump",
+      "post_url": "https://x.com/Sol_95X/status/2136308122452886000",
+      "author": "Sol_95X",
+      "created_at": "2026-12-25T03:48:41Z"
+    },
     {
       "symbol": null,
       "mint": "69zbEJcZXk2vs33ycQHGSnUbgCc1jwg7y3UMqjJLpump",
@@ -105,18 +174,18 @@
       "created_at": "2026-12-25T03:45:39Z"
     },
     {
-      "symbol": "JESUS",
-      "mint": "2CWbZQxKoGrYcodNjyPChfqpZX439jy3WL3bhR8Spump",
-      "post_url": "https://x.com/Sol_95X/status/2136306814702456941",
-      "author": "Sol_95X",
-      "created_at": "2026-12-25T03:43:29Z"
-    },
-    {
       "symbol": null,
       "mint": "GFDABgMvJvuaMujpUbegrWRwU9uu3iy8wXAStCgLpump",
-      "post_url": "https://x.com/Sol_95X/status/2136306588642103660",
+      "post_url": "https://x.com/Sol_95X/status/2136307308208529751",
       "author": "Sol_95X",
-      "created_at": "2026-12-25T03:42:36Z"
+      "created_at": "2026-12-25T03:45:27Z"
+    },
+    {
+      "symbol": "JESUS",
+      "mint": "2CWbZQxKoGrYcodNjyPChfqpZX439jy3WL3bhR8Spump",
+      "post_url": "https://x.com/EalySingal_Sol/status/2136307292484010273",
+      "author": "EalySingal_Sol",
+      "created_at": "2026-12-25T03:45:23Z"
     }
   ]
 }
