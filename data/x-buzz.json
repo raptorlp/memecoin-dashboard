@@ -1,16 +1,132 @@
 {
-  "updated_at": "2026-12-25T04:18:19Z",
+  "updated_at": "2026-12-25T04:23:02Z",
   "window_minutes": 5,
   "tickers": [
     {
-      "symbol": "ETHCHY",
+      "symbol": "INK",
+      "mint": null,
+      "mentions": 2,
+      "mentions_prev": 0,
+      "velocity": 2.0,
+      "engagement": 2,
+      "first_seen_at": "2026-12-25T04:20:05Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/robertkieu_ZR/status/2136316117392208312",
+          "author": "robertkieu_ZR",
+          "text": "Không chỉ NFT, memecoin trên Ink cũng tăng ~1000% trong 1 tháng trở lại đây 🤔 Đà tăng mạnh kể từ khi @Pumpfun thông báo highlight Ink và narrative hybrid NFT/token + preview $INK được đẩy lên. Stable…",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-25T04:20:27Z"
+        },
+        {
+          "url": "https://x.com/robertkieu_ZR/status/2136316023200534550",
+          "author": "robertkieu_ZR",
+          "text": "Không chỉ NFT, memecoin trên Ink cũng tăng ~1000% trong 1 tháng trở lại đây 🤔 Đà răng mạnh kể từ khi @Pumpfun thông báo highlight Ink và narrative hybrid NFT/token + preview $INK được đẩy lên. Stable…",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-25T04:20:05Z"
+        }
+      ]
+    },
+    {
+      "symbol": "KEKIUS",
+      "mint": "H6Q3fPpvhF3H7H81v52wXWaG9xcSde6oPJHXG7KVpump",
+      "mentions": 2,
+      "mentions_prev": 0,
+      "velocity": 2.0,
+      "engagement": 1,
+      "first_seen_at": "2026-12-25T04:19:54Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Sol_95X/status/2136315975540576406",
+          "author": "Sol_95X",
+          "text": "Watch your entry on $KEKIUS H6Q3fPpvhF3H7H81v52wXWaG9xcSde6oPJHXG7KVpump #solana #usdt #Memecoin #memecoin1000x https://t.co/1AfSAkoGfW",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-25T04:19:54Z"
+        },
+        {
+          "url": "https://x.com/Sol_95X/status/2136316121091375505",
+          "author": "Sol_95X",
+          "text": "2x up from my call on $KEKIUS H6Q3fPpvhF3H7H81v52wXWaG9xcSde6oPJHXG7KVpump #solana #usdt #Memecoin #memecoin1000x https://t.co/PcmlIQIjZ8 https://t.co/wd1C3Z1nQ1",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-25T04:20:28Z"
+        }
+      ]
+    },
+    {
+      "symbol": "STAMPED",
       "mint": null,
       "mentions": 1,
       "mentions_prev": 0,
       "velocity": 1.0,
+      "engagement": 5,
+      "first_seen_at": "2026-12-25T04:18:52Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/stampedfi/status/2136315717234446819",
+          "author": "stampedfi",
+          "text": "Culture moves. History remains. Proof is permanent. $STAMPED — the official StampedFi memecoin — is live on Solana. A pure meme. A voice for the creators, communities, art and history shaping crypto…",
+          "likes": 3,
+          "reposts": 2,
+          "created_at": "2026-12-25T04:18:52Z"
+        }
+      ]
+    },
+    {
+      "symbol": "PURE",
+      "mint": "6Bd8ggDGEes7P14zdCP6pityFvxi1gURmqjWqwtupump",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-25T04:19:36Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/alphavellian/status/2136315903734436123",
+          "author": "alphavellian",
+          "text": "$PURE is coded. 1000x Tail me on this call boyz. Trust me, we are going to print real hard on this play. This is going to be one of the biggest plays you will get from me. Absolute Monster. Trust! CA…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-25T04:19:36Z"
+        }
+      ]
+    },
+    {
+      "symbol": "JELLYT",
+      "mint": "FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-25T04:20:52Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/MemCoinsRadar/status/2136316221641400773",
+          "author": "MemCoinsRadar",
+          "text": "$JELLYT 2.66x 🚀 $33.8K → $89.9K in 1h 8m Spotted by MemCoinsRadar right at migration. Free rug check: paste any CA into our bot 🔎 https://t.co/F2Nf7B3JG9 📱 iOS app: https://t.co/NjV5FvovST CA: FYgaJc…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-25T04:20:52Z"
+        }
+      ]
+    },
+    {
+      "symbol": "ETHCHY",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 1,
+      "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-25T04:17:56Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/ethchysolana/status/2136315481267347645",
@@ -21,58 +137,18 @@
           "created_at": "2026-12-25T04:17:56Z"
         }
       ]
-    },
-    {
-      "symbol": "JA",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-25T04:14:14Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/popmemecoin/status/2136314553227002274",
-          "author": "popmemecoin",
-          "text": "🚨 Trending DEX Twitter Alpha Alert! $JA (@2136244062210359329) is surging on Robinhood with strong social momentum! CA: 0xe6b21dacB1c45Fd47F27cd723b13AAd9aEb17fca 📈 24h Change: +2667.0% | Market Cap:…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-25T04:14:14Z"
-        }
-      ]
-    },
-    {
-      "symbol": "BPV",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-25T04:11:41Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/DKulon99/status/2136313908113834349",
-          "author": "DKulon99",
-          "text": "@bigmiracle777 🔥 BITCOIN PUMP VISA ($BPV) 💎 BPV - IEO Details 🔹 Coin Name: BPV (Bitcoin Pump Visa) 🔹 Ticker: BPV 🔹 IEO Platform: IndoEX 🔹 IEO Start Date: 21 December 2026 🔹 IEO Price: $0.01 🔹 Listing…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-25T04:11:41Z"
-        }
-      ]
     }
   ],
   "topics": [
     {
       "phrase": "pumpfun",
-      "mentions": 3,
-      "sample_post_url": "https://x.com/BullishCallsSol/status/2136315103968440831"
+      "mentions": 6,
+      "sample_post_url": "https://x.com/alphavellian/status/2136315903734436123"
     },
     {
       "phrase": "memecoin1000x",
-      "mentions": 3,
-      "sample_post_url": "https://x.com/Sol_95X/status/2136314429520183333"
+      "mentions": 2,
+      "sample_post_url": "https://x.com/Sol_95X/status/2136316121091375505"
     },
     {
       "phrase": "solanamemecoin",
@@ -105,18 +181,49 @@
       "sample_post_url": "https://x.com/Bernard_dogg/status/2136315353479139358"
     },
     {
-      "phrase": "philly",
+      "phrase": "just launched",
       "mentions": 1,
-      "sample_post_url": "https://x.com/oktvcapital/status/2136313998932926832"
+      "sample_post_url": "https://x.com/thecountatom/status/2136315574217048211"
+    },
+    {
+      "phrase": "cryptotips",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/GreatWhiteexvc/status/2136315729519497240"
+    },
+    {
+      "phrase": "profit",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/GreatWhiteexvc/status/2136315729519497240"
     }
   ],
   "new_launches": [
     {
+      "symbol": "JELLYT",
+      "mint": "FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump",
+      "post_url": "https://x.com/MemCoinsRadar/status/2136316221641400773",
+      "author": "MemCoinsRadar",
+      "created_at": "2026-12-25T04:20:52Z"
+    },
+    {
+      "symbol": "KEKIUS",
+      "mint": "H6Q3fPpvhF3H7H81v52wXWaG9xcSde6oPJHXG7KVpump",
+      "post_url": "https://x.com/Sol_95X/status/2136315975540576406",
+      "author": "Sol_95X",
+      "created_at": "2026-12-25T04:19:54Z"
+    },
+    {
+      "symbol": "PURE",
+      "mint": "6Bd8ggDGEes7P14zdCP6pityFvxi1gURmqjWqwtupump",
+      "post_url": "https://x.com/alphavellian/status/2136315903734436123",
+      "author": "alphavellian",
+      "created_at": "2026-12-25T04:19:36Z"
+    },
+    {
       "symbol": null,
       "mint": "GFDABgMvJvuaMujpUbegrWRwU9uu3iy8wXAStCgLpump",
-      "post_url": "https://x.com/Sol_95X/status/2136314048610255181",
-      "author": "Sol_95X",
-      "created_at": "2026-12-25T04:12:14Z"
+      "post_url": "https://x.com/BullishCallsSol/status/2136315103968440831",
+      "author": "BullishCallsSol",
+      "created_at": "2026-12-25T04:16:26Z"
     }
   ]
 }
