@@ -1,17 +1,81 @@
 {
-  "updated_at": "2026-12-25T02:24:37Z",
+  "updated_at": "2026-12-25T02:27:43Z",
   "window_minutes": 5,
   "tickers": [
+    {
+      "symbol": "SI",
+      "mint": "Fr6CqWt4HqAdCgEf3eR1Q7MAq3dzeua3Gr7PTCtppump",
+      "mentions": 2,
+      "mentions_prev": 0,
+      "velocity": 2.0,
+      "engagement": 2,
+      "first_seen_at": "2026-12-25T02:26:22Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/MemeAlpha_/status/2136287561869856942",
+          "author": "MemeAlpha_",
+          "text": "41.7X on my $SI call! 🚀💰 Spotted early. Strong momentum, massive results📈🔥 CA: Fr6CqWt4HqAdCgEf3eR1Q7MAq3dzeua3Gr7PTCtppump #Solana #SolanaMemecoins #Memecoin https://t.co/Kr0laseEmB https://t.co/1i0…",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-25T02:26:59Z"
+        },
+        {
+          "url": "https://x.com/MemeAlpha_/status/2136287405061882165",
+          "author": "MemeAlpha_",
+          "text": "👀$SI caught at $24K!🔥 Early call. Keeping a close eye on this one📈🚀 CA: Fr6CqWt4HqAdCgEf3eR1Q7MAq3dzeua3Gr7PTCtppump #Solana #CryptoAlpha #Memecoin #Degen https://t.co/lhOJLxvEG1",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-25T02:26:22Z"
+        }
+      ]
+    },
+    {
+      "symbol": "WOBBLES",
+      "mint": "FEw2LaQKPiMrChS651CzPk7bFU3tesmx77UJupmkpump",
+      "mentions": 2,
+      "mentions_prev": 1,
+      "velocity": 2.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-25T02:21:05Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/MEMECHAD005/status/2136286988210786712",
+          "author": "MEMECHAD005",
+          "text": "SWEET 7x Profit up on my call on $WOBBLES Ca..... FEw2LaQKPiMrChS651CzPk7bFU3tesmx77UJupmkpump #memecoin #solana #Degen https://t.co/SdJAzEVUvX https://t.co/MYKE8EEW71",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-25T02:24:42Z"
+        },
+        {
+          "url": "https://x.com/BullishCallsSol/status/2136286074200588768",
+          "author": "BullishCallsSol",
+          "text": "🚨 $WOBBLES reached a new milestone 10.1X | $11.8K → $119.2K Network: SOLANA CA: FEw2LaQKPiMrChS651CzPk7bFU3tesmx77UJupmkpump #SOLANA #pumpfun #pump #altcoin #cryptotrading https://t.co/Ybmuty27lv",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-25T02:21:05Z"
+        }
+      ]
+    },
     {
       "symbol": "COOLMOON",
       "mint": "3UzZUFmLnkcp2cZF3PzXQPCPj3TfDpDHGB36dYekpump",
       "mentions": 3,
-      "mentions_prev": 0,
-      "velocity": 3.0,
-      "engagement": 1,
+      "mentions_prev": 3,
+      "velocity": 1.0,
+      "engagement": 2,
       "first_seen_at": "2026-12-25T02:22:27Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
+        {
+          "url": "https://x.com/MemeAlpha_/status/2136286856694370529",
+          "author": "MemeAlpha_",
+          "text": "9.3X on my $COOLMOON call! 🚀💰 Spotted early. Strong momentum, massive results📈🔥 CA: 3UzZUFmLnkcp2cZF3PzXQPCPj3TfDpDHGB36dYekpump #Solana #SolanaMemecoins #Memecoin https://t.co/5ZWJsxcrCP https://t.c…",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-25T02:24:11Z"
+        },
         {
           "url": "https://x.com/MemeAlpha_/status/2136286420851445977",
           "author": "MemeAlpha_",
@@ -19,14 +83,6 @@
           "likes": 1,
           "reposts": 0,
           "created_at": "2026-12-25T02:22:27Z"
-        },
-        {
-          "url": "https://x.com/MemeAlpha_/status/2136286856694370529",
-          "author": "MemeAlpha_",
-          "text": "9.3X on my $COOLMOON call! 🚀💰 Spotted early. Strong momentum, massive results📈🔥 CA: 3UzZUFmLnkcp2cZF3PzXQPCPj3TfDpDHGB36dYekpump #Solana #SolanaMemecoins #Memecoin https://t.co/5ZWJsxcrCP https://t.c…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-25T02:24:11Z"
         },
         {
           "url": "https://x.com/degenDetectiv/status/2136286803476861362",
@@ -42,11 +98,11 @@
       "symbol": "PILLY",
       "mint": "5b5prUum7FHfEhbsAkv2Y5SLxNu8xsg9p6PNhJ2kpump",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 5,
       "first_seen_at": "2026-12-25T02:22:31Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/btc2ai/status/2136286438199357605",
@@ -59,42 +115,102 @@
       ]
     },
     {
-      "symbol": "DESK",
-      "mint": null,
+      "symbol": "GOAT",
+      "mint": "6bctRewKLjwwx8GqeRB1iywLgQz2HZGVjKKMNouZpump",
       "mentions": 1,
       "mentions_prev": 0,
       "velocity": 1.0,
       "engagement": 1,
-      "first_seen_at": "2026-12-25T02:19:13Z",
+      "first_seen_at": "2026-12-25T02:25:47Z",
       "is_new": true,
       "sample_posts": [
         {
-          "url": "https://x.com/Alphamegaups/status/2136285605008916641",
-          "author": "Alphamegaups",
-          "text": "$Desk went from $14K to $204K MC in under 6 minutes! 🚀 Early insiders secured a 14.5x return. 📩 Follow &amp; join my TG for the next massive play! 7E5bbbxUnadME3d5bZ5qvqraVio44tTYScxTbQtfjt7d #Memeco…",
+          "url": "https://x.com/Solana100xcalls/status/2136287257891913848",
+          "author": "Solana100xcalls",
+          "text": "$GOAT doing 4.1X since our Pulse alert Called at $57.3K MC CA ⤵️ 6bctRewKLjwwx8GqeRB1iywLgQz2HZGVjKKMNouZpump #Solana #Memecoin https://t.co/gV1wRFD2S3",
           "likes": 1,
           "reposts": 0,
-          "created_at": "2026-12-25T02:19:13Z"
+          "created_at": "2026-12-25T02:25:47Z"
         }
       ]
     },
     {
-      "symbol": "WOBBLES",
-      "mint": "FEw2LaQKPiMrChS651CzPk7bFU3tesmx77UJupmkpump",
+      "symbol": "CALL",
+      "mint": "3jFx8YhymiZmqdJVTnU1pBsuzTWTLfyzoS8YNajPpump",
       "mentions": 1,
       "mentions_prev": 0,
       "velocity": 1.0,
       "engagement": 0,
-      "first_seen_at": "2026-12-25T02:21:05Z",
+      "first_seen_at": "2026-12-25T02:26:35Z",
       "is_new": true,
       "sample_posts": [
         {
-          "url": "https://x.com/BullishCallsSol/status/2136286074200588768",
-          "author": "BullishCallsSol",
-          "text": "🚨 $WOBBLES reached a new milestone 10.1X | $11.8K → $119.2K Network: SOLANA CA: FEw2LaQKPiMrChS651CzPk7bFU3tesmx77UJupmkpump #SOLANA #pumpfun #pump #altcoin #cryptotrading https://t.co/Ybmuty27lv",
+          "url": "https://x.com/JosephTenof6/status/2136287460103733255",
+          "author": "JosephTenof6",
+          "text": "⚡ 实时alpha信号｜apeandcall ($call) 🔥 触发价格：$0.000070 👥 持币人数：510 🔄 累计交易人数：918 🧠 聪明钱买入：6笔 💰 大额买入（&gt;$600）：3笔 链：Solana | 发射台：PUMPFUN CA：3jFx8YhymiZmqdJVTnU1pBsuzTWTLfyzoS8YNajPpump",
           "likes": 0,
           "reposts": 0,
-          "created_at": "2026-12-25T02:21:05Z"
+          "created_at": "2026-12-25T02:26:35Z"
+        }
+      ]
+    },
+    {
+      "symbol": "CLARUS",
+      "mint": "AJjZtSLsqVTPdVVBWnjLvEjiPxSYgNEUf3bxisWKtT5U",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-25T02:27:19Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Ascendent0900/status/2136287644342710315",
+          "author": "Ascendent0900",
+          "text": "$CLARUS is the AAPLx-paired memecoin on Solana: every trade routes through tokenized Apple stock and 1% goes to holders in AAPLx. Unofficial fan token. Moof! CA: AJjZtSLsqVTPdVVBWnjLvEjiPxSYgNEUf3bxi…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-25T02:27:19Z"
+        }
+      ]
+    },
+    {
+      "symbol": "NEHO",
+      "mint": "3cRRwsW47pxYF2pbLKjGJhp1u2nBajfJLgTqeCaBpump",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-25T02:26:50Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/CMiracle28145/status/2136287521235460583",
+          "author": "CMiracle28145",
+          "text": "@Vaultweb3 $NEHO Launched On Solana. 1 Billion Supply CA: 3cRRwsW47pxYF2pbLKjGJhp1u2nBajfJLgTqeCaBpump",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-25T02:26:50Z"
+        }
+      ]
+    },
+    {
+      "symbol": "PUMP",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-25T02:25:07Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Coiniseasy/status/2136287089717375329",
+          "author": "Coiniseasy",
+          "text": "CoinEasy · Token research spotlight $PUMP · Pump․fun · Solana Fetched: 12/25 11:20 KST Last 24h net transfers · Nansen cohorts • Smart traders: −$7 · 1 wallet • Whales: −$192,006 · 4 wallets • Exchan…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-25T02:25:07Z"
         }
       ]
     }
@@ -102,13 +218,28 @@
   "topics": [
     {
       "phrase": "pumpfun",
-      "mentions": 4,
-      "sample_post_url": "https://x.com/degenDetectiv/status/2136286803476861362"
+      "mentions": 5,
+      "sample_post_url": "https://x.com/JosephTenof6/status/2136287460103733255"
+    },
+    {
+      "phrase": "Degen",
+      "mentions": 3,
+      "sample_post_url": "https://x.com/MemeAlpha_/status/2136287405061882165"
     },
     {
       "phrase": "LowCaps",
       "mentions": 2,
       "sample_post_url": "https://x.com/degenDetectiv/status/2136286803476861362"
+    },
+    {
+      "phrase": "SolanaMemecoins",
+      "mentions": 2,
+      "sample_post_url": "https://x.com/MemeAlpha_/status/2136287561869856942"
+    },
+    {
+      "phrase": "CryptoAlpha",
+      "mentions": 2,
+      "sample_post_url": "https://x.com/MemeAlpha_/status/2136287405061882165"
     },
     {
       "phrase": "Meme",
@@ -136,27 +267,52 @@
       "sample_post_url": "https://x.com/BullishCallsSol/status/2136286074200588768"
     },
     {
-      "phrase": "SolanaMemecoins",
+      "phrase": "memecoin season",
       "mentions": 1,
-      "sample_post_url": "https://x.com/MemeAlpha_/status/2136286856694370529"
+      "sample_post_url": "https://x.com/jaouad2d/status/2136286933928099888"
     },
     {
-      "phrase": "CryptoAlpha",
+      "phrase": "solana memecoin",
       "mentions": 1,
-      "sample_post_url": "https://x.com/MemeAlpha_/status/2136286420851445977"
-    },
-    {
-      "phrase": "Degen",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/MemeAlpha_/status/2136286420851445977"
-    },
-    {
-      "phrase": "contract address",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/Coinchainapp/status/2136286858560602285"
+      "sample_post_url": "https://x.com/jaouad2d/status/2136286933928099888"
     }
   ],
   "new_launches": [
+    {
+      "symbol": "NEHO",
+      "mint": "3cRRwsW47pxYF2pbLKjGJhp1u2nBajfJLgTqeCaBpump",
+      "post_url": "https://x.com/CMiracle28145/status/2136287521235460583",
+      "author": "CMiracle28145",
+      "created_at": "2026-12-25T02:26:50Z"
+    },
+    {
+      "symbol": "CALL",
+      "mint": "3jFx8YhymiZmqdJVTnU1pBsuzTWTLfyzoS8YNajPpump",
+      "post_url": "https://x.com/JosephTenof6/status/2136287460103733255",
+      "author": "JosephTenof6",
+      "created_at": "2026-12-25T02:26:35Z"
+    },
+    {
+      "symbol": "SI",
+      "mint": "Fr6CqWt4HqAdCgEf3eR1Q7MAq3dzeua3Gr7PTCtppump",
+      "post_url": "https://x.com/MemeAlpha_/status/2136287405061882165",
+      "author": "MemeAlpha_",
+      "created_at": "2026-12-25T02:26:22Z"
+    },
+    {
+      "symbol": null,
+      "mint": "Fe6XZdd3f7Rnhearryg5n65cixrT1DJ9N9weifiWpump",
+      "post_url": "https://x.com/Alphamegaups/status/2136287351030645223",
+      "author": "Alphamegaups",
+      "created_at": "2026-12-25T02:26:09Z"
+    },
+    {
+      "symbol": "GOAT",
+      "mint": "6bctRewKLjwwx8GqeRB1iywLgQz2HZGVjKKMNouZpump",
+      "post_url": "https://x.com/Solana100xcalls/status/2136287257891913848",
+      "author": "Solana100xcalls",
+      "created_at": "2026-12-25T02:25:47Z"
+    },
     {
       "symbol": "PILLY",
       "mint": "5b5prUum7FHfEhbsAkv2Y5SLxNu8xsg9p6PNhJ2kpump",
