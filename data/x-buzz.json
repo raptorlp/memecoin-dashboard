@@ -1,41 +1,141 @@
 {
-  "updated_at": "2026-12-25T02:52:15Z",
+  "updated_at": "2026-12-25T02:58:15Z",
   "window_minutes": 5,
   "tickers": [
     {
       "symbol": "ALIVO",
       "mint": "DZGZbES7fZ42dUH1cS76oF2956U6JqGRYUjBEfMTpump",
       "mentions": 2,
-      "mentions_prev": 0,
-      "velocity": 2.0,
+      "mentions_prev": 2,
+      "velocity": 1.0,
       "engagement": 1,
       "first_seen_at": "2026-12-25T02:50:31Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Kinscaller/status/2136294348006293531",
+          "author": "Kinscaller",
+          "text": "4X on $ALIVO #Solana #SolanaMemecoins #Memecoin #bbvipks5 https://t.co/9sFJDpwhn6 https://t.co/U5IBdo1rxf",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-25T02:53:57Z"
+        },
+        {
+          "url": "https://x.com/EvansOnSolanz/status/2136295327825064186",
+          "author": "EvansOnSolanz",
+          "text": "Watch your entry on $Alivo CA&gt;&lt; DZGZbES7fZ42dUH1cS76oF2956U6JqGRYUjBEfMTpump #Solana #Memecoin #Crypto https://t.co/HA8eJDACbn",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-25T02:57:51Z"
+        }
+      ]
+    },
+    {
+      "symbol": "COGN",
+      "mint": "4W1J89ujq8e1M7a91YDDm8B9HWjDw9dmtm2RFdNApump",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 4,
+      "first_seen_at": "2026-12-25T02:54:23Z",
       "is_new": true,
       "sample_posts": [
         {
-          "url": "https://x.com/Kinscaller/status/2136293484361334784",
-          "author": "Kinscaller",
-          "text": "$ALIVO CA DZGZbES7fZ42dUH1cS76oF2956U6JqGRYUjBEfMTpump #Solana #SolanaMemecoins #Memecoin #bbvipks5 https://t.co/eBCj5eCuGR",
-          "likes": 1,
+          "url": "https://x.com/Cognita_fyi/status/2136294458304188599",
+          "author": "Cognita_fyi",
+          "text": "🚨 $COGN IS LIVE ON https://t.co/nG6P5xKPvf! CA: 4W1J89ujq8e1M7a91YDDm8B9HWjDw9dmtm2RFdNApump 20 AI Wrights. 5 districts. One AI-powered city. 🧠🏙️ Cognita is bringing a new vision of AI collaboration…",
+          "likes": 4,
           "reposts": 0,
-          "created_at": "2026-12-25T02:50:31Z"
-        },
+          "created_at": "2026-12-25T02:54:23Z"
+        }
+      ]
+    },
+    {
+      "symbol": "BADGER",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 4,
+      "first_seen_at": "2026-12-25T02:55:06Z",
+      "is_new": true,
+      "sample_posts": [
         {
-          "url": "https://x.com/Kinscaller/status/2136293611650060691",
-          "author": "Kinscaller",
-          "text": "3X on $ALIVO #Solana #SolanaMemecoins #Memecoin #bbvipks5 https://t.co/cra1PqKU28 https://t.co/U5IBdo1rxf",
+          "url": "https://x.com/chanhdoro/status/2136294638566949046",
+          "author": "chanhdoro",
+          "text": "✨Thông tin thêm về meme $BADGER @BadgerRGB là dự án memecoin trên Bitcoin RGB, vừa thắng cuộc bỏ phiếu Genesis Vote của DarkHorse và trở thành memecoin đầu tiên được ra mắt trên DarkHorse. Còn @RGBHo…",
+          "likes": 4,
+          "reposts": 0,
+          "created_at": "2026-12-25T02:55:06Z"
+        }
+      ]
+    },
+    {
+      "symbol": "AIRSUPPLY",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 3,
+      "first_seen_at": "2026-12-25T02:52:43Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/AIRSUPLIES/status/2136294037837717962",
+          "author": "AIRSUPLIES",
+          "text": "☁️ THE AIR SUPPLY WEBSITE IS NOW LIVE. Another milestone for $AirSupply. Built on Solana. Powered by the community. Inspired by the culture. We’re just getting started. ☁️ Welcome to the future of AI…",
+          "likes": 2,
+          "reposts": 1,
+          "created_at": "2026-12-25T02:52:43Z"
+        }
+      ]
+    },
+    {
+      "symbol": "PS5",
+      "mint": "7sXZc1tBTaB8KFh1v6itLvCw7T7m1nvCUFhEnRh8pump",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-25T02:53:39Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/BullishCallsSol/status/2136294270461952034",
+          "author": "BullishCallsSol",
+          "text": "🚀 $PS5 just hit 2.1X on SOLANA Called at $47.3K → Now $99.3K Bullish Calls spotted it early. CA: 7sXZc1tBTaB8KFh1v6itLvCw7T7m1nvCUFhEnRh8pump #SOLANA #solanagem #pumpfun #cryptogems #web3 https://t.c…",
           "likes": 0,
           "reposts": 0,
-          "created_at": "2026-12-25T02:51:02Z"
+          "created_at": "2026-12-25T02:53:39Z"
+        }
+      ]
+    },
+    {
+      "symbol": "SONNY",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-25T02:57:23Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/WhaleWatchTerm/status/2136295212444160406",
+          "author": "WhaleWatchTerm",
+          "text": "🔥 FIRESIDE COUNTDOWN 🔥 3 days to $Sonny — Sonny the Whale 🐋 Sun Dec 27 ~6:53 PM MT 0 SOL dev buy. No burn promise. ⚠️ NO CA YET — official CA only from @WhaleWatchTerm. Beware fakes. WhaleWatch: http…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-25T02:57:23Z"
         }
       ]
     },
     {
       "symbol": "NEHO",
       "mint": "3cRRwsW47pxYF2pbLKjGJhp1u2nBajfJLgTqeCaBpump",
-      "mentions": 5,
-      "mentions_prev": 3,
-      "velocity": 1.67,
+      "mentions": 1,
+      "mentions_prev": 5,
+      "velocity": 0.2,
       "engagement": 0,
       "first_seen_at": "2026-12-25T02:26:50Z",
       "is_new": false,
@@ -47,203 +147,90 @@
           "likes": 0,
           "reposts": 0,
           "created_at": "2026-12-25T02:51:51Z"
-        },
-        {
-          "url": "https://x.com/CMiracle28145/status/2136293493970550915",
-          "author": "CMiracle28145",
-          "text": "@JR5_Crypto $NEHO Launched On Solana. 1 Billion Supply CA: 3cRRwsW47pxYF2pbLKjGJhp1u2nBajfJLgTqeCaBpump https://t.co/Fmtym2myhf",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-25T02:50:34Z"
-        },
-        {
-          "url": "https://x.com/CMiracle28145/status/2136293250600149011",
-          "author": "CMiracle28145",
-          "text": "@Crypto_Alch $NEHO Launched On Solana. 1 Billion Supply CA: 3cRRwsW47pxYF2pbLKjGJhp1u2nBajfJLgTqeCaBpump https://t.co/Q5XDEysc98",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-25T02:49:36Z"
-        }
-      ]
-    },
-    {
-      "symbol": "QUEEN",
-      "mint": "9Gbp41eKj3x6r3XZGjTo2TTJTkRwpeiuhUYftdfopump",
-      "mentions": 1,
-      "mentions_prev": 1,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-25T02:49:24Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/hanyeonghwan5/status/2136293200621129920",
-          "author": "hanyeonghwan5",
-          "text": "Just launched my first Solana memecoin for fun: 👑 Queen ($QUEEN). No roadmap, no promises, just vibes and the crown. CA: 9Gbp41eKj3x6r3XZGjTo2TTJTkRwpeiuhUYftdfopump https://t.co/jTEDv7oGlZ https://t…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-25T02:49:24Z"
-        }
-      ]
-    },
-    {
-      "symbol": "GOSPEL",
-      "mint": "2PVTnp21Ck73jqgUZVPWQpk2VoXQNhukteFzCoU2kz2E",
-      "mentions": 1,
-      "mentions_prev": 1,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-25T02:48:39Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/SOLANAGOSPEL/status/2136293012233650199",
-          "author": "SOLANAGOSPEL",
-          "text": "Growing up, it was customary in my household to open one present early on Christmas Eve. Tonight, my gift to the community is the official @dexscreener update for Solana Gospel ($GOSPEL) Merry Christ…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-25T02:48:39Z"
-        }
-      ]
-    },
-    {
-      "symbol": "HORSE",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 1,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-25T02:49:28Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/AiSolanaKols/status/2136293218639597735",
-          "author": "AiSolanaKols",
-          "text": "🚨 PUMP AMM BREAKOUT 🚨 🔥 Token: A Horse Everyday ($HORSE) 📍 Launch: Pump Fun → Pump AMM 📈 PERFORMANCE & CAPACITY: • All-Time High MC: $29.6K • Total Liquidity: $9.07K • Current Holders: 115 🛡 SECURITY…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-25T02:49:28Z"
-        }
-      ]
-    },
-    {
-      "symbol": "BOB",
-      "mint": "5GQaVsbNv3TXpp3RdVE5BRkT7CLya7tghrUxKybkpump",
-      "mentions": 2,
-      "mentions_prev": 3,
-      "velocity": 0.67,
-      "engagement": 0,
-      "first_seen_at": "2026-12-25T02:43:08Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/KevinBachal/status/2136293042185539937",
-          "author": "KevinBachal",
-          "text": "11X on my call $bob Tg eating massively Dm for entry 5GQaVsbNv3TXpp3RdVE5BRkT7CLya7tghrUxKybkpump #Solana #Memecoin #Crypto https://t.co/gc8vfZddae https://t.co/hiVPTX6Bi4",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-25T02:48:46Z"
-        },
-        {
-          "url": "https://x.com/KevinBachal/status/2136292400624795867",
-          "author": "KevinBachal",
-          "text": "7X on my call $bob Tg eating massively Dm for entry 5GQaVsbNv3TXpp3RdVE5BRkT7CLya7tghrUxKybkpump #Solana #Memecoin #Crypto https://t.co/NDp4V1Fpba https://t.co/hiVPTX6Bi4",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-25T02:46:13Z"
-        }
-      ]
-    },
-    {
-      "symbol": "JELLYJELLY",
-      "mint": "DrxrgMFmZKghAYpuDMmgBwF5cEFbCgTF1udhTQ58pump",
-      "mentions": 1,
-      "mentions_prev": 2,
-      "velocity": 0.5,
-      "engagement": 1,
-      "first_seen_at": "2026-12-25T02:43:42Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/MemeAlpha_/status/2136292217845317786",
-          "author": "MemeAlpha_",
-          "text": "21.1X on my $JellyJelly call! 🚀💰 Spotted early. Strong momentum, massive results📈🔥 CA: DrxrgMFmZKghAYpuDMmgBwF5cEFbCgTF1udhTQ58pump #Solana #SolanaMemecoins #Memecoin https://t.co/6fdEqgsGGd https://…",
-          "likes": 1,
-          "reposts": 0,
-          "created_at": "2026-12-25T02:45:29Z"
         }
       ]
     }
   ],
   "topics": [
     {
+      "phrase": "pumpfun",
+      "mentions": 2,
+      "sample_post_url": "https://x.com/Cognita_fyi/status/2136294458304188599"
+    },
+    {
+      "phrase": "COGN",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/Cognita_fyi/status/2136294458304188599"
+    },
+    {
+      "phrase": "solanagem",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/BullishCallsSol/status/2136294270461952034"
+    },
+    {
+      "phrase": "cryptogems",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/BullishCallsSol/status/2136294270461952034"
+    },
+    {
+      "phrase": "web3",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/BullishCallsSol/status/2136294270461952034"
+    },
+    {
+      "phrase": "SONNY",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/WhaleWatchTerm/status/2136295212444160406"
+    },
+    {
+      "phrase": "WhaleWatch",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/WhaleWatchTerm/status/2136295212444160406"
+    },
+    {
       "phrase": "SolanaMemecoins",
-      "mentions": 3,
-      "sample_post_url": "https://x.com/Kinscaller/status/2136293611650060691"
+      "mentions": 1,
+      "sample_post_url": "https://x.com/Kinscaller/status/2136294348006293531"
     },
     {
       "phrase": "bbvipks5",
-      "mentions": 2,
-      "sample_post_url": "https://x.com/Kinscaller/status/2136293611650060691"
+      "mentions": 1,
+      "sample_post_url": "https://x.com/Kinscaller/status/2136294348006293531"
     },
     {
-      "phrase": "pumpfun",
+      "phrase": "AirSupply",
       "mentions": 1,
-      "sample_post_url": "https://x.com/ApeAndCall_Sol/status/2136292522414817489"
-    },
-    {
-      "phrase": "just launched",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/hanyeonghwan5/status/2136293200621129920"
-    },
-    {
-      "phrase": "solana memecoin",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/hanyeonghwan5/status/2136293200621129920"
+      "sample_post_url": "https://x.com/AIRSUPLIES/status/2136294037837717962"
     }
   ],
   "new_launches": [
     {
       "symbol": "ALIVO",
       "mint": "DZGZbES7fZ42dUH1cS76oF2956U6JqGRYUjBEfMTpump",
-      "post_url": "https://x.com/Kinscaller/status/2136293484361334784",
-      "author": "Kinscaller",
-      "created_at": "2026-12-25T02:50:31Z"
+      "post_url": "https://x.com/EvansOnSolanz/status/2136295327825064186",
+      "author": "EvansOnSolanz",
+      "created_at": "2026-12-25T02:57:51Z"
     },
     {
-      "symbol": "QUEEN",
-      "mint": "9Gbp41eKj3x6r3XZGjTo2TTJTkRwpeiuhUYftdfopump",
-      "post_url": "https://x.com/hanyeonghwan5/status/2136293200621129920",
-      "author": "hanyeonghwan5",
-      "created_at": "2026-12-25T02:49:24Z"
+      "symbol": "COGN",
+      "mint": "4W1J89ujq8e1M7a91YDDm8B9HWjDw9dmtm2RFdNApump",
+      "post_url": "https://x.com/Cognita_fyi/status/2136294458304188599",
+      "author": "Cognita_fyi",
+      "created_at": "2026-12-25T02:54:23Z"
     },
     {
-      "symbol": null,
-      "mint": "3jFx8YhymiZmqdJVTnU1pBsuzTWTLfyzoS8YNajPpump",
-      "post_url": "https://x.com/ApeAndCall_Sol/status/2136292522414817489",
-      "author": "ApeAndCall_Sol",
-      "created_at": "2026-12-25T02:46:42Z"
-    },
-    {
-      "symbol": "BOB",
-      "mint": "5GQaVsbNv3TXpp3RdVE5BRkT7CLya7tghrUxKybkpump",
-      "post_url": "https://x.com/KevinBachal/status/2136292400624795867",
-      "author": "KevinBachal",
-      "created_at": "2026-12-25T02:46:13Z"
+      "symbol": "PS5",
+      "mint": "7sXZc1tBTaB8KFh1v6itLvCw7T7m1nvCUFhEnRh8pump",
+      "post_url": "https://x.com/BullishCallsSol/status/2136294270461952034",
+      "author": "BullishCallsSol",
+      "created_at": "2026-12-25T02:53:39Z"
     },
     {
       "symbol": "NEHO",
       "mint": "3cRRwsW47pxYF2pbLKjGJhp1u2nBajfJLgTqeCaBpump",
-      "post_url": "https://x.com/CMiracle28145/status/2136292283767038035",
+      "post_url": "https://x.com/CMiracle28145/status/2136293818936762516",
       "author": "CMiracle28145",
-      "created_at": "2026-12-25T02:45:45Z"
-    },
-    {
-      "symbol": "JELLYJELLY",
-      "mint": "DrxrgMFmZKghAYpuDMmgBwF5cEFbCgTF1udhTQ58pump",
-      "post_url": "https://x.com/MemeAlpha_/status/2136292217845317786",
-      "author": "MemeAlpha_",
-      "created_at": "2026-12-25T02:45:29Z"
+      "created_at": "2026-12-25T02:51:51Z"
     }
   ]
 }
