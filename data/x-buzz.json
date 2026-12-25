@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-25T05:30:12Z",
+  "updated_at": "2026-12-25T05:33:36Z",
   "window_minutes": 5,
   "tickers": [
     {
       "symbol": "DESK",
       "mint": "3CtVQmRgYuQzuRi2KuM8fNRnDC9cEsJeoyr6iUs4pump",
       "mentions": 3,
-      "mentions_prev": 1,
-      "velocity": 3.0,
+      "mentions_prev": 3,
+      "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-25T05:22:02Z",
       "is_new": false,
@@ -39,22 +39,102 @@
       ]
     },
     {
-      "symbol": "PARTY",
+      "symbol": "STAMPED",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 1,
+      "first_seen_at": "2026-12-25T05:32:03Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/AxisAlpha_/status/2136334136017039762",
+          "author": "AxisAlpha_",
+          "text": "$STAMPED → 2X profit 💸🔥 Called at $9K MC Ran to $24k MC. Early as usual. don’t miss the next call Live Solana entries + updates: link on my bio 🔝🔝 #memecoin #DYOR #NFA #HODL https://t.co/CqYIKwpWha h…",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-25T05:32:03Z"
+        }
+      ]
+    },
+    {
+      "symbol": "FJOB",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 1,
+      "first_seen_at": "2026-12-25T05:30:44Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/FishWithaJ0b/status/2136333801815212419",
+          "author": "FishWithaJ0b",
+          "text": "I asked for a raise. They put my fishbowl on a stack of books. 🐟 $FJOB #FishWithAJob #Solana #Memecoin https://t.co/KeSN1wZ7LZ",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-25T05:30:44Z"
+        }
+      ]
+    },
+    {
+      "symbol": "RKDR",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 1,
+      "first_seen_at": "2026-12-25T05:33:16Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/SolanaMemesScan/status/2136334440045449284",
+          "author": "SolanaMemesScan",
+          "text": "🚨 PUMP AMM BREAKOUT 🚨 🔥 Token: rukdor ($RKDR) 📍 Launch: pump_mayhem → Pump AMM 📈 PERFORMANCE & CAPACITY: • All-Time High MC: $1.67K • Total Liquidity: $7.46 • Current Holders: 20 🛡 SECURITY SNAPSHOT:…",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-25T05:33:16Z"
+        }
+      ]
+    },
+    {
+      "symbol": "CTRL",
       "mint": null,
       "mentions": 1,
       "mentions_prev": 0,
       "velocity": 1.0,
       "engagement": 0,
-      "first_seen_at": "2026-12-25T05:24:46Z",
+      "first_seen_at": "2026-12-25T05:32:18Z",
       "is_new": true,
       "sample_posts": [
         {
-          "url": "https://x.com/fuckeverycrypto/status/2136332299952136529",
-          "author": "fuckeverycrypto",
-          "text": "The name Afterparty promised a party, and $PARTY is already -28.2 % from its all-time high after nine days. It is a Solana game where people say words and watch an AI build. It launched on Pump․fun o…",
+          "url": "https://x.com/fsa2z/status/2136334195802956063",
+          "author": "fsa2z",
+          "text": "$CTRL | MC: $23.8K 85CXWidELgWqGq3tUo2vFxtW2R7xsxC6ab19kB7i6xFN CtrlTrade reads the public trades of a memecoin wallet, learns rules from that trader's own mistakes, and builds a trading agent in the…",
           "likes": 0,
           "reposts": 0,
-          "created_at": "2026-12-25T05:24:46Z"
+          "created_at": "2026-12-25T05:32:18Z"
+        }
+      ]
+    },
+    {
+      "symbol": "ORBIT",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-25T05:30:30Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/OrbitCoinPump/status/2136333746207109401",
+          "author": "OrbitCoinPump",
+          "text": "🚀 Orbit Coin is live on @pumpdotfun $ORBIT just entered its orbit. Community-driven. No promises, just momentum. Join the orbit 👇 https://t.co/z0PfdBkDRN #Solana #memecoin #ORBIT https://t.co/6ROCDAd…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-25T05:30:30Z"
         }
       ]
     },
@@ -62,11 +142,11 @@
       "symbol": "STACK",
       "mint": "4qz4JjW7zv8mr1PT3o7szqSce72gFz8vuAaZMBQstack",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-25T05:30:00Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/1000XEARLYGEMS/status/2136333620365128132",
@@ -82,11 +162,11 @@
       "symbol": "PEPAD",
       "mint": null,
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-25T05:28:42Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/solCallermike_/status/2136333291833737615",
@@ -102,11 +182,11 @@
       "symbol": "TRACE",
       "mint": "8L1zHTzYEJFkv55qhUS9hrgZ9NEeL3eohvzuDvUKpump",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-25T05:26:37Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/virdarizkiyah/status/2136332767486939348",
@@ -122,11 +202,11 @@
       "symbol": "ANT",
       "mint": null,
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-25T05:27:00Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/bat0n336/status/2136332863104524390",
@@ -141,9 +221,59 @@
   ],
   "topics": [
     {
+      "phrase": "EarlyCalls",
+      "mentions": 4,
+      "sample_post_url": "https://x.com/EalySingal_Sol/status/2136334157454160008"
+    },
+    {
+      "phrase": "CryptoViral",
+      "mentions": 4,
+      "sample_post_url": "https://x.com/EalySingal_Sol/status/2136334157454160008"
+    },
+    {
+      "phrase": "Cryptocurrency",
+      "mentions": 4,
+      "sample_post_url": "https://x.com/EalySingal_Sol/status/2136334157454160008"
+    },
+    {
       "phrase": "Memecoin1000x",
       "mentions": 3,
       "sample_post_url": "https://x.com/Cyb0rgg1/status/2136333188691812790"
+    },
+    {
+      "phrase": "just launched",
+      "mentions": 2,
+      "sample_post_url": "https://x.com/trizid48/status/2136334309556445457"
+    },
+    {
+      "phrase": "pumpfun",
+      "mentions": 2,
+      "sample_post_url": "https://x.com/virdarizkiyah/status/2136332767486939348"
+    },
+    {
+      "phrase": "DYOR",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/AxisAlpha_/status/2136334136017039762"
+    },
+    {
+      "phrase": "NFA",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/AxisAlpha_/status/2136334136017039762"
+    },
+    {
+      "phrase": "HODL",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/AxisAlpha_/status/2136334136017039762"
+    },
+    {
+      "phrase": "FishWithAJob",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/FishWithaJ0b/status/2136333801815212419"
+    },
+    {
+      "phrase": "ORBIT",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/OrbitCoinPump/status/2136333746207109401"
     },
     {
       "phrase": "BBVIPKS5",
@@ -159,19 +289,16 @@
       "phrase": "fomo",
       "mentions": 1,
       "sample_post_url": "https://x.com/solCallermike_/status/2136333291833737615"
-    },
-    {
-      "phrase": "pumpfun",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/virdarizkiyah/status/2136332767486939348"
-    },
-    {
-      "phrase": "just launched",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/virdarizkiyah/status/2136332767486939348"
     }
   ],
   "new_launches": [
+    {
+      "symbol": null,
+      "mint": "GFDABgMvJvuaMujpUbegrWRwU9uu3iy8wXAStCgLpump",
+      "post_url": "https://x.com/EalySingal_Sol/status/2136333698244960680",
+      "author": "EalySingal_Sol",
+      "created_at": "2026-12-25T05:30:19Z"
+    },
     {
       "symbol": "DESK",
       "mint": "3CtVQmRgYuQzuRi2KuM8fNRnDC9cEsJeoyr6iUs4pump",
