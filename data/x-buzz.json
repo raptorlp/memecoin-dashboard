@@ -1,60 +1,44 @@
 {
-  "updated_at": "2026-12-25T17:55:39Z",
+  "updated_at": "2026-12-25T17:57:37Z",
   "window_minutes": 5,
   "tickers": [
-    {
-      "symbol": "TAPP",
-      "mint": "2DJHA6raumg7j1t5GFxzyYLij3sGoEBBsvs1wSs3pump",
-      "mentions": 20,
-      "mentions_prev": 19,
-      "velocity": 1.05,
-      "engagement": 1,
-      "first_seen_at": "2026-12-25T16:52:21Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/Moonkey_gem/status/2136519823139967082",
-          "author": "Moonkey_gem",
-          "text": "🚀 140x from my call on $TAPP! 💎🔥 Another solid breakout! Congratulations to everyone who caught this move. 🤑 CA: 2DJHA6raumg7j1t5GFxzyYLij3sGoEBBsvs1wSs3pump #bbvipks5 #memecoin #Solana #crypto https…",
-          "likes": 1,
-          "reposts": 0,
-          "created_at": "2026-12-25T17:49:55Z"
-        },
-        {
-          "url": "https://x.com/Moonkey_gem/status/2136521198385402130",
-          "author": "Moonkey_gem",
-          "text": "🚀 150x from my call on $TAPP! 💎🔥 Another solid breakout! Congratulations to everyone who caught this move. 🤑 CA: 2DJHA6raumg7j1t5GFxzyYLij3sGoEBBsvs1wSs3pump #bbvipks5 #memecoin #Solana #crypto https…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-25T17:55:22Z"
-        },
-        {
-          "url": "https://x.com/Apex_Gms021/status/2136520970064318643",
-          "author": "Apex_Gms021",
-          "text": "150x from my call $TAPP CA 2DJHA6raumg7j1t5GFxzyYLij3sGoEBBsvs1wSs3pump #Solana #SolanaMemecoins #Memecoin #fomo https://t.co/YDF7XXQwIc https://t.co/CM9ThwGe32",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-25T17:54:28Z"
-        }
-      ]
-    },
     {
       "symbol": "PAYPHONE",
       "mint": null,
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
-      "engagement": 0,
+      "engagement": 1,
       "first_seen_at": "2026-12-25T17:55:15Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/MEMEBuyAlert/status/2136521168320667870",
           "author": "MEMEBuyAlert",
           "text": "🏆 WE STAY FOCUSED ON THE BIGGER PICTURE! $PAYPHONE delivered a remarkable move $2.3K MC → $29K MC | 12.6X! 💎 Our commitment to research careful analysis CKfbYSRC71BzzHEoVmthy8h7V1oeb3iWLyzJEGJ9qnqJ D…",
-          "likes": 0,
+          "likes": 1,
           "reposts": 0,
           "created_at": "2026-12-25T17:55:15Z"
+        }
+      ]
+    },
+    {
+      "symbol": "SANT",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-25T17:56:18Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/_ZYNKO/status/2136521430619587024",
+          "author": "_ZYNKO",
+          "text": "$SANT MC$25k &gt;&gt;&gt; $1.0M 🚀 We made 40x GAIN 🚀📈🔥 Congratulations to my TG 👏🏾💯 Follow + DM for an invitation link to my private TG now! ⛓️ Chain: #Solana #memecoin #cryptoTrading #memecoin1000x…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-25T17:56:18Z"
         }
       ]
     },
@@ -62,11 +46,11 @@
       "symbol": "USELESS",
       "mint": null,
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-25T17:52:38Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/mefisto_ist/status/2136520510397698217",
@@ -77,23 +61,54 @@
           "created_at": "2026-12-25T17:52:38Z"
         }
       ]
+    },
+    {
+      "symbol": "TAPP",
+      "mint": "2DJHA6raumg7j1t5GFxzyYLij3sGoEBBsvs1wSs3pump",
+      "mentions": 15,
+      "mentions_prev": 20,
+      "velocity": 0.75,
+      "engagement": 1,
+      "first_seen_at": "2026-12-25T16:52:21Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Moonkey_gem/status/2136521198385402130",
+          "author": "Moonkey_gem",
+          "text": "🚀 150x from my call on $TAPP! 💎🔥 Another solid breakout! Congratulations to everyone who caught this move. 🤑 CA: 2DJHA6raumg7j1t5GFxzyYLij3sGoEBBsvs1wSs3pump #bbvipks5 #memecoin #Solana #crypto https…",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-25T17:55:22Z"
+        },
+        {
+          "url": "https://x.com/addamsol_999/status/2136521517563564444",
+          "author": "addamsol_999",
+          "text": "135x up on my call $TAPP Early gems only on my private TG 💱 2DJHA6raumg7j1t5GFxzyYLij3sGoEBBsvs1wSs3pump #memecoin #Dewtee #helevier #Solana #memecoin1000x #CryptoEurope https://t.co/L6NwRpoFoC https…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-25T17:56:39Z"
+        },
+        {
+          "url": "https://x.com/EvansOnSolanz/status/2136521304136106049",
+          "author": "EvansOnSolanz",
+          "text": "150X on my call $TAPP Tg eating massively Dm for Entry 2DJHA6raumg7j1t5GFxzyYLij3sGoEBBsvs1wSs3pump #Solana #Memecoin #Crypto https://t.co/HCcmGp4wtA https://t.co/wpaEdLtCag",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-25T17:55:48Z"
+        }
+      ]
     }
   ],
   "topics": [
     {
       "phrase": "memecoin1000x",
-      "mentions": 7,
-      "sample_post_url": "https://x.com/Sol_95X/status/2136520816216990010"
+      "mentions": 5,
+      "sample_post_url": "https://x.com/addamsol_999/status/2136521517563564444"
     },
     {
       "phrase": "fomo",
-      "mentions": 4,
-      "sample_post_url": "https://x.com/Apex_Gms021/status/2136520970064318643"
-    },
-    {
-      "phrase": "SolanaMemecoins",
       "mentions": 3,
-      "sample_post_url": "https://x.com/Apex_Gms021/status/2136520970064318643"
+      "sample_post_url": "https://x.com/_hillscaller/status/2136521287228899598"
     },
     {
       "phrase": "pumpfun",
@@ -101,9 +116,14 @@
       "sample_post_url": "https://x.com/Crypto_CreateX/status/2136520655235645677"
     },
     {
-      "phrase": "bbvipks5",
+      "phrase": "SolanaMemecoins",
       "mentions": 2,
-      "sample_post_url": "https://x.com/Moonkey_gem/status/2136521198385402130"
+      "sample_post_url": "https://x.com/_hillscaller/status/2136521287228899598"
+    },
+    {
+      "phrase": "solana memecoin",
+      "mentions": 2,
+      "sample_post_url": "https://x.com/profitpalscrewx/status/2136520796088758488"
     },
     {
       "phrase": "SANTA",
@@ -116,34 +136,44 @@
       "sample_post_url": "https://x.com/Crypto_CreateX/status/2136520655235645677"
     },
     {
-      "phrase": "Degen",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/sol_lord111/status/2136520854070804522"
-    },
-    {
       "phrase": "Dewtee",
       "mentions": 1,
-      "sample_post_url": "https://x.com/addamsol_999/status/2136519570525442263"
+      "sample_post_url": "https://x.com/addamsol_999/status/2136521517563564444"
     },
     {
       "phrase": "helevier",
       "mentions": 1,
-      "sample_post_url": "https://x.com/addamsol_999/status/2136519570525442263"
+      "sample_post_url": "https://x.com/addamsol_999/status/2136521517563564444"
     },
     {
       "phrase": "CryptoEurope",
       "mentions": 1,
-      "sample_post_url": "https://x.com/addamsol_999/status/2136519570525442263"
+      "sample_post_url": "https://x.com/addamsol_999/status/2136521517563564444"
     },
     {
-      "phrase": "PumpSwap",
+      "phrase": "cryptoTrading",
       "mentions": 1,
-      "sample_post_url": "https://x.com/lvc1crypto/status/2136519537222680853"
+      "sample_post_url": "https://x.com/_ZYNKO/status/2136521430619587024"
     },
     {
-      "phrase": "solana memecoin",
+      "phrase": "Brick",
       "mentions": 1,
-      "sample_post_url": "https://x.com/lvc1crypto/status/2136519537222680853"
+      "sample_post_url": "https://x.com/brickvaultt/status/2136521325409677599"
+    },
+    {
+      "phrase": "Launchpad",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/brickvaultt/status/2136521325409677599"
+    },
+    {
+      "phrase": "bbvipks5",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/Moonkey_gem/status/2136521198385402130"
+    },
+    {
+      "phrase": "Degen",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/sol_lord111/status/2136520854070804522"
     }
   ],
   "new_launches": [
@@ -164,9 +194,9 @@
     {
       "symbol": "TAPP",
       "mint": "2DJHA6raumg7j1t5GFxzyYLij3sGoEBBsvs1wSs3pump",
-      "post_url": "https://x.com/addamsol_999/status/2136519570525442263",
-      "author": "addamsol_999",
-      "created_at": "2026-12-25T17:48:54Z"
+      "post_url": "https://x.com/EvansOnSolanz/status/2136520032435990558",
+      "author": "EvansOnSolanz",
+      "created_at": "2026-12-25T17:50:45Z"
     }
   ]
 }
