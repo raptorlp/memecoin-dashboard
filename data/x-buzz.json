@@ -1,16 +1,44 @@
 {
-  "updated_at": "2026-12-25T23:40:35Z",
+  "updated_at": "2026-12-25T23:43:26Z",
   "window_minutes": 5,
   "tickers": [
     {
+      "symbol": "ALLINU",
+      "mint": "7U9sWJGcbPCUoWjPoKDq6WMMmcsAhzB5hZq5S6Aypump",
+      "mentions": 2,
+      "mentions_prev": 1,
+      "velocity": 2.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-25T23:40:11Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/BullishCallsSol/status/2136608257321951438",
+          "author": "BullishCallsSol",
+          "text": "📈 $ALLINU keeps moving — 4.4X Our call: $19.3K Current MC: $84.9K CA: 7U9sWJGcbPCUoWjPoKDq6WMMmcsAhzB5hZq5S6Aypump #SOLANA #pumpfun #sol #memecoin #trading https://t.co/JedhWal1Ot",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-25T23:41:19Z"
+        },
+        {
+          "url": "https://x.com/MemCoinsRadar/status/2136607971870208075",
+          "author": "MemCoinsRadar",
+          "text": "$ALLINU 2.15x 🚀 $26.8K → $57.7K in 9 min Spotted by MemCoinsRadar right at migration. Free rug check: paste any CA into our bot 🔎 https://t.co/F2Nf7B3JG9 📱 iOS app: https://t.co/NjV5FvovST CA: 7U9sWJ…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-25T23:40:11Z"
+        }
+      ]
+    },
+    {
       "symbol": "BPV",
-      "mint": "7ZgjZidKCMJqroggSbnmtgHtWWNiMLXVxUTActT9pump",
+      "mint": null,
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 2,
       "first_seen_at": "2026-12-25T23:38:44Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/bigmiracle777/status/2136607609432236234",
@@ -23,14 +51,74 @@
       ]
     },
     {
-      "symbol": "VIBES",
-      "mint": "y5qMrbxKQHhNscHAmkraohgkcYy11m4eorpFS8Bpump",
+      "symbol": "SLIDE",
+      "mint": "j2BxoQ5SQtqeEL1NJ6BSxFqHzDdEFUsek9VX7XQpump",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 1,
+      "first_seen_at": "2026-12-25T23:41:01Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/TrueAlphaPump/status/2136608182529142976",
+          "author": "TrueAlphaPump",
+          "text": "$SLIDE spotted at $8K MCAP 👀 Early positioning. Watching for momentum. CA:j2BxoQ5SQtqeEL1NJ6BSxFqHzDdEFUsek9VX7XQpump #Solana #CryptoAlpha #Memecoin #Degen https://t.co/EiqG60S0s9",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-25T23:41:01Z"
+        }
+      ]
+    },
+    {
+      "symbol": "ZOLK",
+      "mint": "FR2LNEQpER3ft1QJX7t7tYZCdYbBBmHL1SSJMyN1pump",
       "mentions": 1,
       "mentions_prev": 0,
       "velocity": 1.0,
       "engagement": 0,
-      "first_seen_at": "2026-12-25T23:37:38Z",
+      "first_seen_at": "2026-12-25T23:42:52Z",
       "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/zolkano/status/2136608647862263859",
+          "author": "zolkano",
+          "text": "The egg has hatched. 🐣 $ZOLK is officially live on @pumpfun! CA: FR2LNEQpER3ft1QJX7t7tYZCdYbBBmHL1SSJMyN1pump Verify the address on our official website. https://t.co/wDjYtnHJ5S Welcome to Zolkano. 🐦",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-25T23:42:52Z"
+        }
+      ]
+    },
+    {
+      "symbol": "MANLETS",
+      "mint": "GZjEvTYqkYjCEHqFiv4qRkq35GxnMBhYTx4FALhfkzHn",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-25T23:41:22Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/BullishCallsSol/status/2136608271343493407",
+          "author": "BullishCallsSol",
+          "text": "📊 $MANLETS | SOLANA From $50.8K to $101.6K That's 2.0X from the call. CA: GZjEvTYqkYjCEHqFiv4qRkq35GxnMBhYTx4FALhfkzHn #SOLANA #solanatrading #pumpfun #trading #web3 https://t.co/XRRWZYWpBW",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-25T23:41:22Z"
+        }
+      ]
+    },
+    {
+      "symbol": "VIBES",
+      "mint": "y5qMrbxKQHhNscHAmkraohgkcYy11m4eorpFS8Bpump",
+      "mentions": 1,
+      "mentions_prev": 1,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-25T23:37:38Z",
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/dex_kolwatcher/status/2136607330141946321",
@@ -41,38 +129,38 @@
           "created_at": "2026-12-25T23:37:38Z"
         }
       ]
-    },
-    {
-      "symbol": "ALLINU",
-      "mint": "7U9sWJGcbPCUoWjPoKDq6WMMmcsAhzB5hZq5S6Aypump",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-25T23:40:11Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/MemCoinsRadar/status/2136607971870208075",
-          "author": "MemCoinsRadar",
-          "text": "$ALLINU 2.15x 🚀 $26.8K → $57.7K in 9 min Spotted by MemCoinsRadar right at migration. Free rug check: paste any CA into our bot 🔎 https://t.co/F2Nf7B3JG9 📱 iOS app: https://t.co/NjV5FvovST CA: 7U9sWJ…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-25T23:40:11Z"
-        }
-      ]
     }
   ],
   "topics": [
     {
       "phrase": "pumpfun",
-      "mentions": 2,
-      "sample_post_url": "https://x.com/bigmiracle777/status/2136607609432236234"
+      "mentions": 4,
+      "sample_post_url": "https://x.com/zolkano/status/2136608647862263859"
     },
     {
-      "phrase": "contract address",
+      "phrase": "CryptoAlpha",
+      "mentions": 2,
+      "sample_post_url": "https://x.com/TrueAlphaPump/status/2136608554840666231"
+    },
+    {
+      "phrase": "Degen",
+      "mentions": 2,
+      "sample_post_url": "https://x.com/TrueAlphaPump/status/2136608554840666231"
+    },
+    {
+      "phrase": "solanatrading",
       "mentions": 1,
-      "sample_post_url": "https://x.com/bigmiracle777/status/2136607609432236234"
+      "sample_post_url": "https://x.com/BullishCallsSol/status/2136608271343493407"
+    },
+    {
+      "phrase": "web3",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/BullishCallsSol/status/2136608271343493407"
+    },
+    {
+      "phrase": "RAKKO",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/rakkocoinX/status/2136608643030110591"
     },
     {
       "phrase": "JupCat",
@@ -83,32 +171,36 @@
       "phrase": "MerryChristmas",
       "mentions": 1,
       "sample_post_url": "https://x.com/buchimoney4460/status/2136607545762414673"
-    },
-    {
-      "phrase": "SolanaMemecoins",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/Jakee_cryptt/status/2136606476643021168"
-    },
-    {
-      "phrase": "bbvipks5",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/Jakee_cryptt/status/2136606476643021168"
     }
   ],
   "new_launches": [
+    {
+      "symbol": "ZOLK",
+      "mint": "FR2LNEQpER3ft1QJX7t7tYZCdYbBBmHL1SSJMyN1pump",
+      "post_url": "https://x.com/zolkano/status/2136608647862263859",
+      "author": "zolkano",
+      "created_at": "2026-12-25T23:42:52Z"
+    },
+    {
+      "symbol": null,
+      "mint": "8bHRPhMpciDudYhbQ8q1p6LM73FNuhf7A8Cx5b2cpump",
+      "post_url": "https://x.com/TrueAlphaPump/status/2136608554840666231",
+      "author": "TrueAlphaPump",
+      "created_at": "2026-12-25T23:42:30Z"
+    },
+    {
+      "symbol": "SLIDE",
+      "mint": "j2BxoQ5SQtqeEL1NJ6BSxFqHzDdEFUsek9VX7XQpump",
+      "post_url": "https://x.com/TrueAlphaPump/status/2136608182529142976",
+      "author": "TrueAlphaPump",
+      "created_at": "2026-12-25T23:41:01Z"
+    },
     {
       "symbol": "ALLINU",
       "mint": "7U9sWJGcbPCUoWjPoKDq6WMMmcsAhzB5hZq5S6Aypump",
       "post_url": "https://x.com/MemCoinsRadar/status/2136607971870208075",
       "author": "MemCoinsRadar",
       "created_at": "2026-12-25T23:40:11Z"
-    },
-    {
-      "symbol": "BPV",
-      "mint": "7ZgjZidKCMJqroggSbnmtgHtWWNiMLXVxUTActT9pump",
-      "post_url": "https://x.com/bigmiracle777/status/2136607609432236234",
-      "author": "bigmiracle777",
-      "created_at": "2026-12-25T23:38:44Z"
     },
     {
       "symbol": "VIBES",
