@@ -1,16 +1,96 @@
 {
-  "updated_at": "2026-12-25T01:58:59Z",
+  "updated_at": "2026-12-25T02:01:20Z",
   "window_minutes": 5,
   "tickers": [
     {
-      "symbol": "BLACKCOIN",
-      "mint": "Gqdw9DgDQuPekAwcvLvK7wgLGohGQntP45nVeAsZpump",
+      "symbol": "XMAS",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 1,
+      "velocity": 1.0,
+      "engagement": 3,
+      "first_seen_at": "2026-12-25T01:49:40Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Xmasetchy/status/2136280234198696018",
+          "author": "Xmasetchy",
+          "text": "The original $XMAS token launched on Solana ahead of the Bitcoin Rune unlock. We will successfully secure the native XMAS Rune Connecting Solana's memecoin ecosystem with Bitcoin-native Runes. https:…",
+          "likes": 3,
+          "reposts": 0,
+          "created_at": "2026-12-25T01:57:52Z"
+        }
+      ]
+    },
+    {
+      "symbol": "JESUS",
+      "mint": "2CWbZQxKoGrYcodNjyPChfqpZX439jy3WL3bhR8Spump",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 1,
+      "first_seen_at": "2026-12-25T01:59:23Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/popmemecoin/status/2136280616731627700",
+          "author": "popmemecoin",
+          "text": "🚨 Trending DEX Twitter Alpha Alert! $JESUS (@theanimejesusz) is surging on Solana with strong social momentum! CA: 2CWbZQxKoGrYcodNjyPChfqpZX439jy3WL3bhR8Spump 📈 24h Change: +283.0% | Market Cap: $27…",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-25T01:59:23Z"
+        }
+      ]
+    },
+    {
+      "symbol": "CALL",
+      "mint": "3jFx8YhymiZmqdJVTnU1pBsuzTWTLfyzoS8YNajPpump",
       "mentions": 1,
       "mentions_prev": 0,
       "velocity": 1.0,
       "engagement": 0,
-      "first_seen_at": "2026-12-25T01:57:38Z",
+      "first_seen_at": "2026-12-25T02:00:19Z",
       "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/dex_kolwatcher/status/2136280849083678904",
+          "author": "dex_kolwatcher",
+          "text": "Detect PAID DEXScreener: $call 👇 PUMPFUN SOLANA CA: 3jFx8YhymiZmqdJVTnU1pBsuzTWTLfyzoS8YNajPpump Volume 24H: $38,041 Liquid: $0 | MC: $21,728 Check Chart Buy 👉 https://t.co/t3YoWxDtx9",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-25T02:00:19Z"
+        }
+      ]
+    },
+    {
+      "symbol": "STACK",
+      "mint": "4qz4JjW7zv8mr1PT3o7szqSce72gFz8vuAaZMBQstack",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-25T01:59:32Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/BullishCallsSol/status/2136280653670793676",
+          "author": "BullishCallsSol",
+          "text": "💥 $STACK printed 2.0X on SOLANA Entry MC $48.0K | Current MC $96.0K Bullish Calls. CA: 4qz4JjW7zv8mr1PT3o7szqSce72gFz8vuAaZMBQstack #SOLANA #pumpfun #solanagem #100x #web3 https://t.co/BZ8YH4dcro",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-25T01:59:32Z"
+        }
+      ]
+    },
+    {
+      "symbol": "BLACKCOIN",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 1,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-25T01:57:38Z",
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/CryptoButcher28/status/2136280175650185400",
@@ -23,137 +103,87 @@
       ]
     },
     {
-      "symbol": "XMAS",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 1,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-25T01:49:40Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/Xmasetchy/status/2136280234198696018",
-          "author": "Xmasetchy",
-          "text": "The original $XMAS token launched on Solana ahead of the Bitcoin Rune unlock. We will successfully secure the native XMAS Rune Connecting Solana's memecoin ecosystem with Bitcoin-native Runes. https:…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-25T01:57:52Z"
-        }
-      ]
-    },
-    {
-      "symbol": "COOLMOON",
-      "mint": "3UzZUFmLnkcp2cZF3PzXQPCPj3TfDpDHGB36dYekpump",
-      "mentions": 1,
-      "mentions_prev": 1,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-25T01:52:39Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/popmemecoin/status/2136278922157293616",
-          "author": "popmemecoin",
-          "text": "🚨 Trending DEX Twitter Alpha Alert! $COOLMOON (@thecoolmoonz) is surging on Solana with strong social momentum! CA: 3UzZUFmLnkcp2cZF3PzXQPCPj3TfDpDHGB36dYekpump 📈 24h Change: +191.0% | Market Cap: $1…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-25T01:52:39Z"
-        }
-      ]
-    },
-    {
-      "symbol": "KAS",
+      "symbol": "SONNY",
       "mint": null,
       "mentions": 1,
       "mentions_prev": 0,
       "velocity": 1.0,
       "engagement": 0,
-      "first_seen_at": "2026-12-25T01:54:17Z",
+      "first_seen_at": "2026-12-25T01:59:39Z",
       "is_new": true,
       "sample_posts": [
         {
-          "url": "https://x.com/Daniel_Kaspa_KR/status/2136279330594709929",
-          "author": "Daniel_Kaspa_KR",
-          "text": "Kaspa ranked 11th by visitors but first in estimated posts and comments per 1,000 visitors across 20 subreddits, and its community even helped fund exchange listings. #Kaspa $KAS #CryptoCommunity htt…",
+          "url": "https://x.com/WhaleWatchTerm/status/2136280681047380138",
+          "author": "WhaleWatchTerm",
+          "text": "🌙 3 DAYS TO $Sonny 🐋 Sonny the Whale launches Sun Dec 27 ~6:53 PM MT on @pumpdotfun ✅ 0 SOL dev buy ✅ No burn promise ✅ NO CA YET — official CA only from @WhaleWatchTerm Free alerts: https://t.co/agP…",
           "likes": 0,
           "reposts": 0,
-          "created_at": "2026-12-25T01:54:17Z"
+          "created_at": "2026-12-25T01:59:39Z"
+        }
+      ]
+    },
+    {
+      "symbol": "MSTR",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-25T02:00:07Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/sodex_official/status/2136280800882815207",
+          "author": "sodex_official",
+          "text": "📊 SoDEX 24h Movers · Dec 25 PUMP rose 14.50% as gainers outnumbered decliners. 81 up · 20 down · 4 flat across 105 perp markets. 30 also trade spot. Top Movers PUMP +14.50% ZEC +14.04% LIT +10.50% MS…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-25T02:00:07Z"
         }
       ]
     }
   ],
   "topics": [
     {
-      "phrase": "CryptoCommunity",
-      "mentions": 2,
-      "sample_post_url": "https://x.com/MemePixell/status/2136279071155712411"
-    },
-    {
-      "phrase": "ConvictionGOLD",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/CryptoButcher28/status/2136280175650185400"
-    },
-    {
-      "phrase": "BlackCoinArmy",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/CryptoButcher28/status/2136280175650185400"
-    },
-    {
-      "phrase": "PureConvictionAsset",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/CryptoButcher28/status/2136280175650185400"
-    },
-    {
-      "phrase": "UnTraceYourMoney",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/CryptoButcher28/status/2136280175650185400"
-    },
-    {
       "phrase": "pumpfun",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/CryptoButcher28/status/2136280175650185400"
+      "mentions": 2,
+      "sample_post_url": "https://x.com/dex_kolwatcher/status/2136280849083678904"
     },
     {
-      "phrase": "Web3",
+      "phrase": "solanagem",
       "mentions": 1,
-      "sample_post_url": "https://x.com/MemePixell/status/2136279071155712411"
+      "sample_post_url": "https://x.com/BullishCallsSol/status/2136280653670793676"
     },
     {
-      "phrase": "DexScreener",
+      "phrase": "web3",
       "mentions": 1,
-      "sample_post_url": "https://x.com/popmemecoin/status/2136278922157293616"
+      "sample_post_url": "https://x.com/BullishCallsSol/status/2136280653670793676"
     },
     {
-      "phrase": "TwitterAlpha",
+      "phrase": "SONNY",
       "mentions": 1,
-      "sample_post_url": "https://x.com/popmemecoin/status/2136278922157293616"
+      "sample_post_url": "https://x.com/WhaleWatchTerm/status/2136280681047380138"
     },
     {
-      "phrase": "InsidePredict",
+      "phrase": "DYOR",
       "mentions": 1,
-      "sample_post_url": "https://x.com/popmemecoin/status/2136278922157293616"
-    },
-    {
-      "phrase": "Kaspa",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/Daniel_Kaspa_KR/status/2136279330594709929"
+      "sample_post_url": "https://x.com/RAPSHEETNET/status/2136281021121274343"
     }
   ],
   "new_launches": [
     {
-      "symbol": "BLACKCOIN",
-      "mint": "Gqdw9DgDQuPekAwcvLvK7wgLGohGQntP45nVeAsZpump",
-      "post_url": "https://x.com/CryptoButcher28/status/2136280175650185400",
-      "author": "CryptoButcher28",
-      "created_at": "2026-12-25T01:57:38Z"
+      "symbol": "CALL",
+      "mint": "3jFx8YhymiZmqdJVTnU1pBsuzTWTLfyzoS8YNajPpump",
+      "post_url": "https://x.com/dex_kolwatcher/status/2136280849083678904",
+      "author": "dex_kolwatcher",
+      "created_at": "2026-12-25T02:00:19Z"
     },
     {
-      "symbol": "COOLMOON",
-      "mint": "3UzZUFmLnkcp2cZF3PzXQPCPj3TfDpDHGB36dYekpump",
-      "post_url": "https://x.com/popmemecoin/status/2136278922157293616",
+      "symbol": "JESUS",
+      "mint": "2CWbZQxKoGrYcodNjyPChfqpZX439jy3WL3bhR8Spump",
+      "post_url": "https://x.com/popmemecoin/status/2136280616731627700",
       "author": "popmemecoin",
-      "created_at": "2026-12-25T01:52:39Z"
+      "created_at": "2026-12-25T01:59:23Z"
     }
   ]
 }
