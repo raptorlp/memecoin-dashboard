@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-25T23:25:49Z",
+  "updated_at": "2026-12-25T23:26:58Z",
   "window_minutes": 5,
   "tickers": [
     {
       "symbol": "STUPIDINU",
       "mint": null,
       "mentions": 2,
-      "mentions_prev": 1,
-      "velocity": 2.0,
+      "mentions_prev": 2,
+      "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-25T23:10:02Z",
       "is_new": false,
@@ -34,11 +34,11 @@
       "symbol": "TRUMPXMAS",
       "mint": "A8rBfKdfkwJERdcgWxxh3WyzZqtRm16EKvWbBGtTpump",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 1,
       "first_seen_at": "2026-12-25T23:21:24Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/MEMECHAD005/status/2136603246886256648",
@@ -54,11 +54,11 @@
       "symbol": "URBO",
       "mint": "6jvgRB23zCNmHWyHc4j4B4Zv2MsqkKsB9U6GDhNcpump",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 1,
       "first_seen_at": "2026-12-25T23:21:25Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/urbofun/status/2136603249931395140",
@@ -71,14 +71,34 @@
       ]
     },
     {
-      "symbol": "JELLYTAPP",
-      "mint": "2gR9bK9hpqqmPBKHmB7LXVYJashQYYL9YjUa2vuzTAPP",
+      "symbol": "ZCOPE",
+      "mint": "BQVP53yQ9B4EgnoipeR7LBjgrjt7V2pWcWwx6FRXpump",
       "mentions": 1,
       "mentions_prev": 0,
       "velocity": 1.0,
       "engagement": 0,
-      "first_seen_at": "2026-12-25T23:25:30Z",
+      "first_seen_at": "2026-12-25T23:26:44Z",
       "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/ZCOPECOIN/status/2136604589331996870",
+          "author": "ZCOPECOIN",
+          "text": "@Pumpfun 🔥 $ZCOPE — JUST COPE! 🛡️ Independent Zcash-inspired memecoin community on Solana. CA: \"BQVP53yQ9B4EgnoipeR7LBjgrjt7V2pWcWwx6FRXpump\" 💬 https://t.co/NPavxoDmZb 🐦 https://t.co/boeJCLaEp8 Priva…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-25T23:26:44Z"
+        }
+      ]
+    },
+    {
+      "symbol": "JELLYTAPP",
+      "mint": "2gR9bK9hpqqmPBKHmB7LXVYJashQYYL9YjUa2vuzTAPP",
+      "mentions": 1,
+      "mentions_prev": 1,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-25T23:25:30Z",
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/dex_kolwatcher/status/2136604275379999214",
@@ -91,14 +111,54 @@
       ]
     },
     {
-      "symbol": "STARKT",
-      "mint": "AUbALvvRHsxNBTWdhzjj7JTCRFNzzdjk6yAuYJSBpump",
+      "symbol": "ZQASH",
+      "mint": "67xChm6KNRBuWXrW74Xarp3VayzYgC4x2Eiug9qpump",
       "mentions": 1,
       "mentions_prev": 0,
       "velocity": 1.0,
       "engagement": 0,
-      "first_seen_at": "2026-12-25T23:25:03Z",
+      "first_seen_at": "2026-12-25T23:26:19Z",
       "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/1000XEARLYGEMS/status/2136604481219363222",
+          "author": "1000XEARLYGEMS",
+          "text": "🚀 $ZQASH goes from $4K to $45K MC — 11.25X! 🔥 Preparation. Early access. Solid moves! 📈 DM for private TG access. CA: 67xChm6KNRBuWXrW74Xarp3VayzYgC4x2Eiug9qpump #Solana #Memecoin #bbvipks4 https://t…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-25T23:26:19Z"
+        }
+      ]
+    },
+    {
+      "symbol": "GENESIS",
+      "mint": "HFM7vTd3u9C1VXtJ9NgtPjmmsoJqmbbQhrUx5DKFpvde",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-25T23:25:37Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/1000XEARLYGEMS/status/2136604308074373243",
+          "author": "1000XEARLYGEMS",
+          "text": "🚀 $GENESIS moves from $10K to $59K MC — 5.9X! 📈🔥 Early positioning. Discipline. Measurable moves! Join our TG for upcoming calls. 👀 CA: HFM7vTd3u9C1VXtJ9NgtPjmmsoJqmbbQhrUx5DKFpvde #Solana #Memecoin…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-25T23:25:37Z"
+        }
+      ]
+    },
+    {
+      "symbol": "STARKT",
+      "mint": "AUbALvvRHsxNBTWdhzjj7JTCRFNzzdjk6yAuYJSBpump",
+      "mentions": 1,
+      "mentions_prev": 1,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-25T23:25:03Z",
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/1000XEARLYGEMS/status/2136604162217410673",
@@ -114,11 +174,11 @@
       "symbol": "JELLYC",
       "mint": "2dtnL9nBc3N2GK8JngUVtgdVi7B4Jufb38kxsF87pump",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-25T23:23:13Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/1000XEARLYGEMS/status/2136603704325484585",
@@ -134,11 +194,11 @@
       "symbol": "CHECKINCAT",
       "mint": "Hy4SdA5gPmFHiUihdjn2dc4ijYDkGhVff1JPc19Upump",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-25T23:21:37Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/MemCoinsRadar/status/2136603301890183517",
@@ -154,11 +214,11 @@
       "symbol": "GOAT",
       "mint": "8oLGZoUEU8cUAoUe3Y2cDzSjqaGzPNzHPP2Rpp1wpump",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-25T23:21:31Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/1000XEARLYGEMS/status/2136603273918624218",
@@ -174,11 +234,11 @@
       "symbol": "G20",
       "mint": null,
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-25T23:21:22Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/G20SummitToken/status/2136603236194808038",
@@ -189,33 +249,18 @@
           "created_at": "2026-12-25T23:21:22Z"
         }
       ]
-    },
-    {
-      "symbol": "T3OS",
-      "mint": "2Zg49z8reitaCkwFgd5ZF7S7o9LytWVKD1dsFBgWpump",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-25T23:19:20Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/MemCoinsRadar/status/2136602727022997943",
-          "author": "MemCoinsRadar",
-          "text": "$t3os 2.14x 🚀 $25.9K → $55.4K in 27 min Spotted by MemCoinsRadar right at migration. Free rug check: paste any CA into our bot 🔎 https://t.co/F2Nf7B3JG9 📱 iOS app: https://t.co/NjV5FvovST CA: 2Zg49z8…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-25T23:19:20Z"
-        }
-      ]
     }
   ],
   "topics": [
     {
       "phrase": "pumpfun",
-      "mentions": 4,
-      "sample_post_url": "https://x.com/dex_kolwatcher/status/2136604275379999214"
+      "mentions": 6,
+      "sample_post_url": "https://x.com/ZCOPECOIN/status/2136604589331996870"
+    },
+    {
+      "phrase": "bbvipks4",
+      "mentions": 5,
+      "sample_post_url": "https://x.com/1000XEARLYGEMS/status/2136604481219363222"
     },
     {
       "phrase": "memecoin1000x",
@@ -223,32 +268,36 @@
       "sample_post_url": "https://x.com/memex_callers/status/2136604257205796980"
     },
     {
-      "phrase": "bbvipks4",
-      "mentions": 3,
-      "sample_post_url": "https://x.com/1000XEARLYGEMS/status/2136604162217410673"
-    },
-    {
       "phrase": "CryptoTrading",
-      "mentions": 3,
+      "mentions": 2,
       "sample_post_url": "https://x.com/1000XEARLYGEMS/status/2136603704325484585"
     },
     {
       "phrase": "Degen",
-      "mentions": 2,
+      "mentions": 1,
       "sample_post_url": "https://x.com/MEMECHAD005/status/2136603246886256648"
     },
     {
       "phrase": "G20",
       "mentions": 1,
       "sample_post_url": "https://x.com/G20SummitToken/status/2136603236194808038"
-    },
-    {
-      "phrase": "SolanaMemecoins",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/SarahBea327/status/2136602714557862396"
     }
   ],
   "new_launches": [
+    {
+      "symbol": "ZCOPE",
+      "mint": "BQVP53yQ9B4EgnoipeR7LBjgrjt7V2pWcWwx6FRXpump",
+      "post_url": "https://x.com/ZCOPECOIN/status/2136604589331996870",
+      "author": "ZCOPECOIN",
+      "created_at": "2026-12-25T23:26:44Z"
+    },
+    {
+      "symbol": "ZQASH",
+      "mint": "67xChm6KNRBuWXrW74Xarp3VayzYgC4x2Eiug9qpump",
+      "post_url": "https://x.com/1000XEARLYGEMS/status/2136604481219363222",
+      "author": "1000XEARLYGEMS",
+      "created_at": "2026-12-25T23:26:19Z"
+    },
     {
       "symbol": "STARKT",
       "mint": "AUbALvvRHsxNBTWdhzjj7JTCRFNzzdjk6yAuYJSBpump",
@@ -292,18 +341,11 @@
       "created_at": "2026-12-25T23:21:25Z"
     },
     {
-      "symbol": "T3OS",
-      "mint": "2Zg49z8reitaCkwFgd5ZF7S7o9LytWVKD1dsFBgWpump",
-      "post_url": "https://x.com/MemCoinsRadar/status/2136602727022997943",
-      "author": "MemCoinsRadar",
-      "created_at": "2026-12-25T23:19:20Z"
-    },
-    {
-      "symbol": null,
+      "symbol": "TRUMPXMAS",
       "mint": "A8rBfKdfkwJERdcgWxxh3WyzZqtRm16EKvWbBGtTpump",
-      "post_url": "https://x.com/MEMECHAD005/status/2136602594457829423",
+      "post_url": "https://x.com/MEMECHAD005/status/2136603246886256648",
       "author": "MEMECHAD005",
-      "created_at": "2026-12-25T23:18:49Z"
+      "created_at": "2026-12-25T23:21:24Z"
     }
   ]
 }
