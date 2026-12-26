@@ -1,36 +1,16 @@
 {
-  "updated_at": "2026-12-26T03:40:04Z",
+  "updated_at": "2026-12-26T03:42:54Z",
   "window_minutes": 5,
   "tickers": [
-    {
-      "symbol": "ZECDOG",
-      "mint": "2micGm3LiEiUDHpPhorLfaKHZp78DkDHbtWCqse2pump",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 1,
-      "first_seen_at": "2026-12-26T03:33:28Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/TerminalBulldog/status/2136666678826283337",
-          "author": "TerminalBulldog",
-          "text": "🐶💛 TO THE ENTIRE ZECDOG PACK: WE ARE STILL HERE. Every journey has difficult days. Every community faces challenges. But what defines us is how we stand together when things get tough. We may face st…",
-          "likes": 1,
-          "reposts": 0,
-          "created_at": "2026-12-26T03:33:28Z"
-        }
-      ]
-    },
     {
       "symbol": "BULLISH",
       "mint": null,
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 1,
       "first_seen_at": "2026-12-26T03:37:34Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/EdipusRexxx/status/2136667710570500375",
@@ -46,11 +26,11 @@
       "symbol": "CINDER",
       "mint": "HkmZybDBszf9h96ZzaXsqDZF2Pj8GA1TowwpTjbKCNDR",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-26T03:36:53Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/BullishCallsSol/status/2136667538624753998",
@@ -63,22 +43,22 @@
       ]
     },
     {
-      "symbol": "CRISTMAS",
-      "mint": "3aFDFqwGeMamSgr29rAX2D65DxrdtMsvfDaYjqVWpump",
+      "symbol": "KING",
+      "mint": null,
       "mentions": 1,
       "mentions_prev": 0,
       "velocity": 1.0,
       "engagement": 0,
-      "first_seen_at": "2026-12-26T03:34:56Z",
+      "first_seen_at": "2026-12-26T03:41:49Z",
       "is_new": true,
       "sample_posts": [
         {
-          "url": "https://x.com/Sol_95X/status/2136667049992876393",
-          "author": "Sol_95X",
-          "text": "Watch your entry on $CRISTMAS 3aFDFqwGeMamSgr29rAX2D65DxrdtMsvfDaYjqVWpump #solana #usdt #Memecoin #memecoin1000x https://t.co/zvQ4rMp67v",
+          "url": "https://x.com/SahinCrypto_/status/2136668780151324775",
+          "author": "SahinCrypto_",
+          "text": "$KING (Solana) — Quick Due Diligence &amp; Market Snapshot This token is a December 2026 revival of the original May 2023 $KING memecoin, relaunched by its original developer (@aleksonsol) under a br…",
           "likes": 0,
           "reposts": 0,
-          "created_at": "2026-12-26T03:34:56Z"
+          "created_at": "2026-12-26T03:41:49Z"
         }
       ]
     }
@@ -86,7 +66,7 @@
   "topics": [
     {
       "phrase": "pumpfun",
-      "mentions": 3,
+      "mentions": 2,
       "sample_post_url": "https://x.com/BullishCallsSol/status/2136667538624753998"
     },
     {
@@ -105,30 +85,10 @@
       "sample_post_url": "https://x.com/BullishCallsSol/status/2136667538624753998"
     },
     {
-      "phrase": "ZECDOG",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/TerminalBulldog/status/2136666678826283337"
-    },
-    {
       "phrase": "memecoin1000x",
       "mentions": 1,
-      "sample_post_url": "https://x.com/Sol_95X/status/2136667049992876393"
+      "sample_post_url": "https://x.com/Sol_95X/status/2136668699897844068"
     }
   ],
-  "new_launches": [
-    {
-      "symbol": "CRISTMAS",
-      "mint": "3aFDFqwGeMamSgr29rAX2D65DxrdtMsvfDaYjqVWpump",
-      "post_url": "https://x.com/Sol_95X/status/2136667049992876393",
-      "author": "Sol_95X",
-      "created_at": "2026-12-26T03:34:56Z"
-    },
-    {
-      "symbol": "ZECDOG",
-      "mint": "2micGm3LiEiUDHpPhorLfaKHZp78DkDHbtWCqse2pump",
-      "post_url": "https://x.com/TerminalBulldog/status/2136666678826283337",
-      "author": "TerminalBulldog",
-      "created_at": "2026-12-26T03:33:28Z"
-    }
-  ]
+  "new_launches": []
 }
