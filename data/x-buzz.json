@@ -1,16 +1,36 @@
 {
-  "updated_at": "2026-12-26T03:20:56Z",
+  "updated_at": "2026-12-26T03:23:17Z",
   "window_minutes": 5,
   "tickers": [
+    {
+      "symbol": "HOUSE",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 1,
+      "first_seen_at": "2026-12-26T03:22:10Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/itshouseX/status/2136663837025653041",
+          "author": "itshouseX",
+          "text": "The difference between House and traditional gambling platforms is where the profits go. We've built a gaming network on Solana where gaming activity funds a memecoin, and the memecoin funds the grow…",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-26T03:22:10Z"
+        }
+      ]
+    },
     {
       "symbol": "MITNC",
       "mint": "Gav85iNzhYZgdsxMWBrk4ttYSwVwwfJHob7unGE6pump",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-26T03:20:43Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/MEMECHAD005/status/2136663472163221903",
@@ -23,22 +43,22 @@
       ]
     },
     {
-      "symbol": "ELVESCHY",
-      "mint": null,
+      "symbol": "QSOL",
+      "mint": "BkoBFAQVE1jGaceximbprgUg4ZRDHtKvBkEHA669pump",
       "mentions": 1,
       "mentions_prev": 0,
       "velocity": 1.0,
       "engagement": 0,
-      "first_seen_at": "2026-12-26T03:20:26Z",
+      "first_seen_at": "2026-12-26T03:22:08Z",
       "is_new": true,
       "sample_posts": [
         {
-          "url": "https://x.com/elveschy_rune/status/2136663398502781270",
-          "author": "elveschy_rune",
-          "text": "What you can do right now on https://t.co/osLL8nbngL: Most holiday coins stop at a landing page. $ELVESCHY is a live Solana launchpad built directly on https://t.co/nEbWbeODee V2. Four steps from one…",
+          "url": "https://x.com/Fortuna_Dev/status/2136663829799141555",
+          "author": "Fortuna_Dev",
+          "text": "Quantum Solana $QSOL $SOL Launched by @a_milz @solana @SolanaFndn BkoBFAQVE1jGaceximbprgUg4ZRDHtKvBkEHA669pump https://t.co/BIg6l06nDe https://t.co/k37SXT0laT",
           "likes": 0,
           "reposts": 0,
-          "created_at": "2026-12-26T03:20:26Z"
+          "created_at": "2026-12-26T03:22:08Z"
         }
       ]
     }
@@ -61,6 +81,13 @@
     }
   ],
   "new_launches": [
+    {
+      "symbol": "QSOL",
+      "mint": "BkoBFAQVE1jGaceximbprgUg4ZRDHtKvBkEHA669pump",
+      "post_url": "https://x.com/Fortuna_Dev/status/2136663829799141555",
+      "author": "Fortuna_Dev",
+      "created_at": "2026-12-26T03:22:08Z"
+    },
     {
       "symbol": "MITNC",
       "mint": "Gav85iNzhYZgdsxMWBrk4ttYSwVwwfJHob7unGE6pump",
