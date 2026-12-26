@@ -1,16 +1,76 @@
 {
-  "updated_at": "2026-12-26T00:04:22Z",
+  "updated_at": "2026-12-26T00:06:20Z",
   "window_minutes": 5,
   "tickers": [
     {
-      "symbol": "GOAT",
+      "symbol": "ZECARD",
+      "mint": "BsdMaUepAxXymFEuKEmtkQo8VvFu3r35jGrpxPeEpump",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-26T00:04:38Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Gwendolyn_zwart/status/2136614125065347349",
+          "author": "Gwendolyn_zwart",
+          "text": "Pumpfun delivering again — $ZECARD 3X. 132K to 407K. Pay attention. by the time it hits X, the crew already out CA: BsdMaUepAxXymFEuKEmtkQo8VvFu3r35jGrpxPeEpump https://t.co/93UVmMAUNG",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-26T00:04:38Z"
+        }
+      ]
+    },
+    {
+      "symbol": "RESIST",
       "mint": null,
       "mentions": 1,
       "mentions_prev": 0,
       "velocity": 1.0,
       "engagement": 0,
-      "first_seen_at": "2026-12-26T00:02:52Z",
+      "first_seen_at": "2026-12-26T00:05:23Z",
       "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/d_pinero98/status/2136614312772772036",
+          "author": "d_pinero98",
+          "text": "I dropped a call on $RESIST inside my Private Telegram Group at just $33K Mcap #Solana #Memecoin https://t.co/mbtfy94ami",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-26T00:05:23Z"
+        }
+      ]
+    },
+    {
+      "symbol": "BLOODC",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-26T00:05:14Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/xsusacc/status/2136614274571366716",
+          "author": "xsusacc",
+          "text": "$BLOODC Blood its hype now DkT2troUNqvpW6PccTeD9Q5WmvqHe9phmxwVH1T588S2 https://t.co/6LWCN9z5F1 #solana #meme #solanamemecoin #memecoin",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-26T00:05:14Z"
+        }
+      ]
+    },
+    {
+      "symbol": "GOAT",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 1,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-26T00:02:52Z",
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/MemesDontLies/status/2136613679236079778",
@@ -26,11 +86,11 @@
       "symbol": "EVE42",
       "mint": null,
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-26T00:02:30Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/TokenPulse_1/status/2136613588911419791",
@@ -46,11 +106,11 @@
       "symbol": "SCANNY",
       "mint": "FLweqpDc9sFvPTksDo5kcotVfSvBovADH4bGQGFHpump",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-26T00:02:10Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/fsa2z/status/2136613506481065994",
@@ -66,11 +126,11 @@
       "symbol": "EFFICIENCY",
       "mint": null,
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-26T00:00:00Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/SolTokenScan/status/2136612958125887639",
@@ -86,13 +146,23 @@
   "topics": [
     {
       "phrase": "pumpfun",
-      "mentions": 2,
-      "sample_post_url": "https://x.com/solme_bot/status/2136613953144807692"
+      "mentions": 3,
+      "sample_post_url": "https://x.com/Gwendolyn_zwart/status/2136614125065347349"
     },
     {
       "phrase": "Scramble",
       "mentions": 1,
       "sample_post_url": "https://x.com/solme_bot/status/2136613953144807692"
+    },
+    {
+      "phrase": "meme",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/xsusacc/status/2136614274571366716"
+    },
+    {
+      "phrase": "solanamemecoin",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/xsusacc/status/2136614274571366716"
     },
     {
       "phrase": "GOAT",
@@ -136,6 +206,13 @@
     }
   ],
   "new_launches": [
+    {
+      "symbol": "ZECARD",
+      "mint": "BsdMaUepAxXymFEuKEmtkQo8VvFu3r35jGrpxPeEpump",
+      "post_url": "https://x.com/Gwendolyn_zwart/status/2136614125065347349",
+      "author": "Gwendolyn_zwart",
+      "created_at": "2026-12-26T00:04:38Z"
+    },
     {
       "symbol": null,
       "mint": "BEDeeMmY7iBx4pY1mwdSyHC8K622rwkXoMShFTFapump",
