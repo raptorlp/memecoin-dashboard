@@ -1,56 +1,16 @@
 {
-  "updated_at": "2026-12-26T03:06:03Z",
+  "updated_at": "2026-12-26T03:08:02Z",
   "window_minutes": 5,
   "tickers": [
     {
-      "symbol": "ZTASH",
+      "symbol": "CAR",
       "mint": null,
       "mentions": 1,
       "mentions_prev": 1,
       "velocity": 1.0,
-      "engagement": 1,
-      "first_seen_at": "2026-12-26T03:00:00Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/buildergabe/status/2136658257322123335",
-          "author": "buildergabe",
-          "text": "introducing ztash, a launchpad where every coin pays a real person on x. people launch coins about accounts they like all the time. the account usually never sees any of it. so i built ztash to send…",
-          "likes": 1,
-          "reposts": 0,
-          "created_at": "2026-12-26T03:00:00Z"
-        }
-      ]
-    },
-    {
-      "symbol": "BLACKCOIN",
-      "mint": "Gqdw9DgDQuPekAwcvLvK7wgLGohGQntP45nVeAsZpump",
-      "mentions": 1,
-      "mentions_prev": 1,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-26T02:56:29Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/CryptoButcher28/status/2136659488761377059",
-          "author": "CryptoButcher28",
-          "text": "CHRISTMAS NIGHT — THE GIFTS ARE UNWRAPPED. THE CONVICTION REMAINS UNBREAKABLE. 🎄🌙💎 The sun has disappeared beyond the ocean. Christmas lights illuminate the darkness, and the world settles into the p…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-26T03:04:53Z"
-        }
-      ]
-    },
-    {
-      "symbol": "CAR",
-      "mint": "7oBYdEhV4GkXC19ZfgAvXpJWp2Rn9pm1Bx2cVNxFpump",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-26T03:01:16Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/fuckeverycrypto/status/2136658575539753310",
@@ -61,106 +21,8 @@
           "created_at": "2026-12-26T03:01:16Z"
         }
       ]
-    },
-    {
-      "symbol": "WEDDING",
-      "mint": "FJCkT7VGEkF3UGnwnL3Z83HSZdZNnGjav2oXU6hypump",
-      "mentions": 1,
-      "mentions_prev": 1,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-26T03:00:21Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/annan17276560/status/2136658346161631549",
-          "author": "annan17276560",
-          "text": "My sister is getting married, and I launched $WEDDING to bring people together and help make her special day unforgettable. Even a little support means a lot! CA: FJCkT7VGEkF3UGnwnL3Z83HSZdZNnGjav2oX…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-26T03:00:21Z"
-        }
-      ]
     }
   ],
-  "topics": [
-    {
-      "phrase": "pumpfun",
-      "mentions": 3,
-      "sample_post_url": "https://x.com/CryptoButcher28/status/2136659488761377059"
-    },
-    {
-      "phrase": "CONVICTIONGOLD",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/CryptoButcher28/status/2136659488761377059"
-    },
-    {
-      "phrase": "PURECONVICTIONASSET",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/CryptoButcher28/status/2136659488761377059"
-    },
-    {
-      "phrase": "PRIVACY",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/CryptoButcher28/status/2136659488761377059"
-    },
-    {
-      "phrase": "INEVITABLE",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/CryptoButcher28/status/2136659488761377059"
-    },
-    {
-      "phrase": "CryptoCrash",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/fuckeverycrypto/status/2136658575539753310"
-    },
-    {
-      "phrase": "WEDDING",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/annan17276560/status/2136658346161631549"
-    },
-    {
-      "phrase": "WeddingDay",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/annan17276560/status/2136658346161631549"
-    },
-    {
-      "phrase": "trending",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/TrendingMemeCns/status/2136658435622031831"
-    },
-    {
-      "phrase": "trendingmemecoins",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/TrendingMemeCns/status/2136658435622031831"
-    },
-    {
-      "phrase": "TRONEcoStar",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/Maxim_Explore/status/2136659338454343997"
-    }
-  ],
-  "new_launches": [
-    {
-      "symbol": "BLACKCOIN",
-      "mint": "Gqdw9DgDQuPekAwcvLvK7wgLGohGQntP45nVeAsZpump",
-      "post_url": "https://x.com/CryptoButcher28/status/2136659488761377059",
-      "author": "CryptoButcher28",
-      "created_at": "2026-12-26T03:04:53Z"
-    },
-    {
-      "symbol": "CAR",
-      "mint": "7oBYdEhV4GkXC19ZfgAvXpJWp2Rn9pm1Bx2cVNxFpump",
-      "post_url": "https://x.com/fuckeverycrypto/status/2136658575539753310",
-      "author": "fuckeverycrypto",
-      "created_at": "2026-12-26T03:01:16Z"
-    },
-    {
-      "symbol": "WEDDING",
-      "mint": "FJCkT7VGEkF3UGnwnL3Z83HSZdZNnGjav2oXU6hypump",
-      "post_url": "https://x.com/annan17276560/status/2136658346161631549",
-      "author": "annan17276560",
-      "created_at": "2026-12-26T03:00:21Z"
-    }
-  ]
+  "topics": [],
+  "new_launches": []
 }
