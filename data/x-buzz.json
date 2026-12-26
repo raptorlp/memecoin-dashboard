@@ -1,156 +1,105 @@
 {
-  "updated_at": "2026-12-26T05:37:51Z",
+  "updated_at": "2026-12-26T05:42:46Z",
   "window_minutes": 5,
   "tickers": [
     {
-      "symbol": "EDEN",
-      "mint": "7wt1yWvwu9e2vaXEaA7WwsnuUEKmyKMAFZtkSwfnpump",
-      "mentions": 2,
-      "mentions_prev": 0,
-      "velocity": 2.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-26T05:32:47Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/GemChaserSOL/status/2136697359417409796",
-          "author": "GemChaserSOL",
-          "text": "Pump migration: $EDEN (New Eden) just hit the AMM. Sitting at $24.2K MC with $7.69K liquidity and 264 holders. Mint is renounced and LP shows locked. CA below if you're tracking it: 7wt1yWvwu9e2vaXEa…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-26T05:35:23Z"
-        },
-        {
-          "url": "https://x.com/BscKOLScanner/status/2136696706939109512",
-          "author": "BscKOLScanner",
-          "text": "🚨 CTO SIGNAL 🟢 LAUNCHING Token: New Eden Ticker: $EDEN Route: Pump Fun → pump ATH MC: $17.6K Liq: $11.2K Holders: 177 CTO: ✅ DEX Updated: ✅ Burn: 100% CA: 7wt1yWvwu9e2vaXEaA7WwsnuUEKmyKMAFZtkSwfnpump…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-26T05:32:47Z"
-        }
-      ]
-    },
-    {
-      "symbol": "BITCAT",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 1,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-26T05:31:01Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/BitCatCTOO/status/2136696264418898359",
-          "author": "BitCatCTOO",
-          "text": "The dev walked out, so the pack took the keys. Join the $BITCAT CTO—pixel arcade runs, memes, and real builders. We move as a pack, but we meow as a cat. 🐾⚡ ​#Solana #SOL #CTO #BitCat #MemeCoin #meme…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-26T05:31:01Z"
-        }
-      ]
-    },
-    {
       "symbol": "FMM",
       "mint": "CV7xZTRa6RtoxPdmF7ZijjDq9nML84hGXZXTGW97pump",
-      "mentions": 1,
-      "mentions_prev": 2,
-      "velocity": 0.5,
+      "mentions": 2,
+      "mentions_prev": 1,
+      "velocity": 2.0,
       "engagement": 0,
       "first_seen_at": "2026-12-26T05:23:58Z",
       "is_new": false,
       "sample_posts": [
         {
-          "url": "https://x.com/MemCoinsRadar/status/2136696596553187383",
-          "author": "MemCoinsRadar",
-          "text": "$FMM 5.11x 💎 $51.8K → $264.7K in 45 min Spotted by MemCoinsRadar right at migration. Free rug check: paste any CA into our bot 🔎 https://t.co/F2Nf7B3JG9 📱 iOS app: https://t.co/NjV5FvovST CA: CV7xZTR…",
+          "url": "https://x.com/milesmorales12/status/2136699132240592947",
+          "author": "milesmorales12",
+          "text": "🚀 $FMM — $219K MC! From a quiet low-cap to a much bigger spotlight! 🔥 Early attention is turning into a serious conversation. Who caught this move? 👀 DM me for updates on my next early memecoin call!…",
           "likes": 0,
           "reposts": 0,
-          "created_at": "2026-12-26T05:32:21Z"
+          "created_at": "2026-12-26T05:42:25Z"
+        },
+        {
+          "url": "https://x.com/milesmorales12/status/2136698992071205306",
+          "author": "milesmorales12",
+          "text": "🐸 $FMM — $6K MC! A tiny-cap memecoin that’s still flying under the radar. 👀 Who's spotting it early before more eyes arrive? DM me if you want more early memecoin calls! 🚀 CA: CV7xZTRa6RtoxPdmF7ZijjD…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-26T05:41:52Z"
+        }
+      ]
+    },
+    {
+      "symbol": "BONK",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-26T05:41:00Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/DhruTech/status/2136698774617460751",
+          "author": "DhruTech",
+          "text": "Your favorite token through an institutional lens: 24/30 · Bonk · $BONK Score: 27/100 · E (Unproven) WHAT IS BONK Bonk is a Solana memecoin that launched on Dec 25, 2022, with half of its 100T BONK g…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-26T05:41:00Z"
         }
       ]
     }
   ],
   "topics": [
     {
-      "phrase": "PEPECASH",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/PEPECASHVU/status/2136696799398117441"
+      "phrase": "FMM",
+      "mentions": 2,
+      "sample_post_url": "https://x.com/milesmorales12/status/2136699132240592947"
     },
     {
-      "phrase": "Pepe",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/PEPECASHVU/status/2136696799398117441"
+      "phrase": "ealycalls",
+      "mentions": 2,
+      "sample_post_url": "https://x.com/milesmorales12/status/2136699132240592947"
     },
     {
-      "phrase": "Robinhood",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/PEPECASHVU/status/2136696799398117441"
+      "phrase": "AIDIOT",
+      "mentions": 2,
+      "sample_post_url": "https://x.com/AIDIOTfun/status/2136699013906969080"
     },
     {
-      "phrase": "RobinhoodChain",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/PEPECASHVU/status/2136696799398117441"
+      "phrase": "AI",
+      "mentions": 2,
+      "sample_post_url": "https://x.com/AIDIOTfun/status/2136699013906969080"
     },
     {
-      "phrase": "HOOD",
+      "phrase": "SHANIX",
       "mentions": 1,
-      "sample_post_url": "https://x.com/PEPECASHVU/status/2136696799398117441"
+      "sample_post_url": "https://x.com/Bgzyy17/status/2136699029052629396"
     },
     {
-      "phrase": "BullRun",
+      "phrase": "SHX",
       "mentions": 1,
-      "sample_post_url": "https://x.com/PEPECASHVU/status/2136696799398117441"
+      "sample_post_url": "https://x.com/Bgzyy17/status/2136699029052629396"
     },
     {
-      "phrase": "DiamondHands",
+      "phrase": "CryptoCommunity",
       "mentions": 1,
-      "sample_post_url": "https://x.com/PEPECASHVU/status/2136696799398117441"
+      "sample_post_url": "https://x.com/Bgzyy17/status/2136699029052629396"
     },
     {
-      "phrase": "just launched",
+      "phrase": "solana memecoin",
       "mentions": 1,
-      "sample_post_url": "https://x.com/PEPECASHVU/status/2136696799398117441"
-    },
-    {
-      "phrase": "BitCat",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/BitCatCTOO/status/2136696264418898359"
-    },
-    {
-      "phrase": "memecoin1000x",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/BitCatCTOO/status/2136696264418898359"
+      "sample_post_url": "https://x.com/DhruTech/status/2136698774617460751"
     }
   ],
   "new_launches": [
     {
-      "symbol": null,
-      "mint": "655MQLuAYMfTYasaDsQsd1hVQMZs8hvGx8KvNfsQF8o9",
-      "post_url": "https://x.com/PEPECASHVU/status/2136696799398117441",
-      "author": "PEPECASHVU",
-      "created_at": "2026-12-26T05:33:09Z"
-    },
-    {
-      "symbol": "EDEN",
-      "mint": "7wt1yWvwu9e2vaXEaA7WwsnuUEKmyKMAFZtkSwfnpump",
-      "post_url": "https://x.com/BscKOLScanner/status/2136696706939109512",
-      "author": "BscKOLScanner",
-      "created_at": "2026-12-26T05:32:47Z"
-    },
-    {
       "symbol": "FMM",
       "mint": "CV7xZTRa6RtoxPdmF7ZijjDq9nML84hGXZXTGW97pump",
-      "post_url": "https://x.com/MemCoinsRadar/status/2136696596553187383",
-      "author": "MemCoinsRadar",
-      "created_at": "2026-12-26T05:32:21Z"
-    },
-    {
-      "symbol": null,
-      "mint": "488SaFq6wHF2z2k6NLSD3PtoSkXDNZaPkJwxze11pump",
-      "post_url": "https://x.com/MomocoinCTO/status/2136696404739535120",
-      "author": "MomocoinCTO",
-      "created_at": "2026-12-26T05:31:35Z"
+      "post_url": "https://x.com/milesmorales12/status/2136698992071205306",
+      "author": "milesmorales12",
+      "created_at": "2026-12-26T05:41:52Z"
     }
   ]
 }
