@@ -1,36 +1,16 @@
 {
-  "updated_at": "2026-12-26T02:04:25Z",
+  "updated_at": "2026-12-26T02:07:27Z",
   "window_minutes": 5,
   "tickers": [
-    {
-      "symbol": "KALI",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 1,
-      "velocity": 1.0,
-      "engagement": 2,
-      "first_seen_at": "2026-12-26T01:57:46Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/KALI_portal/status/2136642596629864746",
-          "author": "KALI_portal",
-          "text": "تحقق من $KALI على تطبيق https://t.co/xQR1e61K1n! https://t.co/hxPYEe48zJ The slogan \"Let's Go, Youth!\" has been launched.#pumpfun #pumpSwap #Solana #btc",
-          "likes": 2,
-          "reposts": 0,
-          "created_at": "2026-12-26T01:57:46Z"
-        }
-      ]
-    },
     {
       "symbol": "BRICS",
       "mint": "GwSKCPn5svZwCxsXD3RSNYvMtyzcMNDX1PyDLL5dpump",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-26T02:01:45Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/IMahesh61618/status/2136643598149910909",
@@ -46,11 +26,11 @@
       "symbol": "CGPT",
       "mint": null,
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-26T02:02:19Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/catGPTmeow1/status/2136643742467846489",
@@ -66,11 +46,11 @@
       "symbol": "PUMP",
       "mint": null,
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-26T02:00:30Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/OnChainWatchdog/status/2136643282763444629",
@@ -81,73 +61,13 @@
           "created_at": "2026-12-26T02:00:30Z"
         }
       ]
-    },
-    {
-      "symbol": "CATV",
-      "mint": "2dKx8kxFMHnDPzLij4D8V4t8kwx8sctrse1ZGAjUTnVr",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-26T02:00:00Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/SolanaTren59241/status/2136643157312077866",
-          "author": "SolanaTren59241",
-          "text": "📊 PUMP MIGRATION INTEL | $CATV CatV CA: 2dKx8kxFMHnDPzLij4D8V4t8kwx8sctrse1ZGAjUTnVr 🚀 Launch: pump_mayhem → Pump AMM CTO: ❌ | DEX Updated: ❌ 💧 Liq: $1.33 | Holders: 20 Migration MC: 410.84 SOL 🛡 Sec…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-26T02:00:00Z"
-        }
-      ]
-    },
-    {
-      "symbol": "SUPERJEL",
-      "mint": "GMPACfq2Fb5RJZ1NrRvJpLnxgzAPVsjZo7jT66tzaUtD",
-      "mentions": 1,
-      "mentions_prev": 1,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-26T01:58:00Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/SolanaMemesScan/status/2136642654784127178",
-          "author": "SolanaMemesScan",
-          "text": "Pump migration: $SUPERJEL (Super Jelly) just hit the AMM. Sitting at $2.85K MC with $18.23 liquidity and 21 holders. Mint is renounced and LP shows locked. CA below if you're tracking it: GMPACfq2Fb5…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-26T01:58:00Z"
-        }
-      ]
-    },
-    {
-      "symbol": "CI",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 2,
-      "velocity": 0.5,
-      "engagement": 0,
-      "first_seen_at": "2026-12-26T01:54:22Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/WhaleWatchTerm/status/2136643131181560053",
-          "author": "WhaleWatchTerm",
-          "text": "🐳 GRADUATION WATCH: $CI 94.9% curve • $7,456 vol 5m • +22.6% 5m 106 buys / 45 sells • 68 buyers • FDV $23,379 See whales move before the crowd 👇 Free alerts: https://t.co/agPuRs6eJs Not advice. #Sola…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-26T01:59:54Z"
-        }
-      ]
     }
   ],
   "topics": [
     {
       "phrase": "pumpfun",
-      "mentions": 6,
-      "sample_post_url": "https://x.com/IMahesh61618/status/2136643598149910909"
+      "mentions": 5,
+      "sample_post_url": "https://x.com/Tomthemaker7/status/2136644448146583775"
     },
     {
       "phrase": "BRICS",
@@ -158,11 +78,6 @@
       "phrase": "solana memecoin",
       "mentions": 1,
       "sample_post_url": "https://x.com/catGPTmeow1/status/2136643742467846489"
-    },
-    {
-      "phrase": "pumpSwap",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/KALI_portal/status/2136642596629864746"
     },
     {
       "phrase": "OnChainWatchdog",
