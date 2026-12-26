@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-26T22:20:30Z",
+  "updated_at": "2026-12-26T22:21:53Z",
   "window_minutes": 5,
   "tickers": [
     {
       "symbol": "FORK",
       "mint": null,
       "mentions": 2,
-      "mentions_prev": 0,
-      "velocity": 2.0,
+      "mentions_prev": 2,
+      "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-26T22:16:45Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/AlphaBullishups/status/2136950021732147485",
@@ -34,11 +34,11 @@
       "symbol": "JOHNNY",
       "mint": null,
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 2,
       "first_seen_at": "2026-12-26T22:15:35Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/JohnnySolanafun/status/2136949069121454294",
@@ -54,11 +54,11 @@
       "symbol": "HAKO",
       "mint": null,
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 1,
       "first_seen_at": "2026-12-26T22:15:29Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/tylerthe_dev/status/2136949044530512382",
@@ -74,11 +74,11 @@
       "symbol": "LAD",
       "mint": "5Kc2PwwPkyvRXC8wHgkVfKwxrMGktRuDpwTgAy1bpump",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-26T22:20:03Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/daikis19990404/status/2136950191832088767",
@@ -94,11 +94,11 @@
       "symbol": "SPENG",
       "mint": null,
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-26T22:15:19Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/SolanaPenguin1/status/2136949002033668478",
@@ -114,11 +114,11 @@
       "symbol": "PUMP",
       "mint": null,
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-26T22:19:46Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/CryptopepperP/status/2136950123552805305",
@@ -149,26 +149,6 @@
           "created_at": "2026-12-26T22:17:51Z"
         }
       ]
-    },
-    {
-      "symbol": "BRSHRK",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 1,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-26T22:14:16Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/BRSHRK_/status/2136948738610630905",
-          "author": "BRSHRK_",
-          "text": "@EriKryptoSOL Ahh the $BRSHRK token that is on pump... this is what we are building on. There won't be more tokens. We want to have our own currency as well as accept other community user tokens as p…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-26T22:14:16Z"
-        }
-      ]
     }
   ],
   "topics": [
@@ -179,18 +159,13 @@
     },
     {
       "phrase": "LaGoat",
-      "mentions": 4,
+      "mentions": 2,
       "sample_post_url": "https://x.com/LaGoatSOL/status/2136949223861944480"
     },
     {
       "phrase": "solana memecoin",
       "mentions": 2,
       "sample_post_url": "https://x.com/solana_daily/status/2136949071944527907"
-    },
-    {
-      "phrase": "memecoin1000x",
-      "mentions": 2,
-      "sample_post_url": "https://x.com/Sol_95X/status/2136948666946769087"
     },
     {
       "phrase": "LowCaps",
@@ -230,17 +205,10 @@
     },
     {
       "symbol": null,
-      "mint": "5b4n12eHotCTYxktAkKcD6xhakzoAnwZJJad8f8fpump",
-      "post_url": "https://x.com/1881Erdem/status/2136948702396740000",
-      "author": "1881Erdem",
-      "created_at": "2026-12-26T22:14:07Z"
-    },
-    {
-      "symbol": null,
       "mint": "2qTro7ZyghAV1mGFVfboxtjBjSDwd32U6Pf69ThEpump",
-      "post_url": "https://x.com/Sol_95X/status/2136948583597310044",
-      "author": "Sol_95X",
-      "created_at": "2026-12-26T22:13:39Z"
+      "post_url": "https://x.com/Cyb0rgg1/status/2136949041506222233",
+      "author": "Cyb0rgg1",
+      "created_at": "2026-12-26T22:15:28Z"
     }
   ]
 }
