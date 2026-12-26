@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-26T02:40:49Z",
+  "updated_at": "2026-12-26T02:41:50Z",
   "window_minutes": 5,
   "tickers": [
     {
       "symbol": "LIVED",
       "mint": "2EezXNFBntMF1m7Mp4SJ9jc7vUDN9KaAGjwGhe2Xjupx",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 1,
       "first_seen_at": "2026-12-26T02:36:24Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/grampiesteve/status/2136652317520712134",
@@ -23,19 +23,39 @@
       ]
     },
     {
-      "symbol": "ETHYPAD",
+      "symbol": "ELSIBON",
       "mint": null,
       "mentions": 1,
       "mentions_prev": 0,
       "velocity": 1.0,
+      "engagement": 1,
+      "first_seen_at": "2026-12-26T02:40:52Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/mridkwhatt74828/status/2136653444039704594",
+          "author": "mridkwhatt74828",
+          "text": "If you hear his whistle loud he’s far away but if you hear it far he’s already behind you $ElSibon #PumpFun #crypto #memecoin",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-26T02:40:52Z"
+        }
+      ]
+    },
+    {
+      "symbol": "ETHYPAD",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 1,
+      "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-26T02:40:08Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/Larpcheckbot/status/2136653259502649838",
           "author": "Larpcheckbot",
-          "text": "@MintedGhostsNFT @useEthyPad $EthyPad · TOTAL 48/100 · NARRATIVE: PARTLY REAL 45 · COIN: NEUTRAL 50 Real scaffolding, unfunctional bridge: twin contract deployed, dev sold its 3% launch buy. What che…",
+          "text": "$EthyPad · TOTAL 48/100 · NARRATIVE: PARTLY REAL 45 · COIN: NEUTRAL 50 Real scaffolding, unfunctional bridge: twin contract deployed, dev sold its 3% launch buy. What checks out: - Ethereum twin toke…",
           "likes": 0,
           "reposts": 0,
           "created_at": "2026-12-26T02:40:08Z"
@@ -46,7 +66,7 @@
   "topics": [
     {
       "phrase": "pumpfun",
-      "mentions": 2,
+      "mentions": 3,
       "sample_post_url": "https://x.com/flurry_pf/status/2136652100038009017"
     },
     {
@@ -68,6 +88,16 @@
       "phrase": "memecoin1000x",
       "mentions": 1,
       "sample_post_url": "https://x.com/Hkftbiii/status/2136651923319386270"
+    },
+    {
+      "phrase": "TRONEcoStar",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/yabarich/status/2136652783654994392"
+    },
+    {
+      "phrase": "bonding curve",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/yabarich/status/2136652783654994392"
     }
   ],
   "new_launches": [
