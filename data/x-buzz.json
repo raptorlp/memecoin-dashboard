@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-26T06:35:38Z",
+  "updated_at": "2026-12-26T06:36:46Z",
   "window_minutes": 5,
   "tickers": [
     {
       "symbol": "BRICK",
       "mint": null,
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 2,
       "first_seen_at": "2026-12-26T06:31:17Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/Addz_0x/status/2136711430170702196",
@@ -26,11 +26,11 @@
       "symbol": "INJ",
       "mint": null,
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 2,
       "first_seen_at": "2026-12-26T06:32:18Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/FurkanConsensus/status/2136711685977083972",
@@ -46,11 +46,11 @@
       "symbol": "DUST",
       "mint": null,
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 1,
       "first_seen_at": "2026-12-26T06:33:44Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/Dust_coin1/status/2136712046565560435",
@@ -61,13 +61,53 @@
           "created_at": "2026-12-26T06:33:44Z"
         }
       ]
+    },
+    {
+      "symbol": "PAZ",
+      "mint": "vDSPyccCUvTHcUppJn9wi6HLBgBrgvxjki8o6Zspump",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-26T06:36:02Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/a_aluxe/status/2136712625660780722",
+          "author": "a_aluxe",
+          "text": "🇨🇺 Introducing $PAZ — Cuba Peace 🕊️ If they meme about taking over Cuba, we'll meme about bringing peace. No war. Just freedom, unity &amp; memes. CA: vDSPyccCUvTHcUppJn9wi6HLBgBrgvxjki8o6Zspump #Sol…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-26T06:36:02Z"
+        }
+      ]
+    },
+    {
+      "symbol": "SLEEPMATH",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-26T06:36:12Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/SirStackalotSol/status/2136712666097787267",
+          "author": "SirStackalotSol",
+          "text": "doing 3am sleep math in my head instead of actually closing my eyes. launching $SLEEPMATH on https://t.co/sCRHEwCjPk in 1 minute #memecoin #solana https://t.co/WtWnGDB3ld",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-26T06:36:12Z"
+        }
+      ]
     }
   ],
   "topics": [
     {
       "phrase": "pumpfun",
-      "mentions": 3,
-      "sample_post_url": "https://x.com/Kairox_web/status/2136711274570424375"
+      "mentions": 4,
+      "sample_post_url": "https://x.com/a_aluxe/status/2136712625660780722"
     },
     {
       "phrase": "solana memecoin",
@@ -75,38 +115,18 @@
       "sample_post_url": "https://x.com/David_jut4646/status/2136711832710561800"
     },
     {
-      "phrase": "WhenMoon",
+      "phrase": "Cuba",
       "mentions": 1,
-      "sample_post_url": "https://x.com/RUGORACLEsol/status/2136710879605313682"
-    },
-    {
-      "phrase": "CryptoHumor",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/RUGORACLEsol/status/2136710879605313682"
-    },
-    {
-      "phrase": "RugOracle",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/RUGORACLEsol/status/2136710879605313682"
-    },
-    {
-      "phrase": "DYOR",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/RUGORACLEsol/status/2136710879605313682"
-    },
-    {
-      "phrase": "Degens",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/RUGORACLEsol/status/2136710879605313682"
+      "sample_post_url": "https://x.com/a_aluxe/status/2136712625660780722"
     }
   ],
   "new_launches": [
     {
-      "symbol": null,
-      "mint": "7PaiSLGQossArguh1sBjEr9Um2B3TE6BxEYQMMkZpump",
-      "post_url": "https://x.com/RUGORACLEsol/status/2136710879605313682",
-      "author": "RUGORACLEsol",
-      "created_at": "2026-12-26T06:29:06Z"
+      "symbol": "PAZ",
+      "mint": "vDSPyccCUvTHcUppJn9wi6HLBgBrgvxjki8o6Zspump",
+      "post_url": "https://x.com/a_aluxe/status/2136712625660780722",
+      "author": "a_aluxe",
+      "created_at": "2026-12-26T06:36:02Z"
     }
   ]
 }
