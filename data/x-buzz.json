@@ -1,24 +1,64 @@
 {
-  "updated_at": "2026-12-26T03:01:05Z",
+  "updated_at": "2026-12-26T03:06:03Z",
   "window_minutes": 5,
   "tickers": [
     {
-      "symbol": "CLAVIS",
+      "symbol": "ZTASH",
       "mint": null,
+      "mentions": 1,
+      "mentions_prev": 1,
+      "velocity": 1.0,
+      "engagement": 1,
+      "first_seen_at": "2026-12-26T03:00:00Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/buildergabe/status/2136658257322123335",
+          "author": "buildergabe",
+          "text": "introducing ztash, a launchpad where every coin pays a real person on x. people launch coins about accounts they like all the time. the account usually never sees any of it. so i built ztash to send…",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-26T03:00:00Z"
+        }
+      ]
+    },
+    {
+      "symbol": "BLACKCOIN",
+      "mint": "Gqdw9DgDQuPekAwcvLvK7wgLGohGQntP45nVeAsZpump",
+      "mentions": 1,
+      "mentions_prev": 1,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-26T02:56:29Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/CryptoButcher28/status/2136659488761377059",
+          "author": "CryptoButcher28",
+          "text": "CHRISTMAS NIGHT — THE GIFTS ARE UNWRAPPED. THE CONVICTION REMAINS UNBREAKABLE. 🎄🌙💎 The sun has disappeared beyond the ocean. Christmas lights illuminate the darkness, and the world settles into the p…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-26T03:04:53Z"
+        }
+      ]
+    },
+    {
+      "symbol": "CAR",
+      "mint": "7oBYdEhV4GkXC19ZfgAvXpJWp2Rn9pm1Bx2cVNxFpump",
       "mentions": 1,
       "mentions_prev": 0,
       "velocity": 1.0,
-      "engagement": 1,
-      "first_seen_at": "2026-12-26T02:55:00Z",
+      "engagement": 0,
+      "first_seen_at": "2026-12-26T03:01:16Z",
       "is_new": true,
       "sample_posts": [
         {
-          "url": "https://x.com/ClavisLock/status/2136656998351655413",
-          "author": "ClavisLock",
-          "text": "Three days of Clavis On day one we launched the lock, the feed that reads every code change on Solana, the browser extension, the SDK and the MCP. On day two $CLAVIS bonded. Holder levels opened, eve…",
-          "likes": 1,
+          "url": "https://x.com/fuckeverycrypto/status/2136658575539753310",
+          "author": "fuckeverycrypto",
+          "text": "The Central African Republic Meme, $CAR, admits it is 99.8% below its all-time high and is now a Solana meme coin with a website and a very quiet chart. It launched in February 2025 on Pump․fun, then…",
+          "likes": 0,
           "reposts": 0,
-          "created_at": "2026-12-26T02:55:00Z"
+          "created_at": "2026-12-26T03:01:16Z"
         }
       ]
     },
@@ -26,11 +66,11 @@
       "symbol": "WEDDING",
       "mint": "FJCkT7VGEkF3UGnwnL3Z83HSZdZNnGjav2oXU6hypump",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-26T03:00:21Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/annan17276560/status/2136658346161631549",
@@ -41,69 +81,39 @@
           "created_at": "2026-12-26T03:00:21Z"
         }
       ]
-    },
-    {
-      "symbol": "BLACKCOIN",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-26T02:56:29Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/CryptoButcher28/status/2136657373750079845",
-          "author": "CryptoButcher28",
-          "text": "DCA DAY 219 🧱🔋 | CHRISTMAS LIGHTS SHINE. CONVICTION BURNS EVEN BRIGHTER. 🎄💎🔥 219 DAYS. $1 A DAY. ONE MISSION. ZERO QUIT. 🧾 PROOF OF CONVICTION — DAY 219 💰 1.00899 USDC deployed. 💎 209.114754 $BLACKCO…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-26T02:56:29Z"
-        }
-      ]
-    },
-    {
-      "symbol": "ZTASH",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-26T03:00:00Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/buildergabe/status/2136658257322123335",
-          "author": "buildergabe",
-          "text": "introducing ztash, a launchpad where every coin pays a real person on x. people launch coins about accounts they like all the time. the account usually never sees any of it. so i built ztash to send…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-26T03:00:00Z"
-        }
-      ]
-    },
-    {
-      "symbol": "ETHYPAD",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 1,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-26T02:40:08Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/Larpcheckbot/status/2136657378405720390",
-          "author": "Larpcheckbot",
-          "text": "@ikayzir @useEthyPad $EthyPad · TOTAL 34/100 · NARRATIVE: LARP 18 · COIN: NEUTRAL 50 (insiders 3%) Pitch contradicted by standard pump․fun setup; holders too fresh to judge. Red flags: - On-chain set…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-26T02:56:30Z"
-        }
-      ]
     }
   ],
   "topics": [
+    {
+      "phrase": "pumpfun",
+      "mentions": 3,
+      "sample_post_url": "https://x.com/CryptoButcher28/status/2136659488761377059"
+    },
+    {
+      "phrase": "CONVICTIONGOLD",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/CryptoButcher28/status/2136659488761377059"
+    },
+    {
+      "phrase": "PURECONVICTIONASSET",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/CryptoButcher28/status/2136659488761377059"
+    },
+    {
+      "phrase": "PRIVACY",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/CryptoButcher28/status/2136659488761377059"
+    },
+    {
+      "phrase": "INEVITABLE",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/CryptoButcher28/status/2136659488761377059"
+    },
+    {
+      "phrase": "CryptoCrash",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/fuckeverycrypto/status/2136658575539753310"
+    },
     {
       "phrase": "WEDDING",
       "mentions": 1,
@@ -111,11 +121,6 @@
     },
     {
       "phrase": "WeddingDay",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/annan17276560/status/2136658346161631549"
-    },
-    {
-      "phrase": "pumpfun",
       "mentions": 1,
       "sample_post_url": "https://x.com/annan17276560/status/2136658346161631549"
     },
@@ -128,9 +133,28 @@
       "phrase": "trendingmemecoins",
       "mentions": 1,
       "sample_post_url": "https://x.com/TrendingMemeCns/status/2136658435622031831"
+    },
+    {
+      "phrase": "TRONEcoStar",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/Maxim_Explore/status/2136659338454343997"
     }
   ],
   "new_launches": [
+    {
+      "symbol": "BLACKCOIN",
+      "mint": "Gqdw9DgDQuPekAwcvLvK7wgLGohGQntP45nVeAsZpump",
+      "post_url": "https://x.com/CryptoButcher28/status/2136659488761377059",
+      "author": "CryptoButcher28",
+      "created_at": "2026-12-26T03:04:53Z"
+    },
+    {
+      "symbol": "CAR",
+      "mint": "7oBYdEhV4GkXC19ZfgAvXpJWp2Rn9pm1Bx2cVNxFpump",
+      "post_url": "https://x.com/fuckeverycrypto/status/2136658575539753310",
+      "author": "fuckeverycrypto",
+      "created_at": "2026-12-26T03:01:16Z"
+    },
     {
       "symbol": "WEDDING",
       "mint": "FJCkT7VGEkF3UGnwnL3Z83HSZdZNnGjav2oXU6hypump",
