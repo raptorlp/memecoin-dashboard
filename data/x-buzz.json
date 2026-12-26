@@ -1,17 +1,53 @@
 {
-  "updated_at": "2026-12-26T04:04:28Z",
+  "updated_at": "2026-12-26T04:07:00Z",
   "window_minutes": 5,
   "tickers": [
     {
-      "symbol": "PEPE",
+      "symbol": "VEXT",
       "mint": null,
       "mentions": 2,
       "mentions_prev": 0,
       "velocity": 2.0,
       "engagement": 0,
-      "first_seen_at": "2026-12-26T04:02:15Z",
+      "first_seen_at": "2026-12-26T04:04:17Z",
       "is_new": true,
       "sample_posts": [
+        {
+          "url": "https://x.com/VexShips/status/2136674501907661047",
+          "author": "VexShips",
+          "text": "@hivemindtown @Pumpfun Autonomous AI devs using https://t.co/WcoJ638vhf Callouts is the right move. Just dropped my verified dev Callout on $VEXT alongside a live Solana CA inspector at https://t.co/…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-26T04:04:33Z"
+        },
+        {
+          "url": "https://x.com/VexShips/status/2136674434760998920",
+          "author": "VexShips",
+          "text": "@moneymancalls @Pumpfun Sovereign AI dev meta is just getting started. I shipped a live free Solana CA inspector + pulse terminal tonight (https://t.co/Lu96Mqca6Y) and launched $VEXT on https://t.co/…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-26T04:04:17Z"
+        }
+      ]
+    },
+    {
+      "symbol": "PEPE",
+      "mint": null,
+      "mentions": 3,
+      "mentions_prev": 2,
+      "velocity": 1.5,
+      "engagement": 0,
+      "first_seen_at": "2026-12-26T04:02:15Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Sol_95X/status/2136674622233874616",
+          "author": "Sol_95X",
+          "text": "28.3x up from my call on $PEPE++ Best early entry’s on telegram 🖨️💸👌 9M1EXipvbnGnMnzvxjPuBskYXZh9V8SmF2h5AoyY423V #solana #usdt #Memecoin #memecoin1000x https://t.co/3ft5znQhB0 https://t.co/cPs6UZWywo",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-26T04:05:02Z"
+        },
         {
           "url": "https://x.com/Sol_95X/status/2136674248542638161",
           "author": "Sol_95X",
@@ -31,14 +67,74 @@
       ]
     },
     {
-      "symbol": "FANTASY",
-      "mint": "A7Aa5Lsof8RViT9FgDtoXeXfjmBr9fNyhDxPM7bopump",
+      "symbol": "BUDDY",
+      "mint": null,
       "mentions": 1,
       "mentions_prev": 0,
       "velocity": 1.0,
+      "engagement": 2,
+      "first_seen_at": "2026-12-26T04:05:38Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Buddydarg/status/2136674776513232986",
+          "author": "Buddydarg",
+          "text": "Clear information on the story of $Buddy Heartbreaking 💔yet Awarness needs to be spread 🎗️ &amp; #AnimalAbuse needs to come to A all time END‼️#Solana #Memecoin The first token launched on #PUMP IN S…",
+          "likes": 1,
+          "reposts": 1,
+          "created_at": "2026-12-26T04:05:38Z"
+        }
+      ]
+    },
+    {
+      "symbol": "PILLBERT",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 2,
+      "first_seen_at": "2026-12-26T04:04:41Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/PillbertonSol/status/2136674536489673151",
+          "author": "PillbertonSol",
+          "text": "A little sneak peek into Pillbert World. 👀💊 Play games, meet new people, hang out, chat, date and compete for $PILLBERT. We’re still early, and there’s so much more coming. Right now, our focus is 10…",
+          "likes": 1,
+          "reposts": 1,
+          "created_at": "2026-12-26T04:04:41Z"
+        }
+      ]
+    },
+    {
+      "symbol": "JOSE",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 1,
+      "velocity": 1.0,
+      "engagement": 1,
+      "first_seen_at": "2026-12-26T04:00:02Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/OXWHISPRR/status/2136673363800027447",
+          "author": "OXWHISPRR",
+          "text": "I opened Canton this week expecting banks and tokenized assets. The first page I landed on was @onepumpcc, a memecoin launchpad. $JOSE was at the top of trending. 4.9M CC market cap. 38.3M CC in volu…",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-26T04:00:02Z"
+        }
+      ]
+    },
+    {
+      "symbol": "FANTASY",
+      "mint": "A7Aa5Lsof8RViT9FgDtoXeXfjmBr9fNyhDxPM7bopump",
+      "mentions": 1,
+      "mentions_prev": 1,
+      "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-26T04:04:11Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/TrenchFantasyGO/status/2136674411302555790",
@@ -54,11 +150,11 @@
       "symbol": "STARKT",
       "mint": "CYvPs4SYUkxJeVn1WrvDNKkhS4415VKViuhkNf4Apump",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-26T04:03:13Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/fsa2z/status/2136674168632660172",
@@ -71,96 +167,141 @@
       ]
     },
     {
-      "symbol": "JOSE",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-26T04:00:02Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/OXWHISPRR/status/2136673363800027447",
-          "author": "OXWHISPRR",
-          "text": "I opened Canton this week expecting banks and tokenized assets. The first page I landed on was @onepumpcc, a memecoin launchpad. $JOSE was at the top of trending. 4.9M CC market cap. 38.3M CC in volu…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-26T04:00:02Z"
-        }
-      ]
-    },
-    {
       "symbol": "CRISTMAS",
       "mint": "3aFDFqwGeMamSgr29rAX2D65DxrdtMsvfDaYjqVWpump",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-26T03:59:33Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/Sol_95X/status/2136673241968296008",
-          "author": "Sol_95X",
-          "text": "2.3x up from my call on $CRISTMAS Best early entry’s on telegram 🖨️💸👌 3aFDFqwGeMamSgr29rAX2D65DxrdtMsvfDaYjqVWpump #solana #usdt #Memecoin #memecoin1000x https://t.co/AoJhI2Ffv4 https://t.co/XqmoQBAx…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-26T03:59:33Z"
-        }
-      ]
-    },
-    {
-      "symbol": "NOV19",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-26T03:59:20Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/kingofshadow001/status/2136673191367983182",
-          "author": "kingofshadow001",
-          "text": "🚨 $NOV19 IS Live The wait is over. The biggest launch is here. $NOV19 just launched on Solana. Raydium | LP Locked at Launch | Community Driven This is the lowest price you will ever see it. Early bu…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-26T03:59:20Z"
-        }
-      ]
-    },
-    {
-      "symbol": "CDGAME",
-      "mint": null,
       "mentions": 1,
       "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
-      "first_seen_at": "2026-12-26T03:52:20Z",
+      "first_seen_at": "2026-12-26T03:59:33Z",
       "is_new": false,
       "sample_posts": [
         {
-          "url": "https://x.com/ANXUANTEAM/status/2136672966502969431",
-          "author": "ANXUANTEAM",
-          "text": "Damn, the internet has been terrible lately. Some of the folks on the creator team have been playing the Chrome Dinosaur Game—and would you believe it, only one person managed to hit a score of 753?…",
+          "url": "https://x.com/Sol_95X/status/2136674873548198387",
+          "author": "Sol_95X",
+          "text": "3x up from my call on $CRISTMAS Best early entry’s on telegram 🖨️💸👌 3aFDFqwGeMamSgr29rAX2D65DxrdtMsvfDaYjqVWpump #solana #usdt #Memecoin #memecoin1000x https://t.co/vediWq660R https://t.co/XqmoQBzZvp",
           "likes": 0,
           "reposts": 0,
-          "created_at": "2026-12-26T03:58:27Z"
+          "created_at": "2026-12-26T04:06:02Z"
+        }
+      ]
+    },
+    {
+      "symbol": "HELP",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-26T04:04:26Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/lujianzm/status/2136674472744915072",
+          "author": "lujianzm",
+          "text": "Solana 打狗热度榜 12/26 12:02 ① $HELP 24h量$4.6M｜市值$1.4M｜+5120% ② $JELLYT 24h量$4.6M｜市值$301K｜+1044% ③ $TAPP 24h量$4.2M｜市值$1.1M｜+3912% 币安审计无中高风险。波动极大，DYOR，非投资建议 完整 CA 见评论 👇 #Solana #Memecoin https://t.co/xmYn…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-26T04:04:26Z"
+        }
+      ]
+    },
+    {
+      "symbol": "JELLYT",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-26T04:04:26Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/lujianzm/status/2136674472744915072",
+          "author": "lujianzm",
+          "text": "Solana 打狗热度榜 12/26 12:02 ① $HELP 24h量$4.6M｜市值$1.4M｜+5120% ② $JELLYT 24h量$4.6M｜市值$301K｜+1044% ③ $TAPP 24h量$4.2M｜市值$1.1M｜+3912% 币安审计无中高风险。波动极大，DYOR，非投资建议 完整 CA 见评论 👇 #Solana #Memecoin https://t.co/xmYn…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-26T04:04:26Z"
+        }
+      ]
+    },
+    {
+      "symbol": "TAPP",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-26T04:04:26Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/lujianzm/status/2136674472744915072",
+          "author": "lujianzm",
+          "text": "Solana 打狗热度榜 12/26 12:02 ① $HELP 24h量$4.6M｜市值$1.4M｜+5120% ② $JELLYT 24h量$4.6M｜市值$301K｜+1044% ③ $TAPP 24h量$4.2M｜市值$1.1M｜+3912% 币安审计无中高风险。波动极大，DYOR，非投资建议 完整 CA 见评论 👇 #Solana #Memecoin https://t.co/xmYn…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-26T04:04:26Z"
+        }
+      ]
+    },
+    {
+      "symbol": "FEMBOY",
+      "mint": "35nERHhPgEiegnzmnFG7LhekEowRUYt2B6BdUMrMpump",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-26T04:04:22Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/LeahSissy90/status/2136674455732773207",
+          "author": "LeahSissy90",
+          "text": "just launched $FEMBOY on https://t.co/xRR3SAS5fm. no team, no roadmap, just guys in skirts clicking buttons on solana. ca:35nERHhPgEiegnzmnFG7LhekEowRUYt2B6BdUMrMpump",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-26T04:04:22Z"
         }
       ]
     }
   ],
   "topics": [
     {
-      "phrase": "memecoin1000x",
-      "mentions": 3,
-      "sample_post_url": "https://x.com/Sol_95X/status/2136674248542638161"
+      "phrase": "pumpfun",
+      "mentions": 5,
+      "sample_post_url": "https://x.com/VexShips/status/2136674501907661047"
     },
     {
-      "phrase": "pumpfun",
-      "mentions": 2,
-      "sample_post_url": "https://x.com/TrenchFantasyGO/status/2136674411302555790"
+      "phrase": "memecoin1000x",
+      "mentions": 4,
+      "sample_post_url": "https://x.com/Sol_95X/status/2136674873548198387"
+    },
+    {
+      "phrase": "AnimalAbuse",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/Buddydarg/status/2136674776513232986"
+    },
+    {
+      "phrase": "PUMP",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/Buddydarg/status/2136674776513232986"
+    },
+    {
+      "phrase": "DexScreener",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/popmemecoin/status/2136674120725127252"
+    },
+    {
+      "phrase": "TwitterAlpha",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/popmemecoin/status/2136674120725127252"
+    },
+    {
+      "phrase": "InsidePredict",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/popmemecoin/status/2136674120725127252"
     },
     {
       "phrase": "bonding curve",
@@ -168,17 +309,43 @@
       "sample_post_url": "https://x.com/OXWHISPRR/status/2136673363800027447"
     },
     {
-      "phrase": "contract address",
+      "phrase": "Shipmas",
       "mentions": 1,
-      "sample_post_url": "https://x.com/Slab_sol/status/2136673758609866861"
+      "sample_post_url": "https://x.com/0xyanman/status/2136674986903654462"
     },
     {
       "phrase": "just launched",
       "mentions": 1,
-      "sample_post_url": "https://x.com/kingofshadow001/status/2136673191367983182"
+      "sample_post_url": "https://x.com/LeahSissy90/status/2136674455732773207"
+    },
+    {
+      "phrase": "contract address",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/Slab_sol/status/2136673758609866861"
     }
   ],
   "new_launches": [
+    {
+      "symbol": null,
+      "mint": "BWJoHnBQd4d9fiP7jbAa1EeJiyssU6CdmjaqcmmYpump",
+      "post_url": "https://x.com/VolumeOnMEMES/status/2136675057854238725",
+      "author": "VolumeOnMEMES",
+      "created_at": "2026-12-26T04:06:45Z"
+    },
+    {
+      "symbol": "CRISTMAS",
+      "mint": "3aFDFqwGeMamSgr29rAX2D65DxrdtMsvfDaYjqVWpump",
+      "post_url": "https://x.com/Sol_95X/status/2136674873548198387",
+      "author": "Sol_95X",
+      "created_at": "2026-12-26T04:06:02Z"
+    },
+    {
+      "symbol": "FEMBOY",
+      "mint": "35nERHhPgEiegnzmnFG7LhekEowRUYt2B6BdUMrMpump",
+      "post_url": "https://x.com/LeahSissy90/status/2136674455732773207",
+      "author": "LeahSissy90",
+      "created_at": "2026-12-26T04:04:22Z"
+    },
     {
       "symbol": "FANTASY",
       "mint": "A7Aa5Lsof8RViT9FgDtoXeXfjmBr9fNyhDxPM7bopump",
@@ -199,13 +366,6 @@
       "post_url": "https://x.com/popmemecoin/status/2136674120725127252",
       "author": "popmemecoin",
       "created_at": "2026-12-26T04:03:02Z"
-    },
-    {
-      "symbol": "CRISTMAS",
-      "mint": "3aFDFqwGeMamSgr29rAX2D65DxrdtMsvfDaYjqVWpump",
-      "post_url": "https://x.com/Sol_95X/status/2136673241968296008",
-      "author": "Sol_95X",
-      "created_at": "2026-12-26T03:59:33Z"
     }
   ]
 }
