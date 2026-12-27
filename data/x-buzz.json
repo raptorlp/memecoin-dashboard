@@ -1,22 +1,50 @@
 {
-  "updated_at": "2026-12-27T07:34:54Z",
+  "updated_at": "2026-12-27T07:37:29Z",
   "window_minutes": 5,
   "tickers": [
+    {
+      "symbol": "APOGEE",
+      "mint": "6f27mW2djEWSoJ5NCKAeXXsehwQJbvHVLqwfqhJYpump",
+      "mentions": 2,
+      "mentions_prev": 1,
+      "velocity": 2.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-27T07:30:49Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/FixitCanada/status/2137090267341623412",
+          "author": "FixitCanada",
+          "text": "🧩 Apogee $APOGEE has a Solana crypto address to examine. Airdrop eligibility is not established by a memecoin, token or coin listing. Watch for impersonation. CA=6f27mW2djEWSoJ5NCKAeXXsehwQJbvHVLqwfq…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-27T07:36:39Z"
+        },
+        {
+          "url": "https://x.com/enfermeria_y/status/2137088800404722081",
+          "author": "enfermeria_y",
+          "text": "🧩 Apogee $APOGEE has a Solana crypto address to examine. Airdrop eligibility is not established by a memecoin, token or coin listing. Watch for impersonation. CA=6f27mW2djEWSoJ5NCKAeXXsehwQJbvHVLqwfq…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-27T07:30:49Z"
+        }
+      ]
+    },
     {
       "symbol": "BURNONE",
       "mint": null,
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
-      "engagement": 3,
+      "engagement": 4,
       "first_seen_at": "2026-12-27T07:32:33Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/burnonecoin/status/2137089236180341124",
           "author": "burnonecoin",
           "text": "📌IMPORTANT Every $BURNONE holder should read this in full. I want to talk about something that could happen in the first five minutes after $BURNONE graduates on https://t.co/oLTQZE7qS2. Something I…",
-          "likes": 2,
+          "likes": 3,
           "reposts": 1,
           "created_at": "2026-12-27T07:32:33Z"
         }
@@ -26,11 +54,11 @@
       "symbol": "KRINGLE",
       "mint": "LnyA6RZy6ffyCGk5w4tiLqTLbyi4KFBGizLCYoJpump",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 1,
       "first_seen_at": "2026-12-27T07:33:25Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/dreamlucide000/status/2137089452371587305",
@@ -43,14 +71,74 @@
       ]
     },
     {
-      "symbol": "RGB",
-      "mint": "2cjwzNgW15SfWkW19hFWea6DBXydtyaUhGAJavpwpump",
+      "symbol": "DEGO",
+      "mint": "DGNHqQS2buSPcNzZDhDkzUfpMe6syWzb8hrjv9yJqUQc",
       "mentions": 1,
       "mentions_prev": 0,
       "velocity": 1.0,
       "engagement": 0,
-      "first_seen_at": "2026-12-27T07:34:36Z",
+      "first_seen_at": "2026-12-27T07:36:53Z",
       "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/enfermeria_y/status/2137090326720585876",
+          "author": "enfermeria_y",
+          "text": "🌐 Looking into DEGO $DEGO? This Solana crypto entry is worth checking by address; airdrop status is unknown, whatever the memecoin, token or coin label. Avoid assuming eligibility. CA=DGNHqQS2buSPcNz…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-27T07:36:53Z"
+        }
+      ]
+    },
+    {
+      "symbol": "SHDW",
+      "mint": "SHDWyBxihqiCj6YekG2GUr7wqKLeLAMK1gHZck9pL6y",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-27T07:36:08Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/enfermeria_y/status/2137090135066112394",
+          "author": "enfermeria_y",
+          "text": "💡 For Shadow Token $SHDW, start with independent Solana crypto research. Check airdrop evidence and distinguish memecoin talk from token and coin data. Check whether claims are current. CA=SHDWyBxihq…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-27T07:36:08Z"
+        }
+      ]
+    },
+    {
+      "symbol": "OZA",
+      "mint": "BNpRagRShfkNd9hg3QRDWuJADH7j187jViNTnHMvhWL5",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-27T07:34:52Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/enfermeria_y/status/2137089817423065519",
+          "author": "enfermeria_y",
+          "text": "🧰 Evaluating Ozapay $OZA? Check its Solana crypto token contract and look for proof before believing memecoin, coin or airdrop promotions. Compare independent sources. CA=BNpRagRShfkNd9hg3QRDWuJADH7j…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-27T07:34:52Z"
+        }
+      ]
+    },
+    {
+      "symbol": "RGB",
+      "mint": "2cjwzNgW15SfWkW19hFWea6DBXydtyaUhGAJavpwpump",
+      "mentions": 1,
+      "mentions_prev": 1,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-27T07:34:36Z",
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/FixitCanada/status/2137089752071577760",
@@ -66,11 +154,11 @@
       "symbol": "KINS",
       "mint": "Tqj8yFmagrg7oorpQkVGYR52r96RFTamvWfth9bpump",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-27T07:34:06Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/enfermeria_y/status/2137089625739157929",
@@ -86,11 +174,11 @@
       "symbol": "EVISA",
       "mint": null,
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-27T07:32:52Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/toxnava/status/2137089314064675130",
@@ -106,11 +194,11 @@
       "symbol": "TERMINATOR",
       "mint": "Awho1TomV5ZiaEK5VS4B8woaLJT6x4cxyNGL4goJgrwV",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-27T07:32:51Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/enfermeria_y/status/2137089308649459954",
@@ -126,11 +214,11 @@
       "symbol": "UNKN",
       "mint": "H2xZNz84xkWYzJFpijvdpcekT27B3j2rVBmcqmVTBAGS",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-27T07:32:05Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/enfermeria_y/status/2137089115875348489",
@@ -143,122 +231,22 @@
       ]
     },
     {
-      "symbol": "APOGEE",
-      "mint": "6f27mW2djEWSoJ5NCKAeXXsehwQJbvHVLqwfqhJYpump",
+      "symbol": "NEHO",
+      "mint": "3cRRwsW47pxYF2pbLKjGJhp1u2nBajfJLgTqeCaBpump",
       "mentions": 1,
       "mentions_prev": 0,
       "velocity": 1.0,
       "engagement": 0,
-      "first_seen_at": "2026-12-27T07:30:49Z",
+      "first_seen_at": "2026-12-27T07:36:20Z",
       "is_new": true,
       "sample_posts": [
         {
-          "url": "https://x.com/enfermeria_y/status/2137088800404722081",
-          "author": "enfermeria_y",
-          "text": "🧩 Apogee $APOGEE has a Solana crypto address to examine. Airdrop eligibility is not established by a memecoin, token or coin listing. Watch for impersonation. CA=6f27mW2djEWSoJ5NCKAeXXsehwQJbvHVLqwfq…",
+          "url": "https://x.com/CMiracle28145/status/2137090188845154458",
+          "author": "CMiracle28145",
+          "text": "@mrsAnsem $NEHO Launched On Solana. 1 Billion Supply CA: 3cRRwsW47pxYF2pbLKjGJhp1u2nBajfJLgTqeCaBpump https://t.co/ZjWycB63Ee",
           "likes": 0,
           "reposts": 0,
-          "created_at": "2026-12-27T07:30:49Z"
-        }
-      ]
-    },
-    {
-      "symbol": "NEARKAT",
-      "mint": "6UtY9iTZMQQ5QZVrbzFnNaJntV7oySm9k97mvwnuZcxr",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-27T07:30:03Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/enfermeria_y/status/2137088605902561728",
-          "author": "enfermeria_y",
-          "text": "🌐 Looking into NearKat $NEARKAT? This Solana crypto entry is worth checking by address; airdrop status is unknown, whatever the memecoin, token or coin label. Beware of lookalike tickers. CA=6UtY9iTZ…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-27T07:30:03Z"
-        }
-      ]
-    },
-    {
-      "symbol": "GP",
-      "mint": "31k88G5Mq7ptbRDf3AM13HAq6wRQHXHikR8hik7wPygk",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-27T07:28:48Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/enfermeria_y/status/2137088292763877564",
-          "author": "enfermeria_y",
-          "text": "🧩 Graphite $GP has a Solana crypto address to examine. Airdrop eligibility is not established by a memecoin, token or coin listing. Separate promotion from evidence. CA=31k88G5Mq7ptbRDf3AM13HAq6wRQHX…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-27T07:28:48Z"
-        }
-      ]
-    },
-    {
-      "symbol": "PERPUP",
-      "mint": "q3ZhjidUVi9eDkqEfBSuk1c3atNJvmov6G89rperpup",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-27T07:28:32Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/FixitCanada/status/2137088226007584846",
-          "author": "FixitCanada",
-          "text": "🧠 Studying PerpUp $PERPUP? Cross-check Solana crypto sources for the token and coin; neither a memecoin label nor airdrop talk is evidence. Beware of lookalike tickers. CA=q3ZhjidUVi9eDkqEfBSuk1c3atN…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-27T07:28:32Z"
-        }
-      ]
-    },
-    {
-      "symbol": "EMBER",
-      "mint": "5dvXTZ5qwgafnHtwu3Ls3QrWx1U4LQsFeCuJgkk4QEC6",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-27T07:28:02Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/enfermeria_y/status/2137088096835608787",
-          "author": "enfermeria_y",
-          "text": "🗺️ Mapping embercurve $EMBER? Use its Solana crypto contract as a reference; check any airdrop separately from memecoin, token and coin claims. Check whether claims are current. CA=5dvXTZ5qwgafnHtwu3…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-27T07:28:02Z"
-        }
-      ]
-    },
-    {
-      "symbol": "LUME",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 2,
-      "velocity": 0.5,
-      "engagement": 0,
-      "first_seen_at": "2026-12-27T07:24:28Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/Playclashfun/status/2137088103580160433",
-          "author": "Playclashfun",
-          "text": "$LUME official CA goes live today at 8 PM UTC on @Pumpfun Website: https://t.co/D9bP4egOaZ https://t.co/48IUzky8gy",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-27T07:28:03Z"
+          "created_at": "2026-12-27T07:36:20Z"
         }
       ]
     }
@@ -266,8 +254,13 @@
   "topics": [
     {
       "phrase": "pumpfun",
-      "mentions": 2,
-      "sample_post_url": "https://x.com/dreamlucide000/status/2137089452371587305"
+      "mentions": 3,
+      "sample_post_url": "https://x.com/its_EveWeb3/status/2137090312749400068"
+    },
+    {
+      "phrase": "contract address",
+      "mentions": 3,
+      "sample_post_url": "https://x.com/its_EveWeb3/status/2137090312749400068"
     },
     {
       "phrase": "solana memecoin",
@@ -288,9 +281,26 @@
       "phrase": "trenches",
       "mentions": 1,
       "sample_post_url": "https://x.com/Bitocrypto_01/status/2137089086339096908"
+    },
+    {
+      "phrase": "TRON",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/Lucky__gmi/status/2137089631178908095"
+    },
+    {
+      "phrase": "TRONEcoStar",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/Lucky__gmi/status/2137089631178908095"
     }
   ],
   "new_launches": [
+    {
+      "symbol": "NEHO",
+      "mint": "3cRRwsW47pxYF2pbLKjGJhp1u2nBajfJLgTqeCaBpump",
+      "post_url": "https://x.com/CMiracle28145/status/2137090188845154458",
+      "author": "CMiracle28145",
+      "created_at": "2026-12-27T07:36:20Z"
+    },
     {
       "symbol": "RGB",
       "mint": "2cjwzNgW15SfWkW19hFWea6DBXydtyaUhGAJavpwpump",
