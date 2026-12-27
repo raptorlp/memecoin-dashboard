@@ -1,619 +1,289 @@
 {
-  "updated_at": "2026-12-27T16:46:48Z",
+  "updated_at": "2026-12-27T16:53:56Z",
   "window_minutes": 5,
   "tickers": [
     {
+      "symbol": "CLARK",
+      "mint": "DRxutXhkKTa36F2Et6utGBDWA41zydb7pxQhPbhDpump",
+      "mentions": 2,
+      "mentions_prev": 0,
+      "velocity": 2.0,
+      "engagement": 2,
+      "first_seen_at": "2026-12-27T16:50:32Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/TrueAlphaPump/status/2137229657971777726",
+          "author": "TrueAlphaPump",
+          "text": "$CLARK spotted at $14K MCAP 👀 Early positioning. Watching for momentum. CA:DRxutXhkKTa36F2Et6utGBDWA41zydb7pxQhPbhDpump #Solana #CryptoAlpha #Memecoin #Degen https://t.co/VyiHNtgwlx",
+          "likes": 1,
+          "reposts": 1,
+          "created_at": "2026-12-27T16:50:32Z"
+        },
+        {
+          "url": "https://x.com/SolTokenScan/status/2137230297691230544",
+          "author": "SolTokenScan",
+          "text": "🚨 CTO SIGNAL 🟢 MIGRATED Token: clark Ticker: $CLARK Route: Pump Fun → pump_amm ATH MC: $147.2K Liq: $17.9K Holders: 910 CTO: ✅ DEX Updated: ✅ Burn: 100% CA: 2bcKjAZC6PmNe9qBzZzifs6S3MDAb6Sm6Umv9DtXpu…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-27T16:53:05Z"
+        }
+      ]
+    },
+    {
       "symbol": "MINECAT",
       "mint": "CzjTDATmZD6Q4iueD4s9FxrShfGMEr2nyj3n12waK3Z4",
-      "mentions": 5,
-      "mentions_prev": 1,
-      "velocity": 5.0,
-      "engagement": 1,
+      "mentions": 7,
+      "mentions_prev": 5,
+      "velocity": 1.4,
+      "engagement": 6,
       "first_seen_at": "2026-12-27T16:35:45Z",
       "is_new": false,
       "sample_posts": [
         {
-          "url": "https://x.com/Kinscaller_1/status/2137228386053578952",
-          "author": "Kinscaller_1",
-          "text": "$MINECAT CA CzjTDATmZD6Q4iueD4s9FxrShfGMEr2nyj3n12waK3Z4 #Solana #SolanaMemecoins #Memecoin #bbvipks5 https://t.co/U7pArfiZdw",
+          "url": "https://x.com/Moonkey_gem/status/2137230214568591408",
+          "author": "Moonkey_gem",
+          "text": "6x from my call on $Minecat CA&gt; CzjTDATmZD6Q4iueD4s9FxrShfGMEr2nyj3n12waK3Z4 #bbvipks5 #memecoin #Solana #crypto https://t.co/JpqRTxBYjf https://t.co/eXDnmihaON",
           "likes": 1,
           "reposts": 0,
-          "created_at": "2026-12-27T16:45:29Z"
+          "created_at": "2026-12-27T16:52:45Z"
         },
         {
-          "url": "https://x.com/soldex_crypt0/status/2137228605880938645",
-          "author": "soldex_crypt0",
-          "text": "2x on $MINECAT 🚀 CA&gt; CzjTDATmZD6Q4iueD4s9FxrShfGMEr2nyj3n12waK3Z4 #Solana #SolanaMemecoins #Memecoin #bbvipks5 https://t.co/dafl9ZBnKp https://t.co/bVRLmphmrP",
-          "likes": 0,
+          "url": "https://x.com/solvexis_gems/status/2137230039133331820",
+          "author": "solvexis_gems",
+          "text": "6x profit on $Minecat CA&gt; CzjTDATmZD6Q4iueD4s9FxrShfGMEr2nyj3n12waK3Z4 #bbvipks5 #memecoin #Solana #BTC https://t.co/pFKx6TZOwq https://t.co/HQsM1lvF8W",
+          "likes": 1,
           "reposts": 0,
-          "created_at": "2026-12-27T16:46:22Z"
+          "created_at": "2026-12-27T16:52:03Z"
         },
         {
-          "url": "https://x.com/Kinscaller_1/status/2137228506480423100",
-          "author": "Kinscaller_1",
-          "text": "6X win on $MINECAT #Solana #SolanaMemecoins #Memecoin #bbvipks5 https://t.co/pDVbICMoDd https://t.co/AppVrCktP9",
-          "likes": 0,
+          "url": "https://x.com/solvexis_gems/status/2137229953552855419",
+          "author": "solvexis_gems",
+          "text": "Entry on $Minecat CA&gt; CzjTDATmZD6Q4iueD4s9FxrShfGMEr2nyj3n12waK3Z4 #bbvipks5 #memecoin #Solana #BTC https://t.co/LB1FfM2FOJ",
+          "likes": 1,
           "reposts": 0,
-          "created_at": "2026-12-27T16:45:58Z"
+          "created_at": "2026-12-27T16:51:43Z"
         }
       ]
     },
     {
-      "symbol": "WIF",
-      "mint": null,
-      "mentions": 3,
-      "mentions_prev": 1,
-      "velocity": 3.0,
-      "engagement": 3,
-      "first_seen_at": "2026-12-27T16:43:17Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/birdeye_data/status/2137227832829096404",
-          "author": "birdeye_data",
-          "text": "1,117 of the first 1,200 buyers of 12 Solana runners now hold zero. That's the first 100 wallets into each token, from $BONK to $PUMP. For $WIF, all 100 are at zero. All 12 peaked above $400M in mark…",
-          "likes": 1,
-          "reposts": 1,
-          "created_at": "2026-12-27T16:43:17Z"
-        },
-        {
-          "url": "https://x.com/PumpBullTron/status/2137227407308501052",
-          "author": "PumpBullTron",
-          "text": "No paid shills. No paid hype. 🐂 $BULLTRON will never pay anyone to promote it. If people join, it should be because they like the bull and believe in the culture. The creator wallet holds about 13% o…",
-          "likes": 1,
-          "reposts": 0,
-          "created_at": "2026-12-27T16:41:36Z"
-        },
-        {
-          "url": "https://x.com/polanafamily/status/2137228661077979203",
-          "author": "polanafamily",
-          "text": "fill in the blank 👇 \"if i launched a coin tonight, it would be about ____\" meanwhile on the board: $Ban $50.0M (+12.6% 24h) $WIF $114.5M (+1.7%) $POPCAT $22.8M (+1.4%) $mihao $3.5M (+1.8%) stuck on t…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-27T16:46:35Z"
-        }
-      ]
-    },
-    {
-      "symbol": "BONK",
-      "mint": null,
-      "mentions": 2,
-      "mentions_prev": 1,
-      "velocity": 2.0,
-      "engagement": 3,
-      "first_seen_at": "2026-12-27T16:43:17Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/birdeye_data/status/2137227832829096404",
-          "author": "birdeye_data",
-          "text": "1,117 of the first 1,200 buyers of 12 Solana runners now hold zero. That's the first 100 wallets into each token, from $BONK to $PUMP. For $WIF, all 100 are at zero. All 12 peaked above $400M in mark…",
-          "likes": 1,
-          "reposts": 1,
-          "created_at": "2026-12-27T16:43:17Z"
-        },
-        {
-          "url": "https://x.com/PumpBullTron/status/2137227407308501052",
-          "author": "PumpBullTron",
-          "text": "No paid shills. No paid hype. 🐂 $BULLTRON will never pay anyone to promote it. If people join, it should be because they like the bull and believe in the culture. The creator wallet holds about 13% o…",
-          "likes": 1,
-          "reposts": 0,
-          "created_at": "2026-12-27T16:41:36Z"
-        }
-      ]
-    },
-    {
-      "symbol": "POPCAT",
-      "mint": null,
-      "mentions": 2,
-      "mentions_prev": 0,
-      "velocity": 2.0,
-      "engagement": 1,
-      "first_seen_at": "2026-12-27T16:41:36Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/PumpBullTron/status/2137227407308501052",
-          "author": "PumpBullTron",
-          "text": "No paid shills. No paid hype. 🐂 $BULLTRON will never pay anyone to promote it. If people join, it should be because they like the bull and believe in the culture. The creator wallet holds about 13% o…",
-          "likes": 1,
-          "reposts": 0,
-          "created_at": "2026-12-27T16:41:36Z"
-        },
-        {
-          "url": "https://x.com/polanafamily/status/2137228661077979203",
-          "author": "polanafamily",
-          "text": "fill in the blank 👇 \"if i launched a coin tonight, it would be about ____\" meanwhile on the board: $Ban $50.0M (+12.6% 24h) $WIF $114.5M (+1.7%) $POPCAT $22.8M (+1.4%) $mihao $3.5M (+1.8%) stuck on t…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-27T16:46:35Z"
-        }
-      ]
-    },
-    {
-      "symbol": "CANJU",
-      "mint": "AEgcobhS459j8bywevVetVZeBpuhBAarvLoMKUvspump",
-      "mentions": 3,
-      "mentions_prev": 3,
-      "velocity": 1.0,
-      "engagement": 2,
-      "first_seen_at": "2026-12-27T16:41:54Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/crypt_josh_/status/2137227663890886835",
-          "author": "crypt_josh_",
-          "text": "2X win on $CANJU CA AEgcobhS459j8bywevVetVZeBpuhBAarvLoMKUvspump #Solana #SolanaMemecoins #Memecoin #bbvipks5 https://t.co/aMjtJ7Pssc https://t.co/INVT11ATre",
-          "likes": 1,
-          "reposts": 0,
-          "created_at": "2026-12-27T16:42:37Z"
-        },
-        {
-          "url": "https://x.com/crypt_josh_/status/2137227518034018379",
-          "author": "crypt_josh_",
-          "text": "$CANJU CA AEgcobhS459j8bywevVetVZeBpuhBAarvLoMKUvspump #Solana #SolanaMemecoins #Memecoin #bbvipks5 https://t.co/z9rCQ3pkKO",
-          "likes": 1,
-          "reposts": 0,
-          "created_at": "2026-12-27T16:42:02Z"
-        },
-        {
-          "url": "https://x.com/GemChaserSOL/status/2137227485179719890",
-          "author": "GemChaserSOL",
-          "text": "📊 PUMP MIGRATION INTEL | $CANJU 殘句 CA: AEgcobhS459j8bywevVetVZeBpuhBAarvLoMKUvspump 🚀 Launch: Pump Fun → Pump AMM CTO: ❌ | DEX Updated: ✅ 💧 Liq: $14.5K | Holders: 130 Migration MC: 24.607381807788496…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-27T16:41:54Z"
-        }
-      ]
-    },
-    {
-      "symbol": "TRADER",
-      "mint": "7TnXXR1ytJ9PZDxgSA8VwbyKmEWZmiA2YAn55YyVpump",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 2,
-      "first_seen_at": "2026-12-27T16:40:00Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/Mabsvegas/status/2137227004344693100",
-          "author": "Mabsvegas",
-          "text": "🪖 There's one word that shouldn't exist in life: \"recover.\" Money lost is gone. Always think about the future. If you trade or play poker telling yourself \"I have to win it back,\" you will never make…",
-          "likes": 1,
-          "reposts": 1,
-          "created_at": "2026-12-27T16:40:00Z"
-        }
-      ]
-    },
-    {
-      "symbol": "PUMP",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 1,
-      "velocity": 1.0,
-      "engagement": 2,
-      "first_seen_at": "2026-12-27T16:19:29Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/birdeye_data/status/2137227832829096404",
-          "author": "birdeye_data",
-          "text": "1,117 of the first 1,200 buyers of 12 Solana runners now hold zero. That's the first 100 wallets into each token, from $BONK to $PUMP. For $WIF, all 100 are at zero. All 12 peaked above $400M in mark…",
-          "likes": 1,
-          "reposts": 1,
-          "created_at": "2026-12-27T16:43:17Z"
-        }
-      ]
-    },
-    {
-      "symbol": "GOSPEL",
-      "mint": "2PVTnp21Ck73jqgUZVPWQpk2VoXQNhukteFzCoU2kz2E",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 1,
-      "first_seen_at": "2026-12-27T16:45:46Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/SOLANAGOSPEL/status/2137228454651473947",
-          "author": "SOLANAGOSPEL",
-          "text": "New Year’s Eve celebration! Grab a small bag and repost— 10 reposts = 10X 30 reposts = 30X 50 reposts = 50X Spreading the $GOSPEL permanently inscribed on Solana. ✝️ #Solana #memecoin #NFTGiveaway CA…",
-          "likes": 1,
-          "reposts": 0,
-          "created_at": "2026-12-27T16:45:46Z"
-        }
-      ]
-    },
-    {
-      "symbol": "BULLTRON",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 1,
-      "velocity": 1.0,
-      "engagement": 1,
-      "first_seen_at": "2026-12-27T16:41:36Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/PumpBullTron/status/2137227407308501052",
-          "author": "PumpBullTron",
-          "text": "No paid shills. No paid hype. 🐂 $BULLTRON will never pay anyone to promote it. If people join, it should be because they like the bull and believe in the culture. The creator wallet holds about 13% o…",
-          "likes": 1,
-          "reposts": 0,
-          "created_at": "2026-12-27T16:41:36Z"
-        }
-      ]
-    },
-    {
-      "symbol": "FARTCOIN",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 1,
-      "first_seen_at": "2026-12-27T16:41:36Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/PumpBullTron/status/2137227407308501052",
-          "author": "PumpBullTron",
-          "text": "No paid shills. No paid hype. 🐂 $BULLTRON will never pay anyone to promote it. If people join, it should be because they like the bull and believe in the culture. The creator wallet holds about 13% o…",
-          "likes": 1,
-          "reposts": 0,
-          "created_at": "2026-12-27T16:41:36Z"
-        }
-      ]
-    },
-    {
-      "symbol": "SHIB",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 1,
-      "first_seen_at": "2026-12-27T16:41:36Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/PumpBullTron/status/2137227407308501052",
-          "author": "PumpBullTron",
-          "text": "No paid shills. No paid hype. 🐂 $BULLTRON will never pay anyone to promote it. If people join, it should be because they like the bull and believe in the culture. The creator wallet holds about 13% o…",
-          "likes": 1,
-          "reposts": 0,
-          "created_at": "2026-12-27T16:41:36Z"
-        }
-      ]
-    },
-    {
-      "symbol": "XAUUSD",
-      "mint": "5nRxKfXKJZizA43PqJnuVSQrRLgXh5FVwBhRPMXfNray",
-      "mentions": 1,
-      "mentions_prev": 1,
-      "velocity": 1.0,
-      "engagement": 1,
-      "first_seen_at": "2026-12-27T16:39:59Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/XAUGoldenArmy/status/2137227002373345790",
-          "author": "XAUGoldenArmy",
-          "text": "Economy or business class? The King said neither. 🦁👑🦅✈️😂 $XAUUSD | Gold-inspired Solana memecoin. CA: 5nRxKfXKJZizA43PqJnuVSQrRLgXh5FVwBhRPMXfNray https://t.co/nvPwduqSFu Creator holds tokens. No und…",
-          "likes": 1,
-          "reposts": 0,
-          "created_at": "2026-12-27T16:39:59Z"
-        }
-      ]
-    },
-    {
-      "symbol": "SPEED",
-      "mint": "4d4eczooQU5b4HNja4x9qAum6PVgnKGD1dCpbXDbpump",
-      "mentions": 1,
-      "mentions_prev": 1,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-27T16:42:35Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/SpeedUpCoinSOL/status/2137227654948601866",
-          "author": "SpeedUpCoinSOL",
-          "text": "🚀 SPEEDUP IS LIVE ⚡ Buy Fast. Pump Faster. Ticker: $SPEED CA: 4d4eczooQU5b4HNja4x9qAum6PVgnKGD1dCpbXDbpump TG: https://t.co/OGCOMYFuuC #Solana #Memecoin #Pumpfun https://t.co/Izh4sx5fXp",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-27T16:42:35Z"
-        }
-      ]
-    },
-    {
-      "symbol": "GPAW",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 1,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-27T16:41:43Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/bonding_room3/status/2137227435922104768",
-          "author": "bonding_room3",
-          "text": "Next drop incoming at BondingRoom 🚨 Meet GoldPaw ($GPAW) 🦊✨ The cape is on, the charts are ready, and the countdown has started. 🗓 Tomorrow (Monday) ⏰ 13:00 UTC 📍 Official CA drop in Telegram: https:…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-27T16:41:43Z"
-        }
-      ]
-    },
-    {
-      "symbol": "PYON",
-      "mint": "8VEGGAhtjYReSuUph52Ssr3GPXeTFT5LwH3EdfyutgJr",
+      "symbol": "SNAPE",
+      "mint": "4xiJeoxuZxuHURTLWfWtvbNdbhz1kEAPjPh7s7Zcpump",
       "mentions": 1,
       "mentions_prev": 0,
       "velocity": 1.0,
       "engagement": 0,
-      "first_seen_at": "2026-12-27T16:45:32Z",
+      "first_seen_at": "2026-12-27T16:47:12Z",
       "is_new": true,
       "sample_posts": [
         {
-          "url": "https://x.com/EalySingal_Sol/status/2137228397939961979",
-          "author": "EalySingal_Sol",
-          "text": "🐉 $PYON — $553K MC! From $167K to $553K MC! 🚀 $PYON has officially moved beyond the $500K milestone! The journey is getting more attention. Who was watching before the breakthrough? 👀 Want to find mo…",
+          "url": "https://x.com/TokenPulse_1/status/2137228816703504396",
+          "author": "TokenPulse_1",
+          "text": "Decent 35x profit pump up on $SNAPE 4xiJeoxuZxuHURTLWfWtvbNdbhz1kEAPjPh7s7Zcpump #Solana #memecoin #memecoin1000x #helevier https://t.co/ylDCJGM5eJ https://t.co/owYBxFbOBt",
           "likes": 0,
           "reposts": 0,
-          "created_at": "2026-12-27T16:45:32Z"
+          "created_at": "2026-12-27T16:47:12Z"
         }
       ]
     },
     {
-      "symbol": "CC",
-      "mint": "catcGFMatG2qR1SrX2BL5HTQpcTNt5FNzLr4QnxZdjq",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-27T16:45:06Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/DawoodDexx/status/2137228288938414575",
-          "author": "DawoodDexx",
-          "text": "👀 $CC CAT CURSOR 🐱 📉 Down 68% 💎 $10.4K MC 🔥 $166K+ 24H Volume Could this be the next recovery play? 👀🚀 CA: \"catcGFMatG2qR1SrX2BL5HTQpcTNt5FNzLr4QnxZdjq\" #Solana #Memecoin https://t.co/aeHZqhil7N",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-27T16:45:06Z"
-        }
-      ]
-    },
-    {
-      "symbol": "BPF",
+      "symbol": "HOUSECOIN",
       "mint": null,
       "mentions": 1,
       "mentions_prev": 0,
       "velocity": 1.0,
       "engagement": 0,
-      "first_seen_at": "2026-12-27T16:44:19Z",
+      "first_seen_at": "2026-12-27T16:53:15Z",
       "is_new": true,
       "sample_posts": [
         {
-          "url": "https://x.com/Willbericherasf/status/2137228091030458439",
-          "author": "Willbericherasf",
-          "text": "@PrizeProtocol @jussy_world $BPF 🚫💊 a memecoin that started as a boycott and evolved into a community building free tools for Solana traders. https://t.co/RhOh6aCWEm",
+          "url": "https://x.com/Yucee_Official/status/2137230340687057089",
+          "author": "Yucee_Official",
+          "text": "Solana recently tokenized real estate, a major narrative worth watching. There’s no better token fit for this narrative than $Housecoin paired with $Boxabl. This is an alpha you should buy and hold.…",
           "likes": 0,
           "reposts": 0,
-          "created_at": "2026-12-27T16:44:19Z"
+          "created_at": "2026-12-27T16:53:15Z"
         }
       ]
     },
     {
-      "symbol": "BURT",
-      "mint": "3J1SPmwcyP4uKKtBJcYcU7HjQA7nX5gWFNXwoT5Fpump",
-      "mentions": 1,
-      "mentions_prev": 1,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-27T16:42:50Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/SignalHQT/status/2137227718370398461",
-          "author": "SignalHQT",
-          "text": "📈 $BURT | $7K → $60K MCAP Market cap increased approximately 8.5× from entry. 🚀🔥 CA: 3J1SPmwcyP4uKKtBJcYcU7HjQA7nX5gWFNXwoT5Fpump #Solana #SolanaMemecoins #Memecoin #Crypto https://t.co/TccXhcDurV ht…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-27T16:42:50Z"
-        }
-      ]
-    },
-    {
-      "symbol": "BAN",
+      "symbol": "BOXABL",
       "mint": null,
       "mentions": 1,
       "mentions_prev": 0,
       "velocity": 1.0,
       "engagement": 0,
-      "first_seen_at": "2026-12-27T16:46:35Z",
+      "first_seen_at": "2026-12-27T16:53:15Z",
       "is_new": true,
       "sample_posts": [
         {
-          "url": "https://x.com/polanafamily/status/2137228661077979203",
-          "author": "polanafamily",
-          "text": "fill in the blank 👇 \"if i launched a coin tonight, it would be about ____\" meanwhile on the board: $Ban $50.0M (+12.6% 24h) $WIF $114.5M (+1.7%) $POPCAT $22.8M (+1.4%) $mihao $3.5M (+1.8%) stuck on t…",
+          "url": "https://x.com/Yucee_Official/status/2137230340687057089",
+          "author": "Yucee_Official",
+          "text": "Solana recently tokenized real estate, a major narrative worth watching. There’s no better token fit for this narrative than $Housecoin paired with $Boxabl. This is an alpha you should buy and hold.…",
           "likes": 0,
           "reposts": 0,
-          "created_at": "2026-12-27T16:46:35Z"
+          "created_at": "2026-12-27T16:53:15Z"
         }
       ]
     },
     {
-      "symbol": "MIHAO",
+      "symbol": "BXBL",
       "mint": null,
       "mentions": 1,
       "mentions_prev": 0,
       "velocity": 1.0,
       "engagement": 0,
-      "first_seen_at": "2026-12-27T16:46:35Z",
+      "first_seen_at": "2026-12-27T16:53:15Z",
       "is_new": true,
       "sample_posts": [
         {
-          "url": "https://x.com/polanafamily/status/2137228661077979203",
-          "author": "polanafamily",
-          "text": "fill in the blank 👇 \"if i launched a coin tonight, it would be about ____\" meanwhile on the board: $Ban $50.0M (+12.6% 24h) $WIF $114.5M (+1.7%) $POPCAT $22.8M (+1.4%) $mihao $3.5M (+1.8%) stuck on t…",
+          "url": "https://x.com/Yucee_Official/status/2137230340687057089",
+          "author": "Yucee_Official",
+          "text": "Solana recently tokenized real estate, a major narrative worth watching. There’s no better token fit for this narrative than $Housecoin paired with $Boxabl. This is an alpha you should buy and hold.…",
           "likes": 0,
           "reposts": 0,
-          "created_at": "2026-12-27T16:46:35Z"
-        }
-      ]
-    },
-    {
-      "symbol": "CCOW",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-27T16:44:17Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/BscKOLScanner/status/2137228083778207834",
-          "author": "BscKOLScanner",
-          "text": "🚨 PUMP AMM BREAKOUT 🚨 🔥 Token: cat cow ($$CCOW) 📍 Launch: pump_mayhem → Pump AMM 📈 PERFORMANCE &amp; CAPACITY: • All-Time High MC: $1.70K • Total Liquidity: $12.02 • Current Holders: 13 🛡 SECURITY SN…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-27T16:44:17Z"
+          "created_at": "2026-12-27T16:53:15Z"
         }
       ]
     }
   ],
   "topics": [
     {
-      "phrase": "SolanaMemecoins",
-      "mentions": 9,
-      "sample_post_url": "https://x.com/Kinscaller_1/status/2137228658603430332"
-    },
-    {
       "phrase": "bbvipks5",
-      "mentions": 8,
-      "sample_post_url": "https://x.com/Kinscaller_1/status/2137228658603430332"
+      "mentions": 7,
+      "sample_post_url": "https://x.com/Moonkey_gem/status/2137230214568591408"
     },
     {
-      "phrase": "Cryptocurrency",
+      "phrase": "SolanaMemecoins",
       "mentions": 3,
-      "sample_post_url": "https://x.com/EalySingal_Sol/status/2137228397939961979"
+      "sample_post_url": "https://x.com/soldex_crypt0/status/2137230016874176807"
     },
     {
       "phrase": "pumpfun",
       "mentions": 2,
-      "sample_post_url": "https://x.com/SpeedUpCoinSOL/status/2137227654948601866"
+      "sample_post_url": "https://x.com/breakingpumpfun/status/2137230352368476580"
     },
     {
-      "phrase": "GPAW",
+      "phrase": "Binance",
       "mentions": 1,
-      "sample_post_url": "https://x.com/bonding_room3/status/2137227435922104768"
+      "sample_post_url": "https://x.com/1881Erdem/status/2137230266959528302"
     },
     {
-      "phrase": "BondingRoom",
+      "phrase": "CryptoAlpha",
       "mentions": 1,
-      "sample_post_url": "https://x.com/bonding_room3/status/2137227435922104768"
+      "sample_post_url": "https://x.com/TrueAlphaPump/status/2137229657971777726"
     },
     {
-      "phrase": "NFTGiveaway",
+      "phrase": "Degen",
       "mentions": 1,
-      "sample_post_url": "https://x.com/SOLANAGOSPEL/status/2137228454651473947"
-    },
-    {
-      "phrase": "PYON",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/EalySingal_Sol/status/2137228397939961979"
-    },
-    {
-      "phrase": "EarlyCalls",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/EalySingal_Sol/status/2137228397939961979"
-    },
-    {
-      "phrase": "CryptoViral",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/EalySingal_Sol/status/2137228397939961979"
+      "sample_post_url": "https://x.com/TrueAlphaPump/status/2137229657971777726"
     },
     {
       "phrase": "memecoin1000x",
       "mentions": 1,
-      "sample_post_url": "https://x.com/IamDoingIt7/status/2137227761789874562"
+      "sample_post_url": "https://x.com/TokenPulse_1/status/2137228816703504396"
     },
     {
-      "phrase": "DYOR",
+      "phrase": "helevier",
       "mentions": 1,
-      "sample_post_url": "https://x.com/PumpBullTron/status/2137227407308501052"
+      "sample_post_url": "https://x.com/TokenPulse_1/status/2137228816703504396"
     },
     {
-      "phrase": "Lunch",
+      "phrase": "NEXUS",
       "mentions": 1,
-      "sample_post_url": "https://x.com/Alessiacallz/status/2137227148888842729"
+      "sample_post_url": "https://x.com/NEXUS__UK/status/2137228789180760292"
     },
     {
-      "phrase": "Trader",
+      "phrase": "Web3",
       "mentions": 1,
-      "sample_post_url": "https://x.com/Mabsvegas/status/2137227004344693100"
+      "sample_post_url": "https://x.com/NEXUS__UK/status/2137228789180760292"
     },
     {
-      "phrase": "XAUUSDGoldenArmy",
+      "phrase": "AUREXISAI",
       "mentions": 1,
-      "sample_post_url": "https://x.com/XAUGoldenArmy/status/2137227002373345790"
+      "sample_post_url": "https://x.com/AUREXISAIsbuh/status/2137229172254601350"
     },
     {
-      "phrase": "solana memecoin",
+      "phrase": "AI",
       "mentions": 1,
-      "sample_post_url": "https://x.com/XAUGoldenArmy/status/2137227002373345790"
+      "sample_post_url": "https://x.com/AUREXISAIsbuh/status/2137229172254601350"
     },
     {
-      "phrase": "contract address",
+      "phrase": "CryptoIntelligence",
       "mentions": 1,
-      "sample_post_url": "https://x.com/TagXSolana/status/2137228045735923914"
+      "sample_post_url": "https://x.com/AUREXISAIsbuh/status/2137229172254601350"
     },
     {
-      "phrase": "just launched",
+      "phrase": "BuildingInPublic",
       "mentions": 1,
-      "sample_post_url": "https://x.com/0xhbeeb_/status/2137227963762700450"
+      "sample_post_url": "https://x.com/AUREXISAIsbuh/status/2137229172254601350"
+    },
+    {
+      "phrase": "Fourtis",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/fourtislisting/status/2137228811062120789"
+    },
+    {
+      "phrase": "Tiny",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/fourtislisting/status/2137228811062120789"
+    },
+    {
+      "phrase": "Newlisting",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/fourtislisting/status/2137228811062120789"
+    },
+    {
+      "phrase": "Altcoin",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/fourtislisting/status/2137228811062120789"
+    },
+    {
+      "phrase": "FourtisListing",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/fourtislisting/status/2137228811062120789"
+    },
+    {
+      "phrase": "Dyor",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/fourtislisting/status/2137228811062120789"
     }
   ],
   "new_launches": [
     {
       "symbol": null,
-      "mint": "5jrcLHhfBzNov6WTbbJhdti7MtjBmvtmosRW4BHTpump",
-      "post_url": "https://x.com/TagXSolana/status/2137228045735923914",
-      "author": "TagXSolana",
-      "created_at": "2026-12-27T16:44:08Z"
+      "mint": "DG7KmG4s7ZgBoEHvMceS1XD6qgVQvbYTpUP5jZfmpump",
+      "post_url": "https://x.com/breakingpumpfun/status/2137230352368476580",
+      "author": "breakingpumpfun",
+      "created_at": "2026-12-27T16:53:18Z"
     },
     {
-      "symbol": "BURT",
-      "mint": "3J1SPmwcyP4uKKtBJcYcU7HjQA7nX5gWFNXwoT5Fpump",
-      "post_url": "https://x.com/SignalHQT/status/2137227718370398461",
-      "author": "SignalHQT",
-      "created_at": "2026-12-27T16:42:50Z"
+      "symbol": "CLARK",
+      "mint": "2bcKjAZC6PmNe9qBzZzifs6S3MDAb6Sm6Umv9DtXpump",
+      "post_url": "https://x.com/SolTokenScan/status/2137230297691230544",
+      "author": "SolTokenScan",
+      "created_at": "2026-12-27T16:53:05Z"
     },
     {
-      "symbol": "SPEED",
-      "mint": "4d4eczooQU5b4HNja4x9qAum6PVgnKGD1dCpbXDbpump",
-      "post_url": "https://x.com/SpeedUpCoinSOL/status/2137227654948601866",
-      "author": "SpeedUpCoinSOL",
-      "created_at": "2026-12-27T16:42:35Z"
+      "symbol": null,
+      "mint": "5b4n12eHotCTYxktAkKcD6xhakzoAnwZJJad8f8fpump",
+      "post_url": "https://x.com/1881Erdem/status/2137230266959528302",
+      "author": "1881Erdem",
+      "created_at": "2026-12-27T16:52:58Z"
     },
     {
-      "symbol": "CANJU",
-      "mint": "AEgcobhS459j8bywevVetVZeBpuhBAarvLoMKUvspump",
-      "post_url": "https://x.com/GemChaserSOL/status/2137227485179719890",
-      "author": "GemChaserSOL",
-      "created_at": "2026-12-27T16:41:54Z"
+      "symbol": "CLARK",
+      "mint": "DRxutXhkKTa36F2Et6utGBDWA41zydb7pxQhPbhDpump",
+      "post_url": "https://x.com/TrueAlphaPump/status/2137229657971777726",
+      "author": "TrueAlphaPump",
+      "created_at": "2026-12-27T16:50:32Z"
     },
     {
-      "symbol": "TRADER",
-      "mint": "7TnXXR1ytJ9PZDxgSA8VwbyKmEWZmiA2YAn55YyVpump",
-      "post_url": "https://x.com/Mabsvegas/status/2137227004344693100",
-      "author": "Mabsvegas",
-      "created_at": "2026-12-27T16:40:00Z"
+      "symbol": "SNAPE",
+      "mint": "4xiJeoxuZxuHURTLWfWtvbNdbhz1kEAPjPh7s7Zcpump",
+      "post_url": "https://x.com/TokenPulse_1/status/2137228816703504396",
+      "author": "TokenPulse_1",
+      "created_at": "2026-12-27T16:47:12Z"
     }
   ]
 }
