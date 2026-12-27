@@ -1,17 +1,25 @@
 {
-  "updated_at": "2026-12-27T03:10:28Z",
+  "updated_at": "2026-12-27T03:13:05Z",
   "window_minutes": 5,
   "tickers": [
     {
       "symbol": "OFFLINE",
       "mint": "Ex8d26uecGs33xi1peCrJT2VmSHafxtZUpmskZh7PBsM",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 1,
+      "mentions": 2,
+      "mentions_prev": 1,
+      "velocity": 2.0,
+      "engagement": 2,
       "first_seen_at": "2026-12-27T03:09:12Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
+        {
+          "url": "https://x.com/AlphaSnipekenw/status/2137023808636637653",
+          "author": "AlphaSnipekenw",
+          "text": "🚀 $OFFLINE — $187K MC! 🔥💎 📈 From $1K to $187K! Massive move so far! 👀🚀 CA&gt; `Ex8d26uecGs33xi1peCrJT2VmSHafxtZUpmskZh7PBsM` 💎 #OFFLINE #Solana #Memecoin #CryptoAlpha https://t.co/JrPPY6P3OH https://…",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-27T03:12:34Z"
+        },
         {
           "url": "https://x.com/AlphaSnipekenw/status/2137022961471148107",
           "author": "AlphaSnipekenw",
@@ -26,23 +34,33 @@
   "topics": [
     {
       "phrase": "pumpfun",
-      "mentions": 9,
+      "mentions": 4,
       "sample_post_url": "https://x.com/AnyoneOnX/status/2137023030945620214"
     },
     {
       "phrase": "fomo",
-      "mentions": 4,
-      "sample_post_url": "https://x.com/Crypt_mil/status/2137022064439808482"
+      "mentions": 3,
+      "sample_post_url": "https://x.com/Crypt_mil/status/2137023026076192796"
+    },
+    {
+      "phrase": "OFFLINE",
+      "mentions": 2,
+      "sample_post_url": "https://x.com/AlphaSnipekenw/status/2137023808636637653"
     },
     {
       "phrase": "CryptoAlpha",
-      "mentions": 4,
-      "sample_post_url": "https://x.com/AlphaSnipekenw/status/2137022961471148107"
+      "mentions": 2,
+      "sample_post_url": "https://x.com/AlphaSnipekenw/status/2137023808636637653"
     },
     {
       "phrase": "CryptoCommunity",
       "mentions": 2,
       "sample_post_url": "https://x.com/2027Firegoat/status/2137023087522775476"
+    },
+    {
+      "phrase": "rugsfun",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/Pata10349537135/status/2137023746820940140"
     },
     {
       "phrase": "FIREGOAT",
@@ -60,37 +78,10 @@
       "sample_post_url": "https://x.com/ThaoVY789/status/2137023006333718755"
     },
     {
-      "phrase": "OFFLINE",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/AlphaSnipekenw/status/2137022961471148107"
-    },
-    {
       "phrase": "clearpace",
       "mentions": 1,
       "sample_post_url": "https://x.com/ClearpaceAi/status/2137022607643770996"
     }
   ],
-  "new_launches": [
-    {
-      "symbol": null,
-      "mint": "b8j3J43LRBu2JAg93mxvhrnsDrt5daZgLbN2bzkpump",
-      "post_url": "https://x.com/PeepRadars/status/2137021774638285150",
-      "author": "PeepRadars",
-      "created_at": "2026-12-27T03:04:29Z"
-    },
-    {
-      "symbol": null,
-      "mint": "9gccJR6mohn1ZjANn3tAmgGXx7fwVgcusnV87vPepump",
-      "post_url": "https://x.com/TokenHunter000/status/2137021648884858897",
-      "author": "TokenHunter000",
-      "created_at": "2026-12-27T03:03:59Z"
-    },
-    {
-      "symbol": null,
-      "mint": "2qTro7ZyghAV1mGFVfboxtjBjSDwd32U6Pf69ThEpump",
-      "post_url": "https://x.com/AlphaSnipekenw/status/2137021562876272727",
-      "author": "AlphaSnipekenw",
-      "created_at": "2026-12-27T03:03:39Z"
-    }
-  ]
+  "new_launches": []
 }
