@@ -1,16 +1,36 @@
 {
-  "updated_at": "2026-12-27T17:44:33Z",
+  "updated_at": "2026-12-27T17:48:20Z",
   "window_minutes": 5,
   "tickers": [
+    {
+      "symbol": "HYDRA",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 2,
+      "first_seen_at": "2026-12-27T17:45:51Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/CallerSol57889/status/2137243575528366242",
+          "author": "CallerSol57889",
+          "text": "Fresh launch. Real people. One swarm. 🐍 $HYDRA SOON on Solana. No fake hype, no paid shills — just a community that refuses to die. Cut one head, two grow back. #Solana #Memecoin #HYDRA https://t.co/…",
+          "likes": 1,
+          "reposts": 1,
+          "created_at": "2026-12-27T17:45:51Z"
+        }
+      ]
+    },
     {
       "symbol": "INUFINITE",
       "mint": "CM3nFbScDa7b8BrAFPE246RBf31ZRn61nQf1mG4ipump",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 1,
       "first_seen_at": "2026-12-27T17:41:20Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/Sol_masteri/status/2137242438880354597",
@@ -26,11 +46,11 @@
       "symbol": "DUSK",
       "mint": "bnhL1JNdTBjWHdpF3mmWtreHg2oF4kmWD1sEvXJpump",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-27T17:41:32Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/Duskbots/status/2137242492236112019",
@@ -43,14 +63,34 @@
       ]
     },
     {
-      "symbol": "PUMP",
-      "mint": "5b4n12eHotCTYxktAkKcD6xhakzoAnwZJJad8f8fpump",
+      "symbol": "ZVLO",
+      "mint": null,
       "mentions": 1,
       "mentions_prev": 0,
       "velocity": 1.0,
       "engagement": 0,
-      "first_seen_at": "2026-12-27T17:43:22Z",
+      "first_seen_at": "2026-12-27T17:44:32Z",
       "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/ZORVLO/status/2137243244417163640",
+          "author": "ZORVLO",
+          "text": "Crossed galaxies without fear. Survived 10 seconds in a tuk-tuk. 👽😂🇮🇳 I WANT MY SPACESHIP BACK! 🛸 $ZVLO #ZORVLO #Solana #Memecoin https://t.co/I01dpSEhvB",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-27T17:44:32Z"
+        }
+      ]
+    },
+    {
+      "symbol": "PUMP",
+      "mint": "5b4n12eHotCTYxktAkKcD6xhakzoAnwZJJad8f8fpump",
+      "mentions": 1,
+      "mentions_prev": 1,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-27T17:43:22Z",
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/1881Erdem/status/2137242950996213760",
@@ -66,8 +106,18 @@
   "topics": [
     {
       "phrase": "pumpfun",
-      "mentions": 6,
-      "sample_post_url": "https://x.com/luminacharts/status/2137242665993588833"
+      "mentions": 8,
+      "sample_post_url": "https://x.com/TRUEMETA_US/status/2137243722974634257"
+    },
+    {
+      "phrase": "HYDRA",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/CallerSol57889/status/2137243575528366242"
+    },
+    {
+      "phrase": "ZORVLO",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/ZORVLO/status/2137243244417163640"
     },
     {
       "phrase": "Binance",
@@ -78,19 +128,23 @@
       "phrase": "INufinite",
       "mentions": 1,
       "sample_post_url": "https://x.com/Sol_masteri/status/2137242438880354597"
-    },
-    {
-      "phrase": "SolanaMemecoins",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/Kinscaller_1/status/2137241614145995063"
-    },
-    {
-      "phrase": "bbvipks5",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/Kinscaller_1/status/2137241614145995063"
     }
   ],
   "new_launches": [
+    {
+      "symbol": null,
+      "mint": "4FZcoZCzPaUNvuE1EQi1c6rWfaQ8HtcVAnkHH5btpump",
+      "post_url": "https://x.com/8991Matt/status/2137243722475614389",
+      "author": "8991Matt",
+      "created_at": "2026-12-27T17:46:26Z"
+    },
+    {
+      "symbol": null,
+      "mint": "2AF7CqwieUjUPALL7icuZtL3X7wENdjUjGBMmfV2pump",
+      "post_url": "https://x.com/TRUEMETA_US/status/2137243722974634257",
+      "author": "TRUEMETA_US",
+      "created_at": "2026-12-27T17:46:26Z"
+    },
     {
       "symbol": "PUMP",
       "mint": "5b4n12eHotCTYxktAkKcD6xhakzoAnwZJJad8f8fpump",
