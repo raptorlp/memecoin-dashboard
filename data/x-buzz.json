@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-27T06:45:37Z",
+  "updated_at": "2026-12-27T06:47:11Z",
   "window_minutes": 5,
   "tickers": [
     {
       "symbol": "XMASCLINE",
       "mint": "3SYbgSoEEU5wEV1na12R7WuTPXFDDJEMbGNA5Qwz7FcH",
       "mentions": 4,
-      "mentions_prev": 0,
-      "velocity": 4.0,
+      "mentions_prev": 4,
+      "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-27T06:40:21Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/coextinct2026/status/2137076334492815635",
@@ -39,42 +39,14 @@
       ]
     },
     {
-      "symbol": "NBA",
-      "mint": "26AbJpEGxHdkZv5q7igbR12LUZGGehVQ69y7RYJ5pump",
-      "mentions": 2,
-      "mentions_prev": 0,
-      "velocity": 2.0,
-      "engagement": 1,
-      "first_seen_at": "2026-12-27T06:39:07Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/meme_hunter11/status/2137075788952281469",
-          "author": "meme_hunter11",
-          "text": "45x up on $NBA Private chad printing good on early calls Dm https://t.co/7xKngsM6SM 26AbJpEGxHdkZv5q7igbR12LUZGGehVQ69y7RYJ5pump #solana #memecoin #DegenerateNews #pumpfun https://t.co/gTrsKNIugj htt…",
-          "likes": 1,
-          "reposts": 0,
-          "created_at": "2026-12-27T06:39:07Z"
-        },
-        {
-          "url": "https://x.com/meme_hunter11/status/2137076435881709784",
-          "author": "meme_hunter11",
-          "text": "46x up on $NBA Private chad printing good on early calls Dm https://t.co/7xKngsM6SM 26AbJpEGxHdkZv5q7igbR12LUZGGehVQ69y7RYJ5pump #solana #memecoin #DegenerateNews #pumpfun https://t.co/vgIi5umuU1 htt…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-27T06:41:41Z"
-        }
-      ]
-    },
-    {
       "symbol": "HEDWIG",
       "mint": null,
       "mentions": 2,
-      "mentions_prev": 0,
-      "velocity": 2.0,
+      "mentions_prev": 2,
+      "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-27T06:41:28Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/firepump_house/status/2137076782310552047",
@@ -98,11 +70,11 @@
       "symbol": "DUSK",
       "mint": "BCb25g4ZJfj6h2gspo6CGxrx1zK87NRrJe2QXKiwpump",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-27T06:44:12Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/Duskbots/status/2137077065589641402",
@@ -115,34 +87,14 @@
       ]
     },
     {
-      "symbol": "LUME",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-27T06:39:10Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/Lumesolagent/status/2137075802416287938",
-          "author": "Lumesolagent",
-          "text": "$LUME official CA goes live today at 8 PM UTC on @Pumpfun Website: https://t.co/U8gJ0TD4jx $LUME takes your Solana program from brief to mainnet. Local tests, a security audit, and a devnet review co…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-27T06:39:10Z"
-        }
-      ]
-    },
-    {
       "symbol": "TESTNET",
       "mint": "DSenzxKkwWvsV1AFCmTuLVs6M5oiv1KUBkfvrmogpump",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-27T06:41:02Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/MemCoinsRadar/status/2137076269128761419",
@@ -156,10 +108,10 @@
     },
     {
       "symbol": "BUNKER",
-      "mint": null,
-      "mentions": 5,
-      "mentions_prev": 7,
-      "velocity": 0.71,
+      "mint": "84caJnyA4aYP8VKuFp3es5BsWpXJRai9pSkgYBhEpump",
+      "mentions": 4,
+      "mentions_prev": 5,
+      "velocity": 0.8,
       "engagement": 0,
       "first_seen_at": "2026-12-27T06:34:27Z",
       "is_new": false,
@@ -189,12 +141,32 @@
           "created_at": "2026-12-27T06:42:52Z"
         }
       ]
+    },
+    {
+      "symbol": "NBA",
+      "mint": "26AbJpEGxHdkZv5q7igbR12LUZGGehVQ69y7RYJ5pump",
+      "mentions": 1,
+      "mentions_prev": 2,
+      "velocity": 0.5,
+      "engagement": 0,
+      "first_seen_at": "2026-12-27T06:39:07Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/meme_hunter11/status/2137076435881709784",
+          "author": "meme_hunter11",
+          "text": "46x up on $NBA Private chad printing good on early calls Dm https://t.co/7xKngsM6SM 26AbJpEGxHdkZv5q7igbR12LUZGGehVQ69y7RYJ5pump #solana #memecoin #DegenerateNews #pumpfun https://t.co/vgIi5umuU1 htt…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-27T06:41:41Z"
+        }
+      ]
     }
   ],
   "topics": [
     {
       "phrase": "pumpfun",
-      "mentions": 11,
+      "mentions": 8,
       "sample_post_url": "https://x.com/Duskbots/status/2137077065589641402"
     },
     {
@@ -208,9 +180,24 @@
       "sample_post_url": "https://x.com/coextinct2026/status/2137076334492815635"
     },
     {
-      "phrase": "CryptoTrading",
-      "mentions": 3,
-      "sample_post_url": "https://x.com/firepump_house/status/2137076782310552047"
+      "phrase": "BUNKER",
+      "mentions": 4,
+      "sample_post_url": "https://x.com/EalySingal_Sol/status/2137077104382562570"
+    },
+    {
+      "phrase": "EarlyCalls",
+      "mentions": 4,
+      "sample_post_url": "https://x.com/EalySingal_Sol/status/2137077104382562570"
+    },
+    {
+      "phrase": "CryptoViral",
+      "mentions": 4,
+      "sample_post_url": "https://x.com/EalySingal_Sol/status/2137077104382562570"
+    },
+    {
+      "phrase": "Cryptocurrency",
+      "mentions": 4,
+      "sample_post_url": "https://x.com/EalySingal_Sol/status/2137077104382562570"
     },
     {
       "phrase": "Hedwig",
@@ -218,14 +205,14 @@
       "sample_post_url": "https://x.com/firepump_house/status/2137076782310552047"
     },
     {
-      "phrase": "DegenerateNews",
+      "phrase": "CryptoTrading",
       "mentions": 2,
-      "sample_post_url": "https://x.com/meme_hunter11/status/2137076435881709784"
+      "sample_post_url": "https://x.com/firepump_house/status/2137076782310552047"
     },
     {
-      "phrase": "Bunker",
+      "phrase": "DegenerateNews",
       "mentions": 1,
-      "sample_post_url": "https://x.com/firepump_house/status/2137076024802214231"
+      "sample_post_url": "https://x.com/meme_hunter11/status/2137076435881709784"
     },
     {
       "phrase": "pump",
@@ -242,6 +229,13 @@
       "created_at": "2026-12-27T06:44:12Z"
     },
     {
+      "symbol": "NBA",
+      "mint": "26AbJpEGxHdkZv5q7igbR12LUZGGehVQ69y7RYJ5pump",
+      "post_url": "https://x.com/meme_hunter11/status/2137076435881709784",
+      "author": "meme_hunter11",
+      "created_at": "2026-12-27T06:41:41Z"
+    },
+    {
       "symbol": "TESTNET",
       "mint": "DSenzxKkwWvsV1AFCmTuLVs6M5oiv1KUBkfvrmogpump",
       "post_url": "https://x.com/MemCoinsRadar/status/2137076269128761419",
@@ -249,11 +243,11 @@
       "created_at": "2026-12-27T06:41:02Z"
     },
     {
-      "symbol": "NBA",
-      "mint": "26AbJpEGxHdkZv5q7igbR12LUZGGehVQ69y7RYJ5pump",
-      "post_url": "https://x.com/meme_hunter11/status/2137075788952281469",
-      "author": "meme_hunter11",
-      "created_at": "2026-12-27T06:39:07Z"
+      "symbol": "BUNKER",
+      "mint": "84caJnyA4aYP8VKuFp3es5BsWpXJRai9pSkgYBhEpump",
+      "post_url": "https://x.com/EalySingal_Sol/status/2137076137566040156",
+      "author": "EalySingal_Sol",
+      "created_at": "2026-12-27T06:40:30Z"
     }
   ]
 }
