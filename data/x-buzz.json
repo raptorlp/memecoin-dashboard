@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-27T03:35:23Z",
+  "updated_at": "2026-12-27T03:37:17Z",
   "window_minutes": 5,
   "tickers": [
     {
       "symbol": "CATCURSOR",
       "mint": "8nvb91gRtQXC73HpwTGSJu74iiCGsHQacApUtsrHpump",
       "mentions": 2,
-      "mentions_prev": 0,
-      "velocity": 2.0,
+      "mentions_prev": 2,
+      "velocity": 1.0,
       "engagement": 2,
       "first_seen_at": "2026-12-27T03:31:17Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/Sol_masteri/status/2137028630995730854",
@@ -31,42 +31,14 @@
       ]
     },
     {
-      "symbol": "XPCNX",
-      "mint": null,
-      "mentions": 2,
-      "mentions_prev": 0,
-      "velocity": 2.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-27T03:28:47Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/HUSH88ol/status/2137028415425265847",
-          "author": "HUSH88ol",
-          "text": "🚀 $XPCNX MEME DROPS! Skull in purple hat thumbs up — “PROS &amp; CONS” edition! Moon potential? STRONG COMMUNITY? Fast growth + real utility? YES! CONs? NONE! Just BUY! To the MOON! Join the $XPCNX A…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-27T03:30:52Z"
-        },
-        {
-          "url": "https://x.com/HUSH88ol/status/2137027887106544063",
-          "author": "HUSH88ol",
-          "text": "🚀 $XPCNX TO THE MOON! This epic Solana memecoin is here to pump your wallet! Fast, fun &amp; full of massive potential in a strong community. Hold $XPCNX and get rich! Join the revolution now! 🌕💎 htt…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-27T03:28:47Z"
-        }
-      ]
-    },
-    {
       "symbol": "SPENG",
       "mint": null,
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 1,
       "first_seen_at": "2026-12-27T03:30:17Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/SolanaPenguin1/status/2137028267349516732",
@@ -79,14 +51,34 @@
       ]
     },
     {
-      "symbol": "CRUNK",
-      "mint": null,
+      "symbol": "PLUG",
+      "mint": "6KzJvZRtdPCPz13TwmMnE5P4V4cBB3EvDBkXpMEmpump",
       "mentions": 1,
       "mentions_prev": 0,
       "velocity": 1.0,
       "engagement": 0,
-      "first_seen_at": "2026-12-27T03:35:10Z",
+      "first_seen_at": "2026-12-27T03:35:23Z",
       "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/ayselkaramjd/status/2137029548571316720",
+          "author": "ayselkaramjd",
+          "text": "⚡ 实时alpha信号｜Plug ($PLUG) 🔥 触发价格：$0.000026 👥 持币人数：261 🔄 累计交易人数：388 🧠 聪明钱买入：3笔 💰 大额买入（&gt;$600）：0笔 链：Solana | 发射台：PUMPFUN CA：6KzJvZRtdPCPz13TwmMnE5P4V4cBB3EvDBkXpMEmpump",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-27T03:35:23Z"
+        }
+      ]
+    },
+    {
+      "symbol": "CRUNK",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 1,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-27T03:35:10Z",
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/BARKINGMONKE/status/2137029496221929936",
@@ -97,9 +89,34 @@
           "created_at": "2026-12-27T03:35:10Z"
         }
       ]
+    },
+    {
+      "symbol": "XPCNX",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 2,
+      "velocity": 0.5,
+      "engagement": 0,
+      "first_seen_at": "2026-12-27T03:28:47Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/HUSH88ol/status/2137028415425265847",
+          "author": "HUSH88ol",
+          "text": "🚀 $XPCNX MEME DROPS! Skull in purple hat thumbs up — “PROS &amp; CONS” edition! Moon potential? STRONG COMMUNITY? Fast growth + real utility? YES! CONs? NONE! Just BUY! To the MOON! Join the $XPCNX A…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-27T03:30:52Z"
+        }
+      ]
     }
   ],
   "topics": [
+    {
+      "phrase": "pumpfun",
+      "mentions": 3,
+      "sample_post_url": "https://x.com/ayselkaramjd/status/2137029548571316720"
+    },
     {
       "phrase": "CATCURSOR",
       "mentions": 2,
@@ -119,24 +136,16 @@
       "phrase": "SPENG",
       "mentions": 1,
       "sample_post_url": "https://x.com/SolanaPenguin1/status/2137028267349516732"
-    },
-    {
-      "phrase": "BONKSSSS",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/TheBONKSSS/status/2137028189012590803"
-    },
-    {
-      "phrase": "solana memecoin",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/HUSH88ol/status/2137027887106544063"
-    },
-    {
-      "phrase": "pumpfun",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/use_alts/status/2137029461480730712"
     }
   ],
   "new_launches": [
+    {
+      "symbol": "PLUG",
+      "mint": "6KzJvZRtdPCPz13TwmMnE5P4V4cBB3EvDBkXpMEmpump",
+      "post_url": "https://x.com/ayselkaramjd/status/2137029548571316720",
+      "author": "ayselkaramjd",
+      "created_at": "2026-12-27T03:35:23Z"
+    },
     {
       "symbol": "CATCURSOR",
       "mint": "8nvb91gRtQXC73HpwTGSJu74iiCGsHQacApUtsrHpump",
