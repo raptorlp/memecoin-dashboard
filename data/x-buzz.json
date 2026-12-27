@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-27T02:48:42Z",
+  "updated_at": "2026-12-27T02:52:32Z",
   "window_minutes": 5,
   "tickers": [
     {
       "symbol": "FREN",
       "mint": "3pQFYUdJuogGBJTER4R34i619WE1XVPcZaBpikV7pump",
       "mentions": 2,
-      "mentions_prev": 0,
-      "velocity": 2.0,
+      "mentions_prev": 2,
+      "velocity": 1.0,
       "engagement": 1,
       "first_seen_at": "2026-12-27T02:47:01Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/fsa2z/status/2137017376256483589",
@@ -27,6 +27,66 @@
           "likes": 0,
           "reposts": 0,
           "created_at": "2026-12-27T02:48:05Z"
+        }
+      ]
+    },
+    {
+      "symbol": "COMPED",
+      "mint": "379yzMdbHWgZrJiAVYT6EJ33eoR2AHxeGU6AgYcomped",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-27T02:51:08Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/playcomped/status/2137018414648463647",
+          "author": "playcomped",
+          "text": "Comped is live. It's a casino where the credits are on the house. Hold about $20 of $COMPED and 1,000 land in your account every hour. Bigger holders get more, up to 10,000. There are nine games, fro…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-27T02:51:08Z"
+        }
+      ]
+    },
+    {
+      "symbol": "ONEARTH",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-27T02:50:16Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/RobinWood4ever/status/2137018196762775554",
+          "author": "RobinWood4ever",
+          "text": "The news shows you the same 10 places. Earth has a few more. 🌍🥾 $ONEARTH, a memecoin with a travel plan: 📍 you suggest the place 🗳️ X votes 🎥 I go and film it live Not launched yet. No contract addre…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-27T02:50:16Z"
+        }
+      ]
+    },
+    {
+      "symbol": "BROKE",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-27T02:52:13Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/segwaygabe/status/2137018688268374490",
+          "author": "segwaygabe",
+          "text": "Everybody wants to be rich. We’re just trying to stop being $BROKE. 🦝💜 One raccoon. One mission. One community. RICH IN DREAMS. BROKE IN REALITY. Welcome to $BROKE. 🚀 #BROKE #Solana #PumpFun #Memecoi…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-27T02:52:13Z"
         }
       ]
     },
@@ -54,11 +114,11 @@
       "symbol": "CANDLE",
       "mint": "E3crPj3GujpSm5MD9FFG2uZeWtbctT9FSP3npXhfpump",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-27T02:46:02Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/ChinaLunc/status/2137017130759655772",
@@ -71,34 +131,14 @@
       ]
     },
     {
-      "symbol": "SPENG",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-27T02:45:11Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/SolanaPenguin1/status/2137016915516133697",
-          "author": "SolanaPenguin1",
-          "text": "The ice doesn’t announce who arrived first. The colony remembers. 🐧🧊 $SPENG is still early enough for real names to matter. Follow @SolanaPenguin1 and join Telegram, where the official CA will appear…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-27T02:45:11Z"
-        }
-      ]
-    },
-    {
       "symbol": "CCOW",
       "mint": "L1mef4M8arTwya3pbuZWvRP7Sz2E1RQQXBJZX3Fpump",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-27T02:48:08Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/GemChaserSOL/status/2137017657303892012",
@@ -114,23 +154,33 @@
   "topics": [
     {
       "phrase": "pumpfun",
-      "mentions": 4,
-      "sample_post_url": "https://x.com/yamanalptezc/status/2137017647904735673"
-    },
-    {
-      "phrase": "XGrok",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/solme_bot/status/2137016720720044203"
+      "mentions": 7,
+      "sample_post_url": "https://x.com/playcomped/status/2137018414648463647"
     },
     {
       "phrase": "LowCaps",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/Alphamegaups/status/2137017024618647907"
+      "mentions": 2,
+      "sample_post_url": "https://x.com/Alphamegaups/status/2137017969569829205"
     },
     {
-      "phrase": "SPENG",
+      "phrase": "contract address",
       "mentions": 1,
-      "sample_post_url": "https://x.com/SolanaPenguin1/status/2137016915516133697"
+      "sample_post_url": "https://x.com/RobinWood4ever/status/2137018196762775554"
+    },
+    {
+      "phrase": "BROKE",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/segwaygabe/status/2137018688268374490"
+    },
+    {
+      "phrase": "BONKSSSS",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/TheBONKSSS/status/2137017764774834286"
+    },
+    {
+      "phrase": "Memes",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/TheBONKSSS/status/2137017764774834286"
     }
   ],
   "new_launches": [
