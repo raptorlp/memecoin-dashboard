@@ -1,73 +1,33 @@
 {
-  "updated_at": "2026-12-27T03:41:10Z",
+  "updated_at": "2026-12-27T03:46:12Z",
   "window_minutes": 5,
   "tickers": [
     {
-      "symbol": "PLUG",
-      "mint": "6KzJvZRtdPCPz13TwmMnE5P4V4cBB3EvDBkXpMEmpump",
-      "mentions": 1,
-      "mentions_prev": 1,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-27T03:35:23Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/ayselkaramjd/status/2137029548571316720",
-          "author": "ayselkaramjd",
-          "text": "⚡ 实时alpha信号｜Plug ($PLUG) 🔥 触发价格：$0.000026 👥 持币人数：261 🔄 累计交易人数：388 🧠 聪明钱买入：3笔 💰 大额买入（&gt;$600）：0笔 链：Solana | 发射台：PUMPFUN CA：6KzJvZRtdPCPz13TwmMnE5P4V4cBB3EvDBkXpMEmpump",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-27T03:35:23Z"
-        }
-      ]
-    },
-    {
-      "symbol": "CRUNK",
-      "mint": "J9YbX4cv93K8tWgpybnHGfVvjUR32dUobbvDMo74pump",
-      "mentions": 1,
-      "mentions_prev": 1,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-27T03:35:10Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/BARKINGMONKE/status/2137029496221929936",
-          "author": "BARKINGMONKE",
-          "text": "📢 OFFICIAL MESSAGE FROM THE CREATOR OF CRUNK MONKEY ($CRUNK) 🐒 Let’s get one thing straight—I’m the creator & owner of Crunk Monkey ($CRUNK), and we are 100% ORGANIC. We’re building this the old-scho…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-27T03:35:10Z"
-        }
-      ]
-    },
-    {
-      "symbol": "ROLLY",
-      "mint": "3Rz3eFeRay8ojURw1VqqBW4JTHVHk8Ui9243Zvg8pump",
+      "symbol": "SPENG",
+      "mint": null,
       "mentions": 1,
       "mentions_prev": 0,
       "velocity": 1.0,
       "engagement": 0,
-      "first_seen_at": "2026-12-27T03:38:42Z",
+      "first_seen_at": "2026-12-27T03:45:06Z",
       "is_new": true,
       "sample_posts": [
         {
-          "url": "https://x.com/PeepRadars/status/2137030386098069712",
-          "author": "PeepRadars",
-          "text": "🟢 $ROLLY ·pump — Rolly 💰 5 smart wallets just bought · Solana ❔ ashtoshii ❔ Cybertanktrades ❔ Top trader +2 more 📊 MCap $18K · Price $1.77e-5 📈 24h +698% · Vol $28K 👥 early buyers: 0 holding · 66 sol…",
+          "url": "https://x.com/SolanaPenguin1/status/2137031996664660033",
+          "author": "SolanaPenguin1",
+          "text": "Dawn is still a promise, but the $SPENG ice already has room for a few more names. 🐧❄️ Follow @SolanaPenguin1 and join Telegram, where the official CA will be posted 👇 https://t.co/CrmihvfqUU #SPENG…",
           "likes": 0,
           "reposts": 0,
-          "created_at": "2026-12-27T03:38:42Z"
+          "created_at": "2026-12-27T03:45:06Z"
         }
       ]
     }
   ],
   "topics": [
     {
-      "phrase": "pumpfun",
-      "mentions": 3,
-      "sample_post_url": "https://x.com/ayselkaramjd/status/2137029548571316720"
+      "phrase": "SPENG",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/SolanaPenguin1/status/2137031996664660033"
     },
     {
       "phrase": "solana memecoin",
@@ -75,14 +35,9 @@
       "sample_post_url": "https://x.com/Deg_elephant/status/2137030735248936964"
     },
     {
-      "phrase": "CRUNK",
+      "phrase": "pumpfun",
       "mentions": 1,
-      "sample_post_url": "https://x.com/BARKINGMONKE/status/2137029496221929936"
-    },
-    {
-      "phrase": "CrunkMonkey",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/BARKINGMONKE/status/2137029496221929936"
+      "sample_post_url": "https://x.com/calvinwyekit/status/2137032218119966950"
     }
   ],
   "new_launches": [
@@ -92,27 +47,6 @@
       "post_url": "https://x.com/Deg_elephant/status/2137030735248936964",
       "author": "Deg_elephant",
       "created_at": "2026-12-27T03:40:06Z"
-    },
-    {
-      "symbol": "ROLLY",
-      "mint": "3Rz3eFeRay8ojURw1VqqBW4JTHVHk8Ui9243Zvg8pump",
-      "post_url": "https://x.com/PeepRadars/status/2137030386098069712",
-      "author": "PeepRadars",
-      "created_at": "2026-12-27T03:38:42Z"
-    },
-    {
-      "symbol": "PLUG",
-      "mint": "6KzJvZRtdPCPz13TwmMnE5P4V4cBB3EvDBkXpMEmpump",
-      "post_url": "https://x.com/ayselkaramjd/status/2137029548571316720",
-      "author": "ayselkaramjd",
-      "created_at": "2026-12-27T03:35:23Z"
-    },
-    {
-      "symbol": "CRUNK",
-      "mint": "J9YbX4cv93K8tWgpybnHGfVvjUR32dUobbvDMo74pump",
-      "post_url": "https://x.com/BARKINGMONKE/status/2137029496221929936",
-      "author": "BARKINGMONKE",
-      "created_at": "2026-12-27T03:35:10Z"
     }
   ]
 }
