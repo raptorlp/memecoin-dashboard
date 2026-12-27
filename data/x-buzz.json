@@ -1,16 +1,64 @@
 {
-  "updated_at": "2026-12-27T17:48:20Z",
+  "updated_at": "2026-12-27T17:51:39Z",
   "window_minutes": 5,
   "tickers": [
     {
-      "symbol": "HYDRA",
+      "symbol": "DABUP",
+      "mint": "7NWiiQp8dXNConASPMBDG5N1DWeYpZisMihPErqkpump",
+      "mentions": 2,
+      "mentions_prev": 0,
+      "velocity": 2.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-27T17:49:39Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Sol_95X/status/2137244653779026362",
+          "author": "Sol_95X",
+          "text": "2.2x up from my call on $DABUP 7NWiiQp8dXNConASPMBDG5N1DWeYpZisMihPErqkpump #solana #usdt #Memecoin #memecoin1000x https://t.co/A74iU79nLf https://t.co/9BjpBGyOLq",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-27T17:50:08Z"
+        },
+        {
+          "url": "https://x.com/Sol_95X/status/2137244534710952227",
+          "author": "Sol_95X",
+          "text": "Watch your entry on $DABUP 7NWiiQp8dXNConASPMBDG5N1DWeYpZisMihPErqkpump #solana #usdt #Memecoin #memecoin1000x https://t.co/9pKjxYUJmG",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-27T17:49:39Z"
+        }
+      ]
+    },
+    {
+      "symbol": "STAFFA",
       "mint": null,
       "mentions": 1,
       "mentions_prev": 0,
       "velocity": 1.0,
+      "engagement": 10,
+      "first_seen_at": "2026-12-27T17:48:09Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/0xalwaysonchain/status/2137244156737036498",
+          "author": "0xalwaysonchain",
+          "text": "I might have found the next asymmetric bet on @base. A token where every trade pushes the floor up. It's what OHM should have been in 2021: a treasury that grows with volume, and a yield paid in ETH…",
+          "likes": 6,
+          "reposts": 4,
+          "created_at": "2026-12-27T17:48:09Z"
+        }
+      ]
+    },
+    {
+      "symbol": "HYDRA",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 1,
+      "velocity": 1.0,
       "engagement": 2,
       "first_seen_at": "2026-12-27T17:45:51Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/CallerSol57889/status/2137243575528366242",
@@ -21,93 +69,33 @@
           "created_at": "2026-12-27T17:45:51Z"
         }
       ]
-    },
-    {
-      "symbol": "INUFINITE",
-      "mint": "CM3nFbScDa7b8BrAFPE246RBf31ZRn61nQf1mG4ipump",
-      "mentions": 1,
-      "mentions_prev": 1,
-      "velocity": 1.0,
-      "engagement": 1,
-      "first_seen_at": "2026-12-27T17:41:20Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/Sol_masteri/status/2137242438880354597",
-          "author": "Sol_masteri",
-          "text": "👀 $INufinite enters at $98K MC! Fresh call spotted. Let's see how far this one can run! 🚀 CA: \"CM3nFbScDa7b8BrAFPE246RBf31ZRn61nQf1mG4ipump\" More early alpha? Join our Telegram — LINK IN BIO! 🔥 #INuf…",
-          "likes": 1,
-          "reposts": 0,
-          "created_at": "2026-12-27T17:41:20Z"
-        }
-      ]
-    },
-    {
-      "symbol": "DUSK",
-      "mint": "bnhL1JNdTBjWHdpF3mmWtreHg2oF4kmWD1sEvXJpump",
-      "mentions": 1,
-      "mentions_prev": 1,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-27T17:41:32Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/Duskbots/status/2137242492236112019",
-          "author": "Duskbots",
-          "text": "$DUSK live on @Pumpfun Meet Dusk Bot — an autonomous AI workforce. ◈ Multi-agent collaboration ◈ Scheduled &amp; event-driven automation ◈ 60+ app integrations ◈ 24/7 cloud execution CA: bnhL1JNdTBjW…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-27T17:41:32Z"
-        }
-      ]
-    },
-    {
-      "symbol": "ZVLO",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-27T17:44:32Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/ZORVLO/status/2137243244417163640",
-          "author": "ZORVLO",
-          "text": "Crossed galaxies without fear. Survived 10 seconds in a tuk-tuk. 👽😂🇮🇳 I WANT MY SPACESHIP BACK! 🛸 $ZVLO #ZORVLO #Solana #Memecoin https://t.co/I01dpSEhvB",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-27T17:44:32Z"
-        }
-      ]
-    },
-    {
-      "symbol": "PUMP",
-      "mint": "5b4n12eHotCTYxktAkKcD6xhakzoAnwZJJad8f8fpump",
-      "mentions": 1,
-      "mentions_prev": 1,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-27T17:43:22Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/1881Erdem/status/2137242950996213760",
-          "author": "1881Erdem",
-          "text": "Önce yavaş yavaş sonra aniden. solana:5b4n12eHotCTYxktAkKcD6xhakzoAnwZJJad8f8fpump şuanki seviyesinden 819k rekor seviyesine Sadece 3 günde 10 kat yükseldi sınırlı arz arz basımı 0 kapalı arz enflasy…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-27T17:43:22Z"
-        }
-      ]
     }
   ],
   "topics": [
     {
       "phrase": "pumpfun",
-      "mentions": 8,
+      "mentions": 4,
       "sample_post_url": "https://x.com/TRUEMETA_US/status/2137243722974634257"
+    },
+    {
+      "phrase": "memecoin1000x",
+      "mentions": 2,
+      "sample_post_url": "https://x.com/Sol_95X/status/2137244653779026362"
+    },
+    {
+      "phrase": "solana memecoin",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/distoxic_x/status/2137244837103677705"
+    },
+    {
+      "phrase": "cryptosignal",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/CRIPCEO/status/2137244713698603291"
+    },
+    {
+      "phrase": "Markets",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/CRIPCEO/status/2137244713698603291"
     },
     {
       "phrase": "HYDRA",
@@ -115,22 +103,44 @@
       "sample_post_url": "https://x.com/CallerSol57889/status/2137243575528366242"
     },
     {
-      "phrase": "ZORVLO",
+      "phrase": "Fourtis",
       "mentions": 1,
-      "sample_post_url": "https://x.com/ZORVLO/status/2137243244417163640"
+      "sample_post_url": "https://x.com/fourtislisting/status/2137244712868123068"
     },
     {
-      "phrase": "Binance",
+      "phrase": "Tiny",
       "mentions": 1,
-      "sample_post_url": "https://x.com/1881Erdem/status/2137242950996213760"
+      "sample_post_url": "https://x.com/fourtislisting/status/2137244712868123068"
     },
     {
-      "phrase": "INufinite",
+      "phrase": "Newlisting",
       "mentions": 1,
-      "sample_post_url": "https://x.com/Sol_masteri/status/2137242438880354597"
+      "sample_post_url": "https://x.com/fourtislisting/status/2137244712868123068"
+    },
+    {
+      "phrase": "Altcoin",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/fourtislisting/status/2137244712868123068"
+    },
+    {
+      "phrase": "FourtisListing",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/fourtislisting/status/2137244712868123068"
+    },
+    {
+      "phrase": "Dyor",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/fourtislisting/status/2137244712868123068"
     }
   ],
   "new_launches": [
+    {
+      "symbol": "DABUP",
+      "mint": "7NWiiQp8dXNConASPMBDG5N1DWeYpZisMihPErqkpump",
+      "post_url": "https://x.com/Sol_95X/status/2137244534710952227",
+      "author": "Sol_95X",
+      "created_at": "2026-12-27T17:49:39Z"
+    },
     {
       "symbol": null,
       "mint": "4FZcoZCzPaUNvuE1EQi1c6rWfaQ8HtcVAnkHH5btpump",
@@ -144,34 +154,6 @@
       "post_url": "https://x.com/TRUEMETA_US/status/2137243722974634257",
       "author": "TRUEMETA_US",
       "created_at": "2026-12-27T17:46:26Z"
-    },
-    {
-      "symbol": "PUMP",
-      "mint": "5b4n12eHotCTYxktAkKcD6xhakzoAnwZJJad8f8fpump",
-      "post_url": "https://x.com/1881Erdem/status/2137242950996213760",
-      "author": "1881Erdem",
-      "created_at": "2026-12-27T17:43:22Z"
-    },
-    {
-      "symbol": null,
-      "mint": "8TxQcsb38eRpwCvB69ggfNwECFiRujnPNR4dHU6Zpump",
-      "post_url": "https://x.com/luminacharts/status/2137242665993588833",
-      "author": "luminacharts",
-      "created_at": "2026-12-27T17:42:14Z"
-    },
-    {
-      "symbol": "DUSK",
-      "mint": "bnhL1JNdTBjWHdpF3mmWtreHg2oF4kmWD1sEvXJpump",
-      "post_url": "https://x.com/Duskbots/status/2137242492236112019",
-      "author": "Duskbots",
-      "created_at": "2026-12-27T17:41:32Z"
-    },
-    {
-      "symbol": "INUFINITE",
-      "mint": "CM3nFbScDa7b8BrAFPE246RBf31ZRn61nQf1mG4ipump",
-      "post_url": "https://x.com/Sol_masteri/status/2137242438880354597",
-      "author": "Sol_masteri",
-      "created_at": "2026-12-27T17:41:20Z"
     }
   ]
 }
