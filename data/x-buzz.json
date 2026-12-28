@@ -1,104 +1,88 @@
 {
-  "updated_at": "2026-12-28T01:07:46Z",
+  "updated_at": "2026-12-28T01:17:55Z",
   "window_minutes": 5,
   "tickers": [
     {
-      "symbol": "OFT",
+      "symbol": "PCT",
+      "mint": "5kaXfQUep7LDEueG5emg2EwFyD6PaBCh2PRq3vcTpump",
+      "mentions": 7,
+      "mentions_prev": 0,
+      "velocity": 7.0,
+      "engagement": 3,
+      "first_seen_at": "2026-12-28T01:12:41Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/MEMECHAD005/status/2137356630291267898",
+          "author": "MEMECHAD005",
+          "text": "Amazing 8x profit up on my call on $PCT Ca.... 5kaXfQUep7LDEueG5emg2EwFyD6PaBCh2PRq3vcTpump #memecoin #solana #Degen https://t.co/fo4r9fA4Jz https://t.co/SzTqfgxy9M",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-28T01:15:05Z"
+        },
+        {
+          "url": "https://x.com/MEMECHAD005/status/2137356298144653427",
+          "author": "MEMECHAD005",
+          "text": "Amazing 6x profit up on my call on $PCT Ca.... 5kaXfQUep7LDEueG5emg2EwFyD6PaBCh2PRq3vcTpump #memecoin #solana #Degen https://t.co/VEzGtfAkay https://t.co/MI1Rz3Nh4P",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-28T01:13:46Z"
+        },
+        {
+          "url": "https://x.com/SOLANACHAD0009/status/2137356296886034793",
+          "author": "SOLANACHAD0009",
+          "text": "Amazing 3x Profit up on my call on $PCT Ca..... 5kaXfQUep7LDEueG5emg2EwFyD6PaBCh2PRq3vcTpump #memecoin #solana #Degen https://t.co/yxIrgrDVlC https://t.co/SYICbY1UFq",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-28T01:13:45Z"
+        }
+      ]
+    },
+    {
+      "symbol": "PUMBA",
+      "mint": "3D4zGXQFAsnLpY3uKVtfsG1ru3HqRZeFBmsrBTyhpump",
+      "mentions": 2,
+      "mentions_prev": 0,
+      "velocity": 2.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-28T01:12:02Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/0x_Meek1/status/2137356631411155085",
+          "author": "0x_Meek1",
+          "text": "3x gain on $Pumba 3D4zGXQFAsnLpY3uKVtfsG1ru3HqRZeFBmsrBTyhpump #memecoin #Dewtee #btc #helevier #solana https://t.co/hFYtBZVgGn https://t.co/rSKyFUNW4G",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-28T01:15:05Z"
+        },
+        {
+          "url": "https://x.com/0x_Meek1/status/2137355863882907828",
+          "author": "0x_Meek1",
+          "text": "Entry on $Pumba 🔥 3D4zGXQFAsnLpY3uKVtfsG1ru3HqRZeFBmsrBTyhpump #memecoin #Dewtee #btc #helevier #solana https://t.co/s4sN6OhBSZ",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-28T01:12:02Z"
+        }
+      ]
+    },
+    {
+      "symbol": "SPARKLE",
       "mint": null,
       "mentions": 1,
       "mentions_prev": 0,
       "velocity": 1.0,
-      "engagement": 2,
-      "first_seen_at": "2026-12-28T01:04:49Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/sen57a/status/2137354045778022881",
-          "author": "sen57a",
-          "text": "I used to think the worst part of crypto was losing money. It isn’t. The worst part is the constant refresh the charts, the noise, the borrowed conviction. This is a look at @oftcat and $OFT, on Anub…",
-          "likes": 1,
-          "reposts": 1,
-          "created_at": "2026-12-28T01:04:49Z"
-        }
-      ]
-    },
-    {
-      "symbol": "TWO",
-      "mint": "2BMK6JYaqSp8z4LcJvirMb9jAapSZxjvUwqszfLvpump",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 1,
-      "first_seen_at": "2026-12-28T01:05:56Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/MEMECHAD005/status/2137354327836815664",
-          "author": "MEMECHAD005",
-          "text": "Amazing 2x profit up on my call on $TWO SHARES Ca.... 2BMK6JYaqSp8z4LcJvirMb9jAapSZxjvUwqszfLvpump #memecoin #solana #Degen https://t.co/EVEdhPkYIN https://t.co/7gzSWByhT9",
-          "likes": 1,
-          "reposts": 0,
-          "created_at": "2026-12-28T01:05:56Z"
-        }
-      ]
-    },
-    {
-      "symbol": "GTA",
-      "mint": "EZgYwEfYY5aKrhPL5ZJfRJTJet33MT3u3qnrNZEpump",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
       "engagement": 0,
-      "first_seen_at": "2026-12-28T01:06:44Z",
+      "first_seen_at": "2026-12-28T01:16:07Z",
       "is_new": true,
       "sample_posts": [
         {
-          "url": "https://x.com/MEMECHAD005/status/2137354528039272459",
-          "author": "MEMECHAD005",
-          "text": "Amazing 3x profit up on my call on $GTA Ca.... EZgYwEfYY5aKrhPL5ZJfRJTJet33MT3u3qnrNZEpump #memecoin #solana #Degen https://t.co/U4AobDCcC9 https://t.co/lCopTz2d8w",
+          "url": "https://x.com/Staying_Hyped_/status/2137356891437101076",
+          "author": "Staying_Hyped_",
+          "text": "$Sparkle 🌌 THE NIGHT MAY BE DARK, BUT THE SPARK NEVER FADES. ✨🔥 As we get closer to a new year, the Sparkle Squad is still creating, designing and working toward something we can be proud of. Our vis…",
           "likes": 0,
           "reposts": 0,
-          "created_at": "2026-12-28T01:06:44Z"
-        }
-      ]
-    },
-    {
-      "symbol": "BONNIE",
-      "mint": "CBXQ4kVPitBUFARjv2MnaN3G8XwDsP3Jhpo3tbrfpump",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-28T01:04:57Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/Meme_empero/status/2137354078174756891",
-          "author": "Meme_empero",
-          "text": "6X ON $BONNIE🚀🚀 CA: CBXQ4kVPitBUFARjv2MnaN3G8XwDsP3Jhpo3tbrfpump #Solana #Memecoin #Degen https://t.co/EcUpLhgbkQ",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-28T01:04:57Z"
-        }
-      ]
-    },
-    {
-      "symbol": "FOBO",
-      "mint": "L7HuBvxKax3K4cr3YFdL9AiZj7UiMc9pM97hkiwfobo",
-      "mentions": 1,
-      "mentions_prev": 1,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-28T01:02:47Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/constructedMeMe/status/2137353533775130886",
-          "author": "constructedMeMe",
-          "text": "$FOBO The edge is getting in early. 🔥 $8K ➜ $85K MC. Private TG delivers another strong move. We stay focused on the next opportunity. Follow + DM for access. 🎯 Ca: L7HuBvxKax3K4cr3YFdL9AiZj7UiMc9pM9…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-28T01:02:47Z"
+          "created_at": "2026-12-28T01:16:07Z"
         }
       ]
     }
@@ -106,53 +90,125 @@
   "topics": [
     {
       "phrase": "Degen",
-      "mentions": 3,
-      "sample_post_url": "https://x.com/MEMECHAD005/status/2137354528039272459"
+      "mentions": 6,
+      "sample_post_url": "https://x.com/MEMECHAD005/status/2137356630291267898"
     },
     {
-      "phrase": "solana memecoin",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/real_skkyy/status/2137354192687669272"
+      "phrase": "helevier",
+      "mentions": 3,
+      "sample_post_url": "https://x.com/0x_Meek1/status/2137356631411155085"
+    },
+    {
+      "phrase": "pumpfun",
+      "mentions": 2,
+      "sample_post_url": "https://x.com/pooled_fun/status/2137357054415343776"
+    },
+    {
+      "phrase": "Dewtee",
+      "mentions": 2,
+      "sample_post_url": "https://x.com/0x_Meek1/status/2137356631411155085"
     },
     {
       "phrase": "bbvipks5",
       "mentions": 1,
-      "sample_post_url": "https://x.com/constructedMeMe/status/2137353533775130886"
+      "sample_post_url": "https://x.com/SniperXi7/status/2137357142810145020"
     },
     {
-      "phrase": "pumpfun",
+      "phrase": "SparkleCrypto",
       "mentions": 1,
-      "sample_post_url": "https://x.com/claimsydotfun/status/2137353248709226660"
+      "sample_post_url": "https://x.com/Staying_Hyped_/status/2137356891437101076"
+    },
+    {
+      "phrase": "SparkleSquad",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/Staying_Hyped_/status/2137356891437101076"
+    },
+    {
+      "phrase": "SPARKLE",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/Staying_Hyped_/status/2137356891437101076"
+    },
+    {
+      "phrase": "CryptoCommunity",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/Staying_Hyped_/status/2137356891437101076"
+    },
+    {
+      "phrase": "PEPE",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/Staying_Hyped_/status/2137356891437101076"
+    },
+    {
+      "phrase": "Motivation",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/Staying_Hyped_/status/2137356891437101076"
+    },
+    {
+      "phrase": "Hype",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/Staying_Hyped_/status/2137356891437101076"
+    },
+    {
+      "phrase": "NewYear2027",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/Staying_Hyped_/status/2137356891437101076"
+    },
+    {
+      "phrase": "RoadToLiftoff",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/Staying_Hyped_/status/2137356891437101076"
+    },
+    {
+      "phrase": "memecoin1000x",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/TokenPulse_1/status/2137356026403799120"
+    },
+    {
+      "phrase": "NeuroX",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/memecoinmayor/status/2137355737625993541"
+    },
+    {
+      "phrase": "contract address",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/bankrbot/status/2137356407167152432"
     }
   ],
   "new_launches": [
     {
-      "symbol": "GTA",
-      "mint": "EZgYwEfYY5aKrhPL5ZJfRJTJet33MT3u3qnrNZEpump",
-      "post_url": "https://x.com/MEMECHAD005/status/2137354528039272459",
-      "author": "MEMECHAD005",
-      "created_at": "2026-12-28T01:06:44Z"
-    },
-    {
-      "symbol": "TWO",
-      "mint": "2BMK6JYaqSp8z4LcJvirMb9jAapSZxjvUwqszfLvpump",
-      "post_url": "https://x.com/MEMECHAD005/status/2137354327836815664",
-      "author": "MEMECHAD005",
-      "created_at": "2026-12-28T01:05:56Z"
-    },
-    {
-      "symbol": "BONNIE",
-      "mint": "CBXQ4kVPitBUFARjv2MnaN3G8XwDsP3Jhpo3tbrfpump",
-      "post_url": "https://x.com/Meme_empero/status/2137354078174756891",
-      "author": "Meme_empero",
-      "created_at": "2026-12-28T01:04:57Z"
+      "symbol": null,
+      "mint": "2w3eyR5uusQ5fm1FG9va6eTQqjPmi2tLhF4Raze1pump",
+      "post_url": "https://x.com/pooled_fun/status/2137357054415343776",
+      "author": "pooled_fun",
+      "created_at": "2026-12-28T01:16:46Z"
     },
     {
       "symbol": null,
-      "mint": "Ce2gx9KGXJ6C9Mp5b5x1sn9Mg87JwEbrQby4Zqo3pump",
-      "post_url": "https://x.com/TonyGemHunters/status/2137353206871327214",
-      "author": "TonyGemHunters",
-      "created_at": "2026-12-28T01:01:29Z"
+      "mint": "4niN9qBVbGRPxfdLDDJVKJ76kiRXZLsR2PTvuRCcpump",
+      "post_url": "https://x.com/LAUNCHONGRIP/status/2137356450481734010",
+      "author": "LAUNCHONGRIP",
+      "created_at": "2026-12-28T01:14:22Z"
+    },
+    {
+      "symbol": null,
+      "mint": "J4ixzSEG99FWNoHRYfoaE3y2e7T7e7KX8NKNPy96pump",
+      "post_url": "https://x.com/bankrbot/status/2137356407167152432",
+      "author": "bankrbot",
+      "created_at": "2026-12-28T01:14:12Z"
+    },
+    {
+      "symbol": "PUMBA",
+      "mint": "3D4zGXQFAsnLpY3uKVtfsG1ru3HqRZeFBmsrBTyhpump",
+      "post_url": "https://x.com/0x_Meek1/status/2137355863882907828",
+      "author": "0x_Meek1",
+      "created_at": "2026-12-28T01:12:02Z"
+    },
+    {
+      "symbol": null,
+      "mint": "5kaXfQUep7LDEueG5emg2EwFyD6PaBCh2PRq3vcTpump",
+      "post_url": "https://x.com/SOLANACHAD0009/status/2137355763995591022",
+      "author": "SOLANACHAD0009",
+      "created_at": "2026-12-28T01:11:38Z"
     }
   ]
 }
