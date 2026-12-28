@@ -1,290 +1,221 @@
 {
-  "updated_at": "2026-12-28T03:13:10Z",
+  "updated_at": "2026-12-28T03:20:40Z",
   "window_minutes": 5,
   "tickers": [
     {
+      "symbol": "GCAT",
+      "mint": "2qotHB2NhNV6cSDqDbEUfv9xQ3hTNjTQYWT7vigF9c3Z",
+      "mentions": 2,
+      "mentions_prev": 0,
+      "velocity": 2.0,
+      "engagement": 2,
+      "first_seen_at": "2026-12-28T03:14:59Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/MEMECHAD004/status/2137387923016495528",
+          "author": "MEMECHAD004",
+          "text": "Amazing 2x profit up on my call on $GCAT Ca.... 2qotHB2NhNV6cSDqDbEUfv9xQ3hTNjTQYWT7vigF9c3Z #memecoin #solana #Degen https://t.co/LJMiwwGaSa https://t.co/4PMBBd7muW",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-28T03:19:26Z"
+        },
+        {
+          "url": "https://x.com/Great_Meme02/status/2137386803565064457",
+          "author": "Great_Meme02",
+          "text": "2x up from my call on $GCAT CA&gt;&gt; 2qotHB2NhNV6cSDqDbEUfv9xQ3hTNjTQYWT7vigF9c3Z #solana #memecoin #degen https://t.co/hwzqqu84qX https://t.co/BKZl0uAIn3",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-28T03:14:59Z"
+        }
+      ]
+    },
+    {
+      "symbol": "MAX",
+      "mint": "6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh",
+      "mentions": 2,
+      "mentions_prev": 0,
+      "velocity": 2.0,
+      "engagement": 1,
+      "first_seen_at": "2026-12-28T03:19:33Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Great_Meme02/status/2137387951453581757",
+          "author": "Great_Meme02",
+          "text": "2x up from my call on $MAX CA&gt;&gt; 6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh #degen #memecoin #solana https://t.co/Kcc667r8Gy https://t.co/bi2ttaW7pF",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-28T03:19:33Z"
+        },
+        {
+          "url": "https://x.com/MemCoinsRadar/status/2137388131892560039",
+          "author": "MemCoinsRadar",
+          "text": "$Max 2.56x 🚀 $74.2K → $189.8K in 6h 55m Spotted by MemCoinsRadar right at migration. Free rug check: paste any CA into our bot 🔎 https://t.co/F2Nf7B3JG9 📱 iOS app: https://t.co/NjV5FvovST CA: 6n4ev4E…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-28T03:20:16Z"
+        }
+      ]
+    },
+    {
+      "symbol": "ALP",
+      "mint": "24aMy53nxLhqFMXo9i6muXADSehGDtvvi3Uw2s8wpump",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-28T03:16:01Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/dex_kolwatcher/status/2137387062315864106",
+          "author": "dex_kolwatcher",
+          "text": "Detect PAID DEXScreener: $ALP 👇 PUMPFUN SOLANA CA: 24aMy53nxLhqFMXo9i6muXADSehGDtvvi3Uw2s8wpump Volume 24H: $35,050 Liquid: $0 | MC: $9,647 Check Chart Buy 👉 https://t.co/ixfB7yB2Gv",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-28T03:16:01Z"
+        }
+      ]
+    },
+    {
+      "symbol": "NEWEDEN",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-28T03:20:15Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/moonix000/status/2137388130789458085",
+          "author": "moonix000",
+          "text": "Private tg entry $NEWEDEN ETH CA&gt; 0xB20000000000000000000056ab5A29Bfb82C1859 #bbvipks5 #memecoin #Solana #crypto https://t.co/BjLOQYopdl",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-28T03:20:15Z"
+        }
+      ]
+    },
+    {
+      "symbol": "CLRHONK",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-28T03:15:00Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/CLRHONK/status/2137386808787001791",
+          "author": "CLRHONK",
+          "text": "My $CLRHONK origin story in two launches. The coin launched on Solana. I got launched off a log by my dad. https://t.co/EtmAa06vXS",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-28T03:15:00Z"
+        }
+      ]
+    },
+    {
       "symbol": "ECASH2",
       "mint": "7PqSjVKyQDyR2H8JzLeMWj8uoGe3h7Zs4RBsM4zETCH",
-      "mentions": 13,
-      "mentions_prev": 3,
-      "velocity": 4.33,
-      "engagement": 8,
+      "mentions": 10,
+      "mentions_prev": 13,
+      "velocity": 0.77,
+      "engagement": 6,
       "first_seen_at": "2026-12-28T03:05:08Z",
       "is_new": false,
       "sample_posts": [
         {
-          "url": "https://x.com/MEMECHAD004/status/2137385936287613106",
-          "author": "MEMECHAD004",
-          "text": "Amazing 5x profit up on my call on $ECASH2 Ca.... 7PqSjVKyQDyR2H8JzLeMWj8uoGe3h7Zs4RBsM4zETCH #memecoin #solana #Degen https://t.co/FWZodvBspZ https://t.co/jX89XeeML6",
+          "url": "https://x.com/sol_lord111/status/2137387835825041476",
+          "author": "sol_lord111",
+          "text": "Decent 4x profits from my call on $Ecash2 CA&gt;&gt; 7PqSjVKyQDyR2H8JzLeMWj8uoGe3h7Zs4RBsM4zETCH #Memecoin #Solana #Degen https://t.co/FGdeKgbEcJ https://t.co/ec3NxC5dYF",
           "likes": 1,
           "reposts": 0,
-          "created_at": "2026-12-28T03:11:32Z"
+          "created_at": "2026-12-28T03:19:05Z"
         },
         {
-          "url": "https://x.com/SOLANACHAD0009/status/2137385798148255765",
-          "author": "SOLANACHAD0009",
-          "text": "Massive 5x Profit up on my call on $ECASH2 Ca..... 7PqSjVKyQDyR2H8JzLeMWj8uoGe3h7Zs4RBsM4zETCH #memecoin #solana #Degen https://t.co/W79Ypo7mwD https://t.co/mBXtPUExOw",
-          "likes": 1,
-          "reposts": 0,
-          "created_at": "2026-12-28T03:10:59Z"
-        },
-        {
-          "url": "https://x.com/MEMECHAD004/status/2137385712177848702",
-          "author": "MEMECHAD004",
-          "text": "Amazing 4x profit up on my call on $ECASH2 Ca.... 7PqSjVKyQDyR2H8JzLeMWj8uoGe3h7Zs4RBsM4zETCH #memecoin #solana #Degen https://t.co/2BhXKA3HDj https://t.co/el9Ia7XJrG",
-          "likes": 1,
-          "reposts": 0,
-          "created_at": "2026-12-28T03:10:39Z"
-        }
-      ]
-    },
-    {
-      "symbol": "UGR",
-      "mint": null,
-      "mentions": 2,
-      "mentions_prev": 0,
-      "velocity": 2.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-28T03:07:34Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/fib_dip/status/2137385630141436209",
-          "author": "fib_dip",
-          "text": "memecoin、時価総額だけ見て飛びつくとこうなるやつ 12/26にpumpfunでローンチされた$UGR devが供給量の99.91%を買い占めて、時価総額は一時$1.62Bまで で、今朝dev系ウォレットが約107.5万枚を売却 11,000 SOL（約$67万）抜いて、価格は約80%下落 チャートがデカく見えても、中身がdev一色なら一瞬で終わる 飛びつく前にホルダー分布、見たほうが良い…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-28T03:10:19Z"
-        },
-        {
-          "url": "https://x.com/vivichan_inf/status/2137384936403546114",
-          "author": "vivichan_inf",
-          "text": "BREAKING: $UGR crashed ~80% after dev wallets sold 1.075M tokens for 11,000 $SOL ($670K). Dev held 99.91% across 2,000 wallets; 99.75% still sits there ($285M cap). $1.62B peak on 0.2% float... clean…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-28T03:07:34Z"
-        }
-      ]
-    },
-    {
-      "symbol": "POTTER",
-      "mint": "F9fuJwk8dTJwKB8FoMrhcunFiHp2wrYeqZnTJuCipump",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-28T03:12:56Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/GrayceZoni86131/status/2137386287275368763",
+          "url": "https://x.com/GrayceZoni86131/status/2137387507541020696",
           "author": "GrayceZoni86131",
-          "text": "🔥 $POTTER — $475K MC 👀 From $5K → $475K MC on the early call. 🚀📈 Momentum is building, and I’m keeping a close eye on the next moves. 📩 DM “JOIN” FOR VIP ACCESS 🔗 TG: https://t.co/CPufgKfS3p CA: F9fu…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-28T03:12:56Z"
-        }
-      ]
-    },
-    {
-      "symbol": "PCT",
-      "mint": "5kaXfQUep7LDEueG5emg2EwFyD6PaBCh2PRq3vcTpump",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-28T03:10:30Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/HappyNappyCakes/status/2137385677377474926",
-          "author": "HappyNappyCakes",
-          "text": "Someone turned a crypto-native AI cloud into a coin. $PCT 190K ca: 5kaXfQUep7LDEueG5emg2EwFyD6PaBCh2PRq3vcTpump https://t.co/iiT067lR05 https://t.co/XDteaFpVnn is a crypto-native AI platform. You log…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-28T03:10:30Z"
-        }
-      ]
-    },
-    {
-      "symbol": "NEHO",
-      "mint": "3cRRwsW47pxYF2pbLKjGJhp1u2nBajfJLgTqeCaBpump",
-      "mentions": 5,
-      "mentions_prev": 6,
-      "velocity": 0.83,
-      "engagement": 0,
-      "first_seen_at": "2026-12-28T02:58:18Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/CMiracle28145/status/2137385900539621461",
-          "author": "CMiracle28145",
-          "text": "@TraderPOPC $NEHO Launched On Solana. 1 Billion Supply CA: 3cRRwsW47pxYF2pbLKjGJhp1u2nBajfJLgTqeCaBpump https://t.co/NOSwcrVPEO",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-28T03:11:24Z"
-        },
-        {
-          "url": "https://x.com/CMiracle28145/status/2137385706410361142",
-          "author": "CMiracle28145",
-          "text": "@0x_Pr0mise $NEHO Launched On Solana. 1 Billion Supply CA: 3cRRwsW47pxYF2pbLKjGJhp1u2nBajfJLgTqeCaBpump https://t.co/I2PnkE8kE2",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-28T03:10:37Z"
-        },
-        {
-          "url": "https://x.com/CMiracle28145/status/2137385536125849813",
-          "author": "CMiracle28145",
-          "text": "@satoshiPDA $NEHO Launched On Solana. 1 Billion Supply CA: 3cRRwsW47pxYF2pbLKjGJhp1u2nBajfJLgTqeCaBpump https://t.co/6TmTzx8a2y",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-28T03:09:57Z"
-        }
-      ]
-    },
-    {
-      "symbol": "ECASH",
-      "mint": "4mk4cbVuPduF6ndxGWPq2tYa3NXimy2DkANJqFuHpump",
-      "mentions": 9,
-      "mentions_prev": 14,
-      "velocity": 0.64,
-      "engagement": 3,
-      "first_seen_at": "2026-12-28T02:42:31Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/moonix000/status/2137386248876831136",
-          "author": "moonix000",
-          "text": "28x up on $eCash 2.0 Private TG = nonstop alpha 🔥 Don’t fade the next call. DM: https://t.co/3e59kLdBBk CA&gt; 4mk4cbVuPduF6ndxGWPq2tYa3NXimy2DkANJqFuHpump #bbvipks5 #memecoin #Solana #crypto https:/…",
+          "text": "🔥 $ECASH2 — $129K MC 👀 From $5K → $129K MC on the early call. 🚀📈 Momentum is building, and I’m keeping a close eye on the next moves. 📩 DM “JOIN” FOR VIP ACCESS 🔗 TG: https://t.co/CPufgKfS3p CA: 7PqS…",
           "likes": 1,
           "reposts": 0,
-          "created_at": "2026-12-28T03:12:47Z"
+          "created_at": "2026-12-28T03:17:47Z"
         },
         {
-          "url": "https://x.com/MEMECHAD004/status/2137385349215375377",
-          "author": "MEMECHAD004",
-          "text": "Amazing 9x profit up on my call on $ECASH 2.0 Ca.... 4mk4cbVuPduF6ndxGWPq2tYa3NXimy2DkANJqFuHpump #memecoin #solana #Degen https://t.co/XBEDwyGHhA https://t.co/cDhGGfL3ps",
+          "url": "https://x.com/GrayceZoni86131/status/2137387174374871528",
+          "author": "GrayceZoni86131",
+          "text": "🔥 $ECASH2 — $95K MC 👀 From $5K → $95K MC on the early call. 🚀📈 Momentum is building, and I’m keeping a close eye on the next moves. 📩 DM “JOIN” FOR VIP ACCESS 🔗 TG: https://t.co/CPufgKfS3p CA: 7PqSjV…",
           "likes": 1,
           "reposts": 0,
-          "created_at": "2026-12-28T03:09:12Z"
-        },
-        {
-          "url": "https://x.com/SniperXi7/status/2137384821592883382",
-          "author": "SniperXi7",
-          "text": "28x profit up on $eCash 2.0 Private tg frens are printing💸💸🤑 CA&gt; 4mk4cbVuPduF6ndxGWPq2tYa3NXimy2DkANJqFuHpump #bbvipks5 #memecoin #Solana #crypto https://t.co/LjKgpxqMxj https://t.co/tCirw18K0e",
-          "likes": 1,
-          "reposts": 0,
-          "created_at": "2026-12-28T03:07:06Z"
-        }
-      ]
-    },
-    {
-      "symbol": "TRADE",
-      "mint": "H9zjWuNiHPKsusvYbQgxctNwXE5UfqtH7x9GKYFrpump",
-      "mentions": 1,
-      "mentions_prev": 2,
-      "velocity": 0.5,
-      "engagement": 1,
-      "first_seen_at": "2026-12-28T02:59:37Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/MEMECHAD004/status/2137384881890136113",
-          "author": "MEMECHAD004",
-          "text": "Amazing 5x profit up on my call on $TRADE WAR Ca.... H9zjWuNiHPKsusvYbQgxctNwXE5UfqtH7x9GKYFrpump #memecoin #solana #Degen https://t.co/MFyHLxREDU https://t.co/WNSXGNvBnh",
-          "likes": 1,
-          "reposts": 0,
-          "created_at": "2026-12-28T03:07:21Z"
+          "created_at": "2026-12-28T03:16:27Z"
         }
       ]
     }
   ],
   "topics": [
     {
-      "phrase": "Degen",
-      "mentions": 11,
-      "sample_post_url": "https://x.com/MEMECHAD004/status/2137385936287613106"
-    },
-    {
-      "phrase": "fomo",
-      "mentions": 6,
-      "sample_post_url": "https://x.com/_hillscaller/status/2137386215066226952"
-    },
-    {
-      "phrase": "bbvipks5",
+      "phrase": "degen",
       "mentions": 5,
-      "sample_post_url": "https://x.com/moonix000/status/2137386248876831136"
-    },
-    {
-      "phrase": "memecoin1000x",
-      "mentions": 5,
-      "sample_post_url": "https://x.com/_hillscaller/status/2137386215066226952"
+      "sample_post_url": "https://x.com/Great_Meme02/status/2137387951453581757"
     },
     {
       "phrase": "pumpfun",
-      "mentions": 4,
-      "sample_post_url": "https://x.com/plsea/status/2137384864953323804"
+      "mentions": 3,
+      "sample_post_url": "https://x.com/nolansomETHing/status/2137387159124689177"
+    },
+    {
+      "phrase": "fomo",
+      "mentions": 3,
+      "sample_post_url": "https://x.com/Apex_Gms021/status/2137387234382979193"
+    },
+    {
+      "phrase": "memecoin1000x",
+      "mentions": 2,
+      "sample_post_url": "https://x.com/_kraven_sol/status/2137388077311983695"
     },
     {
       "phrase": "SolanaMemecoins",
-      "mentions": 3,
-      "sample_post_url": "https://x.com/Apex_Gms021/status/2137385789634081154"
+      "mentions": 2,
+      "sample_post_url": "https://x.com/Apex_Gms021/status/2137387234382979193"
     },
     {
-      "phrase": "stocks",
+      "phrase": "bbvipks5",
       "mentions": 1,
-      "sample_post_url": "https://x.com/vivichan_inf/status/2137384936403546114"
+      "sample_post_url": "https://x.com/moonix000/status/2137388130789458085"
+    },
+    {
+      "phrase": "Dewtee",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/_kraven_sol/status/2137388077311983695"
+    },
+    {
+      "phrase": "helevier",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/_kraven_sol/status/2137388077311983695"
+    },
+    {
+      "phrase": "CryptoEurope",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/_kraven_sol/status/2137388077311983695"
     }
   ],
   "new_launches": [
     {
-      "symbol": "POTTER",
-      "mint": "F9fuJwk8dTJwKB8FoMrhcunFiHp2wrYeqZnTJuCipump",
-      "post_url": "https://x.com/GrayceZoni86131/status/2137386287275368763",
-      "author": "GrayceZoni86131",
-      "created_at": "2026-12-28T03:12:56Z"
-    },
-    {
-      "symbol": "PCT",
-      "mint": "5kaXfQUep7LDEueG5emg2EwFyD6PaBCh2PRq3vcTpump",
-      "post_url": "https://x.com/HappyNappyCakes/status/2137385677377474926",
-      "author": "HappyNappyCakes",
-      "created_at": "2026-12-28T03:10:30Z"
-    },
-    {
-      "symbol": "NEHO",
-      "mint": "3cRRwsW47pxYF2pbLKjGJhp1u2nBajfJLgTqeCaBpump",
-      "post_url": "https://x.com/CMiracle28145/status/2137384952350093470",
-      "author": "CMiracle28145",
-      "created_at": "2026-12-28T03:07:37Z"
-    },
-    {
-      "symbol": "TRADE",
-      "mint": "H9zjWuNiHPKsusvYbQgxctNwXE5UfqtH7x9GKYFrpump",
-      "post_url": "https://x.com/MEMECHAD004/status/2137384881890136113",
-      "author": "MEMECHAD004",
-      "created_at": "2026-12-28T03:07:21Z"
-    },
-    {
-      "symbol": null,
-      "mint": "cTxqg4vt21u1Q2f9DSEig6S1fxmxLSsUV2v2wWspump",
-      "post_url": "https://x.com/plsea/status/2137384864953323804",
-      "author": "plsea",
-      "created_at": "2026-12-28T03:07:17Z"
-    },
-    {
-      "symbol": "ECASH",
-      "mint": "4mk4cbVuPduF6ndxGWPq2tYa3NXimy2DkANJqFuHpump",
-      "post_url": "https://x.com/SniperXi7/status/2137384821592883382",
-      "author": "SniperXi7",
-      "created_at": "2026-12-28T03:07:06Z"
+      "symbol": "ALP",
+      "mint": "24aMy53nxLhqFMXo9i6muXADSehGDtvvi3Uw2s8wpump",
+      "post_url": "https://x.com/dex_kolwatcher/status/2137387062315864106",
+      "author": "dex_kolwatcher",
+      "created_at": "2026-12-28T03:16:01Z"
     },
     {
       "symbol": "ECASH2",
       "mint": "5HRXsqXJEY84gQVLobVxzdw2bZmXnjtoeJw92p3opump",
-      "post_url": "https://x.com/_Shonsol/status/2137384740436983882",
-      "author": "_Shonsol",
-      "created_at": "2026-12-28T03:06:47Z"
+      "post_url": "https://x.com/Apex_Gms021/status/2137386564736963012",
+      "author": "Apex_Gms021",
+      "created_at": "2026-12-28T03:14:02Z"
     }
   ]
 }
