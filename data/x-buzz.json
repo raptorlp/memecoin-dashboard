@@ -1,24 +1,64 @@
 {
-  "updated_at": "2026-12-28T04:12:49Z",
+  "updated_at": "2026-12-28T04:16:17Z",
   "window_minutes": 5,
   "tickers": [
     {
-      "symbol": "PEAKK",
-      "mint": "H2TQfWvYXjUKzbbs56KBnfsdX1QKk849WcvgMGgEpump",
+      "symbol": "SIPO",
+      "mint": "A7XaZpshmrn4T9bvXvTfT6X7Htuc7kYhEHAqhEgZpump",
       "mentions": 1,
       "mentions_prev": 0,
       "velocity": 1.0,
       "engagement": 0,
-      "first_seen_at": "2026-12-28T04:07:11Z",
+      "first_seen_at": "2026-12-28T04:14:16Z",
       "is_new": true,
       "sample_posts": [
         {
-          "url": "https://x.com/SenatorLTD/status/2137399940879921350",
-          "author": "SenatorLTD",
-          "text": "⏰Early TOP calls https://t.co/WQRKlp1Rge 🚀This coin has already reached 2X. 🚨 NEW MEMECOIN FOUND 🪙 Peak ($PEAKK) 📄 Contract Address: H2TQfWvYXjUKzbbs56KBnfsdX1QKk849WcvgMGgEpump 📊 MC: $105.36 ⏱️ Age:…",
+          "url": "https://x.com/SteveWill1PO/status/2137401722553471100",
+          "author": "SteveWill1PO",
+          "text": "SteveWillDoIt wants to go public. Wall Street takes months. Solana takes seconds. Introducing $SIPO. Inspired by Steve's original tweet. CA: A7XaZpshmrn4T9bvXvTfT6X7Htuc7kYhEHAqhEgZpump Unofficial fa…",
           "likes": 0,
           "reposts": 0,
-          "created_at": "2026-12-28T04:07:11Z"
+          "created_at": "2026-12-28T04:14:16Z"
+        }
+      ]
+    },
+    {
+      "symbol": "ZPERFECT",
+      "mint": "HhBzdBmjhBsJ8cCJEutidtLuhvEZpACdBK4gHPu4pump",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-28T04:12:56Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/ZhengX36560/status/2137401387420139961",
+          "author": "ZhengX36560",
+          "text": "Extreme fear. BTC bleeding. SOL bleeding. 🩸 Everyone's waiting for \"the bottom\" 👀 Meanwhile $ZPERFECT sits at ~$1.73K market cap. Not pumped. Not dumped. Just... early. 🅉 Fear is when positions are b…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-28T04:12:56Z"
+        }
+      ]
+    },
+    {
+      "symbol": "NEET",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-28T04:13:10Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/BiconomyCom/status/2137401446111002694",
+          "author": "BiconomyCom",
+          "text": "🚀 New Listing 🔥 $NEET NotInEmploymentEducationTraining (NEET) is a Solana-based SPL token launched via https://t.co/p0UZQdpefq. The project derives its name from the labor economics acronym “NEET,” w…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-28T04:13:10Z"
         }
       ]
     }
@@ -30,25 +70,52 @@
       "sample_post_url": "https://x.com/claimsydotfun/status/2137401270419742922"
     },
     {
-      "phrase": "contract address",
+      "phrase": "BiconomyCom",
       "mentions": 1,
-      "sample_post_url": "https://x.com/SenatorLTD/status/2137399940879921350"
+      "sample_post_url": "https://x.com/BiconomyCom/status/2137401446111002694"
+    },
+    {
+      "phrase": "NEET",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/BiconomyCom/status/2137401446111002694"
+    },
+    {
+      "phrase": "SPL",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/BiconomyCom/status/2137401446111002694"
+    },
+    {
+      "phrase": "NewListing",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/BiconomyCom/status/2137401446111002694"
+    },
+    {
+      "phrase": "bonding curve",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/eanellx/status/2137401492697133308"
     }
   ],
   "new_launches": [
+    {
+      "symbol": "SIPO",
+      "mint": "A7XaZpshmrn4T9bvXvTfT6X7Htuc7kYhEHAqhEgZpump",
+      "post_url": "https://x.com/SteveWill1PO/status/2137401722553471100",
+      "author": "SteveWill1PO",
+      "created_at": "2026-12-28T04:14:16Z"
+    },
+    {
+      "symbol": "ZPERFECT",
+      "mint": "HhBzdBmjhBsJ8cCJEutidtLuhvEZpACdBK4gHPu4pump",
+      "post_url": "https://x.com/ZhengX36560/status/2137401387420139961",
+      "author": "ZhengX36560",
+      "created_at": "2026-12-28T04:12:56Z"
+    },
     {
       "symbol": null,
       "mint": "2sLUNBtrs53RPogZ3pGGmLRKPzb3sKQBr3y5qR7cpump",
       "post_url": "https://x.com/notf3x/status/2137400715421323624",
       "author": "notf3x",
       "created_at": "2026-12-28T04:10:16Z"
-    },
-    {
-      "symbol": "PEAKK",
-      "mint": "H2TQfWvYXjUKzbbs56KBnfsdX1QKk849WcvgMGgEpump",
-      "post_url": "https://x.com/SenatorLTD/status/2137399940879921350",
-      "author": "SenatorLTD",
-      "created_at": "2026-12-28T04:07:11Z"
     }
   ]
 }
