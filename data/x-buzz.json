@@ -1,13 +1,49 @@
 {
-  "updated_at": "2026-12-28T03:52:13Z",
+  "updated_at": "2026-12-28T03:56:09Z",
   "window_minutes": 5,
   "tickers": [
+    {
+      "symbol": "ECASH",
+      "mint": "4mk4cbVuPduF6ndxGWPq2tYa3NXimy2DkANJqFuHpump",
+      "mentions": 4,
+      "mentions_prev": 0,
+      "velocity": 4.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-28T03:52:56Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/aivilgoodd/status/2137396998474998130",
+          "author": "aivilgoodd",
+          "text": "22x profit on $eCash 2.0 4mk4cbVuPduF6ndxGWPq2tYa3NXimy2DkANJqFuHpump #solana #memecoin #memecoin1000x #fomo https://t.co/JDn6esAEuZ https://t.co/lhF5t8WbW9",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-28T03:55:30Z"
+        },
+        {
+          "url": "https://x.com/aivilgoodd/status/2137396730094092379",
+          "author": "aivilgoodd",
+          "text": "18x profit on $eCash 2.0 4mk4cbVuPduF6ndxGWPq2tYa3NXimy2DkANJqFuHpump #solana #memecoin #memecoin1000x #fomo https://t.co/0qy44HLqqy https://t.co/lhF5t8WbW9",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-28T03:54:26Z"
+        },
+        {
+          "url": "https://x.com/aivilgoodd/status/2137396542558347383",
+          "author": "aivilgoodd",
+          "text": "Amazing 12x profit on $eCash 2.0 4mk4cbVuPduF6ndxGWPq2tYa3NXimy2DkANJqFuHpump #solana #memecoin #memecoin1000x #fomo https://t.co/xiHk9njlkl https://t.co/lhF5t8WbW9",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-28T03:53:41Z"
+        }
+      ]
+    },
     {
       "symbol": "ECASH2",
       "mint": "5HRXsqXJEY84gQVLobVxzdw2bZmXnjtoeJw92p3opump",
       "mentions": 4,
-      "mentions_prev": 3,
-      "velocity": 1.33,
+      "mentions_prev": 4,
+      "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-28T03:05:08Z",
       "is_new": false,
@@ -39,54 +75,14 @@
       ]
     },
     {
-      "symbol": "GEM",
-      "mint": "ECiLXroC25Ha126zsB3Xp4zfq4vPkhfrWWMx7Hpppump",
-      "mentions": 1,
-      "mentions_prev": 1,
-      "velocity": 1.0,
-      "engagement": 2,
-      "first_seen_at": "2026-12-28T03:45:20Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/GemRoadSol/status/2137394441753428358",
-          "author": "GemRoadSol",
-          "text": "Surprise. The road is OPEN 💎 $GEM is LIVE on https://t.co/KO32YUabTM CA: ECiLXroC25Ha126zsB3Xp4zfq4vPkhfrWWMx7Hpppump https://t.co/RyoeyCB9wi This is the only official CA. Anything else is fake. #Gem…",
-          "likes": 2,
-          "reposts": 0,
-          "created_at": "2026-12-28T03:45:20Z"
-        }
-      ]
-    },
-    {
-      "symbol": "RUSHMINE",
-      "mint": "CPgNjbH6tEYMUVBBKYWm8KJgfJct8A4baGWVLWZvpump",
-      "mentions": 1,
-      "mentions_prev": 1,
-      "velocity": 1.0,
-      "engagement": 2,
-      "first_seen_at": "2026-12-28T03:45:07Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/EalySingal_Sol/status/2137394700784943481",
-          "author": "EalySingal_Sol",
-          "text": "🚀 $RUSHMINE — PUSHES TO $495K MC! From $24K to $495K — now over 20.6X the starting market cap! 🔥 The journey is getting louder, and more people are taking notice. Who's still watching RUSHMINE? Don't…",
-          "likes": 1,
-          "reposts": 1,
-          "created_at": "2026-12-28T03:46:22Z"
-        }
-      ]
-    },
-    {
       "symbol": "NATGEO",
       "mint": "1f65kCuaV4TcCWJ7iecVvKtgWZtxymFD51SUJKEpump",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 1,
       "first_seen_at": "2026-12-28T03:50:23Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/MEMECHAD004/status/2137395710806933724",
@@ -99,99 +95,11 @@
       ]
     },
     {
-      "symbol": "VOUCH",
-      "mint": "3kVus756VCrmwBV3grikConRnuuD8zUicbCgiV7dZVCH",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-28T03:48:30Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/dex_kolwatcher/status/2137395239228989814",
-          "author": "dex_kolwatcher",
-          "text": "Detect Boost 30⚡ DEXScreener: $VOUCH 👇 PUMPFUN SOLANA CA: 3kVus756VCrmwBV3grikConRnuuD8zUicbCgiV7dZVCH Volume 24H: $28,524 Liquid: $0 | MC: $7,513 Check Chart Buy 👉 https://t.co/ixJoEG0ayU",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-28T03:48:30Z"
-        }
-      ]
-    },
-    {
-      "symbol": "WAIFU",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 1,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-28T03:45:33Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/otakucoin_jp/status/2137394497206329521",
-          "author": "otakucoin_jp",
-          "text": "Moon prism power, Still holding pink figure, zero sunlight, send $WAIFU. #Anime #Otaku #Waifu #2D #SailorMoon #Crypto #Memecoin #Pepe #Solana #PumpFun #CT https://t.co/KAIcg5xoHO",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-28T03:45:33Z"
-        }
-      ]
-    },
-    {
-      "symbol": "BKS",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 1,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-28T03:45:23Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/lilv5275/status/2137394454831178035",
-          "author": "lilv5275",
-          "text": "Shipped Bosko Pump — my own memecoin launchpad on GIWA Sepolia, built with the Ammora SDK. 1.5% trading fee, bonding-curve launches, zero capital testnet. First tokens are live: BAKSO ($BKS). Try it:…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-28T03:45:23Z"
-        }
-      ]
-    },
-    {
-      "symbol": "BONNIE",
-      "mint": "CBXQ4kVPitBUFARjv2MnaN3G8XwDsP3Jhpo3tbrfpump",
-      "mentions": 2,
-      "mentions_prev": 4,
-      "velocity": 0.5,
-      "engagement": 0,
-      "first_seen_at": "2026-12-28T03:40:58Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/TwingoR2/status/2137394905345581089",
-          "author": "TwingoR2",
-          "text": "🐰 $BONNIE | $23K → $1.3M MC | 56.5X $BONNIE climbs to $1.3M MC from $23K, pushing beyond 56X growth. Momentum remains on the radar. DYOR. Discover more early-stage plays in my VIP Telegram — link in…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-28T03:47:10Z"
-        },
-        {
-          "url": "https://x.com/TwingoR2/status/2137394407427194960",
-          "author": "TwingoR2",
-          "text": "🐰 $BONNIE | $23K → $1.1M MC | 47.8X $BONNIE pushes beyond $1M, climbing from $23K to $1.1M MC. A standout low-cap run. DYOR. More emerging plays in my VIP Telegram — tap the link in bio. CA: CBXQ4kVP…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-28T03:45:12Z"
-        }
-      ]
-    },
-    {
       "symbol": "SNAPE",
       "mint": "4xiJeoxuZxuHURTLWfWtvbNdbhz1kEAPjPh7s7Zcpump",
       "mentions": 1,
-      "mentions_prev": 2,
-      "velocity": 0.5,
+      "mentions_prev": 1,
+      "velocity": 1.0,
       "engagement": 1,
       "first_seen_at": "2026-12-28T03:39:32Z",
       "is_new": false,
@@ -205,91 +113,92 @@
           "created_at": "2026-12-28T03:49:39Z"
         }
       ]
+    },
+    {
+      "symbol": "SHEEP",
+      "mint": "5o3MqhH8hFsmw3ZisgQs5tsmaY53m3o7v9rf7JjFpump",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-28T03:52:44Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/WJJ2022/status/2137396304859037703",
+          "author": "WJJ2022",
+          "text": "羊年来了，你领取羊币了吗？成为羊年第一个破10亿美金的meme！$SHEEP @Pumpfun @McLarenF1 @Toptap_jirakit @sesamestreet CA: 5o3MqhH8hFsmw3ZisgQs5tsmaY53m3o7v9rf7JjFpump https://t.co/EQg6VQgSMQ",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-28T03:52:44Z"
+        }
+      ]
+    },
+    {
+      "symbol": "TROLLCLAWD",
+      "mint": "3Ky4tHxpiaFrSwE3uM9Am4zTBCHf8rRU1LSrrp32pump",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-28T03:52:18Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/popmemecoin/status/2137396196112990610",
+          "author": "popmemecoin",
+          "text": "🚨 Trending DEX Twitter Alpha Alert! $TROLLCLAWD (@thetrollclawd) is surging on Solana with strong social momentum! CA: 3Ky4tHxpiaFrSwE3uM9Am4zTBCHf8rRU1LSrrp32pump 📈 24h Change: +236.0% | Market Cap:…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-28T03:52:18Z"
+        }
+      ]
     }
   ],
   "topics": [
     {
       "phrase": "memecoin1000x",
-      "mentions": 4,
-      "sample_post_url": "https://x.com/aivilgoodd/status/2137396017855176795"
+      "mentions": 8,
+      "sample_post_url": "https://x.com/aivilgoodd/status/2137396998474998130"
     },
     {
       "phrase": "fomo",
+      "mentions": 8,
+      "sample_post_url": "https://x.com/aivilgoodd/status/2137396998474998130"
+    },
+    {
+      "phrase": "Degen",
       "mentions": 4,
-      "sample_post_url": "https://x.com/aivilgoodd/status/2137396017855176795"
+      "sample_post_url": "https://x.com/MEMECHAD004/status/2137396416935067855"
     },
     {
       "phrase": "pumpfun",
       "mentions": 3,
-      "sample_post_url": "https://x.com/dex_kolwatcher/status/2137395239228989814"
-    },
-    {
-      "phrase": "Degen",
-      "mentions": 3,
-      "sample_post_url": "https://x.com/MEMECHAD004/status/2137395973567676681"
-    },
-    {
-      "phrase": "GemRoad",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/GemRoadSol/status/2137394441753428358"
-    },
-    {
-      "phrase": "GEM",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/GemRoadSol/status/2137394441753428358"
-    },
-    {
-      "phrase": "RUSHMINE",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/EalySingal_Sol/status/2137394700784943481"
-    },
-    {
-      "phrase": "EarlyCalls",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/EalySingal_Sol/status/2137394700784943481"
-    },
-    {
-      "phrase": "CryptoViral",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/EalySingal_Sol/status/2137394700784943481"
-    },
-    {
-      "phrase": "Anime",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/otakucoin_jp/status/2137394497206329521"
-    },
-    {
-      "phrase": "Otaku",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/otakucoin_jp/status/2137394497206329521"
-    },
-    {
-      "phrase": "Waifu",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/otakucoin_jp/status/2137394497206329521"
-    },
-    {
-      "phrase": "SailorMoon",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/otakucoin_jp/status/2137394497206329521"
-    },
-    {
-      "phrase": "Pepe",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/otakucoin_jp/status/2137394497206329521"
-    },
-    {
-      "phrase": "CT",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/otakucoin_jp/status/2137394497206329521"
-    },
-    {
-      "phrase": "Alpha",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/TwingoR2/status/2137394407427194960"
+      "sample_post_url": "https://x.com/nolansomETHing/status/2137396808985055681"
     }
   ],
   "new_launches": [
+    {
+      "symbol": "ECASH",
+      "mint": "4mk4cbVuPduF6ndxGWPq2tYa3NXimy2DkANJqFuHpump",
+      "post_url": "https://x.com/aivilgoodd/status/2137396354657689880",
+      "author": "aivilgoodd",
+      "created_at": "2026-12-28T03:52:56Z"
+    },
+    {
+      "symbol": "SHEEP",
+      "mint": "5o3MqhH8hFsmw3ZisgQs5tsmaY53m3o7v9rf7JjFpump",
+      "post_url": "https://x.com/WJJ2022/status/2137396304859037703",
+      "author": "WJJ2022",
+      "created_at": "2026-12-28T03:52:44Z"
+    },
+    {
+      "symbol": "TROLLCLAWD",
+      "mint": "3Ky4tHxpiaFrSwE3uM9Am4zTBCHf8rRU1LSrrp32pump",
+      "post_url": "https://x.com/popmemecoin/status/2137396196112990610",
+      "author": "popmemecoin",
+      "created_at": "2026-12-28T03:52:18Z"
+    },
     {
       "symbol": null,
       "mint": "Ce2gx9KGXJ6C9Mp5b5x1sn9Mg87JwEbrQby4Zqo3pump",
@@ -324,27 +233,6 @@
       "post_url": "https://x.com/Great_Meme02/status/2137395528115646698",
       "author": "Great_Meme02",
       "created_at": "2026-12-28T03:49:39Z"
-    },
-    {
-      "symbol": "RUSHMINE",
-      "mint": "CPgNjbH6tEYMUVBBKYWm8KJgfJct8A4baGWVLWZvpump",
-      "post_url": "https://x.com/EalySingal_Sol/status/2137394700784943481",
-      "author": "EalySingal_Sol",
-      "created_at": "2026-12-28T03:46:22Z"
-    },
-    {
-      "symbol": "GEM",
-      "mint": "ECiLXroC25Ha126zsB3Xp4zfq4vPkhfrWWMx7Hpppump",
-      "post_url": "https://x.com/GemRoadSol/status/2137394441753428358",
-      "author": "GemRoadSol",
-      "created_at": "2026-12-28T03:45:20Z"
-    },
-    {
-      "symbol": "BONNIE",
-      "mint": "CBXQ4kVPitBUFARjv2MnaN3G8XwDsP3Jhpo3tbrfpump",
-      "post_url": "https://x.com/TwingoR2/status/2137394407427194960",
-      "author": "TwingoR2",
-      "created_at": "2026-12-28T03:45:12Z"
     }
   ]
 }
