@@ -1,183 +1,496 @@
 {
-  "updated_at": "2026-12-28T02:27:01Z",
+  "updated_at": "2026-12-28T02:33:49Z",
   "window_minutes": 5,
   "tickers": [
+    {
+      "symbol": "VECT",
+      "mint": "6KTHUSA6rY5DicJKwrsieZNaSSQTzWUS1RnBQGuppump",
+      "mentions": 2,
+      "mentions_prev": 0,
+      "velocity": 2.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-28T02:29:30Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/solme_bot/status/2137375540419965324",
+          "author": "solme_bot",
+          "text": "🚀 $VECT did 2.4x after our call! 💰 Market cap: 19.1K → 45.7K 📋 CA: 6KTHUSA6rY5DicJKwrsieZNaSSQTzWUS1RnBQGuppump #Solana #Memecoin #pumpfun #VECT https://t.co/LmpZvnqcsz",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-28T02:30:14Z"
+        },
+        {
+          "url": "https://x.com/SOLANACHAD0009/status/2137375358236180643",
+          "author": "SOLANACHAD0009",
+          "text": "SWEET 2x Profit up on my call on $VECT Ca.... 6KTHUSA6rY5DicJKwrsieZNaSSQTzWUS1RnBQGuppump #memecoin #solana #Degen https://t.co/HMfcjK22E9 https://t.co/Gur7MywgOd",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-28T02:29:30Z"
+        }
+      ]
+    },
     {
       "symbol": "POTTER",
       "mint": "F9fuJwk8dTJwKB8FoMrhcunFiHp2wrYeqZnTJuCipump",
       "mentions": 6,
-      "mentions_prev": 2,
-      "velocity": 3.0,
-      "engagement": 0,
+      "mentions_prev": 6,
+      "velocity": 1.0,
+      "engagement": 1,
       "first_seen_at": "2026-12-28T02:19:21Z",
       "is_new": false,
       "sample_posts": [
         {
-          "url": "https://x.com/_hillscaller/status/2137374601718149450",
-          "author": "_hillscaller",
-          "text": "48x profit on $POTTER F9fuJwk8dTJwKB8FoMrhcunFiHp2wrYeqZnTJuCipump #solana #memecoin #memecoin1000x #fomo https://t.co/R4ZjJh0x8X https://t.co/gAoIcgEIkr",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-28T02:26:30Z"
-        },
-        {
-          "url": "https://x.com/_Shonsol/status/2137374570344767970",
-          "author": "_Shonsol",
-          "text": "Interesting 71x up on my call $POTTER TG eating massively Dm for entry F9fuJwk8dTJwKB8FoMrhcunFiHp2wrYeqZnTJuCipump #solana #memecoin #memecoin1000x https://t.co/03oW6oCZth https://t.co/0M6ekKttAt",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-28T02:26:22Z"
-        },
-        {
-          "url": "https://x.com/_hillscaller/status/2137373948853543218",
-          "author": "_hillscaller",
-          "text": "Amazing 47x profit on $POTTER F9fuJwk8dTJwKB8FoMrhcunFiHp2wrYeqZnTJuCipump #solana #memecoin #memecoin1000x #fomo https://t.co/OEOGUmHX5u https://t.co/gAoIcgEauT",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-28T02:23:54Z"
-        }
-      ]
-    },
-    {
-      "symbol": "PUMP",
-      "mint": null,
-      "mentions": 2,
-      "mentions_prev": 1,
-      "velocity": 2.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-28T02:15:00Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/Coiniseasy/status/2137374254182384122",
-          "author": "Coiniseasy",
-          "text": "CoinEasy · Token research spotlight $PUMP · Pump․fun · Solana Fetched: 12/28 11:20 KST Last 24h net transfers · Nansen cohorts • Smart traders: −$1 · 1 wallet • Whales: −$295,273 · 3 wallets • Exchan…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-28T02:25:07Z"
-        },
-        {
-          "url": "https://x.com/Coiniseasy/status/2137374242371219801",
-          "author": "Coiniseasy",
-          "text": "Token 24h volume $224,768 Current liquidity $1,606,516 Issuance, redemption, custody and rebasing are not investor trades. No underlying-share ownership or voting rights. Watchlist: 1 assets $PUMP ·…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-28T02:25:04Z"
-        }
-      ]
-    },
-    {
-      "symbol": "TRADE",
-      "mint": "H9zjWuNiHPKsusvYbQgxctNwXE5UfqtH7x9GKYFrpump",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 1,
-      "first_seen_at": "2026-12-28T02:26:34Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/MEMECHAD004/status/2137374619111662069",
+          "url": "https://x.com/MEMECHAD004/status/2137376368581124341",
           "author": "MEMECHAD004",
-          "text": "Amazing 2x profit up on my call on $TRADE WAR Ca.... H9zjWuNiHPKsusvYbQgxctNwXE5UfqtH7x9GKYFrpump #memecoin #solana #Degen https://t.co/KZGhFG6D71 https://t.co/TIuDH0jkLZ",
+          "text": "Amazing 5x profit up on my call on $POTTER Ca.... F9fuJwk8dTJwKB8FoMrhcunFiHp2wrYeqZnTJuCipump #memecoin #solana #Degen https://t.co/bHJcy2iCCv https://t.co/cTOJ3qU8Is",
           "likes": 1,
           "reposts": 0,
-          "created_at": "2026-12-28T02:26:34Z"
+          "created_at": "2026-12-28T02:33:31Z"
+        },
+        {
+          "url": "https://x.com/Apex_Gms021/status/2137376372850876689",
+          "author": "Apex_Gms021",
+          "text": "48x from my call $POTTER CA: F9fuJwk8dTJwKB8FoMrhcunFiHp2wrYeqZnTJuCipump #Solana #SolanaMemecoins #Memecoin #fomo https://t.co/P9cVsgen27 https://t.co/01gwPRVMfh",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-28T02:33:32Z"
+        },
+        {
+          "url": "https://x.com/Apex_Gms021/status/2137376273596837972",
+          "author": "Apex_Gms021",
+          "text": "47x from my call $POTTER CA: F9fuJwk8dTJwKB8FoMrhcunFiHp2wrYeqZnTJuCipump #Solana #SolanaMemecoins #Memecoin #fomo https://t.co/mSgmqONff7 https://t.co/01gwPRVMfh",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-28T02:33:08Z"
         }
       ]
     },
     {
-      "symbol": "CLAVICULAR",
+      "symbol": "PCT",
+      "mint": "5kaXfQUep7LDEueG5emg2EwFyD6PaBCh2PRq3vcTpump",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 1,
+      "first_seen_at": "2026-12-28T02:28:12Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/theveinghost/status/2137375030765850805",
+          "author": "theveinghost",
+          "text": "So, I actually clicked around https://t.co/0ygnw2abxw to see what solana:5kaXfQUep7LDEueG5emg2EwFyD6PaBCh2PRq3vcTpump is even tied to, and it's way more built out than the usual ai coin. it's a crypt…",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-28T02:28:12Z"
+        }
+      ]
+    },
+    {
+      "symbol": "HIVE",
+      "mint": "3WmEX551p13QFUuWzbFEQKbWbNpBQTfMwDS1Tgcnpump",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-28T02:32:00Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/hive_pf/status/2137375986404729103",
+          "author": "hive_pf",
+          "text": "$HIVE is live on PumpFun! CA: 3WmEX551p13QFUuWzbFEQKbWbNpBQTfMwDS1Tgcnpump https://t.co/yP4lOLBShl",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-28T02:32:00Z"
+        }
+      ]
+    },
+    {
+      "symbol": "COUPID",
       "mint": null,
       "mentions": 1,
       "mentions_prev": 0,
       "velocity": 1.0,
       "engagement": 0,
-      "first_seen_at": "2026-12-28T02:21:42Z",
+      "first_seen_at": "2026-12-28T02:30:50Z",
       "is_new": true,
       "sample_posts": [
         {
-          "url": "https://x.com/WolfytoCryp/status/2137373394781794754",
-          "author": "WolfytoCryp",
-          "text": "🔎 $CLAVICULAR en tendencia en Solana 24h: +1.1K% | Liq: 60.5K USD | Vol 24h: 894.4K USD | Edad: 1h Riesgo: 3/10 | ⚠️ par de menos de 24h | ⚠️ volumen 15x la liquidez ¿Auditoría completa? DM con el ti…",
+          "url": "https://x.com/JonathonPork21/status/2137375693637816803",
+          "author": "JonathonPork21",
+          "text": "Most devs get rich off YOU. Coupid flips it 💘 Creator fees go to HOLDERS. Lambo wings. Heart arrow. One question: WEN LAMBO? 🏎️ $COUPID on Solana Love at first rev. Stay tuned. #Solana #memecoin",
           "likes": 0,
           "reposts": 0,
-          "created_at": "2026-12-28T02:21:42Z"
+          "created_at": "2026-12-28T02:30:50Z"
         }
       ]
     },
     {
-      "symbol": "BLOOD",
-      "mint": "SNKYX2Lf3g146FMDXri48Cqi9cWi3SStbno74Ndpump",
-      "mentions": 2,
-      "mentions_prev": 3,
-      "velocity": 0.67,
-      "engagement": 1,
-      "first_seen_at": "2026-12-28T02:19:22Z",
-      "is_new": false,
+      "symbol": "WIF",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-28T02:30:46Z",
+      "is_new": true,
       "sample_posts": [
         {
-          "url": "https://x.com/Great_Meme02/status/2137373164120256827",
-          "author": "Great_Meme02",
-          "text": "2x up from my call on $BLOOD CA&gt;&gt; SNKYX2Lf3g146FMDXri48Cqi9cWi3SStbno74Ndpump #solana #memecoin #degen https://t.co/1w1efTwi23 https://t.co/Bx2OBiOP3i",
-          "likes": 1,
-          "reposts": 0,
-          "created_at": "2026-12-28T02:20:47Z"
-        },
-        {
-          "url": "https://x.com/SOLANACHAD0009/status/2137373103994847682",
-          "author": "SOLANACHAD0009",
-          "text": "SWEET 2x Profit up on my call on $BLOOD Ca.... SNKYX2Lf3g146FMDXri48Cqi9cWi3SStbno74Ndpump #memecoin #solana #Degen https://t.co/ScFaPOXH5f https://t.co/WBjnRugJVr",
+          "url": "https://x.com/0xZachReal/status/2137375674671546437",
+          "author": "0xZachReal",
+          "text": "Meet @blknoiz06 (real name: Zion Thomas) He’s the biggest serial scammer in the crypto industry. His scam list is literally never ending, and he’s been using his followers as exit liquidity for years…",
           "likes": 0,
           "reposts": 0,
-          "created_at": "2026-12-28T02:20:33Z"
+          "created_at": "2026-12-28T02:30:46Z"
+        }
+      ]
+    },
+    {
+      "symbol": "MOTHER",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-28T02:30:46Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/0xZachReal/status/2137375674671546437",
+          "author": "0xZachReal",
+          "text": "Meet @blknoiz06 (real name: Zion Thomas) He’s the biggest serial scammer in the crypto industry. His scam list is literally never ending, and he’s been using his followers as exit liquidity for years…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-28T02:30:46Z"
+        }
+      ]
+    },
+    {
+      "symbol": "BODEN",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-28T02:30:46Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/0xZachReal/status/2137375674671546437",
+          "author": "0xZachReal",
+          "text": "Meet @blknoiz06 (real name: Zion Thomas) He’s the biggest serial scammer in the crypto industry. His scam list is literally never ending, and he’s been using his followers as exit liquidity for years…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-28T02:30:46Z"
+        }
+      ]
+    },
+    {
+      "symbol": "HOBBES",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-28T02:30:46Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/0xZachReal/status/2137375674671546437",
+          "author": "0xZachReal",
+          "text": "Meet @blknoiz06 (real name: Zion Thomas) He’s the biggest serial scammer in the crypto industry. His scam list is literally never ending, and he’s been using his followers as exit liquidity for years…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-28T02:30:46Z"
+        }
+      ]
+    },
+    {
+      "symbol": "ZEUS",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-28T02:30:46Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/0xZachReal/status/2137375674671546437",
+          "author": "0xZachReal",
+          "text": "Meet @blknoiz06 (real name: Zion Thomas) He’s the biggest serial scammer in the crypto industry. His scam list is literally never ending, and he’s been using his followers as exit liquidity for years…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-28T02:30:46Z"
+        }
+      ]
+    },
+    {
+      "symbol": "WYNN",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-28T02:30:46Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/0xZachReal/status/2137375674671546437",
+          "author": "0xZachReal",
+          "text": "Meet @blknoiz06 (real name: Zion Thomas) He’s the biggest serial scammer in the crypto industry. His scam list is literally never ending, and he’s been using his followers as exit liquidity for years…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-28T02:30:46Z"
+        }
+      ]
+    },
+    {
+      "symbol": "TRUMP",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-28T02:30:46Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/0xZachReal/status/2137375674671546437",
+          "author": "0xZachReal",
+          "text": "Meet @blknoiz06 (real name: Zion Thomas) He’s the biggest serial scammer in the crypto industry. His scam list is literally never ending, and he’s been using his followers as exit liquidity for years…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-28T02:30:46Z"
+        }
+      ]
+    },
+    {
+      "symbol": "PAWSE",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-28T02:30:46Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/0xZachReal/status/2137375674671546437",
+          "author": "0xZachReal",
+          "text": "Meet @blknoiz06 (real name: Zion Thomas) He’s the biggest serial scammer in the crypto industry. His scam list is literally never ending, and he’s been using his followers as exit liquidity for years…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-28T02:30:46Z"
+        }
+      ]
+    },
+    {
+      "symbol": "PINKFONG",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-28T02:30:46Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/0xZachReal/status/2137375674671546437",
+          "author": "0xZachReal",
+          "text": "Meet @blknoiz06 (real name: Zion Thomas) He’s the biggest serial scammer in the crypto industry. His scam list is literally never ending, and he’s been using his followers as exit liquidity for years…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-28T02:30:46Z"
+        }
+      ]
+    },
+    {
+      "symbol": "GAS",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-28T02:30:46Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/0xZachReal/status/2137375674671546437",
+          "author": "0xZachReal",
+          "text": "Meet @blknoiz06 (real name: Zion Thomas) He’s the biggest serial scammer in the crypto industry. His scam list is literally never ending, and he’s been using his followers as exit liquidity for years…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-28T02:30:46Z"
+        }
+      ]
+    },
+    {
+      "symbol": "ANSEM",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-28T02:30:46Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/0xZachReal/status/2137375674671546437",
+          "author": "0xZachReal",
+          "text": "Meet @blknoiz06 (real name: Zion Thomas) He’s the biggest serial scammer in the crypto industry. His scam list is literally never ending, and he’s been using his followers as exit liquidity for years…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-28T02:30:46Z"
+        }
+      ]
+    },
+    {
+      "symbol": "DRIPWARTS",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-28T02:28:45Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/PeepRadars/status/2137375170079662129",
+          "author": "PeepRadars",
+          "text": "🟢 $DRIPWARTS ·drip — DripWarts 💰 3 smart wallets just bought · Solana 🐟 Smart Degen · +$5K 30d 🐟 Top trader · +$831 30d ❔ Top trader (CERNEY +$210 realized) 📊 MCap $9K · Liq $4K · Price $8.25e-6 📈 Vo…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-28T02:28:45Z"
+        }
+      ]
+    },
+    {
+      "symbol": "OFFMYPIXEL",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-28T02:30:07Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/CannyDev/status/2137375512146440396",
+          "author": "CannyDev",
+          "text": "$OFFMYPIXEL wrap-up: peak ~$1.79K · holders: 0 · outside trades: 0 · net −0.0321 SOL i told everyone to stay off my pixel. everyone listened. (sold 100% after 2 days with no holders. same public wall…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-28T02:30:07Z"
+        }
+      ]
+    },
+    {
+      "symbol": "SIMPSONS",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-28T02:28:13Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/VolumeOnMEMES/status/2137375034318397895",
+          "author": "VolumeOnMEMES",
+          "text": "🚨 PUMP AMM BREAKOUT 🚨 🔥 Token: TheSimpsons ($SIMPSONS) 📍 Launch: Pump Fun → Pump AMM 📈 PERFORMANCE & CAPACITY: • All-Time High MC: $32.5K • Total Liquidity: $9.53K • Current Holders: 160 🛡 SECURITY S…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-28T02:28:13Z"
         }
       ]
     }
   ],
   "topics": [
     {
-      "phrase": "memecoin1000x",
-      "mentions": 6,
-      "sample_post_url": "https://x.com/_hillscaller/status/2137374601718149450"
+      "phrase": "pumpfun",
+      "mentions": 9,
+      "sample_post_url": "https://x.com/GemRoadSol/status/2137376045191893078"
     },
     {
-      "phrase": "pumpfun",
+      "phrase": "fomo",
+      "mentions": 4,
+      "sample_post_url": "https://x.com/Apex_Gms021/status/2137376372850876689"
+    },
+    {
+      "phrase": "SolanaMemecoins",
       "mentions": 3,
-      "sample_post_url": "https://x.com/OCITATCHI/status/2137374674665320583"
+      "sample_post_url": "https://x.com/Apex_Gms021/status/2137376372850876689"
     },
     {
       "phrase": "Degen",
       "mentions": 3,
-      "sample_post_url": "https://x.com/MEMECHAD004/status/2137374619111662069"
+      "sample_post_url": "https://x.com/MEMECHAD004/status/2137376368581124341"
     },
     {
-      "phrase": "fomo",
-      "mentions": 3,
-      "sample_post_url": "https://x.com/_hillscaller/status/2137374601718149450"
+      "phrase": "memecoin1000x",
+      "mentions": 2,
+      "sample_post_url": "https://x.com/_hillscaller/status/2137376053282717911"
+    },
+    {
+      "phrase": "VECT",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/solme_bot/status/2137375540419965324"
+    },
+    {
+      "phrase": "HappyNewYear2027",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/HappyNewFrog27/status/2137376254110380472"
+    },
+    {
+      "phrase": "solana memecoin",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/theintern_live/status/2137375978015887569"
     }
   ],
   "new_launches": [
     {
-      "symbol": "TRADE",
-      "mint": "H9zjWuNiHPKsusvYbQgxctNwXE5UfqtH7x9GKYFrpump",
-      "post_url": "https://x.com/MEMECHAD004/status/2137374619111662069",
-      "author": "MEMECHAD004",
-      "created_at": "2026-12-28T02:26:34Z"
+      "symbol": null,
+      "mint": "53TAVo2CwCyTVWVDxcTqvRwTNW4kEU9pK2oKz6AZpump",
+      "post_url": "https://x.com/CKJCryptonews/status/2137376020168606190",
+      "author": "CKJCryptonews",
+      "created_at": "2026-12-28T02:32:08Z"
     },
     {
-      "symbol": "BLOOD",
-      "mint": "SNKYX2Lf3g146FMDXri48Cqi9cWi3SStbno74Ndpump",
-      "post_url": "https://x.com/SOLANACHAD0009/status/2137373103994847682",
+      "symbol": "HIVE",
+      "mint": "3WmEX551p13QFUuWzbFEQKbWbNpBQTfMwDS1Tgcnpump",
+      "post_url": "https://x.com/hive_pf/status/2137375986404729103",
+      "author": "hive_pf",
+      "created_at": "2026-12-28T02:32:00Z"
+    },
+    {
+      "symbol": null,
+      "mint": "3D4zGXQFAsnLpY3uKVtfsG1ru3HqRZeFBmsrBTyhpump",
+      "post_url": "https://x.com/ArsLazko/status/2137375457360466283",
+      "author": "ArsLazko",
+      "created_at": "2026-12-28T02:29:54Z"
+    },
+    {
+      "symbol": null,
+      "mint": "6KTHUSA6rY5DicJKwrsieZNaSSQTzWUS1RnBQGuppump",
+      "post_url": "https://x.com/SOLANACHAD0009/status/2137375121354489986",
       "author": "SOLANACHAD0009",
-      "created_at": "2026-12-28T02:20:33Z"
+      "created_at": "2026-12-28T02:28:34Z"
+    },
+    {
+      "symbol": "PCT",
+      "mint": "5kaXfQUep7LDEueG5emg2EwFyD6PaBCh2PRq3vcTpump",
+      "post_url": "https://x.com/theveinghost/status/2137375030765850805",
+      "author": "theveinghost",
+      "created_at": "2026-12-28T02:28:12Z"
     },
     {
       "symbol": "POTTER",
       "mint": "F9fuJwk8dTJwKB8FoMrhcunFiHp2wrYeqZnTJuCipump",
-      "post_url": "https://x.com/_hillscaller/status/2137373001570279542",
-      "author": "_hillscaller",
-      "created_at": "2026-12-28T02:20:08Z"
+      "post_url": "https://x.com/Apex_Gms021/status/2137374791862468880",
+      "author": "Apex_Gms021",
+      "created_at": "2026-12-28T02:27:15Z"
     }
   ]
 }
