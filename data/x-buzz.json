@@ -1,44 +1,16 @@
 {
-  "updated_at": "2026-12-28T04:35:26Z",
+  "updated_at": "2026-12-28T04:38:27Z",
   "window_minutes": 5,
   "tickers": [
-    {
-      "symbol": "POTTER",
-      "mint": "F9fuJwk8dTJwKB8FoMrhcunFiHp2wrYeqZnTJuCipump",
-      "mentions": 2,
-      "mentions_prev": 0,
-      "velocity": 2.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-28T04:28:26Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/apx_gmso2I/status/2137405359920992617",
-          "author": "apx_gmso2I",
-          "text": "95x from my call $POTTER CA: F9fuJwk8dTJwKB8FoMrhcunFiHp2wrYeqZnTJuCipump #Solana #SolanaMemecoins #Memecoin #fomo https://t.co/YfcOBCXaSE https://t.co/3fQpWMdh6C",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-28T04:28:43Z"
-        },
-        {
-          "url": "https://x.com/apx_gmso2I/status/2137405289955553628",
-          "author": "apx_gmso2I",
-          "text": "90x from my call $POTTER CA: F9fuJwk8dTJwKB8FoMrhcunFiHp2wrYeqZnTJuCipump #Solana #SolanaMemecoins #Memecoin #fomo https://t.co/qhbWm1Vg7R https://t.co/3fQpWMcJh4",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-28T04:28:26Z"
-        }
-      ]
-    },
     {
       "symbol": "BONNIE",
       "mint": "CBXQ4kVPitBUFARjv2MnaN3G8XwDsP3Jhpo3tbrfpump",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 1,
       "first_seen_at": "2026-12-28T04:34:18Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/eHave1DFacts/status/2137406764824064319",
@@ -54,11 +26,11 @@
       "symbol": "MCP",
       "mint": "9J1vc5XfVsvdaYwUpDFEvJwt4iAd4fp6je89mgSSpump",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-28T04:34:05Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/mcpxdotfun/status/2137406711321215363",
@@ -74,11 +46,11 @@
       "symbol": "UMBER",
       "mint": null,
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-28T04:31:35Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/PeepRadars/status/2137406082901254441",
@@ -94,17 +66,17 @@
   "topics": [
     {
       "phrase": "pumpfun",
-      "mentions": 4,
+      "mentions": 3,
       "sample_post_url": "https://x.com/eHave1DFacts/status/2137406764824064319"
     },
     {
       "phrase": "SolanaMemecoins",
-      "mentions": 4,
+      "mentions": 2,
       "sample_post_url": "https://x.com/Apex_Gms021/status/2137406634087653847"
     },
     {
       "phrase": "fomo",
-      "mentions": 4,
+      "mentions": 2,
       "sample_post_url": "https://x.com/Apex_Gms021/status/2137406634087653847"
     },
     {
@@ -161,20 +133,6 @@
       "post_url": "https://x.com/erykdiamond/status/2137406204519354724",
       "author": "erykdiamond",
       "created_at": "2026-12-28T04:32:04Z"
-    },
-    {
-      "symbol": null,
-      "mint": "9voQQTTdfbqfXwc9rZAdJEeXXjUWjHnB4wkShMT8pump",
-      "post_url": "https://x.com/stach0x/status/2137405932057354276",
-      "author": "stach0x",
-      "created_at": "2026-12-28T04:30:59Z"
-    },
-    {
-      "symbol": "POTTER",
-      "mint": "F9fuJwk8dTJwKB8FoMrhcunFiHp2wrYeqZnTJuCipump",
-      "post_url": "https://x.com/apx_gmso2I/status/2137405289955553628",
-      "author": "apx_gmso2I",
-      "created_at": "2026-12-28T04:28:26Z"
     }
   ]
 }
