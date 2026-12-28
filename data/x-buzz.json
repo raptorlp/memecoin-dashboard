@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T06:20:52Z",
+  "updated_at": "2026-12-28T06:22:59Z",
   "window_minutes": 5,
   "tickers": [
     {
@@ -23,14 +23,94 @@
       ]
     },
     {
-      "symbol": "GTA",
-      "mint": "EZgYwEfYY5aKrhPL5ZJfRJTJet33MT3u3qnrNZEpump",
+      "symbol": "PERPSPAD",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 1,
+      "first_seen_at": "2026-12-28T06:21:33Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/justin_onchain/status/2137433753626501169",
+          "author": "justin_onchain",
+          "text": "GM to everyone who never stopped believing in $PERPSPAD. ☀️ December 28th. V2 day. ⚡ Nearly six months ago, @PerpsPadfun introduced memecoins backed by real perpetual positions. Today, they're set to…",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-28T06:21:33Z"
+        }
+      ]
+    },
+    {
+      "symbol": "BONNIE",
+      "mint": "CBXQ4kVPitBUFARjv2MnaN3G8XwDsP3Jhpo3tbrfpump",
       "mentions": 1,
       "mentions_prev": 0,
       "velocity": 1.0,
       "engagement": 0,
-      "first_seen_at": "2026-12-28T06:19:26Z",
+      "first_seen_at": "2026-12-28T06:22:16Z",
       "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/TokenPulse_1/status/2137433934728232967",
+          "author": "TokenPulse_1",
+          "text": "Decent 7x profit pump up on $BONNIE CBXQ4kVPitBUFARjv2MnaN3G8XwDsP3Jhpo3tbrfpump #Solana #memecoin #memecoin1000x #helevier https://t.co/yAmVNgb55s https://t.co/3KCWqq5PvB",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-28T06:22:16Z"
+        }
+      ]
+    },
+    {
+      "symbol": "MITTINS",
+      "mint": "4VGwosqWWhKGN2znULxte6aNfcow2fphH9L7Aq3Dpump",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-28T06:21:27Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Sol_95X/status/2137433729987743885",
+          "author": "Sol_95X",
+          "text": "10.4x up from my call on $MITTINS 4VGwosqWWhKGN2znULxte6aNfcow2fphH9L7Aq3Dpump #solana #usdt #Memecoin #memecoin1000x https://t.co/BDmwg9evUJ https://t.co/Iois1o7uu1",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-28T06:21:27Z"
+        }
+      ]
+    },
+    {
+      "symbol": "TRADE",
+      "mint": "H9zjWuNiHPKsusvYbQgxctNwXE5UfqtH7x9GKYFrpump",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-28T06:20:49Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/TokenPulse_1/status/2137433569551081819",
+          "author": "TokenPulse_1",
+          "text": "Decent 5x profit pump up on $TRADE WAR H9zjWuNiHPKsusvYbQgxctNwXE5UfqtH7x9GKYFrpump #Solana #memecoin #memecoin1000x #helevier https://t.co/rjGnRtUK01 https://t.co/ydRDbUVNnW",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-28T06:20:49Z"
+        }
+      ]
+    },
+    {
+      "symbol": "GTA",
+      "mint": "EZgYwEfYY5aKrhPL5ZJfRJTJet33MT3u3qnrNZEpump",
+      "mentions": 1,
+      "mentions_prev": 1,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-28T06:19:26Z",
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/TokenPulse_1/status/2137433222451437776",
@@ -46,11 +126,11 @@
       "symbol": "MAX",
       "mint": "6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-28T06:18:17Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/MemCoinsRadar/status/2137432932914475444",
@@ -61,38 +141,23 @@
           "created_at": "2026-12-28T06:18:17Z"
         }
       ]
-    },
-    {
-      "symbol": "Q1",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-28T06:15:24Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/ace67_x/status/2137432207451156649",
-          "author": "ace67_x",
-          "text": "Alon literally said “Big Q1 loading…” 2027 is around the corner, Pumpfun is expanding, and the trenches are waiting for a comeback. Forget the complicated narratives. One ticker represents the entire…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-28T06:15:24Z"
-        }
-      ]
     }
   ],
   "topics": [
     {
-      "phrase": "pumpfun",
+      "phrase": "memecoin1000x",
+      "mentions": 4,
+      "sample_post_url": "https://x.com/TokenPulse_1/status/2137433934728232967"
+    },
+    {
+      "phrase": "helevier",
       "mentions": 3,
-      "sample_post_url": "https://x.com/solme_bot/status/2137432176715042935"
+      "sample_post_url": "https://x.com/TokenPulse_1/status/2137433934728232967"
     },
     {
       "phrase": "Degen",
       "mentions": 3,
-      "sample_post_url": "https://x.com/MemeAlpha_/status/2137432974207668325"
+      "sample_post_url": "https://x.com/sol_lord111/status/2137433699331285458"
     },
     {
       "phrase": "SolanaMemecoins",
@@ -105,27 +170,33 @@
       "sample_post_url": "https://x.com/MemeAlpha_/status/2137432974207668325"
     },
     {
-      "phrase": "TESTNET",
+      "phrase": "pumpfun",
       "mentions": 1,
-      "sample_post_url": "https://x.com/solme_bot/status/2137432176715042935"
-    },
-    {
-      "phrase": "memecoin1000x",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/TokenPulse_1/status/2137433222451437776"
-    },
-    {
-      "phrase": "helevier",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/TokenPulse_1/status/2137433222451437776"
-    },
-    {
-      "phrase": "fomo",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/caller_fredd9/status/2137431856823877686"
+      "sample_post_url": "https://x.com/claimsydotfun/status/2137433064007516650"
     }
   ],
   "new_launches": [
+    {
+      "symbol": "BONNIE",
+      "mint": "CBXQ4kVPitBUFARjv2MnaN3G8XwDsP3Jhpo3tbrfpump",
+      "post_url": "https://x.com/TokenPulse_1/status/2137433934728232967",
+      "author": "TokenPulse_1",
+      "created_at": "2026-12-28T06:22:16Z"
+    },
+    {
+      "symbol": "MITTINS",
+      "mint": "4VGwosqWWhKGN2znULxte6aNfcow2fphH9L7Aq3Dpump",
+      "post_url": "https://x.com/Sol_95X/status/2137433729987743885",
+      "author": "Sol_95X",
+      "created_at": "2026-12-28T06:21:27Z"
+    },
+    {
+      "symbol": "TRADE",
+      "mint": "H9zjWuNiHPKsusvYbQgxctNwXE5UfqtH7x9GKYFrpump",
+      "post_url": "https://x.com/TokenPulse_1/status/2137433569551081819",
+      "author": "TokenPulse_1",
+      "created_at": "2026-12-28T06:20:49Z"
+    },
     {
       "symbol": "GTA",
       "mint": "EZgYwEfYY5aKrhPL5ZJfRJTJet33MT3u3qnrNZEpump",
@@ -134,25 +205,18 @@
       "created_at": "2026-12-28T06:19:26Z"
     },
     {
+      "symbol": null,
+      "mint": "8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump",
+      "post_url": "https://x.com/MemeAlpha_/status/2137432974207668325",
+      "author": "MemeAlpha_",
+      "created_at": "2026-12-28T06:18:27Z"
+    },
+    {
       "symbol": "SI",
       "mint": "9TeVGzDo5pUp6oDcA2ufrSN5CytwoJcdvKiAoCbepump",
       "post_url": "https://x.com/TrueAlphaPump/status/2137432718782726445",
       "author": "TrueAlphaPump",
       "created_at": "2026-12-28T06:17:26Z"
-    },
-    {
-      "symbol": null,
-      "mint": "DSenzxKkwWvsV1AFCmTuLVs6M5oiv1KUBkfvrmogpump",
-      "post_url": "https://x.com/solme_bot/status/2137432176715042935",
-      "author": "solme_bot",
-      "created_at": "2026-12-28T06:15:17Z"
-    },
-    {
-      "symbol": null,
-      "mint": "8LfGm2V7n27JRxdNuJsWoWJxHCwtDGZUxU3SU1wpump",
-      "post_url": "https://x.com/caller_fredd9/status/2137431856823877686",
-      "author": "caller_fredd9",
-      "created_at": "2026-12-28T06:14:00Z"
     }
   ]
 }
