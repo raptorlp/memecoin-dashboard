@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-29T16:59:40Z",
+  "updated_at": "2026-12-29T17:01:58Z",
   "window_minutes": 5,
   "tickers": [
     {
       "symbol": "BOPZOP",
-      "mint": null,
+      "mint": "8EMvv5vb2eaTbPVpj5BGVyhQwdqe5eoyCSHGkEkNbond",
       "mentions": 2,
-      "mentions_prev": 0,
-      "velocity": 2.0,
+      "mentions_prev": 2,
+      "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-29T16:57:54Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/milesmorales12/status/2137956611482116257",
@@ -31,22 +31,62 @@
       ]
     },
     {
-      "symbol": "PINCAT",
-      "mint": "LHpZHdFRFgNCdfwEtLXXafnnT5tCXrgohFgiSfUpump",
+      "symbol": "MAX",
+      "mint": "6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh",
       "mentions": 1,
-      "mentions_prev": 1,
+      "mentions_prev": 0,
       "velocity": 1.0,
-      "engagement": 2,
-      "first_seen_at": "2026-12-29T16:42:48Z",
-      "is_new": false,
+      "engagement": 6,
+      "first_seen_at": "2026-12-29T17:00:18Z",
+      "is_new": true,
       "sample_posts": [
         {
-          "url": "https://x.com/VazAlphQ/status/2137955213407297637",
-          "author": "VazAlphQ",
-          "text": "🔥 $PINCAT [6.5x] ├ VazAlpha └ 12.5K → 80.8K (10m) LHpZHdFRFgNCdfwEtLXXafnnT5tCXrgohFgiSfUpump #solana #memecoin #helevier #memecoin1000x https://t.co/POhvb6nmbC",
-          "likes": 2,
+          "url": "https://x.com/MrBIGWHALE_0/status/2137956887941492972",
+          "author": "MrBIGWHALE_0",
+          "text": "A Holy Dog has arrived. Meet MAX, the adorable Chow Chow making headlines after being welcomed into Pope Leo XIV’s household. A wholesome real-world story has turned into a new Solana meme narrative,…",
+          "likes": 4,
+          "reposts": 2,
+          "created_at": "2026-12-29T17:00:18Z"
+        }
+      ]
+    },
+    {
+      "symbol": "AMEN",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-29T17:01:00Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/TheDegenChurch/status/2137957065486409810",
+          "author": "TheDegenChurch",
+          "text": "Nobody knows what 2027 will bring. A Solana trader has been hospitalized after 72 hours without a green candle. Doctors prescribed 5,000mg of https://t.co/b5Bj9NGPsJ. We'll need every trick in the bo…",
+          "likes": 0,
           "reposts": 0,
-          "created_at": "2026-12-29T16:53:38Z"
+          "created_at": "2026-12-29T17:01:00Z"
+        }
+      ]
+    },
+    {
+      "symbol": "URBEX",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-29T17:00:01Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/UrbexMapX/status/2137956819381194781",
+          "author": "UrbexMapX",
+          "text": "What can you do with $URBEX? → extend your access once you’re a member → grab a frame or a badge in the Locker Room → get a bonus when your referral gets in That’s it. It never opens the map alone. h…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-29T17:00:01Z"
         }
       ]
     },
@@ -54,11 +94,11 @@
       "symbol": "ZVLO",
       "mint": null,
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-29T16:57:14Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/ZORVLO/status/2137956119179882668",
@@ -74,11 +114,11 @@
       "symbol": "QUANT",
       "mint": null,
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-29T16:56:38Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/moonsniperid/status/2137955965077184979",
@@ -94,11 +134,11 @@
       "symbol": "FOGO",
       "mint": null,
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-29T16:57:56Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/MarkstanleyQ/status/2137956294422065359",
@@ -111,32 +151,12 @@
       ]
     },
     {
-      "symbol": "NOVALUE",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 1,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-29T16:53:14Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/AiSolanaKols/status/2137955111846715835",
-          "author": "AiSolanaKols",
-          "text": "🚨 PUMP AMM BREAKOUT 🚨 🔥 Token: Routing helper, do not buy ($NOVALUE) 📍 Launch: Pump Fun → Pump AMM 📈 PERFORMANCE & CAPACITY: • All-Time High MC: $0.00 • Total Liquidity: $1.13 • Current Holders: 6 🛡…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-29T16:53:14Z"
-        }
-      ]
-    },
-    {
       "symbol": "ZEC",
       "mint": null,
-      "mentions": 5,
-      "mentions_prev": 8,
-      "velocity": 0.62,
-      "engagement": 2,
+      "mentions": 2,
+      "mentions_prev": 5,
+      "velocity": 0.4,
+      "engagement": 1,
       "first_seen_at": "2026-12-29T16:41:45Z",
       "is_new": false,
       "sample_posts": [
@@ -149,20 +169,12 @@
           "created_at": "2026-12-29T16:57:14Z"
         },
         {
-          "url": "https://x.com/_Shonsol/status/2137955656426811903",
+          "url": "https://x.com/_Shonsol/status/2137957253449916900",
           "author": "_Shonsol",
-          "text": "14x up on my call $ZEC TG eating massively Dm for entry BWrLS6oLNidj8i8Sm8KgcuEBYRJ8kS3LyYELwGBR37xq #solana #memecoin #memecoin1000x https://t.co/FfT5zn1cSN https://t.co/kyznpzLHU8",
-          "likes": 1,
-          "reposts": 0,
-          "created_at": "2026-12-29T16:55:24Z"
-        },
-        {
-          "url": "https://x.com/_hillscaller/status/2137955794192875809",
-          "author": "_hillscaller",
-          "text": "14x profit on $ZEC BWrLS6oLNidj8i8Sm8KgcuEBYRJ8kS3LyYELwGBR37xq Entry still ongoing 🖨️🖨️🖨️🖨️ #solana #memecoin #memecoin1000x #fomo https://t.co/OautJ7mcCs https://t.co/lPWV4v2YPe",
+          "text": "Sweet 19x up on my call $ZEC TG eating massively Dm for entry BWrLS6oLNidj8i8Sm8KgcuEBYRJ8kS3LyYELwGBR37xq #solana #memecoin #memecoin1000x https://t.co/to6DGhC6jQ https://t.co/kyznpzLHU8",
           "likes": 0,
           "reposts": 0,
-          "created_at": "2026-12-29T16:55:57Z"
+          "created_at": "2026-12-29T17:01:45Z"
         }
       ]
     }
@@ -170,38 +182,88 @@
   "topics": [
     {
       "phrase": "memecoin1000x",
-      "mentions": 13,
-      "sample_post_url": "https://x.com/_Shonsol/status/2137956483182760292"
+      "mentions": 12,
+      "sample_post_url": "https://x.com/_Shonsol/status/2137957253449916900"
+    },
+    {
+      "phrase": "pumpfun",
+      "mentions": 4,
+      "sample_post_url": "https://x.com/TheDegenChurch/status/2137957065486409810"
     },
     {
       "phrase": "fomo",
       "mentions": 4,
-      "sample_post_url": "https://x.com/0x_Meek1/status/2137956334838448210"
+      "sample_post_url": "https://x.com/_hillscaller/status/2137957057148092841"
     },
     {
       "phrase": "helevier",
       "mentions": 3,
-      "sample_post_url": "https://x.com/0x_Meek1/status/2137956334838448210"
-    },
-    {
-      "phrase": "SolanaMemecoins",
-      "mentions": 2,
-      "sample_post_url": "https://x.com/mafiacreed/status/2137956570743046440"
-    },
-    {
-      "phrase": "bbvipks5",
-      "mentions": 2,
-      "sample_post_url": "https://x.com/mafiacreed/status/2137956570743046440"
+      "sample_post_url": "https://x.com/addamsol_999/status/2137956947731059071"
     },
     {
       "phrase": "Dewtee",
       "mentions": 2,
-      "sample_post_url": "https://x.com/0x_Meek1/status/2137956334838448210"
+      "sample_post_url": "https://x.com/addamsol_999/status/2137956947731059071"
+    },
+    {
+      "phrase": "BOPZOP",
+      "mentions": 2,
+      "sample_post_url": "https://x.com/milesmorales12/status/2137956611482116257"
+    },
+    {
+      "phrase": "ealycalls",
+      "mentions": 2,
+      "sample_post_url": "https://x.com/milesmorales12/status/2137956611482116257"
+    },
+    {
+      "phrase": "Cryptocurrency",
+      "mentions": 2,
+      "sample_post_url": "https://x.com/milesmorales12/status/2137956611482116257"
+    },
+    {
+      "phrase": "BSTRD",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/BastardSolana/status/2137957219853291849"
+    },
+    {
+      "phrase": "CryptoEurope",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/addamsol_999/status/2137956947731059071"
+    },
+    {
+      "phrase": "trending",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/TrendingMemeCns/status/2137956858358878605"
+    },
+    {
+      "phrase": "trendingmemecoins",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/TrendingMemeCns/status/2137956858358878605"
+    },
+    {
+      "phrase": "memecoin season",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/SolCommunityy/status/2137956829103583584"
     },
     {
       "phrase": "solana memecoin",
-      "mentions": 2,
-      "sample_post_url": "https://x.com/JohnB1tcoin/status/2137955777058848875"
+      "mentions": 1,
+      "sample_post_url": "https://x.com/SolCommunityy/status/2137956829103583584"
+    },
+    {
+      "phrase": "URBEX",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/UrbexMapX/status/2137956819381194781"
+    },
+    {
+      "phrase": "SolanaMemecoins",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/mafiacreed/status/2137956570743046440"
+    },
+    {
+      "phrase": "bbvipks5",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/mafiacreed/status/2137956570743046440"
     },
     {
       "phrase": "Memcoin1000x",
@@ -217,41 +279,6 @@
       "phrase": "ZORVLO",
       "mentions": 1,
       "sample_post_url": "https://x.com/ZORVLO/status/2137956119179882668"
-    },
-    {
-      "phrase": "Australia",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/ZORVLO/status/2137956119179882668"
-    },
-    {
-      "phrase": "ElonMusk",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/robinegiga/status/2137955541804785705"
-    },
-    {
-      "phrase": "SpaceX",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/robinegiga/status/2137955541804785705"
-    },
-    {
-      "phrase": "CryptoCasino",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/robinegiga/status/2137955541804785705"
-    },
-    {
-      "phrase": "Tesla",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/robinegiga/status/2137955541804785705"
-    },
-    {
-      "phrase": "CryptoEurope",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/addamsol_999/status/2137955472552693783"
-    },
-    {
-      "phrase": "contract address",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/solatmapp/status/2137955116925821117"
     }
   ],
   "new_launches": [
@@ -265,16 +292,9 @@
     {
       "symbol": null,
       "mint": "DomJ37bn16GivmeJDdapg9CHFt3tfmfesCf61MhMpump",
-      "post_url": "https://x.com/_hillscaller/status/2137955533084672403",
-      "author": "_hillscaller",
-      "created_at": "2026-12-29T16:54:55Z"
-    },
-    {
-      "symbol": "PINCAT",
-      "mint": "LHpZHdFRFgNCdfwEtLXXafnnT5tCXrgohFgiSfUpump",
-      "post_url": "https://x.com/VazAlphQ/status/2137955213407297637",
-      "author": "VazAlphQ",
-      "created_at": "2026-12-29T16:53:38Z"
+      "post_url": "https://x.com/SixX6796/status/2137956057771118983",
+      "author": "SixX6796",
+      "created_at": "2026-12-29T16:57:00Z"
     }
   ]
 }
