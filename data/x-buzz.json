@@ -1,315 +1,166 @@
 {
-  "updated_at": "2026-12-29T04:06:08Z",
+  "updated_at": "2026-12-29T04:13:54Z",
   "window_minutes": 5,
   "tickers": [
     {
+      "symbol": "SOLATM",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-29T04:13:09Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/solatmapp/status/2137763831342366758",
+          "author": "solatmapp",
+          "text": "🚨 SOL ATM IS COMING TO SOLANA. The ATM for Solana. 🏧 Meet $SOLATM — the token representing the SOL ATM ecosystem. Built around one simple idea: making Solana work harder for its users. ⚡ Solana ecosy…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-29T04:13:09Z"
+        }
+      ]
+    },
+    {
+      "symbol": "AXO",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-29T04:11:35Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Axo50coin/status/2137763434955423795",
+          "author": "Axo50coin",
+          "text": "🪙💜 ¡Ya tenemos comunidad en Telegram! Únete y entérate primero del lanzamiento de Axocoin $AXO 🪙💜 Our Telegram community is live! Join and be the first to know about the Axocoin $AXO 👉 https://t.co/b…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-29T04:11:35Z"
+        }
+      ]
+    },
+    {
+      "symbol": "PUMP",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-29T04:09:07Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Profithunter112/status/2137762814932734420",
+          "author": "Profithunter112",
+          "text": "The $5.5M $PUMP whale sold everything yesterday, and left about $870K on the table. It bought 2 billion PUMP on Dec 23 at $0.00276. On Dec 27 it was up more than $1.4M and hadn't sold a single token.…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-29T04:09:07Z"
+        }
+      ]
+    },
+    {
       "symbol": "FIDEL",
-      "mint": "HDz3Ma8mrDkznzuiLJfaUE68g2xGSwyQf43iZDVpump",
-      "mentions": 7,
-      "mentions_prev": 1,
-      "velocity": 7.0,
-      "engagement": 3,
+      "mint": "4DQuaTikwvKPQVm6rnsAz6WuccXS6tLgdhsyNguupump",
+      "mentions": 1,
+      "mentions_prev": 7,
+      "velocity": 0.14,
+      "engagement": 0,
       "first_seen_at": "2026-12-29T03:47:26Z",
       "is_new": false,
       "sample_posts": [
         {
-          "url": "https://x.com/moonix000/status/2137761742746951860",
-          "author": "moonix000",
-          "text": "34x up from my call $FIDEL Printing still ongoing 💸 Next early call loading… 🚀 https://t.co/3e59kLdBBk CA&gt; HDz3Ma8mrDkznzuiLJfaUE68g2xGSwyQf43iZDVpump #bbvipks5 #memecoin #Solana #crypto https://t…",
-          "likes": 1,
-          "reposts": 0,
-          "created_at": "2026-12-29T04:04:51Z"
-        },
-        {
-          "url": "https://x.com/moonix000/status/2137761542590615763",
-          "author": "moonix000",
-          "text": "28x up from my call $FIDEL CA&gt; HDz3Ma8mrDkznzuiLJfaUE68g2xGSwyQf43iZDVpump #bbvipks5 #memecoin #Solana #crypto https://t.co/8WMQ1Oija4 https://t.co/fyTzrlRXOA",
-          "likes": 1,
-          "reposts": 0,
-          "created_at": "2026-12-29T04:04:04Z"
-        },
-        {
-          "url": "https://x.com/moonix000/status/2137761378656190874",
-          "author": "moonix000",
-          "text": "$FIDEL CA&gt; HDz3Ma8mrDkznzuiLJfaUE68g2xGSwyQf43iZDVpump #bbvipks5 #memecoin #Solana #crypto https://t.co/ewjpYPwz1O",
-          "likes": 1,
-          "reposts": 0,
-          "created_at": "2026-12-29T04:03:25Z"
-        }
-      ]
-    },
-    {
-      "symbol": "SPODERMAN",
-      "mint": "G5LeqphXQMgGPVm9mAxMM6qMagqpAAuxUxkdkxhfpump",
-      "mentions": 1,
-      "mentions_prev": 1,
-      "velocity": 1.0,
-      "engagement": 1,
-      "first_seen_at": "2026-12-29T04:00:03Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/PeepRadars/status/2137760531398201824",
-          "author": "PeepRadars",
-          "text": "🟢 $SPODERMAN ·pump — spoderman fidel 💰 4 smart wallets just bought · Solana 🩸 Smart Money · −$334 30d ❔ Top trader ❔ Smart Degen +1 more 📊 MCap $6K · Price $5.58e-6 📈 24h +78% · Vol $4K 👥 early buyer…",
-          "likes": 1,
-          "reposts": 0,
-          "created_at": "2026-12-29T04:00:03Z"
-        }
-      ]
-    },
-    {
-      "symbol": "PINU",
-      "mint": "GDXAzJ9w991HcYvHsH4xfLR7Rec89RMv3b6tqxYbpump",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-29T04:05:25Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/popmemecoin/status/2137761883314606158",
-          "author": "popmemecoin",
-          "text": "🚨 Trending DEX Twitter Alpha Alert! $PINU (@thepeaceinuz) is surging on Solana with strong social momentum! CA: GDXAzJ9w991HcYvHsH4xfLR7Rec89RMv3b6tqxYbpump 📈 24h Change: +286.0% | Market Cap: $321.8…",
+          "url": "https://x.com/SenatorLTD/status/2137762893126938624",
+          "author": "SenatorLTD",
+          "text": "⏰Early TOP calls https://t.co/0WEwtiBhzr 🚀This coin has already reached 2X. 🚨 NEW MEMECOIN FOUND 🪙 Spoderman Fidel ($FIDEL) 📄 Contract Address: 4DQuaTikwvKPQVm6rnsAz6WuccXS6tLgdhsyNguupump 📊 MC: $19,…",
           "likes": 0,
           "reposts": 0,
-          "created_at": "2026-12-29T04:05:25Z"
-        }
-      ]
-    },
-    {
-      "symbol": "ECA",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-29T04:04:30Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/XtremeWinterX/status/2137761651667464551",
-          "author": "XtremeWinterX",
-          "text": "🌟 Join the $ECA Army!🚀 The Next Solana Memecoin Sensation! With epic astronaut apes, Pepe, Shiba, and Frenchies blasting off to the moon, this $ECA is unstoppable! Meme power + Solana utility + real…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-29T04:04:30Z"
-        }
-      ]
-    },
-    {
-      "symbol": "MOON",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-29T04:04:30Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/XtremeWinterX/status/2137761651667464551",
-          "author": "XtremeWinterX",
-          "text": "🌟 Join the $ECA Army!🚀 The Next Solana Memecoin Sensation! With epic astronaut apes, Pepe, Shiba, and Frenchies blasting off to the moon, this $ECA is unstoppable! Meme power + Solana utility + real…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-29T04:04:30Z"
-        }
-      ]
-    },
-    {
-      "symbol": "WARCOIN",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 1,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-29T04:01:48Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/lujianzm/status/2137760972966416416",
-          "author": "lujianzm",
-          "text": "Solana 打狗热度榜 12/29 11:59 ① $2027 24h量$4.4M｜市值$1.3M｜+3443% ② $warcoin 24h量$2.3M｜市值$346K｜+413% ③ $PCT 24h量$1.6M｜市值$373K｜+78% 币安审计无中高风险。波动极大，DYOR，非投资建议 完整 CA 见评论 👇 #Solana #Memecoin https://t.co/VPgKDME…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-29T04:01:48Z"
-        }
-      ]
-    },
-    {
-      "symbol": "PCT",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 1,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-29T04:01:48Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/lujianzm/status/2137760972966416416",
-          "author": "lujianzm",
-          "text": "Solana 打狗热度榜 12/29 11:59 ① $2027 24h量$4.4M｜市值$1.3M｜+3443% ② $warcoin 24h量$2.3M｜市值$346K｜+413% ③ $PCT 24h量$1.6M｜市值$373K｜+78% 币安审计无中高风险。波动极大，DYOR，非投资建议 完整 CA 见评论 👇 #Solana #Memecoin https://t.co/VPgKDME…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-29T04:01:48Z"
-        }
-      ]
-    },
-    {
-      "symbol": "QI",
-      "mint": "6sfUSpPia6Kx5JmaLX6vRTYoFvSepyF6qGZT4nFipump",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-29T04:05:26Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/PeepRadars/status/2137761888318439620",
-          "author": "PeepRadars",
-          "text": "🟢 $QI ·pump — Quantum Inu 💰 3 smart wallets just bought · Solana 🐬 Smart Degen · +$8K 30d ❔ Smart Degen ❔ Smart Money 📊 MCap $8K · Liq $8K · Price $8.39e-6 📈 24h +381% · Vol $30K 🚀 launched on Pump ⚠…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-29T04:05:26Z"
-        }
-      ]
-    },
-    {
-      "symbol": "UGR",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 1,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-29T03:59:11Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/Dr_cathydogbe/status/2137760313672155607",
-          "author": "Dr_cathydogbe",
-          "text": "Let's visualize what happened to Solana meme coin $UGR 😢 launched on Christmas night. EmberCN broke it down in Chinese, so here it is for my English-speaking fam. Lots of holders on the outside, one…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-29T03:59:11Z"
-        }
-      ]
-    },
-    {
-      "symbol": "ELEC88",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-29T04:04:10Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/GemChaserSOL/status/2137761571455512819",
-          "author": "GemChaserSOL",
-          "text": "🚨 PUMP AMM BREAKOUT 🚨 🔥 Token: ELECTRON DOG ($ELEC88) 📍 Launch: pump_mayhem → Pump AMM 📈 PERFORMANCE &amp; CAPACITY: • All-Time High MC: $908.04 • Total Liquidity: $2.20 • Current Holders: 21 🛡 SECUR…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-29T04:04:10Z"
+          "created_at": "2026-12-29T04:09:26Z"
         }
       ]
     }
   ],
   "topics": [
     {
-      "phrase": "bbvipks5",
-      "mentions": 5,
-      "sample_post_url": "https://x.com/moonix000/status/2137761987887067628"
-    },
-    {
       "phrase": "pumpfun",
       "mentions": 3,
-      "sample_post_url": "https://x.com/pumpviewfun/status/2137761228558610440"
+      "sample_post_url": "https://x.com/solatmapp/status/2137763831342366758"
     },
     {
-      "phrase": "solana memecoin",
+      "phrase": "contract address",
       "mentions": 2,
-      "sample_post_url": "https://x.com/XtremeWinterX/status/2137761651667464551"
+      "sample_post_url": "https://x.com/SenatorLTD/status/2137762893126938624"
     },
     {
-      "phrase": "PumpView",
+      "phrase": "SOLATM",
       "mentions": 1,
-      "sample_post_url": "https://x.com/pumpviewfun/status/2137761228558610440"
+      "sample_post_url": "https://x.com/solatmapp/status/2137763831342366758"
     },
     {
-      "phrase": "SolanaGems",
+      "phrase": "alpha",
       "mentions": 1,
-      "sample_post_url": "https://x.com/pumpviewfun/status/2137761228558610440"
+      "sample_post_url": "https://x.com/Alph_gems/status/2137763629537931422"
     },
     {
-      "phrase": "CryptoSignals",
+      "phrase": "memecoin1000x",
       "mentions": 1,
-      "sample_post_url": "https://x.com/pumpviewfun/status/2137761228558610440"
+      "sample_post_url": "https://x.com/Alph_gems/status/2137763629537931422"
     },
     {
-      "phrase": "SECA",
+      "phrase": "bbvipks5",
       "mentions": 1,
-      "sample_post_url": "https://x.com/XtremeWinterX/status/2137761651667464551"
+      "sample_post_url": "https://x.com/Alph_gems/status/2137763629537931422"
     },
     {
-      "phrase": "SolanaMemecoin",
+      "phrase": "Axocoin",
       "mentions": 1,
-      "sample_post_url": "https://x.com/XtremeWinterX/status/2137761651667464551"
+      "sample_post_url": "https://x.com/Axo50coin/status/2137763434955423795"
+    },
+    {
+      "phrase": "Axolotl",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/Axo50coin/status/2137763434955423795"
+    },
+    {
+      "phrase": "trenches",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/SyNxEr/status/2137762584015356046"
+    },
+    {
+      "phrase": "GODCANDEL",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/GodCandel2026/status/2137762351772528748"
+    },
+    {
+      "phrase": "RugPull",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/MemeCheckpq1z/status/2137762337377411421"
     }
   ],
   "new_launches": [
     {
-      "symbol": "QI",
-      "mint": "6sfUSpPia6Kx5JmaLX6vRTYoFvSepyF6qGZT4nFipump",
-      "post_url": "https://x.com/PeepRadars/status/2137761888318439620",
-      "author": "PeepRadars",
-      "created_at": "2026-12-29T04:05:26Z"
+      "symbol": null,
+      "mint": "BS9JYPgNFKt5DGF9aGXLjzdVVU9W1SWddYbrBP7Epump",
+      "post_url": "https://x.com/Alph_gems/status/2137763629537931422",
+      "author": "Alph_gems",
+      "created_at": "2026-12-29T04:12:21Z"
     },
     {
-      "symbol": "PINU",
-      "mint": "GDXAzJ9w991HcYvHsH4xfLR7Rec89RMv3b6tqxYbpump",
-      "post_url": "https://x.com/popmemecoin/status/2137761883314606158",
-      "author": "popmemecoin",
-      "created_at": "2026-12-29T04:05:25Z"
-    },
-    {
-      "symbol": "FIDEL",
-      "mint": "HDz3Ma8mrDkznzuiLJfaUE68g2xGSwyQf43iZDVpump",
-      "post_url": "https://x.com/pumpviewfun/status/2137761228558610440",
-      "author": "pumpviewfun",
-      "created_at": "2026-12-29T04:02:49Z"
+      "symbol": null,
+      "mint": "6NwarBvDkXhByqVp2Qkq5i9XbtA2B3Bwe8SWGu9vpump",
+      "post_url": "https://x.com/MoonWaddle/status/2137763517172240455",
+      "author": "MoonWaddle",
+      "created_at": "2026-12-29T04:11:54Z"
     },
     {
       "symbol": "FIDEL",
       "mint": "4DQuaTikwvKPQVm6rnsAz6WuccXS6tLgdhsyNguupump",
-      "post_url": "https://x.com/PeepRadars/status/2137761219402428586",
-      "author": "PeepRadars",
-      "created_at": "2026-12-29T04:02:47Z"
-    },
-    {
-      "symbol": null,
-      "mint": "7jjYVRXhVLwB6rDCgf8qX1a5oc9rr7DLDq15epxopump",
-      "post_url": "https://x.com/KittyCatsbonds/status/2137760703415283720",
-      "author": "KittyCatsbonds",
-      "created_at": "2026-12-29T04:00:44Z"
-    },
-    {
-      "symbol": "SPODERMAN",
-      "mint": "G5LeqphXQMgGPVm9mAxMM6qMagqpAAuxUxkdkxhfpump",
-      "post_url": "https://x.com/PeepRadars/status/2137760531398201824",
-      "author": "PeepRadars",
-      "created_at": "2026-12-29T04:00:03Z"
-    },
-    {
-      "symbol": null,
-      "mint": "BS9JYPgNFKt5DGF9aGXLjzdVVU9W1SWddYbrBP7Epump",
-      "post_url": "https://x.com/popmemecoin/status/2137760468806582398",
-      "author": "popmemecoin",
-      "created_at": "2026-12-29T03:59:48Z"
+      "post_url": "https://x.com/SenatorLTD/status/2137762893126938624",
+      "author": "SenatorLTD",
+      "created_at": "2026-12-29T04:09:26Z"
     }
   ]
 }
