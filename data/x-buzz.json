@@ -1,16 +1,36 @@
 {
-  "updated_at": "2026-12-30T04:35:03Z",
+  "updated_at": "2026-12-30T04:36:11Z",
   "window_minutes": 5,
   "tickers": [
     {
-      "symbol": "MAX",
-      "mint": null,
+      "symbol": "BURN2027",
+      "mint": "FkvFAAnWUC41umCx2RtLszerAKGDaNJM4tMaHVUoBURN",
       "mentions": 1,
       "mentions_prev": 0,
       "velocity": 1.0,
       "engagement": 0,
-      "first_seen_at": "2026-12-30T04:33:31Z",
+      "first_seen_at": "2026-12-30T04:35:27Z",
       "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/dex_kolwatcher/status/2138131828167090365",
+          "author": "dex_kolwatcher",
+          "text": "Detect Boost 10⚡ DEXScreener: $BURN2027 👇 PUMPFUN SOLANA CA: FkvFAAnWUC41umCx2RtLszerAKGDaNJM4tMaHVUoBURN Volume 24H: $65,231 Liquid: $0 | MC: $12,194 Check Chart Buy 👉 https://t.co/YrRwfhGVC9",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-30T04:35:27Z"
+        }
+      ]
+    },
+    {
+      "symbol": "MAX",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 1,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-30T04:33:31Z",
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/0x_Meek1/status/2138131341929537936",
@@ -26,11 +46,11 @@
       "symbol": "FINE",
       "mint": "7BXavZY5bmUWj6zkzXNorE4aNphDiNtcm1cDZrtjpump",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-30T04:33:06Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/JohnSmithwtad/status/2138131239307542830",
@@ -46,11 +66,11 @@
       "symbol": "BONK",
       "mint": null,
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-30T04:33:03Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/JunnDunggg/status/2138131227119141039",
@@ -66,11 +86,11 @@
       "symbol": "SHEILA",
       "mint": "6KFCuRnsv2tXDkBfTqCjquYU65Ws5CEWJuasaxJhpump",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-30T04:32:35Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/JohnSmithwtad/status/2138131108772368545",
@@ -83,31 +103,11 @@
       ]
     },
     {
-      "symbol": "RENT",
+      "symbol": "FUCKIT",
       "mint": null,
       "mentions": 1,
       "mentions_prev": 1,
       "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-30T04:28:27Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/wuinify/status/2138130068979511679",
-          "author": "wuinify",
-          "text": "@THFO351 @RentSoll the raccoon branding makes $RENT stand out in the crowded solana memecoin space. interesting to see a new project launch on https://t.co/Gi5xiuUxED, now it all comes down to commun…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-30T04:28:27Z"
-        }
-      ]
-    },
-    {
-      "symbol": "FUCKIT",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 7,
-      "velocity": 0.14,
       "engagement": 0,
       "first_seen_at": "2026-12-30T04:20:43Z",
       "is_new": false,
@@ -126,13 +126,13 @@
   "topics": [
     {
       "phrase": "pumpfun",
-      "mentions": 3,
-      "sample_post_url": "https://x.com/yaari122026/status/2138130785274327380"
+      "mentions": 4,
+      "sample_post_url": "https://x.com/dex_kolwatcher/status/2138131828167090365"
     },
     {
       "phrase": "solana memecoin",
       "mentions": 2,
-      "sample_post_url": "https://x.com/JunnDunggg/status/2138131227119141039"
+      "sample_post_url": "https://x.com/solana_daily/status/2138131880549708092"
     },
     {
       "phrase": "contract address",
