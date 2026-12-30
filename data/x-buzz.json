@@ -1,358 +1,118 @@
 {
-  "updated_at": "2026-12-30T06:01:14Z",
+  "updated_at": "2026-12-30T06:08:23Z",
   "window_minutes": 5,
   "tickers": [
     {
-      "symbol": "MOLLOP",
-      "mint": "6cRne8Uz2BaSkks1af4U7FMZCB9VjHNRmbbeENxxpump",
-      "mentions": 4,
+      "symbol": "DITTMANN",
+      "mint": null,
+      "mentions": 2,
       "mentions_prev": 2,
-      "velocity": 2.0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-30T05:57:49Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/solCallermike_/status/2138153635406094558",
+          "author": "solCallermike_",
+          "text": "60X up on my call $Dittmann #Solana #SolanaMemecoins #Memecoin #fomo https://t.co/vetoRJHoQR https://t.co/VayR0zbTTP",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-30T06:02:06Z"
+        },
+        {
+          "url": "https://x.com/solCallermike_/status/2138153516266815639",
+          "author": "solCallermike_",
+          "text": "47X up on my call $Dittmann #Solana #SolanaMemecoins #Memecoin #fomo https://t.co/bBFhMA8VJE https://t.co/VayR0zbTTP",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-30T06:01:37Z"
+        }
+      ]
+    },
+    {
+      "symbol": "XENO",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-30T06:01:29Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/zoomkins232/status/2138153481051516954",
+          "author": "zoomkins232",
+          "text": "Called out insane runner on @Pumpfun app Ticker is $Xeno 128x KOL And No tailers again ! https://t.co/WRU4iUxt6z",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-30T06:01:29Z"
+        }
+      ]
+    },
+    {
+      "symbol": "MOLLOP",
+      "mint": null,
+      "mentions": 2,
+      "mentions_prev": 4,
+      "velocity": 0.5,
       "engagement": 0,
       "first_seen_at": "2026-12-30T05:55:06Z",
       "is_new": false,
       "sample_posts": [
         {
-          "url": "https://x.com/solCallermike_/status/2138153046391541902",
+          "url": "https://x.com/solCallermike_/status/2138154648024334610",
           "author": "solCallermike_",
-          "text": "21X up on my call $MOLLOP #Solana #SolanaMemecoins #Memecoin #fomo https://t.co/bvgPVIXntm https://t.co/fuGfuzNwnp",
+          "text": "24X up on my call $MOLLOP #Solana #SolanaMemecoins #Memecoin #fomo https://t.co/7qon2NDV4g https://t.co/fuGfuzNwnp",
           "likes": 0,
           "reposts": 0,
-          "created_at": "2026-12-30T05:59:45Z"
+          "created_at": "2026-12-30T06:06:07Z"
         },
         {
-          "url": "https://x.com/solCallermike_/status/2138152875683451010",
+          "url": "https://x.com/solCallermike_/status/2138154516239249708",
           "author": "solCallermike_",
-          "text": "Amazing 🚀 9X up on my call $MOLLOP #Solana #SolanaMemecoins #Memecoin #fomo https://t.co/UyuS8kQaY8 https://t.co/fuGfuzNwnp",
+          "text": "23X up on my call $MOLLOP #Solana #SolanaMemecoins #Memecoin #fomo https://t.co/cnfRochuxQ https://t.co/fuGfuzNwnp",
           "likes": 0,
           "reposts": 0,
-          "created_at": "2026-12-30T05:59:05Z"
-        },
-        {
-          "url": "https://x.com/futuredoghunter/status/2138152008351973622",
-          "author": "futuredoghunter",
-          "text": "🚀 $MOLLOP hit 3× since our Signyx call ⛓ Solana 📈 Market cap $128.1K → $396.0K ⏱ 1d 0h after the call CA: 6cRne8Uz2BaSkks1af4U7FMZCB9VjHNRmbbeENxxpump https://t.co/tcFgA1YCwH #Solana #memecoin · NFA,…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-30T05:55:38Z"
-        }
-      ]
-    },
-    {
-      "symbol": "DITTMANN",
-      "mint": "CZ64ZhBrPsKH5sGc5UwBbwgFUQseAhaTi1aTuopopump",
-      "mentions": 2,
-      "mentions_prev": 0,
-      "velocity": 2.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-30T05:57:49Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/MemCoinsRadar/status/2138152960265797968",
-          "author": "MemCoinsRadar",
-          "text": "$Dittmann 6.5x 💎 $52.7K → $342.2K in 2h 27m Spotted by MemCoinsRadar right at migration. Free rug check: paste any CA into our bot 🔎 https://t.co/F2Nf7B3JG9 📱 iOS app: https://t.co/NjV5FvovST CA: CZ6…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-30T05:59:25Z"
-        },
-        {
-          "url": "https://x.com/BullishCallsSol/status/2138152560187805880",
-          "author": "BullishCallsSol",
-          "text": "🚀 New ATH for $DITTMANN 7.0X since our call on SOLANA $49.1K → $343.7K CA: CZ64ZhBrPsKH5sGc5UwBbwgFUQseAhaTi1aTuopopump #SOLANA #pumpfun #pump #degen #moonshot https://t.co/ghg8BgpYDi",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-30T05:57:49Z"
-        }
-      ]
-    },
-    {
-      "symbol": "SEVENM",
-      "mint": null,
-      "mentions": 2,
-      "mentions_prev": 2,
-      "velocity": 1.0,
-      "engagement": 2,
-      "first_seen_at": "2026-12-30T05:55:19Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/AxisAlpha_/status/2138152043613417600",
-          "author": "AxisAlpha_",
-          "text": "$sevenM → 21X profit 💸🔥🔥 Called at $10K MC Ran to $215k MC. Early as usual. don’t miss the next call Live Solana entries + updates: https://t.co/3Us5gkSGqP #memecoin #DYOR #NFA #HODL https://t.co/2Wq…",
-          "likes": 1,
-          "reposts": 0,
-          "created_at": "2026-12-30T05:55:46Z"
-        },
-        {
-          "url": "https://x.com/AxisAlpha_/status/2138151930052423945",
-          "author": "AxisAlpha_",
-          "text": "$sevenM → 11X profit 💸🔥 Called at $10K MC Ran to $112k MC. Early as usual. don’t miss the next call Live Solana entries + updates: https://t.co/3Us5gkS8Bh #memecoin #DYOR #NFA #HODL https://t.co/NxUJ…",
-          "likes": 1,
-          "reposts": 0,
-          "created_at": "2026-12-30T05:55:19Z"
-        }
-      ]
-    },
-    {
-      "symbol": "SQWONK",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 1,
-      "first_seen_at": "2026-12-30T05:59:43Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/MEME_SQWONK/status/2138153035926733144",
-          "author": "MEME_SQWONK",
-          "text": "the city has been quiet for too long. soon one pigeon takes the whole chart. $SQWONK. coming to @pumpfun. no date. no mercy. just fries 🍟👑 who's bowing early? #Solana #memecoin https://t.co/YxgVqdJg6u",
-          "likes": 1,
-          "reposts": 0,
-          "created_at": "2026-12-30T05:59:43Z"
-        }
-      ]
-    },
-    {
-      "symbol": "SAMAR",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-30T05:57:19Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/SAMARonSol/status/2138152430361796894",
-          "author": "SAMARonSol",
-          "text": "👑 Who’s ready for $SAMAR? 🚀 One King. One Army. One Legend! Join the SAMAR community on Solana. 💎 🌐 https://t.co/SZXbL6kqON 📢 https://t.co/cNx1DMuysO Comment $SAMAR if you’re with us! 🔥 #SAMAR #Solan…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-30T05:57:19Z"
-        }
-      ]
-    },
-    {
-      "symbol": "TOABER",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 1,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-30T05:56:16Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/akmemecoins/status/2138152166368117027",
-          "author": "akmemecoins",
-          "text": "🚨 $TOABER IS LIVE 🚨 🩷 TOASTY BERRY HAS ENTERED SOLANA 🩷 $1 MILLION MARKET CAP BEFORE 2027? 👀🚀 LET'S SEE WHAT THE COMMUNITY CAN DO 🔥 🔗 https://t.co/0QUCYbmFUq #TOABER #Solana #PumpFun #Memecoin",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-30T05:56:16Z"
-        }
-      ]
-    },
-    {
-      "symbol": "AINN",
-      "mint": "kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump",
-      "mentions": 1,
-      "mentions_prev": 1,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-30T05:34:06Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/crypto_war05/status/2138151765887369379",
-          "author": "crypto_war05",
-          "text": "14.3X win on $AiNN kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump #Solana #SolanaMemecoins #Memecoin #bbvipks5 https://t.co/9dksEa06Yp https://t.co/uq5bnPkmr0",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-30T05:54:40Z"
-        }
-      ]
-    },
-    {
-      "symbol": "BADGER",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-30T05:59:31Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/ken_candyken/status/2138152987633897968",
-          "author": "ken_candyken",
-          "text": "🐎 RGB 会不会迎来属于自己的 Pump. fun 时刻？ Bitcoin 生态最近出现了一个值得关注的进展。 DarkHorse @RGBHorse 正在从早期发行平台，逐步迈向完整的 RGB 交易生态。 先看 $BADGER @BadgerRGB 的表现： • 7,342 名参与者 • 超过 250 BTC 认购 • 总认购金额约 1,226 万美元 https://t.co/66QOeJ…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-30T05:59:31Z"
-        }
-      ]
-    },
-    {
-      "symbol": "RIP",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 1,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-30T05:56:28Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/cooldevisback/status/2138152216544288997",
-          "author": "cooldevisback",
-          "text": "RUN A MEME FOR THE LAST MEMECOIN NIGGA Rest In Pump $RIP https://t.co/SHHZ5hJECj pair it to SOL cuz $PUMP going to zero",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-30T05:56:28Z"
-        }
-      ]
-    },
-    {
-      "symbol": "PUMP",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 1,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-30T05:56:28Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/cooldevisback/status/2138152216544288997",
-          "author": "cooldevisback",
-          "text": "RUN A MEME FOR THE LAST MEMECOIN NIGGA Rest In Pump $RIP https://t.co/SHHZ5hJECj pair it to SOL cuz $PUMP going to zero",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-30T05:56:28Z"
-        }
-      ]
-    },
-    {
-      "symbol": "UBD",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 1,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-30T05:54:28Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/MuhammadSharref/status/2138151715316666484",
-          "author": "MuhammadSharref",
-          "text": "Hello Do you aware of Ubaidullah Token $UBD, buy and hold before it pump up. 👇👇👇 https://t.co/9Vc9nA0F2K",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-30T05:54:28Z"
+          "created_at": "2026-12-30T06:05:36Z"
         }
       ]
     }
   ],
   "topics": [
     {
-      "phrase": "pumpfun",
-      "mentions": 5,
-      "sample_post_url": "https://x.com/GLOMP_coin/status/2138152577602580522"
-    },
-    {
       "phrase": "SolanaMemecoins",
-      "mentions": 3,
-      "sample_post_url": "https://x.com/solCallermike_/status/2138153046391541902"
+      "mentions": 4,
+      "sample_post_url": "https://x.com/solCallermike_/status/2138154648024334610"
     },
     {
       "phrase": "fomo",
+      "mentions": 4,
+      "sample_post_url": "https://x.com/solCallermike_/status/2138154648024334610"
+    },
+    {
+      "phrase": "pumpfun",
       "mentions": 2,
-      "sample_post_url": "https://x.com/solCallermike_/status/2138153046391541902"
+      "sample_post_url": "https://x.com/solloserr/status/2138154466755162187"
     },
     {
-      "phrase": "DYOR",
-      "mentions": 2,
-      "sample_post_url": "https://x.com/AxisAlpha_/status/2138152043613417600"
-    },
-    {
-      "phrase": "NFA",
-      "mentions": 2,
-      "sample_post_url": "https://x.com/AxisAlpha_/status/2138152043613417600"
-    },
-    {
-      "phrase": "HODL",
-      "mentions": 2,
-      "sample_post_url": "https://x.com/AxisAlpha_/status/2138152043613417600"
-    },
-    {
-      "phrase": "toly",
+      "phrase": "Dewtee",
       "mentions": 1,
-      "sample_post_url": "https://x.com/GLOMP_coin/status/2138152577602580522"
+      "sample_post_url": "https://x.com/0x_Meek1/status/2138153447069188200"
     },
     {
-      "phrase": "pump",
+      "phrase": "helevier",
       "mentions": 1,
-      "sample_post_url": "https://x.com/BullishCallsSol/status/2138152560187805880"
-    },
-    {
-      "phrase": "degen",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/BullishCallsSol/status/2138152560187805880"
-    },
-    {
-      "phrase": "moonshot",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/BullishCallsSol/status/2138152560187805880"
-    },
-    {
-      "phrase": "memecoin season",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/CryptoFepee/status/2138153363778797987"
-    },
-    {
-      "phrase": "solana memecoin",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/CryptoFepee/status/2138153363778797987"
-    },
-    {
-      "phrase": "SAMAR",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/SAMARonSol/status/2138152430361796894"
-    },
-    {
-      "phrase": "TOABER",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/akmemecoins/status/2138152166368117027"
-    },
-    {
-      "phrase": "bbvipks5",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/crypto_war05/status/2138151765887369379"
+      "sample_post_url": "https://x.com/0x_Meek1/status/2138153447069188200"
     }
   ],
   "new_launches": [
     {
-      "symbol": "DITTMANN",
-      "mint": "CZ64ZhBrPsKH5sGc5UwBbwgFUQseAhaTi1aTuopopump",
-      "post_url": "https://x.com/BullishCallsSol/status/2138152560187805880",
-      "author": "BullishCallsSol",
-      "created_at": "2026-12-30T05:57:49Z"
-    },
-    {
-      "symbol": "MOLLOP",
-      "mint": "6cRne8Uz2BaSkks1af4U7FMZCB9VjHNRmbbeENxxpump",
-      "post_url": "https://x.com/futuredoghunter/status/2138151875174404231",
-      "author": "futuredoghunter",
-      "created_at": "2026-12-30T05:55:06Z"
-    },
-    {
-      "symbol": "AINN",
-      "mint": "kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump",
-      "post_url": "https://x.com/crypto_war05/status/2138151765887369379",
-      "author": "crypto_war05",
-      "created_at": "2026-12-30T05:54:40Z"
+      "symbol": null,
+      "mint": "6f4cHAj5UuhP4fFsghWGZXVsSLumaU51np2kHjGXpump",
+      "post_url": "https://x.com/0x_Meek1/status/2138153447069188200",
+      "author": "0x_Meek1",
+      "created_at": "2026-12-30T06:01:21Z"
     }
   ]
 }
