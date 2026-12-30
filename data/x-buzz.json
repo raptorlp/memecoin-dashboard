@@ -1,116 +1,732 @@
 {
-  "updated_at": "2026-12-30T16:31:33Z",
+  "updated_at": "2026-12-30T16:36:34Z",
   "window_minutes": 5,
   "tickers": [
     {
-      "symbol": "MORT",
-      "mint": "55NALjggRCXTETKTq1q2nmeZFt3vacoAQW7Cxumhpump",
+      "symbol": "TROLL",
+      "mint": "8fKgRU7N5Mq2wkaSW1BvxjQ5KRSk8EncoRvuuBj7QDDB",
+      "mentions": 2,
+      "mentions_prev": 1,
+      "velocity": 2.0,
+      "engagement": 70,
+      "first_seen_at": "2026-12-30T16:30:03Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2138311663723941956",
+          "author": "Theblackbullxxx",
+          "text": "Max Quest ($SOL) — 10K mcap 🚀🔥 CA: 8fKgRU7N5Mq2wkaSW1BvxjQ5KRSk8EncoRvuuBj7QDDB Missed the original run? 👀 “Max” on Solana already smashed a $4M mcap before pulling back! 💎 If you faded that first wa…",
+          "likes": 18,
+          "reposts": 18,
+          "created_at": "2026-12-30T16:30:03Z"
+        },
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2138312384192065790",
+          "author": "Theblackbullxxx",
+          "text": "@speedyswimmerr shilled $Max it did 10x, $ZOGE it did 66x, $TROLL it did 23x, $STONK it did 101x . Now he is at it again? THE PLAY: • Token: $Max • Chain: Solana ($SOL) ⚡ • Status: LIVE on PumpSwap 🟢…",
+          "likes": 17,
+          "reposts": 17,
+          "created_at": "2026-12-30T16:32:54Z"
+        }
+      ]
+    },
+    {
+      "symbol": "STONK",
+      "mint": "8fKgRU7N5Mq2wkaSW1BvxjQ5KRSk8EncoRvuuBj7QDDB",
+      "mentions": 2,
+      "mentions_prev": 1,
+      "velocity": 2.0,
+      "engagement": 70,
+      "first_seen_at": "2026-12-30T16:30:03Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2138311663723941956",
+          "author": "Theblackbullxxx",
+          "text": "Max Quest ($SOL) — 10K mcap 🚀🔥 CA: 8fKgRU7N5Mq2wkaSW1BvxjQ5KRSk8EncoRvuuBj7QDDB Missed the original run? 👀 “Max” on Solana already smashed a $4M mcap before pulling back! 💎 If you faded that first wa…",
+          "likes": 18,
+          "reposts": 18,
+          "created_at": "2026-12-30T16:30:03Z"
+        },
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2138312384192065790",
+          "author": "Theblackbullxxx",
+          "text": "@speedyswimmerr shilled $Max it did 10x, $ZOGE it did 66x, $TROLL it did 23x, $STONK it did 101x . Now he is at it again? THE PLAY: • Token: $Max • Chain: Solana ($SOL) ⚡ • Status: LIVE on PumpSwap 🟢…",
+          "likes": 17,
+          "reposts": 17,
+          "created_at": "2026-12-30T16:32:54Z"
+        }
+      ]
+    },
+    {
+      "symbol": "CASHCAT",
+      "mint": "8fKgRU7N5Mq2wkaSW1BvxjQ5KRSk8EncoRvuuBj7QDDB",
+      "mentions": 2,
+      "mentions_prev": 1,
+      "velocity": 2.0,
+      "engagement": 70,
+      "first_seen_at": "2026-12-30T16:30:03Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2138311663723941956",
+          "author": "Theblackbullxxx",
+          "text": "Max Quest ($SOL) — 10K mcap 🚀🔥 CA: 8fKgRU7N5Mq2wkaSW1BvxjQ5KRSk8EncoRvuuBj7QDDB Missed the original run? 👀 “Max” on Solana already smashed a $4M mcap before pulling back! 💎 If you faded that first wa…",
+          "likes": 18,
+          "reposts": 18,
+          "created_at": "2026-12-30T16:30:03Z"
+        },
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2138312384192065790",
+          "author": "Theblackbullxxx",
+          "text": "@speedyswimmerr shilled $Max it did 10x, $ZOGE it did 66x, $TROLL it did 23x, $STONK it did 101x . Now he is at it again? THE PLAY: • Token: $Max • Chain: Solana ($SOL) ⚡ • Status: LIVE on PumpSwap 🟢…",
+          "likes": 17,
+          "reposts": 17,
+          "created_at": "2026-12-30T16:32:54Z"
+        }
+      ]
+    },
+    {
+      "symbol": "AI",
+      "mint": "8fKgRU7N5Mq2wkaSW1BvxjQ5KRSk8EncoRvuuBj7QDDB",
+      "mentions": 2,
+      "mentions_prev": 1,
+      "velocity": 2.0,
+      "engagement": 70,
+      "first_seen_at": "2026-12-30T16:30:03Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2138311663723941956",
+          "author": "Theblackbullxxx",
+          "text": "Max Quest ($SOL) — 10K mcap 🚀🔥 CA: 8fKgRU7N5Mq2wkaSW1BvxjQ5KRSk8EncoRvuuBj7QDDB Missed the original run? 👀 “Max” on Solana already smashed a $4M mcap before pulling back! 💎 If you faded that first wa…",
+          "likes": 18,
+          "reposts": 18,
+          "created_at": "2026-12-30T16:30:03Z"
+        },
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2138312384192065790",
+          "author": "Theblackbullxxx",
+          "text": "@speedyswimmerr shilled $Max it did 10x, $ZOGE it did 66x, $TROLL it did 23x, $STONK it did 101x . Now he is at it again? THE PLAY: • Token: $Max • Chain: Solana ($SOL) ⚡ • Status: LIVE on PumpSwap 🟢…",
+          "likes": 17,
+          "reposts": 17,
+          "created_at": "2026-12-30T16:32:54Z"
+        }
+      ]
+    },
+    {
+      "symbol": "FARTCOIN",
+      "mint": "8fKgRU7N5Mq2wkaSW1BvxjQ5KRSk8EncoRvuuBj7QDDB",
+      "mentions": 2,
+      "mentions_prev": 1,
+      "velocity": 2.0,
+      "engagement": 70,
+      "first_seen_at": "2026-12-30T16:30:03Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2138311663723941956",
+          "author": "Theblackbullxxx",
+          "text": "Max Quest ($SOL) — 10K mcap 🚀🔥 CA: 8fKgRU7N5Mq2wkaSW1BvxjQ5KRSk8EncoRvuuBj7QDDB Missed the original run? 👀 “Max” on Solana already smashed a $4M mcap before pulling back! 💎 If you faded that first wa…",
+          "likes": 18,
+          "reposts": 18,
+          "created_at": "2026-12-30T16:30:03Z"
+        },
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2138312384192065790",
+          "author": "Theblackbullxxx",
+          "text": "@speedyswimmerr shilled $Max it did 10x, $ZOGE it did 66x, $TROLL it did 23x, $STONK it did 101x . Now he is at it again? THE PLAY: • Token: $Max • Chain: Solana ($SOL) ⚡ • Status: LIVE on PumpSwap 🟢…",
+          "likes": 17,
+          "reposts": 17,
+          "created_at": "2026-12-30T16:32:54Z"
+        }
+      ]
+    },
+    {
+      "symbol": "SKYNET",
+      "mint": "8fKgRU7N5Mq2wkaSW1BvxjQ5KRSk8EncoRvuuBj7QDDB",
+      "mentions": 2,
+      "mentions_prev": 1,
+      "velocity": 2.0,
+      "engagement": 70,
+      "first_seen_at": "2026-12-30T16:30:03Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2138311663723941956",
+          "author": "Theblackbullxxx",
+          "text": "Max Quest ($SOL) — 10K mcap 🚀🔥 CA: 8fKgRU7N5Mq2wkaSW1BvxjQ5KRSk8EncoRvuuBj7QDDB Missed the original run? 👀 “Max” on Solana already smashed a $4M mcap before pulling back! 💎 If you faded that first wa…",
+          "likes": 18,
+          "reposts": 18,
+          "created_at": "2026-12-30T16:30:03Z"
+        },
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2138312384192065790",
+          "author": "Theblackbullxxx",
+          "text": "@speedyswimmerr shilled $Max it did 10x, $ZOGE it did 66x, $TROLL it did 23x, $STONK it did 101x . Now he is at it again? THE PLAY: • Token: $Max • Chain: Solana ($SOL) ⚡ • Status: LIVE on PumpSwap 🟢…",
+          "likes": 17,
+          "reposts": 17,
+          "created_at": "2026-12-30T16:32:54Z"
+        }
+      ]
+    },
+    {
+      "symbol": "BATON",
+      "mint": "8fKgRU7N5Mq2wkaSW1BvxjQ5KRSk8EncoRvuuBj7QDDB",
+      "mentions": 2,
+      "mentions_prev": 1,
+      "velocity": 2.0,
+      "engagement": 70,
+      "first_seen_at": "2026-12-30T16:30:03Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2138311663723941956",
+          "author": "Theblackbullxxx",
+          "text": "Max Quest ($SOL) — 10K mcap 🚀🔥 CA: 8fKgRU7N5Mq2wkaSW1BvxjQ5KRSk8EncoRvuuBj7QDDB Missed the original run? 👀 “Max” on Solana already smashed a $4M mcap before pulling back! 💎 If you faded that first wa…",
+          "likes": 18,
+          "reposts": 18,
+          "created_at": "2026-12-30T16:30:03Z"
+        },
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2138312384192065790",
+          "author": "Theblackbullxxx",
+          "text": "@speedyswimmerr shilled $Max it did 10x, $ZOGE it did 66x, $TROLL it did 23x, $STONK it did 101x . Now he is at it again? THE PLAY: • Token: $Max • Chain: Solana ($SOL) ⚡ • Status: LIVE on PumpSwap 🟢…",
+          "likes": 17,
+          "reposts": 17,
+          "created_at": "2026-12-30T16:32:54Z"
+        }
+      ]
+    },
+    {
+      "symbol": "PUNCH",
+      "mint": "8fKgRU7N5Mq2wkaSW1BvxjQ5KRSk8EncoRvuuBj7QDDB",
+      "mentions": 2,
+      "mentions_prev": 1,
+      "velocity": 2.0,
+      "engagement": 70,
+      "first_seen_at": "2026-12-30T16:30:03Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2138311663723941956",
+          "author": "Theblackbullxxx",
+          "text": "Max Quest ($SOL) — 10K mcap 🚀🔥 CA: 8fKgRU7N5Mq2wkaSW1BvxjQ5KRSk8EncoRvuuBj7QDDB Missed the original run? 👀 “Max” on Solana already smashed a $4M mcap before pulling back! 💎 If you faded that first wa…",
+          "likes": 18,
+          "reposts": 18,
+          "created_at": "2026-12-30T16:30:03Z"
+        },
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2138312384192065790",
+          "author": "Theblackbullxxx",
+          "text": "@speedyswimmerr shilled $Max it did 10x, $ZOGE it did 66x, $TROLL it did 23x, $STONK it did 101x . Now he is at it again? THE PLAY: • Token: $Max • Chain: Solana ($SOL) ⚡ • Status: LIVE on PumpSwap 🟢…",
+          "likes": 17,
+          "reposts": 17,
+          "created_at": "2026-12-30T16:32:54Z"
+        }
+      ]
+    },
+    {
+      "symbol": "ETCHY",
+      "mint": "8fKgRU7N5Mq2wkaSW1BvxjQ5KRSk8EncoRvuuBj7QDDB",
+      "mentions": 2,
+      "mentions_prev": 1,
+      "velocity": 2.0,
+      "engagement": 70,
+      "first_seen_at": "2026-12-30T16:30:03Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2138311663723941956",
+          "author": "Theblackbullxxx",
+          "text": "Max Quest ($SOL) — 10K mcap 🚀🔥 CA: 8fKgRU7N5Mq2wkaSW1BvxjQ5KRSk8EncoRvuuBj7QDDB Missed the original run? 👀 “Max” on Solana already smashed a $4M mcap before pulling back! 💎 If you faded that first wa…",
+          "likes": 18,
+          "reposts": 18,
+          "created_at": "2026-12-30T16:30:03Z"
+        },
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2138312384192065790",
+          "author": "Theblackbullxxx",
+          "text": "@speedyswimmerr shilled $Max it did 10x, $ZOGE it did 66x, $TROLL it did 23x, $STONK it did 101x . Now he is at it again? THE PLAY: • Token: $Max • Chain: Solana ($SOL) ⚡ • Status: LIVE on PumpSwap 🟢…",
+          "likes": 17,
+          "reposts": 17,
+          "created_at": "2026-12-30T16:32:54Z"
+        }
+      ]
+    },
+    {
+      "symbol": "CLAUDIA",
+      "mint": "8fKgRU7N5Mq2wkaSW1BvxjQ5KRSk8EncoRvuuBj7QDDB",
+      "mentions": 2,
+      "mentions_prev": 1,
+      "velocity": 2.0,
+      "engagement": 70,
+      "first_seen_at": "2026-12-30T16:30:03Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2138311663723941956",
+          "author": "Theblackbullxxx",
+          "text": "Max Quest ($SOL) — 10K mcap 🚀🔥 CA: 8fKgRU7N5Mq2wkaSW1BvxjQ5KRSk8EncoRvuuBj7QDDB Missed the original run? 👀 “Max” on Solana already smashed a $4M mcap before pulling back! 💎 If you faded that first wa…",
+          "likes": 18,
+          "reposts": 18,
+          "created_at": "2026-12-30T16:30:03Z"
+        },
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2138312384192065790",
+          "author": "Theblackbullxxx",
+          "text": "@speedyswimmerr shilled $Max it did 10x, $ZOGE it did 66x, $TROLL it did 23x, $STONK it did 101x . Now he is at it again? THE PLAY: • Token: $Max • Chain: Solana ($SOL) ⚡ • Status: LIVE on PumpSwap 🟢…",
+          "likes": 17,
+          "reposts": 17,
+          "created_at": "2026-12-30T16:32:54Z"
+        }
+      ]
+    },
+    {
+      "symbol": "MIHAO",
+      "mint": "8fKgRU7N5Mq2wkaSW1BvxjQ5KRSk8EncoRvuuBj7QDDB",
+      "mentions": 2,
+      "mentions_prev": 1,
+      "velocity": 2.0,
+      "engagement": 70,
+      "first_seen_at": "2026-12-30T16:30:03Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2138311663723941956",
+          "author": "Theblackbullxxx",
+          "text": "Max Quest ($SOL) — 10K mcap 🚀🔥 CA: 8fKgRU7N5Mq2wkaSW1BvxjQ5KRSk8EncoRvuuBj7QDDB Missed the original run? 👀 “Max” on Solana already smashed a $4M mcap before pulling back! 💎 If you faded that first wa…",
+          "likes": 18,
+          "reposts": 18,
+          "created_at": "2026-12-30T16:30:03Z"
+        },
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2138312384192065790",
+          "author": "Theblackbullxxx",
+          "text": "@speedyswimmerr shilled $Max it did 10x, $ZOGE it did 66x, $TROLL it did 23x, $STONK it did 101x . Now he is at it again? THE PLAY: • Token: $Max • Chain: Solana ($SOL) ⚡ • Status: LIVE on PumpSwap 🟢…",
+          "likes": 17,
+          "reposts": 17,
+          "created_at": "2026-12-30T16:32:54Z"
+        }
+      ]
+    },
+    {
+      "symbol": "ZCAT",
+      "mint": "8fKgRU7N5Mq2wkaSW1BvxjQ5KRSk8EncoRvuuBj7QDDB",
+      "mentions": 2,
+      "mentions_prev": 1,
+      "velocity": 2.0,
+      "engagement": 70,
+      "first_seen_at": "2026-12-30T16:30:03Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2138311663723941956",
+          "author": "Theblackbullxxx",
+          "text": "Max Quest ($SOL) — 10K mcap 🚀🔥 CA: 8fKgRU7N5Mq2wkaSW1BvxjQ5KRSk8EncoRvuuBj7QDDB Missed the original run? 👀 “Max” on Solana already smashed a $4M mcap before pulling back! 💎 If you faded that first wa…",
+          "likes": 18,
+          "reposts": 18,
+          "created_at": "2026-12-30T16:30:03Z"
+        },
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2138312384192065790",
+          "author": "Theblackbullxxx",
+          "text": "@speedyswimmerr shilled $Max it did 10x, $ZOGE it did 66x, $TROLL it did 23x, $STONK it did 101x . Now he is at it again? THE PLAY: • Token: $Max • Chain: Solana ($SOL) ⚡ • Status: LIVE on PumpSwap 🟢…",
+          "likes": 17,
+          "reposts": 17,
+          "created_at": "2026-12-30T16:32:54Z"
+        }
+      ]
+    },
+    {
+      "symbol": "PUMPCADE",
+      "mint": "8fKgRU7N5Mq2wkaSW1BvxjQ5KRSk8EncoRvuuBj7QDDB",
+      "mentions": 2,
+      "mentions_prev": 1,
+      "velocity": 2.0,
+      "engagement": 70,
+      "first_seen_at": "2026-12-30T16:30:03Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2138311663723941956",
+          "author": "Theblackbullxxx",
+          "text": "Max Quest ($SOL) — 10K mcap 🚀🔥 CA: 8fKgRU7N5Mq2wkaSW1BvxjQ5KRSk8EncoRvuuBj7QDDB Missed the original run? 👀 “Max” on Solana already smashed a $4M mcap before pulling back! 💎 If you faded that first wa…",
+          "likes": 18,
+          "reposts": 18,
+          "created_at": "2026-12-30T16:30:03Z"
+        },
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2138312384192065790",
+          "author": "Theblackbullxxx",
+          "text": "@speedyswimmerr shilled $Max it did 10x, $ZOGE it did 66x, $TROLL it did 23x, $STONK it did 101x . Now he is at it again? THE PLAY: • Token: $Max • Chain: Solana ($SOL) ⚡ • Status: LIVE on PumpSwap 🟢…",
+          "likes": 17,
+          "reposts": 17,
+          "created_at": "2026-12-30T16:32:54Z"
+        }
+      ]
+    },
+    {
+      "symbol": "CHUMP",
+      "mint": "8fKgRU7N5Mq2wkaSW1BvxjQ5KRSk8EncoRvuuBj7QDDB",
+      "mentions": 2,
+      "mentions_prev": 1,
+      "velocity": 2.0,
+      "engagement": 70,
+      "first_seen_at": "2026-12-30T16:30:03Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2138311663723941956",
+          "author": "Theblackbullxxx",
+          "text": "Max Quest ($SOL) — 10K mcap 🚀🔥 CA: 8fKgRU7N5Mq2wkaSW1BvxjQ5KRSk8EncoRvuuBj7QDDB Missed the original run? 👀 “Max” on Solana already smashed a $4M mcap before pulling back! 💎 If you faded that first wa…",
+          "likes": 18,
+          "reposts": 18,
+          "created_at": "2026-12-30T16:30:03Z"
+        },
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2138312384192065790",
+          "author": "Theblackbullxxx",
+          "text": "@speedyswimmerr shilled $Max it did 10x, $ZOGE it did 66x, $TROLL it did 23x, $STONK it did 101x . Now he is at it again? THE PLAY: • Token: $Max • Chain: Solana ($SOL) ⚡ • Status: LIVE on PumpSwap 🟢…",
+          "likes": 17,
+          "reposts": 17,
+          "created_at": "2026-12-30T16:32:54Z"
+        }
+      ]
+    },
+    {
+      "symbol": "VRAX",
+      "mint": "8fKgRU7N5Mq2wkaSW1BvxjQ5KRSk8EncoRvuuBj7QDDB",
+      "mentions": 2,
+      "mentions_prev": 1,
+      "velocity": 2.0,
+      "engagement": 70,
+      "first_seen_at": "2026-12-30T16:30:03Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2138311663723941956",
+          "author": "Theblackbullxxx",
+          "text": "Max Quest ($SOL) — 10K mcap 🚀🔥 CA: 8fKgRU7N5Mq2wkaSW1BvxjQ5KRSk8EncoRvuuBj7QDDB Missed the original run? 👀 “Max” on Solana already smashed a $4M mcap before pulling back! 💎 If you faded that first wa…",
+          "likes": 18,
+          "reposts": 18,
+          "created_at": "2026-12-30T16:30:03Z"
+        },
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2138312384192065790",
+          "author": "Theblackbullxxx",
+          "text": "@speedyswimmerr shilled $Max it did 10x, $ZOGE it did 66x, $TROLL it did 23x, $STONK it did 101x . Now he is at it again? THE PLAY: • Token: $Max • Chain: Solana ($SOL) ⚡ • Status: LIVE on PumpSwap 🟢…",
+          "likes": 17,
+          "reposts": 17,
+          "created_at": "2026-12-30T16:32:54Z"
+        }
+      ]
+    },
+    {
+      "symbol": "BONER",
+      "mint": "8fKgRU7N5Mq2wkaSW1BvxjQ5KRSk8EncoRvuuBj7QDDB",
+      "mentions": 2,
+      "mentions_prev": 1,
+      "velocity": 2.0,
+      "engagement": 70,
+      "first_seen_at": "2026-12-30T16:30:03Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2138311663723941956",
+          "author": "Theblackbullxxx",
+          "text": "Max Quest ($SOL) — 10K mcap 🚀🔥 CA: 8fKgRU7N5Mq2wkaSW1BvxjQ5KRSk8EncoRvuuBj7QDDB Missed the original run? 👀 “Max” on Solana already smashed a $4M mcap before pulling back! 💎 If you faded that first wa…",
+          "likes": 18,
+          "reposts": 18,
+          "created_at": "2026-12-30T16:30:03Z"
+        },
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2138312384192065790",
+          "author": "Theblackbullxxx",
+          "text": "@speedyswimmerr shilled $Max it did 10x, $ZOGE it did 66x, $TROLL it did 23x, $STONK it did 101x . Now he is at it again? THE PLAY: • Token: $Max • Chain: Solana ($SOL) ⚡ • Status: LIVE on PumpSwap 🟢…",
+          "likes": 17,
+          "reposts": 17,
+          "created_at": "2026-12-30T16:32:54Z"
+        }
+      ]
+    },
+    {
+      "symbol": "CUPSEY",
+      "mint": "8fKgRU7N5Mq2wkaSW1BvxjQ5KRSk8EncoRvuuBj7QDDB",
+      "mentions": 2,
+      "mentions_prev": 1,
+      "velocity": 2.0,
+      "engagement": 70,
+      "first_seen_at": "2026-12-30T16:30:03Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2138311663723941956",
+          "author": "Theblackbullxxx",
+          "text": "Max Quest ($SOL) — 10K mcap 🚀🔥 CA: 8fKgRU7N5Mq2wkaSW1BvxjQ5KRSk8EncoRvuuBj7QDDB Missed the original run? 👀 “Max” on Solana already smashed a $4M mcap before pulling back! 💎 If you faded that first wa…",
+          "likes": 18,
+          "reposts": 18,
+          "created_at": "2026-12-30T16:30:03Z"
+        },
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2138312384192065790",
+          "author": "Theblackbullxxx",
+          "text": "@speedyswimmerr shilled $Max it did 10x, $ZOGE it did 66x, $TROLL it did 23x, $STONK it did 101x . Now he is at it again? THE PLAY: • Token: $Max • Chain: Solana ($SOL) ⚡ • Status: LIVE on PumpSwap 🟢…",
+          "likes": 17,
+          "reposts": 17,
+          "created_at": "2026-12-30T16:32:54Z"
+        }
+      ]
+    },
+    {
+      "symbol": "MIMBO",
+      "mint": "4rHDzksmiLC7Lr9T1uxim9bmFHz7d5Y4wNMWe67zpump",
+      "mentions": 2,
+      "mentions_prev": 0,
+      "velocity": 2.0,
+      "engagement": 2,
+      "first_seen_at": "2026-12-30T16:34:09Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Kinscaller_1/status/2138312746953495030",
+          "author": "Kinscaller_1",
+          "text": "11X on $MIMBO #Solana #SolanaMemecoins #Memecoin #bbvipks5 https://t.co/5qZSxPuN33 https://t.co/nYN17T61pv",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-30T16:34:21Z"
+        },
+        {
+          "url": "https://x.com/Kinscaller_1/status/2138312696865157350",
+          "author": "Kinscaller_1",
+          "text": "10X on $MIMBO CA 4rHDzksmiLC7Lr9T1uxim9bmFHz7d5Y4wNMWe67zpump #Solana #SolanaMemecoins #Memecoin #bbvipks5 https://t.co/V4UviYfgux https://t.co/nYN17T61pv",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-30T16:34:09Z"
+        }
+      ]
+    },
+    {
+      "symbol": "FELON",
+      "mint": "HEdo4BvLKkM9SspavYVnc3piYgY6SfFBgarqBnDQpump",
       "mentions": 2,
       "mentions_prev": 0,
       "velocity": 2.0,
       "engagement": 1,
-      "first_seen_at": "2026-12-30T16:27:02Z",
+      "first_seen_at": "2026-12-30T16:32:06Z",
       "is_new": true,
       "sample_posts": [
         {
-          "url": "https://x.com/MEMECHAD004/status/2138311619914457108",
+          "url": "https://x.com/MEMECHAD004/status/2138313046355321122",
           "author": "MEMECHAD004",
-          "text": "2x profit up on my call on $MORT Ca&gt;&gt; 55NALjggRCXTETKTq1q2nmeZFt3vacoAQW7Cxumhpump #Solana #Memecoin #Degen #bbvipks5 https://t.co/D3KhMtCU10 https://t.co/Yoiz0wlb31",
+          "text": "2x profit up on my call on $FELON Ca&gt;&gt; HEdo4BvLKkM9SspavYVnc3piYgY6SfFBgarqBnDQpump #Solana #Memecoin #Degen #bbvipks5 https://t.co/brJIGjOyrN https://t.co/rFxm2XWP1y",
           "likes": 1,
           "reposts": 0,
-          "created_at": "2026-12-30T16:29:52Z"
+          "created_at": "2026-12-30T16:35:32Z"
         },
         {
-          "url": "https://x.com/edwardoakx82/status/2138310906962448588",
-          "author": "edwardoakx82",
-          "text": "⚡ 实时alpha信号｜Mort ($Mort) 🔥 触发价格：$0.000021 👥 持币人数：271 🔄 累计交易人数：457 🧠 聪明钱买入：5笔 💰 大额买入（&gt;$600）：1笔 链：Solana | 发射台：PUMPFUN CA：55NALjggRCXTETKTq1q2nmeZFt3vacoAQW7Cxumhpump",
+          "url": "https://x.com/Moon_hunter20/status/2138312179661029398",
+          "author": "Moon_hunter20",
+          "text": "$FELON is making serious moves! From $15K to $86 MCAP — 5.7X ROI! Another strong call delivered. DM for early access to the next runner. 🚀 #memecoin #crypto #solana Ca- HEdo4BvLKkM9SspavYVnc3piYgY6Sf…",
           "likes": 0,
           "reposts": 0,
-          "created_at": "2026-12-30T16:27:02Z"
+          "created_at": "2026-12-30T16:32:06Z"
         }
       ]
     },
     {
-      "symbol": "MAX",
-      "mint": null,
+      "symbol": "LCP",
+      "mint": "AvRTMezj5eiEbJWxHn6LHAAfMpn7Hh1NATbRDJsopump",
       "mentions": 2,
-      "mentions_prev": 1,
+      "mentions_prev": 0,
       "velocity": 2.0,
       "engagement": 1,
-      "first_seen_at": "2026-12-30T16:24:43Z",
-      "is_new": false,
+      "first_seen_at": "2026-12-30T16:33:57Z",
+      "is_new": true,
       "sample_posts": [
         {
-          "url": "https://x.com/meme_coin_x100/status/2138310322062516426",
-          "author": "meme_coin_x100",
-          "text": "$Max 8M nex target in 2 days before dip to 200K 🙃 6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh #Memecoin $SOL #PumpFun https://t.co/lXGoTxBr3G https://t.co/9RuqTKfWtM",
+          "url": "https://x.com/iiamotto/status/2138312646902338031",
+          "author": "iiamotto",
+          "text": "🚀 $LCP — 2027-2028 Lets Create Peace 2027-2028 is here to create peace, not war. Early, small, and ready to run. Don't sleep on it. CA: AvRTMezj5eiEbJWxHn6LHAAfMpn7Hh1NATbRDJsopump #LCP #2027 #Solana…",
           "likes": 1,
           "reposts": 0,
-          "created_at": "2026-12-30T16:24:43Z"
+          "created_at": "2026-12-30T16:33:57Z"
         },
         {
-          "url": "https://x.com/Kinscaller_1/status/2138311382902734966",
-          "author": "Kinscaller_1",
-          "text": "61X gain on $MAX #Solana #SolanaMemecoins #Memecoin #bbvipks5 https://t.co/1BRRK6KOq1 https://t.co/sfpLb3KqSA",
+          "url": "https://x.com/iiamotto/status/2138312782336421953",
+          "author": "iiamotto",
+          "text": "@0xHedCrypto 🚀 $LCP — 2027-2028 Lets Create Peace 2027-2028 is here to create peace, not war. Early, small, and ready to run. Don't sleep on it. CA: AvRTMezj5eiEbJWxHn6LHAAfMpn7Hh1NATbRDJsopump #LCP…",
           "likes": 0,
           "reposts": 0,
-          "created_at": "2026-12-30T16:28:56Z"
+          "created_at": "2026-12-30T16:34:29Z"
         }
       ]
     },
     {
-      "symbol": "NEO",
-      "mint": "8PJDG7JRrp71FBQbkTujunnZN7Df2jBdNKn6AKmNpump",
-      "mentions": 2,
-      "mentions_prev": 1,
-      "velocity": 2.0,
+      "symbol": "ZOGE",
+      "mint": "8fKgRU7N5Mq2wkaSW1BvxjQ5KRSk8EncoRvuuBj7QDDB",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 34,
+      "first_seen_at": "2026-12-30T16:32:54Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2138312384192065790",
+          "author": "Theblackbullxxx",
+          "text": "@speedyswimmerr shilled $Max it did 10x, $ZOGE it did 66x, $TROLL it did 23x, $STONK it did 101x . Now he is at it again? THE PLAY: • Token: $Max • Chain: Solana ($SOL) ⚡ • Status: LIVE on PumpSwap 🟢…",
+          "likes": 17,
+          "reposts": 17,
+          "created_at": "2026-12-30T16:32:54Z"
+        }
+      ]
+    },
+    {
+      "symbol": "SPUNK",
+      "mint": "A5fudG1urdRBGLit2kVif6iB3f1L25uMfD4Tnphxpump",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 7,
+      "first_seen_at": "2026-12-30T16:35:11Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Pinetwork220/status/2138312958619062323",
+          "author": "Pinetwork220",
+          "text": "🚨BREAKING NEWS THIS IS THE NEXT 1000x coin THIS WILL HIT MILLIONS DO NOT FADE ME ALL YOU HAVE TO DO RN IS TO BUY AND HOLD $SPUNK CA - A5fudG1urdRBGLit2kVif6iB3f1L25uMfD4Tnphxpump YOU CAN BUY PUMPFUN,…",
+          "likes": 4,
+          "reposts": 3,
+          "created_at": "2026-12-30T16:35:11Z"
+        }
+      ]
+    },
+    {
+      "symbol": "BABYZOGE",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 4,
+      "first_seen_at": "2026-12-30T16:31:28Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/BabyZogex/status/2138312019531145727",
+          "author": "BabyZogex",
+          "text": "stay little. stay undetected. 🖤 $BABYZOGE #BabyZoge #BABYZOGE #Solana #Memecoin #Crypto https://t.co/LxkOzl9pyH",
+          "likes": 3,
+          "reposts": 1,
+          "created_at": "2026-12-30T16:31:28Z"
+        }
+      ]
+    },
+    {
+      "symbol": "QGODZ",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
       "engagement": 0,
-      "first_seen_at": "2026-12-30T16:22:21Z",
+      "first_seen_at": "2026-12-30T16:36:16Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/QuantumGod3a/status/2138313230191829501",
+          "author": "QuantumGod3a",
+          "text": "@Pumpfun 中国，我们来了！$QGODZ CA 0xA9aF87714FaA5ec7352C5C676319588A1E4BF204 https://t.co/pzcncVB4is",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-30T16:36:16Z"
+        }
+      ]
+    },
+    {
+      "symbol": "PREDIT",
+      "mint": "AoqHRGvXJrV8qa2Z7dKnCb1FXvSBYYEQj1dDvbAPpump",
+      "mentions": 1,
+      "mentions_prev": 1,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-30T16:26:49Z",
       "is_new": false,
       "sample_posts": [
         {
-          "url": "https://x.com/AlphaBullishups/status/2138311650793103733",
-          "author": "AlphaBullishups",
-          "text": "$NEO 📊 $14K → $51K MC 🔥 3.6X move! 🚀💎 🎯 Sharp entries. Smart execution 💎 Strategy over hype TG gets positioned before the surge 📩 DM for TG access! 🤝 8PJDG7JRrp71FBQbkTujunnZN7Df2jBdNKn6AKmNpump #Pum…",
+          "url": "https://x.com/dex_kolwatcher/status/2138312678166974824",
+          "author": "dex_kolwatcher",
+          "text": "Detect PAID DEXScreener: $PREDIT 👇 PUMPFUN SOLANA CA: AoqHRGvXJrV8qa2Z7dKnCb1FXvSBYYEQj1dDvbAPpump Volume 24H: $22,019 Liquid: $0 | MC: $7,633 Check Chart Buy 👉 https://t.co/4U1i39eTtH",
           "likes": 0,
           "reposts": 0,
-          "created_at": "2026-12-30T16:30:00Z"
-        },
+          "created_at": "2026-12-30T16:34:05Z"
+        }
+      ]
+    },
+    {
+      "symbol": "XAUUSD",
+      "mint": "5nRxKfXKJZizA43PqJnuVSQrRLgXh5FVwBhRPMXfNray",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-30T16:35:23Z",
+      "is_new": true,
+      "sample_posts": [
         {
-          "url": "https://x.com/Sol_b33y/status/2138311483973058879",
-          "author": "Sol_b33y",
-          "text": "Be safe with entries $NEO Ca::; 8PJDG7JRrp71FBQbkTujunnZN7Df2jBdNKn6AKmNpump #solana #memecoin #memecoin1000x https://t.co/aI7GmT6Jl3",
+          "url": "https://x.com/XAUGoldenArmy/status/2138313008774258769",
+          "author": "XAUGoldenArmy",
+          "text": "The King booked a round of golf. Nobody told him it was mini golf. 😂⛳👑 Even the caddie's questioning his career choices. $XAUUSD | Gold-inspired Solana memecoin 📍 CA: 5nRxKfXKJZizA43PqJnuVSQrRLgXh5FV…",
           "likes": 0,
           "reposts": 0,
-          "created_at": "2026-12-30T16:29:20Z"
+          "created_at": "2026-12-30T16:35:23Z"
+        }
+      ]
+    },
+    {
+      "symbol": "GIRLMATH",
+      "mint": "AiuPBJgUkvz8oep5D17DpEqnjjdBvxyEjqxm6GZYpump",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-30T16:32:45Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/SirStackalotSol/status/2138312342689497093",
+          "author": "SirStackalotSol",
+          "text": "sold nothing all year so technically i never took a loss. thats just girl math $GIRLMATH AiuPBJgUkvz8oep5D17DpEqnjjdBvxyEjqxm6GZYpump #memecoin #solana https://t.co/OFSKUuCB44",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-30T16:32:45Z"
         }
       ]
     },
     {
       "symbol": "HANDS",
       "mint": "13knVooD9fpt6U5mVzgD3MtqR5PvbnQ3WPPRQriYpump",
-      "mentions": 4,
-      "mentions_prev": 3,
-      "velocity": 1.33,
-      "engagement": 3,
+      "mentions": 3,
+      "mentions_prev": 4,
+      "velocity": 0.75,
+      "engagement": 0,
       "first_seen_at": "2026-12-30T16:20:28Z",
       "is_new": false,
       "sample_posts": [
         {
-          "url": "https://x.com/MEMECHAD004/status/2138310407865692271",
+          "url": "https://x.com/MEMECHAD004/status/2138313137782923752",
           "author": "MEMECHAD004",
-          "text": "4x profit up on my call on $HANDS Ca&gt;&gt; 13knVooD9fpt6U5mVzgD3MtqR5PvbnQ3WPPRQriYpump #Solana #Memecoin #Degen #bbvipks5 https://t.co/fAh7JFm9bW https://t.co/pa2ZEOqbIC",
-          "likes": 2,
+          "text": "5x profit up on my call on $HANDS Ca&gt;&gt; 13knVooD9fpt6U5mVzgD3MtqR5PvbnQ3WPPRQriYpump #Solana #Memecoin #Degen #bbvipks5 https://t.co/mHMk0nQ5z4 https://t.co/eUSmdyPDZd",
+          "likes": 0,
           "reposts": 0,
-          "created_at": "2026-12-30T16:25:03Z"
+          "created_at": "2026-12-30T16:35:54Z"
         },
         {
-          "url": "https://x.com/THE_ECHELON1/status/2138310807553458641",
-          "author": "THE_ECHELON1",
-          "text": "I called $HANDS at a $7K market cap in my private Telegram group. CA: 13knVooD9fpt6U5mVzgD3MtqR5PvbnQ3WPPRQriYpump #HANDS #memecoin #Solana #crypto https://t.co/VmrHbaeGZt",
-          "likes": 1,
+          "url": "https://x.com/AlphaBullishups/status/2138312829648433440",
+          "author": "AlphaBullishups",
+          "text": "$HANDS 📊 $10K → $70K MC 🔥 7X move! 🚀💎 🎯 Sharp entries. Smart execution 💎 Strategy over hype 🚨 Early calls. Faster moves 📩 DM for TG access! 🤝 13knVooD9fpt6U5mVzgD3MtqR5PvbnQ3WPPRQriYpump #PumpFun #So…",
+          "likes": 0,
           "reposts": 0,
-          "created_at": "2026-12-30T16:26:39Z"
+          "created_at": "2026-12-30T16:34:41Z"
         },
         {
           "url": "https://x.com/Sol_b33y/status/2138311984902963380",
@@ -123,470 +739,62 @@
       ]
     },
     {
-      "symbol": "PUMP",
-      "mint": "DkQYd9q2p7VSruiKhj54wu4F9CbyqruCRKFewg3dpump",
-      "mentions": 2,
+      "symbol": "MAX",
+      "mint": "8fKgRU7N5Mq2wkaSW1BvxjQ5KRSk8EncoRvuuBj7QDDB",
+      "mentions": 1,
       "mentions_prev": 2,
-      "velocity": 1.0,
-      "engagement": 4,
-      "first_seen_at": "2026-12-30T16:25:00Z",
+      "velocity": 0.5,
+      "engagement": 34,
+      "first_seen_at": "2026-12-30T16:24:43Z",
       "is_new": false,
       "sample_posts": [
         {
-          "url": "https://x.com/HexicanHeartel/status/2138310495379792163",
-          "author": "HexicanHeartel",
-          "text": "solana:DkQYd9q2p7VSruiKhj54wu4F9CbyqruCRKFewg3dpump was used by Nvidia to train Nemotron, then they published its name, ticker, and CA directly to HuggingFace from their organization account... 2027…",
-          "likes": 3,
-          "reposts": 1,
-          "created_at": "2026-12-30T16:25:24Z"
-        },
-        {
-          "url": "https://x.com/itsToghrul/status/2138310393390842003",
-          "author": "itsToghrul",
-          "text": "$PUMP may be the most cancerous project in crypto, but it makes money, and that's all I personally care about. Not to mention, the chart shows a successful inverse head and shoulders. It made about $…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-30T16:25:00Z"
-        }
-      ]
-    },
-    {
-      "symbol": "STONK",
-      "mint": "8fKgRU7N5Mq2wkaSW1BvxjQ5KRSk8EncoRvuuBj7QDDB",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 24,
-      "first_seen_at": "2026-12-30T16:30:03Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/Theblackbullxxx/status/2138311663723941956",
+          "url": "https://x.com/Theblackbullxxx/status/2138312384192065790",
           "author": "Theblackbullxxx",
-          "text": "Max Quest ($SOL) — 10K mcap 🚀🔥 CA: 8fKgRU7N5Mq2wkaSW1BvxjQ5KRSk8EncoRvuuBj7QDDB Missed the original run? 👀 “Max” on Solana already smashed a $4M mcap before pulling back! 💎 If you faded that first wa…",
-          "likes": 12,
-          "reposts": 12,
-          "created_at": "2026-12-30T16:30:03Z"
+          "text": "@speedyswimmerr shilled $Max it did 10x, $ZOGE it did 66x, $TROLL it did 23x, $STONK it did 101x . Now he is at it again? THE PLAY: • Token: $Max • Chain: Solana ($SOL) ⚡ • Status: LIVE on PumpSwap 🟢…",
+          "likes": 17,
+          "reposts": 17,
+          "created_at": "2026-12-30T16:32:54Z"
         }
       ]
     },
     {
-      "symbol": "TROLL",
-      "mint": "8fKgRU7N5Mq2wkaSW1BvxjQ5KRSk8EncoRvuuBj7QDDB",
+      "symbol": "MORT",
+      "mint": "55NALjggRCXTETKTq1q2nmeZFt3vacoAQW7Cxumhpump",
       "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 24,
-      "first_seen_at": "2026-12-30T16:30:03Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/Theblackbullxxx/status/2138311663723941956",
-          "author": "Theblackbullxxx",
-          "text": "Max Quest ($SOL) — 10K mcap 🚀🔥 CA: 8fKgRU7N5Mq2wkaSW1BvxjQ5KRSk8EncoRvuuBj7QDDB Missed the original run? 👀 “Max” on Solana already smashed a $4M mcap before pulling back! 💎 If you faded that first wa…",
-          "likes": 12,
-          "reposts": 12,
-          "created_at": "2026-12-30T16:30:03Z"
-        }
-      ]
-    },
-    {
-      "symbol": "CASHCAT",
-      "mint": "8fKgRU7N5Mq2wkaSW1BvxjQ5KRSk8EncoRvuuBj7QDDB",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 24,
-      "first_seen_at": "2026-12-30T16:30:03Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/Theblackbullxxx/status/2138311663723941956",
-          "author": "Theblackbullxxx",
-          "text": "Max Quest ($SOL) — 10K mcap 🚀🔥 CA: 8fKgRU7N5Mq2wkaSW1BvxjQ5KRSk8EncoRvuuBj7QDDB Missed the original run? 👀 “Max” on Solana already smashed a $4M mcap before pulling back! 💎 If you faded that first wa…",
-          "likes": 12,
-          "reposts": 12,
-          "created_at": "2026-12-30T16:30:03Z"
-        }
-      ]
-    },
-    {
-      "symbol": "AI",
-      "mint": "8fKgRU7N5Mq2wkaSW1BvxjQ5KRSk8EncoRvuuBj7QDDB",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 24,
-      "first_seen_at": "2026-12-30T16:30:03Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/Theblackbullxxx/status/2138311663723941956",
-          "author": "Theblackbullxxx",
-          "text": "Max Quest ($SOL) — 10K mcap 🚀🔥 CA: 8fKgRU7N5Mq2wkaSW1BvxjQ5KRSk8EncoRvuuBj7QDDB Missed the original run? 👀 “Max” on Solana already smashed a $4M mcap before pulling back! 💎 If you faded that first wa…",
-          "likes": 12,
-          "reposts": 12,
-          "created_at": "2026-12-30T16:30:03Z"
-        }
-      ]
-    },
-    {
-      "symbol": "FARTCOIN",
-      "mint": "8fKgRU7N5Mq2wkaSW1BvxjQ5KRSk8EncoRvuuBj7QDDB",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 24,
-      "first_seen_at": "2026-12-30T16:30:03Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/Theblackbullxxx/status/2138311663723941956",
-          "author": "Theblackbullxxx",
-          "text": "Max Quest ($SOL) — 10K mcap 🚀🔥 CA: 8fKgRU7N5Mq2wkaSW1BvxjQ5KRSk8EncoRvuuBj7QDDB Missed the original run? 👀 “Max” on Solana already smashed a $4M mcap before pulling back! 💎 If you faded that first wa…",
-          "likes": 12,
-          "reposts": 12,
-          "created_at": "2026-12-30T16:30:03Z"
-        }
-      ]
-    },
-    {
-      "symbol": "SKYNET",
-      "mint": "8fKgRU7N5Mq2wkaSW1BvxjQ5KRSk8EncoRvuuBj7QDDB",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 24,
-      "first_seen_at": "2026-12-30T16:30:03Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/Theblackbullxxx/status/2138311663723941956",
-          "author": "Theblackbullxxx",
-          "text": "Max Quest ($SOL) — 10K mcap 🚀🔥 CA: 8fKgRU7N5Mq2wkaSW1BvxjQ5KRSk8EncoRvuuBj7QDDB Missed the original run? 👀 “Max” on Solana already smashed a $4M mcap before pulling back! 💎 If you faded that first wa…",
-          "likes": 12,
-          "reposts": 12,
-          "created_at": "2026-12-30T16:30:03Z"
-        }
-      ]
-    },
-    {
-      "symbol": "BATON",
-      "mint": "8fKgRU7N5Mq2wkaSW1BvxjQ5KRSk8EncoRvuuBj7QDDB",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 24,
-      "first_seen_at": "2026-12-30T16:30:03Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/Theblackbullxxx/status/2138311663723941956",
-          "author": "Theblackbullxxx",
-          "text": "Max Quest ($SOL) — 10K mcap 🚀🔥 CA: 8fKgRU7N5Mq2wkaSW1BvxjQ5KRSk8EncoRvuuBj7QDDB Missed the original run? 👀 “Max” on Solana already smashed a $4M mcap before pulling back! 💎 If you faded that first wa…",
-          "likes": 12,
-          "reposts": 12,
-          "created_at": "2026-12-30T16:30:03Z"
-        }
-      ]
-    },
-    {
-      "symbol": "PUNCH",
-      "mint": "8fKgRU7N5Mq2wkaSW1BvxjQ5KRSk8EncoRvuuBj7QDDB",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 24,
-      "first_seen_at": "2026-12-30T16:30:03Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/Theblackbullxxx/status/2138311663723941956",
-          "author": "Theblackbullxxx",
-          "text": "Max Quest ($SOL) — 10K mcap 🚀🔥 CA: 8fKgRU7N5Mq2wkaSW1BvxjQ5KRSk8EncoRvuuBj7QDDB Missed the original run? 👀 “Max” on Solana already smashed a $4M mcap before pulling back! 💎 If you faded that first wa…",
-          "likes": 12,
-          "reposts": 12,
-          "created_at": "2026-12-30T16:30:03Z"
-        }
-      ]
-    },
-    {
-      "symbol": "ETCHY",
-      "mint": "8fKgRU7N5Mq2wkaSW1BvxjQ5KRSk8EncoRvuuBj7QDDB",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 24,
-      "first_seen_at": "2026-12-30T16:30:03Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/Theblackbullxxx/status/2138311663723941956",
-          "author": "Theblackbullxxx",
-          "text": "Max Quest ($SOL) — 10K mcap 🚀🔥 CA: 8fKgRU7N5Mq2wkaSW1BvxjQ5KRSk8EncoRvuuBj7QDDB Missed the original run? 👀 “Max” on Solana already smashed a $4M mcap before pulling back! 💎 If you faded that first wa…",
-          "likes": 12,
-          "reposts": 12,
-          "created_at": "2026-12-30T16:30:03Z"
-        }
-      ]
-    },
-    {
-      "symbol": "CLAUDIA",
-      "mint": "8fKgRU7N5Mq2wkaSW1BvxjQ5KRSk8EncoRvuuBj7QDDB",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 24,
-      "first_seen_at": "2026-12-30T16:30:03Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/Theblackbullxxx/status/2138311663723941956",
-          "author": "Theblackbullxxx",
-          "text": "Max Quest ($SOL) — 10K mcap 🚀🔥 CA: 8fKgRU7N5Mq2wkaSW1BvxjQ5KRSk8EncoRvuuBj7QDDB Missed the original run? 👀 “Max” on Solana already smashed a $4M mcap before pulling back! 💎 If you faded that first wa…",
-          "likes": 12,
-          "reposts": 12,
-          "created_at": "2026-12-30T16:30:03Z"
-        }
-      ]
-    },
-    {
-      "symbol": "MIHAO",
-      "mint": "8fKgRU7N5Mq2wkaSW1BvxjQ5KRSk8EncoRvuuBj7QDDB",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 24,
-      "first_seen_at": "2026-12-30T16:30:03Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/Theblackbullxxx/status/2138311663723941956",
-          "author": "Theblackbullxxx",
-          "text": "Max Quest ($SOL) — 10K mcap 🚀🔥 CA: 8fKgRU7N5Mq2wkaSW1BvxjQ5KRSk8EncoRvuuBj7QDDB Missed the original run? 👀 “Max” on Solana already smashed a $4M mcap before pulling back! 💎 If you faded that first wa…",
-          "likes": 12,
-          "reposts": 12,
-          "created_at": "2026-12-30T16:30:03Z"
-        }
-      ]
-    },
-    {
-      "symbol": "ZCAT",
-      "mint": "8fKgRU7N5Mq2wkaSW1BvxjQ5KRSk8EncoRvuuBj7QDDB",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 24,
-      "first_seen_at": "2026-12-30T16:30:03Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/Theblackbullxxx/status/2138311663723941956",
-          "author": "Theblackbullxxx",
-          "text": "Max Quest ($SOL) — 10K mcap 🚀🔥 CA: 8fKgRU7N5Mq2wkaSW1BvxjQ5KRSk8EncoRvuuBj7QDDB Missed the original run? 👀 “Max” on Solana already smashed a $4M mcap before pulling back! 💎 If you faded that first wa…",
-          "likes": 12,
-          "reposts": 12,
-          "created_at": "2026-12-30T16:30:03Z"
-        }
-      ]
-    },
-    {
-      "symbol": "PUMPCADE",
-      "mint": "8fKgRU7N5Mq2wkaSW1BvxjQ5KRSk8EncoRvuuBj7QDDB",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 24,
-      "first_seen_at": "2026-12-30T16:30:03Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/Theblackbullxxx/status/2138311663723941956",
-          "author": "Theblackbullxxx",
-          "text": "Max Quest ($SOL) — 10K mcap 🚀🔥 CA: 8fKgRU7N5Mq2wkaSW1BvxjQ5KRSk8EncoRvuuBj7QDDB Missed the original run? 👀 “Max” on Solana already smashed a $4M mcap before pulling back! 💎 If you faded that first wa…",
-          "likes": 12,
-          "reposts": 12,
-          "created_at": "2026-12-30T16:30:03Z"
-        }
-      ]
-    },
-    {
-      "symbol": "CHUMP",
-      "mint": "8fKgRU7N5Mq2wkaSW1BvxjQ5KRSk8EncoRvuuBj7QDDB",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 24,
-      "first_seen_at": "2026-12-30T16:30:03Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/Theblackbullxxx/status/2138311663723941956",
-          "author": "Theblackbullxxx",
-          "text": "Max Quest ($SOL) — 10K mcap 🚀🔥 CA: 8fKgRU7N5Mq2wkaSW1BvxjQ5KRSk8EncoRvuuBj7QDDB Missed the original run? 👀 “Max” on Solana already smashed a $4M mcap before pulling back! 💎 If you faded that first wa…",
-          "likes": 12,
-          "reposts": 12,
-          "created_at": "2026-12-30T16:30:03Z"
-        }
-      ]
-    },
-    {
-      "symbol": "VRAX",
-      "mint": "8fKgRU7N5Mq2wkaSW1BvxjQ5KRSk8EncoRvuuBj7QDDB",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 24,
-      "first_seen_at": "2026-12-30T16:30:03Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/Theblackbullxxx/status/2138311663723941956",
-          "author": "Theblackbullxxx",
-          "text": "Max Quest ($SOL) — 10K mcap 🚀🔥 CA: 8fKgRU7N5Mq2wkaSW1BvxjQ5KRSk8EncoRvuuBj7QDDB Missed the original run? 👀 “Max” on Solana already smashed a $4M mcap before pulling back! 💎 If you faded that first wa…",
-          "likes": 12,
-          "reposts": 12,
-          "created_at": "2026-12-30T16:30:03Z"
-        }
-      ]
-    },
-    {
-      "symbol": "BONER",
-      "mint": "8fKgRU7N5Mq2wkaSW1BvxjQ5KRSk8EncoRvuuBj7QDDB",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 24,
-      "first_seen_at": "2026-12-30T16:30:03Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/Theblackbullxxx/status/2138311663723941956",
-          "author": "Theblackbullxxx",
-          "text": "Max Quest ($SOL) — 10K mcap 🚀🔥 CA: 8fKgRU7N5Mq2wkaSW1BvxjQ5KRSk8EncoRvuuBj7QDDB Missed the original run? 👀 “Max” on Solana already smashed a $4M mcap before pulling back! 💎 If you faded that first wa…",
-          "likes": 12,
-          "reposts": 12,
-          "created_at": "2026-12-30T16:30:03Z"
-        }
-      ]
-    },
-    {
-      "symbol": "CUPSEY",
-      "mint": "8fKgRU7N5Mq2wkaSW1BvxjQ5KRSk8EncoRvuuBj7QDDB",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 24,
-      "first_seen_at": "2026-12-30T16:30:03Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/Theblackbullxxx/status/2138311663723941956",
-          "author": "Theblackbullxxx",
-          "text": "Max Quest ($SOL) — 10K mcap 🚀🔥 CA: 8fKgRU7N5Mq2wkaSW1BvxjQ5KRSk8EncoRvuuBj7QDDB Missed the original run? 👀 “Max” on Solana already smashed a $4M mcap before pulling back! 💎 If you faded that first wa…",
-          "likes": 12,
-          "reposts": 12,
-          "created_at": "2026-12-30T16:30:03Z"
-        }
-      ]
-    },
-    {
-      "symbol": "MNUT",
-      "mint": "GVLgdNZD5s63FWv18Z2TEXCpWLuUXbmF1YmF2HHBpump",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
+      "mentions_prev": 2,
+      "velocity": 0.5,
       "engagement": 1,
-      "first_seen_at": "2026-12-30T16:28:26Z",
-      "is_new": true,
+      "first_seen_at": "2026-12-30T16:27:02Z",
+      "is_new": false,
       "sample_posts": [
         {
-          "url": "https://x.com/MEMECHAD004/status/2138311257690349697",
+          "url": "https://x.com/MEMECHAD004/status/2138311619914457108",
           "author": "MEMECHAD004",
-          "text": "2x profit up on my call on $MNUT Ca&gt;&gt; GVLgdNZD5s63FWv18Z2TEXCpWLuUXbmF1YmF2HHBpump #Solana #Memecoin #Degen #bbvipks5 https://t.co/9yW5nXM8MU https://t.co/l5QJCmGgKJ",
+          "text": "2x profit up on my call on $MORT Ca&gt;&gt; 55NALjggRCXTETKTq1q2nmeZFt3vacoAQW7Cxumhpump #Solana #Memecoin #Degen #bbvipks5 https://t.co/D3KhMtCU10 https://t.co/Yoiz0wlb31",
           "likes": 1,
           "reposts": 0,
-          "created_at": "2026-12-30T16:28:26Z"
+          "created_at": "2026-12-30T16:29:52Z"
         }
       ]
     },
     {
-      "symbol": "SPEEDRUN",
-      "mint": "B9ygXMiAKtAJhRqLbopqy3DTruDZYJZ9yskuvFrBpump",
+      "symbol": "NEO",
+      "mint": "8PJDG7JRrp71FBQbkTujunnZN7Df2jBdNKn6AKmNpump",
       "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
+      "mentions_prev": 2,
+      "velocity": 0.5,
       "engagement": 0,
-      "first_seen_at": "2026-12-30T16:26:33Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/dex_kolwatcher/status/2138310784665235794",
-          "author": "dex_kolwatcher",
-          "text": "Detect PAID DEXScreener: $Speedrun 👇 PUMPFUN SOLANA CA: B9ygXMiAKtAJhRqLbopqy3DTruDZYJZ9yskuvFrBpump Volume 24H: $67,226 Liquid: $0 | MC: $9,754 Check Chart Buy 👉 https://t.co/iUU5noyxKj",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-30T16:26:33Z"
-        }
-      ]
-    },
-    {
-      "symbol": "BONK",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-30T16:26:21Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/fesgodwin/status/2138310732332605490",
-          "author": "fesgodwin",
-          "text": "@MadisonBlakeSOL $BONK is my favorite Solana memecoin because it stands out for broad Solana app integration and fee-driven token burns. Merry $SOL Christmas, and happy $BONK New year 2027 in advance…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-30T16:26:21Z"
-        }
-      ]
-    },
-    {
-      "symbol": "STRK",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 1,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-30T16:25:03Z",
+      "first_seen_at": "2026-12-30T16:22:21Z",
       "is_new": false,
       "sample_posts": [
         {
-          "url": "https://x.com/BaglessConvict/status/2138310408041910290",
-          "author": "BaglessConvict",
-          "text": "@StarkLaunchy @Starknet @Pumpfun What happens to the mcap of tokens launched right now as the price of $strk increased to 0.1 and so on",
+          "url": "https://x.com/AlphaBullishups/status/2138311650793103733",
+          "author": "AlphaBullishups",
+          "text": "$NEO 📊 $14K → $51K MC 🔥 3.6X move! 🚀💎 🎯 Sharp entries. Smart execution 💎 Strategy over hype TG gets positioned before the surge 📩 DM for TG access! 🤝 8PJDG7JRrp71FBQbkTujunnZN7Df2jBdNKn6AKmNpump #Pum…",
           "likes": 0,
           "reposts": 0,
-          "created_at": "2026-12-30T16:25:03Z"
-        }
-      ]
-    },
-    {
-      "symbol": "PREDIT",
-      "mint": "AoqHRGvXJrV8qa2Z7dKnCb1FXvSBYYEQj1dDvbAPpump",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-30T16:26:49Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/VolumeOnMEMES/status/2138310853317288321",
-          "author": "VolumeOnMEMES",
-          "text": "🚨 CTO SIGNAL 🟢 LAUNCHING Token: Predit Ticker: $PREDIT Route: Pump Fun → pump ATH MC: $8.0K Liq: $7.5K Holders: 68 CTO: ✅ DEX Updated: ✅ Burn: 100% CA: AoqHRGvXJrV8qa2Z7dKnCb1FXvSBYYEQj1dDvbAPpump 🚀…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-30T16:26:49Z"
+          "created_at": "2026-12-30T16:30:00Z"
         }
       ]
     }
@@ -594,134 +802,182 @@
   "topics": [
     {
       "phrase": "pumpfun",
-      "mentions": 7,
-      "sample_post_url": "https://x.com/edwardoakx82/status/2138310906962448588"
+      "mentions": 10,
+      "sample_post_url": "https://x.com/QuantumGod3a/status/2138313230191829501"
     },
     {
       "phrase": "bbvipks5",
-      "mentions": 4,
-      "sample_post_url": "https://x.com/MEMECHAD004/status/2138311619914457108"
+      "mentions": 5,
+      "sample_post_url": "https://x.com/MEMECHAD004/status/2138313137782923752"
     },
     {
-      "phrase": "memecoin1000x",
+      "phrase": "contract address",
       "mentions": 3,
-      "sample_post_url": "https://x.com/Sol_b33y/status/2138311984902963380"
+      "sample_post_url": "https://x.com/WallStreetShift/status/2138312274381078882"
     },
     {
       "phrase": "Degen",
       "mentions": 3,
-      "sample_post_url": "https://x.com/MEMECHAD004/status/2138311619914457108"
-    },
-    {
-      "phrase": "Altcoins",
-      "mentions": 2,
-      "sample_post_url": "https://x.com/Theblackbullxxx/status/2138311663723941956"
+      "sample_post_url": "https://x.com/MEMECHAD004/status/2138313137782923752"
     },
     {
       "phrase": "solana memecoin",
       "mentions": 2,
-      "sample_post_url": "https://x.com/Theblackbullxxx/status/2138311663723941956"
-    },
-    {
-      "phrase": "SolanaGems",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/Theblackbullxxx/status/2138311663723941956"
-    },
-    {
-      "phrase": "CryptoSignal",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/Theblackbullxxx/status/2138311663723941956"
+      "sample_post_url": "https://x.com/XAUGoldenArmy/status/2138313008774258769"
     },
     {
       "phrase": "LowCaps",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/AlphaBullishups/status/2138311650793103733"
+      "mentions": 2,
+      "sample_post_url": "https://x.com/AlphaBullishups/status/2138312829648433440"
+    },
+    {
+      "phrase": "LCP",
+      "mentions": 2,
+      "sample_post_url": "https://x.com/iiamotto/status/2138312782336421953"
     },
     {
       "phrase": "SolanaMemecoins",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/Kinscaller_1/status/2138311382902734966"
+      "mentions": 2,
+      "sample_post_url": "https://x.com/Kinscaller_1/status/2138312746953495030"
     },
     {
-      "phrase": "MEMEDOLLAR",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/MeMeDollarc/status/2138310856027021483"
+      "phrase": "Altcoins",
+      "mentions": 2,
+      "sample_post_url": "https://x.com/Theblackbullxxx/status/2138312384192065790"
     },
     {
-      "phrase": "MEME",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/MeMeDollarc/status/2138310856027021483"
+      "phrase": "SolanaGems",
+      "mentions": 2,
+      "sample_post_url": "https://x.com/Theblackbullxxx/status/2138312384192065790"
     },
     {
-      "phrase": "Raydium",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/MeMeDollarc/status/2138310856027021483"
+      "phrase": "CryptoSignal",
+      "mentions": 2,
+      "sample_post_url": "https://x.com/Theblackbullxxx/status/2138312384192065790"
     },
     {
-      "phrase": "DeFi",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/MeMeDollarc/status/2138310856027021483"
+      "phrase": "BabyZoge",
+      "mentions": 2,
+      "sample_post_url": "https://x.com/BabyZogex/status/2138312019531145727"
     },
     {
-      "phrase": "bonding curve",
+      "phrase": "XLayer",
       "mentions": 1,
-      "sample_post_url": "https://x.com/MeMeDollarc/status/2138310856027021483"
+      "sample_post_url": "https://x.com/dfblauth/status/2138312704553029723"
     },
     {
-      "phrase": "HANDS",
+      "phrase": "fair launch",
       "mentions": 1,
-      "sample_post_url": "https://x.com/THE_ECHELON1/status/2138310807553458641"
+      "sample_post_url": "https://x.com/dfblauth/status/2138312704553029723"
+    },
+    {
+      "phrase": "Shift",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/WallStreetShift/status/2138312274381078882"
+    },
+    {
+      "phrase": "WallStreetShift",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/WallStreetShift/status/2138312274381078882"
+    },
+    {
+      "phrase": "XAUUSD",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/XAUGoldenArmy/status/2138313008774258769"
+    },
+    {
+      "phrase": "GoldenArmy",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/XAUGoldenArmy/status/2138313008774258769"
+    },
+    {
+      "phrase": "XAUUSDGoldenArmy",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/XAUGoldenArmy/status/2138313008774258769"
+    },
+    {
+      "phrase": "GolfMemes",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/XAUGoldenArmy/status/2138313008774258769"
     }
   ],
   "new_launches": [
     {
-      "symbol": "NEO",
-      "mint": "8PJDG7JRrp71FBQbkTujunnZN7Df2jBdNKn6AKmNpump",
-      "post_url": "https://x.com/Sol_b33y/status/2138311483973058879",
-      "author": "Sol_b33y",
-      "created_at": "2026-12-30T16:29:20Z"
+      "symbol": "SPUNK",
+      "mint": "A5fudG1urdRBGLit2kVif6iB3f1L25uMfD4Tnphxpump",
+      "post_url": "https://x.com/Pinetwork220/status/2138312958619062323",
+      "author": "Pinetwork220",
+      "created_at": "2026-12-30T16:35:11Z"
     },
     {
-      "symbol": "MNUT",
-      "mint": "GVLgdNZD5s63FWv18Z2TEXCpWLuUXbmF1YmF2HHBpump",
-      "post_url": "https://x.com/MEMECHAD004/status/2138311257690349697",
-      "author": "MEMECHAD004",
-      "created_at": "2026-12-30T16:28:26Z"
+      "symbol": null,
+      "mint": "4Bvy6z6GUqWsW9L5wfiNdajJHRi5mMFh73uqdB9Ypump",
+      "post_url": "https://x.com/BankBuilderApp/status/2138312922166161532",
+      "author": "BankBuilderApp",
+      "created_at": "2026-12-30T16:35:03Z"
     },
     {
-      "symbol": "MORT",
-      "mint": "55NALjggRCXTETKTq1q2nmeZFt3vacoAQW7Cxumhpump",
-      "post_url": "https://x.com/edwardoakx82/status/2138310906962448588",
-      "author": "edwardoakx82",
-      "created_at": "2026-12-30T16:27:02Z"
+      "symbol": "MIMBO",
+      "mint": "4rHDzksmiLC7Lr9T1uxim9bmFHz7d5Y4wNMWe67zpump",
+      "post_url": "https://x.com/Kinscaller_1/status/2138312696865157350",
+      "author": "Kinscaller_1",
+      "created_at": "2026-12-30T16:34:09Z"
     },
     {
       "symbol": "PREDIT",
       "mint": "AoqHRGvXJrV8qa2Z7dKnCb1FXvSBYYEQj1dDvbAPpump",
-      "post_url": "https://x.com/VolumeOnMEMES/status/2138310853317288321",
-      "author": "VolumeOnMEMES",
-      "created_at": "2026-12-30T16:26:49Z"
-    },
-    {
-      "symbol": "SPEEDRUN",
-      "mint": "B9ygXMiAKtAJhRqLbopqy3DTruDZYJZ9yskuvFrBpump",
-      "post_url": "https://x.com/dex_kolwatcher/status/2138310784665235794",
+      "post_url": "https://x.com/dex_kolwatcher/status/2138312678166974824",
       "author": "dex_kolwatcher",
-      "created_at": "2026-12-30T16:26:33Z"
+      "created_at": "2026-12-30T16:34:05Z"
     },
     {
-      "symbol": "PUMP",
-      "mint": "DkQYd9q2p7VSruiKhj54wu4F9CbyqruCRKFewg3dpump",
-      "post_url": "https://x.com/HexicanHeartel/status/2138310495379792163",
-      "author": "HexicanHeartel",
-      "created_at": "2026-12-30T16:25:24Z"
+      "symbol": "LCP",
+      "mint": "AvRTMezj5eiEbJWxHn6LHAAfMpn7Hh1NATbRDJsopump",
+      "post_url": "https://x.com/iiamotto/status/2138312646902338031",
+      "author": "iiamotto",
+      "created_at": "2026-12-30T16:33:57Z"
+    },
+    {
+      "symbol": "GIRLMATH",
+      "mint": "AiuPBJgUkvz8oep5D17DpEqnjjdBvxyEjqxm6GZYpump",
+      "post_url": "https://x.com/SirStackalotSol/status/2138312342689497093",
+      "author": "SirStackalotSol",
+      "created_at": "2026-12-30T16:32:45Z"
+    },
+    {
+      "symbol": null,
+      "mint": "BmMpWns5KuaoraaMFGtvUAb2HgDLi8SsKi6E33FKpump",
+      "post_url": "https://x.com/WallStreetShift/status/2138312274381078882",
+      "author": "WallStreetShift",
+      "created_at": "2026-12-30T16:32:28Z"
+    },
+    {
+      "symbol": "FELON",
+      "mint": "HEdo4BvLKkM9SspavYVnc3piYgY6SfFBgarqBnDQpump",
+      "post_url": "https://x.com/Moon_hunter20/status/2138312179661029398",
+      "author": "Moon_hunter20",
+      "created_at": "2026-12-30T16:32:06Z"
     },
     {
       "symbol": "HANDS",
       "mint": "13knVooD9fpt6U5mVzgD3MtqR5PvbnQ3WPPRQriYpump",
-      "post_url": "https://x.com/MEMECHAD004/status/2138310407865692271",
+      "post_url": "https://x.com/Sol_b33y/status/2138311984902963380",
+      "author": "Sol_b33y",
+      "created_at": "2026-12-30T16:31:19Z"
+    },
+    {
+      "symbol": "NEO",
+      "mint": "8PJDG7JRrp71FBQbkTujunnZN7Df2jBdNKn6AKmNpump",
+      "post_url": "https://x.com/AlphaBullishups/status/2138311650793103733",
+      "author": "AlphaBullishups",
+      "created_at": "2026-12-30T16:30:00Z"
+    },
+    {
+      "symbol": "MORT",
+      "mint": "55NALjggRCXTETKTq1q2nmeZFt3vacoAQW7Cxumhpump",
+      "post_url": "https://x.com/MEMECHAD004/status/2138311619914457108",
       "author": "MEMECHAD004",
-      "created_at": "2026-12-30T16:25:03Z"
+      "created_at": "2026-12-30T16:29:52Z"
     }
   ]
 }
