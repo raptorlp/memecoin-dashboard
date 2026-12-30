@@ -1,84 +1,380 @@
 {
-  "updated_at": "2026-12-30T00:40:09Z",
+  "updated_at": "2026-12-30T00:50:10Z",
   "window_minutes": 5,
   "tickers": [
     {
-      "symbol": "OWL",
-      "mint": "9M9GqBdbW1LF4eBvKqCQVmi2hs32Gt3ZR5hAVh6ipump",
+      "symbol": "ANSEM",
+      "mint": null,
+      "mentions": 5,
+      "mentions_prev": 0,
+      "velocity": 5.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-30T00:48:43Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/MatthewMor60721/status/2138074970899255497",
+          "author": "MatthewMor60721",
+          "text": "✅🚀🚀🚀 $ANSEM $mihao @blknoiz06 $TRUMP #MemeCoin #TrumpDinner #Crypto #MAGA #Solana #ToTheMoon #XRP #XRPL #XRPArmy #XRPCommunity #BTC #Binance #Bitcoin #viral 🎊🎉🎉 https://t.co/UzK8msZCNm",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-30T00:49:31Z"
+        },
+        {
+          "url": "https://x.com/MatthewMor60721/status/2138074912010998094",
+          "author": "MatthewMor60721",
+          "text": "✅🚀🚀🚀 $ANSEM $mihao @blknoiz06 $TRUMP #MemeCoin #TrumpDinner #Crypto #MAGA #Solana #ToTheMoon #XRP #XRPL #XRPArmy #XRPCommunity #BTC #Binance #Bitcoin #viral 🎊🎉🎉 https://t.co/itbvOpKkGj",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-30T00:49:17Z"
+        },
+        {
+          "url": "https://x.com/MatthewMor60721/status/2138074871255212166",
+          "author": "MatthewMor60721",
+          "text": "✅🚀🚀🚀 $ANSEM $mihao @blknoiz06 $TRUMP #MemeCoin #TrumpDinner #Crypto #MAGA #Solana #ToTheMoon #XRP #XRPL #XRPArmy #XRPCommunity #BTC #Binance #Bitcoin #viral 🎊🎉🎉 https://t.co/V53sV3oCEm",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-30T00:49:07Z"
+        }
+      ]
+    },
+    {
+      "symbol": "MIHAO",
+      "mint": null,
+      "mentions": 5,
+      "mentions_prev": 0,
+      "velocity": 5.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-30T00:48:43Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/MatthewMor60721/status/2138074970899255497",
+          "author": "MatthewMor60721",
+          "text": "✅🚀🚀🚀 $ANSEM $mihao @blknoiz06 $TRUMP #MemeCoin #TrumpDinner #Crypto #MAGA #Solana #ToTheMoon #XRP #XRPL #XRPArmy #XRPCommunity #BTC #Binance #Bitcoin #viral 🎊🎉🎉 https://t.co/UzK8msZCNm",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-30T00:49:31Z"
+        },
+        {
+          "url": "https://x.com/MatthewMor60721/status/2138074912010998094",
+          "author": "MatthewMor60721",
+          "text": "✅🚀🚀🚀 $ANSEM $mihao @blknoiz06 $TRUMP #MemeCoin #TrumpDinner #Crypto #MAGA #Solana #ToTheMoon #XRP #XRPL #XRPArmy #XRPCommunity #BTC #Binance #Bitcoin #viral 🎊🎉🎉 https://t.co/itbvOpKkGj",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-30T00:49:17Z"
+        },
+        {
+          "url": "https://x.com/MatthewMor60721/status/2138074871255212166",
+          "author": "MatthewMor60721",
+          "text": "✅🚀🚀🚀 $ANSEM $mihao @blknoiz06 $TRUMP #MemeCoin #TrumpDinner #Crypto #MAGA #Solana #ToTheMoon #XRP #XRPL #XRPArmy #XRPCommunity #BTC #Binance #Bitcoin #viral 🎊🎉🎉 https://t.co/V53sV3oCEm",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-30T00:49:07Z"
+        }
+      ]
+    },
+    {
+      "symbol": "TRUMP",
+      "mint": null,
+      "mentions": 5,
+      "mentions_prev": 0,
+      "velocity": 5.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-30T00:48:43Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/MatthewMor60721/status/2138074970899255497",
+          "author": "MatthewMor60721",
+          "text": "✅🚀🚀🚀 $ANSEM $mihao @blknoiz06 $TRUMP #MemeCoin #TrumpDinner #Crypto #MAGA #Solana #ToTheMoon #XRP #XRPL #XRPArmy #XRPCommunity #BTC #Binance #Bitcoin #viral 🎊🎉🎉 https://t.co/UzK8msZCNm",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-30T00:49:31Z"
+        },
+        {
+          "url": "https://x.com/MatthewMor60721/status/2138074912010998094",
+          "author": "MatthewMor60721",
+          "text": "✅🚀🚀🚀 $ANSEM $mihao @blknoiz06 $TRUMP #MemeCoin #TrumpDinner #Crypto #MAGA #Solana #ToTheMoon #XRP #XRPL #XRPArmy #XRPCommunity #BTC #Binance #Bitcoin #viral 🎊🎉🎉 https://t.co/itbvOpKkGj",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-30T00:49:17Z"
+        },
+        {
+          "url": "https://x.com/MatthewMor60721/status/2138074871255212166",
+          "author": "MatthewMor60721",
+          "text": "✅🚀🚀🚀 $ANSEM $mihao @blknoiz06 $TRUMP #MemeCoin #TrumpDinner #Crypto #MAGA #Solana #ToTheMoon #XRP #XRPL #XRPArmy #XRPCommunity #BTC #Binance #Bitcoin #viral 🎊🎉🎉 https://t.co/V53sV3oCEm",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-30T00:49:07Z"
+        }
+      ]
+    },
+    {
+      "symbol": "INU",
+      "mint": "9DTj5qbvM25zXspa7qSGUW7L8fmn54YnhTvUb2bapump",
+      "mentions": 2,
+      "mentions_prev": 0,
+      "velocity": 2.0,
+      "engagement": 1,
+      "first_seen_at": "2026-12-30T00:44:45Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Moonkey_gem/status/2138073772640903190",
+          "author": "Moonkey_gem",
+          "text": "5x from my call on $INU CA&gt; B15BeikanNLQ79HQUBYjFuUN3o4sfBtpHj4oSevHpump #bbvipks5 #memecoin #Solana #crypto https://t.co/BgDT3sBLH5 https://t.co/AJHMVhqpym",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-30T00:44:45Z"
+        },
+        {
+          "url": "https://x.com/koraytachl/status/2138074609488670932",
+          "author": "koraytachl",
+          "text": "⚡ 实时alpha信号｜Meme of the Year ($INU) 🔥 触发价格：$0.000014 👥 持币人数：214 🔄 累计交易人数：374 🧠 聪明钱买入：3笔 💰 大额买入（&gt;$600）：0笔 链：Solana | 发射台：PUMPFUN CA：9DTj5qbvM25zXspa7qSGUW7L8fmn54YnhTvUb2bapump",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-30T00:48:05Z"
+        }
+      ]
+    },
+    {
+      "symbol": "HYPE",
+      "mint": null,
       "mentions": 1,
       "mentions_prev": 0,
       "velocity": 1.0,
       "engagement": 2,
-      "first_seen_at": "2026-12-30T00:38:41Z",
+      "first_seen_at": "2026-12-30T00:46:45Z",
       "is_new": true,
       "sample_posts": [
         {
-          "url": "https://x.com/7herealpup/status/2138072247428612486",
-          "author": "7herealpup",
-          "text": "They walked in flexing their CAs and rugging people, so the flock took care of them for you. 🦉🍻 CA: 9M9GqBdbW1LF4eBvKqCQVmi2hs32Gt3ZR5hAVh6ipump #MinervaOwl #$OWL #Solana #PumpFun #MemeCoins #SolanaM…",
-          "likes": 2,
-          "reposts": 0,
-          "created_at": "2026-12-30T00:38:41Z"
+          "url": "https://x.com/pranaycrypto/status/2138074277429854236",
+          "author": "pranaycrypto",
+          "text": "One US court ruling and suddenly everyone is a $HYPE bear again. Where were these people when Hyperliquid was breaking records while their favorite L1s were struggling to recover? Let’s talk numbers.…",
+          "likes": 1,
+          "reposts": 1,
+          "created_at": "2026-12-30T00:46:45Z"
         }
       ]
     },
     {
-      "symbol": "BRIAN",
-      "mint": "GNTBQdEjoRZfxFeXJQJSw5rUXZtXqgfYzL1jZnhBpump",
+      "symbol": "BB",
+      "mint": null,
       "mentions": 1,
       "mentions_prev": 0,
       "velocity": 1.0,
       "engagement": 1,
-      "first_seen_at": "2026-12-30T00:35:58Z",
+      "first_seen_at": "2026-12-30T00:44:01Z",
       "is_new": true,
       "sample_posts": [
         {
-          "url": "https://x.com/Moonkey_gem/status/2138071560355217824",
-          "author": "Moonkey_gem",
-          "text": "28x from my call on $BRIAN CA&gt; GNTBQdEjoRZfxFeXJQJSw5rUXZtXqgfYzL1jZnhBpump #bbvipks5 #memecoin #Solana #crypto https://t.co/UyUIMFesib https://t.co/GQFNRvWg5u",
+          "url": "https://x.com/LaminarRed/status/2138073589765333166",
+          "author": "LaminarRed",
+          "text": "$BB Be very careful with this ticker, makes me recall what happened on $NOK earlier this year. A falling company that was popular decades ago can hardly return to a good trend in a short period of ti…",
           "likes": 1,
           "reposts": 0,
-          "created_at": "2026-12-30T00:35:58Z"
+          "created_at": "2026-12-30T00:44:01Z"
         }
       ]
     },
     {
-      "symbol": "PUMP",
+      "symbol": "NOK",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 1,
+      "first_seen_at": "2026-12-30T00:44:01Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/LaminarRed/status/2138073589765333166",
+          "author": "LaminarRed",
+          "text": "$BB Be very careful with this ticker, makes me recall what happened on $NOK earlier this year. A falling company that was popular decades ago can hardly return to a good trend in a short period of ti…",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-30T00:44:01Z"
+        }
+      ]
+    },
+    {
+      "symbol": "WIFYEAR",
+      "mint": "6RkMyTetkeGkb4XQEYgVbKViq9x9C4MyW46gRngPpump",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-30T00:49:25Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Legend_Britney/status/2138074944936325349",
+          "author": "Legend_Britney",
+          "text": "$Wifyear was spotted early! 🚀 Despite the recent dip, we're staying alert for what's next. Join our TG community for early coin calls and market updates! CA: 6RkMyTetkeGkb4XQEYgVbKViq9x9C4MyW46gRngPp…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-30T00:49:25Z"
+        }
+      ]
+    },
+    {
+      "symbol": "BODYGUIDE",
+      "mint": "2LkmnMSyMvE5ZqihsuV8Xb1c3HUR8MHqNxXZkXWrpump",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-30T00:49:13Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Legend_Britney/status/2138074896177496233",
+          "author": "Legend_Britney",
+          "text": "$Bodyguide 🔥 Spotted at $8.5K MC and climbed to $21K! 2.4X from TG. We focus on early opportunities, not chasing pumps. DM to join! CA: 2LkmnMSyMvE5ZqihsuV8Xb1c3HUR8MHqNxXZkXWrpump #bbvipks5 #lowcaps…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-30T00:49:13Z"
+        }
+      ]
+    },
+    {
+      "symbol": "ST",
+      "mint": "B9VJUGNEDH6TXtbWY9mmimjUPoVD338YVF651LSDpump",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-30T00:48:53Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Legend_Britney/status/2138074811536433321",
+          "author": "Legend_Britney",
+          "text": "$ST 🚀 Called at $3.1K MC inside TG and climbed to $24K! Early positioning matters. Stop chasing pumps. Join our community for early calls! CA: B9VJUGNEDH6TXtbWY9mmimjUPoVD338YVF651LSDpump #bbvipks5 #…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-30T00:48:53Z"
+        }
+      ]
+    },
+    {
+      "symbol": "POPCZ",
       "mint": null,
       "mentions": 1,
       "mentions_prev": 0,
       "velocity": 1.0,
       "engagement": 0,
-      "first_seen_at": "2026-12-30T00:39:23Z",
+      "first_seen_at": "2026-12-30T00:47:54Z",
       "is_new": true,
       "sample_posts": [
         {
-          "url": "https://x.com/bayouirish31/status/2138072420552757609",
-          "author": "bayouirish31",
-          "text": "See a ton of folks longing $pump Imagine the price if a token ran to 9 figs before the end of the year ? $troll $max",
+          "url": "https://x.com/itsyouisme/status/2138074563250708753",
+          "author": "itsyouisme",
+          "text": "$POPCZ 🚀🚀🚀 100000x 🚀🚀🚀 CA: 0x1c049fbaecec99a4a22c81c41a1ca882b5167777 buy on Fomo, Pancakeswap, Trust Wallet, Pumpfun, DexScreener 👏👏👏 Invest Now 🔥🔥🔥 https://t.co/YG6yXUFOzx https://t.co/XZSC7hGgOd",
           "likes": 0,
           "reposts": 0,
-          "created_at": "2026-12-30T00:39:23Z"
+          "created_at": "2026-12-30T00:47:54Z"
         }
       ]
     },
     {
-      "symbol": "TROLL",
+      "symbol": "AI",
+      "mint": "BDuoxkANtohtpLpsra97eZ96eMr9rmWY46u5Actkpump",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-30T00:47:18Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/BullishCallsSol/status/2138074413937398170",
+          "author": "BullishCallsSol",
+          "text": "⚡ Momentum update: $AI Result: 5.2X Market cap moved $26.4K → $137.3K CA: BDuoxkANtohtpLpsra97eZ96eMr9rmWY46u5Actkpump #SOLANA #pumpfun #sol #onchain #cryptotrading https://t.co/0bAgh4NBay",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-30T00:47:18Z"
+        }
+      ]
+    },
+    {
+      "symbol": "OKTO",
       "mint": null,
       "mentions": 1,
       "mentions_prev": 0,
       "velocity": 1.0,
       "engagement": 0,
-      "first_seen_at": "2026-12-30T00:39:23Z",
+      "first_seen_at": "2026-12-30T00:45:10Z",
       "is_new": true,
       "sample_posts": [
         {
-          "url": "https://x.com/bayouirish31/status/2138072420552757609",
-          "author": "bayouirish31",
-          "text": "See a ton of folks longing $pump Imagine the price if a token ran to 9 figs before the end of the year ? $troll $max",
+          "url": "https://x.com/Legend_Britney/status/2138073877758521547",
+          "author": "Legend_Britney",
+          "text": "$OKTO is making waves! ❤️ From a $5K to $421K market cap! 🚀 Another exciting discovery worth celebrating. Follow for more early calls and join my TG for updates! CA: 0x85DCCaE53B24d49b069D2A84feeb3A9…",
           "likes": 0,
           "reposts": 0,
-          "created_at": "2026-12-30T00:39:23Z"
+          "created_at": "2026-12-30T00:45:10Z"
+        }
+      ]
+    },
+    {
+      "symbol": "GEN",
+      "mint": "C1uHiNRPffQrMd9ejdYtg1fgWRSb9SoAS9PXV5gSpump",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-30T00:44:54Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Legend_Britney/status/2138073809961828669",
+          "author": "Legend_Britney",
+          "text": "$GEN is delivering big wins! ❤️ From an $8K to $212K market cap! 🚀 Love sharing exciting opportunities with my community. Follow for more early calls and join my TG! CA: C1uHiNRPffQrMd9ejdYtg1fgWRSb9…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-30T00:44:54Z"
+        }
+      ]
+    },
+    {
+      "symbol": "GOAT",
+      "mint": "CEoAH7iJjRnZk7Jva4FSQ2LoFBbryXNpjdy8DFo9pump",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-30T00:44:37Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/ox_distraction/status/2138073738415673590",
+          "author": "ox_distraction",
+          "text": "To our $GOAT community 🐐 We are truly sorry that $GOAT didn't achieve the success we all hoped for. We tried multiple times to build momentum, but unfortunately, market conditions were not in our fav…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-30T00:44:37Z"
+        }
+      ]
+    },
+    {
+      "symbol": "ZEC",
+      "mint": "BWrLS6oLNidj8i8Sm8KgcuEBYRJ8kS3LyYELwGBR37xq",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-30T00:44:03Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Legend_Britney/status/2138073596585017444",
+          "author": "Legend_Britney",
+          "text": "From a $7K to $101K market cap! 🚀 $ZEC delivered an incredible move. Always exciting to share early gems with my community! ❤️ Follow for more alpha and join my TG for updates! CA: BWrLS6oLNidj8i8Sm8…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-30T00:44:03Z"
         }
       ]
     },
@@ -86,19 +382,139 @@
       "symbol": "MAX",
       "mint": null,
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-30T00:39:23Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/TokenPulse_1/status/2138074733568761878",
+          "author": "TokenPulse_1",
+          "text": "Decent 46x profit pump up on $MAX 6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh #Solana #memecoin #memecoin1000x #helevier https://t.co/zFPI8CYHev https://t.co/WhqRRDiOBp",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-30T00:48:34Z"
+        }
+      ]
+    },
+    {
+      "symbol": "BRIAN",
+      "mint": "GNTBQdEjoRZfxFeXJQJSw5rUXZtXqgfYzL1jZnhBpump",
+      "mentions": 1,
+      "mentions_prev": 1,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-30T00:35:58Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/0x_Meek1/status/2138074639934914954",
+          "author": "0x_Meek1",
+          "text": "$BRIAN Spotted GNTBQdEjoRZfxFeXJQJSw5rUXZtXqgfYzL1jZnhBpump #memecoin #Dewtee #btc #helevier #solana https://t.co/HlcOAyIzaY",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-30T00:48:12Z"
+        }
+      ]
+    },
+    {
+      "symbol": "OPIUM",
+      "mint": "EW7a12ZTHteXyBjSWmZpy52uEg52CFrPnFXtkkmipump",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-30T00:47:52Z",
       "is_new": true,
       "sample_posts": [
         {
-          "url": "https://x.com/bayouirish31/status/2138072420552757609",
-          "author": "bayouirish31",
-          "text": "See a ton of folks longing $pump Imagine the price if a token ran to 9 figs before the end of the year ? $troll $max",
+          "url": "https://x.com/TokenPulse_1/status/2138074556837335433",
+          "author": "TokenPulse_1",
+          "text": "Decent 7x profit pump up on $OPIUM EW7a12ZTHteXyBjSWmZpy52uEg52CFrPnFXtkkmipump #Solana #memecoin #memecoin1000x #helevier https://t.co/sYQGSuyEDm https://t.co/z6zH74aFbq",
           "likes": 0,
           "reposts": 0,
-          "created_at": "2026-12-30T00:39:23Z"
+          "created_at": "2026-12-30T00:47:52Z"
+        }
+      ]
+    },
+    {
+      "symbol": "GYURARERU",
+      "mint": "12RqRKxcKd1WodVF6NNkYJBJPRKj1G9n5iErecqWpump",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-30T00:46:54Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/TokenPulse_1/status/2138074313060172117",
+          "author": "TokenPulse_1",
+          "text": "Decent 5x profit pump up on $GYURARERU 12RqRKxcKd1WodVF6NNkYJBJPRKj1G9n5iErecqWpump #Solana #memecoin #memecoin1000x #helevier https://t.co/JOlfD68DkD https://t.co/ylS4BUjed4",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-30T00:46:54Z"
+        }
+      ]
+    },
+    {
+      "symbol": "BONK",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-30T00:44:18Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Kimloocoi/status/2138073660959457418",
+          "author": "Kimloocoi",
+          "text": "@MadisonBlakeSOL My favourite Solana memecoin is $BONK 🎄 Good luck everyone!",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-30T00:44:18Z"
+        }
+      ]
+    },
+    {
+      "symbol": "GROK",
+      "mint": "taUpBCZr8Ak9TeuVmTbx1zfg6eYvnotbF5XH3cnpump",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-30T00:43:39Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/SOLANACHAD0009/status/2138073495628087644",
+          "author": "SOLANACHAD0009",
+          "text": "SWEET 2x Profit up on my call on $GROK Ca.... taUpBCZr8Ak9TeuVmTbx1zfg6eYvnotbF5XH3cnpump #Solana #SolanaMemecoins #Memecoin #bbvipks5 https://t.co/IWwnMEoTvl https://t.co/hl74c4UbLX",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-30T00:43:39Z"
+        }
+      ]
+    },
+    {
+      "symbol": "AAVE",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-30T00:49:39Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Ehhehron/status/2138075004843806741",
+          "author": "Ehhehron",
+          "text": "&gt;releases migration tool to migrate v3 funds to v4 &gt;v4 tvl obviously moves up &gt;bullposts about increasing v4 tvl &gt;total tvl is flat $AAVE trying desperately to pump their token. Sum ting…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-30T00:49:39Z"
         }
       ]
     }
@@ -106,91 +522,203 @@
   "topics": [
     {
       "phrase": "pumpfun",
-      "mentions": 3,
-      "sample_post_url": "https://x.com/streemzfun/status/2138072390504468700"
+      "mentions": 13,
+      "sample_post_url": "https://x.com/Legend_Britney/status/2138074944936325349"
     },
     {
-      "phrase": "MinervaOwl",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/7herealpup/status/2138072247428612486"
+      "phrase": "bbvipks5",
+      "mentions": 9,
+      "sample_post_url": "https://x.com/Legend_Britney/status/2138074944936325349"
     },
     {
-      "phrase": "SolanaMemeCoins",
+      "phrase": "lowcaps",
+      "mentions": 7,
+      "sample_post_url": "https://x.com/Legend_Britney/status/2138074944936325349"
+    },
+    {
+      "phrase": "TrumpDinner",
+      "mentions": 5,
+      "sample_post_url": "https://x.com/MatthewMor60721/status/2138074970899255497"
+    },
+    {
+      "phrase": "MAGA",
+      "mentions": 5,
+      "sample_post_url": "https://x.com/MatthewMor60721/status/2138074970899255497"
+    },
+    {
+      "phrase": "ToTheMoon",
+      "mentions": 5,
+      "sample_post_url": "https://x.com/MatthewMor60721/status/2138074970899255497"
+    },
+    {
+      "phrase": "XRPL",
+      "mentions": 5,
+      "sample_post_url": "https://x.com/MatthewMor60721/status/2138074970899255497"
+    },
+    {
+      "phrase": "XRPArmy",
+      "mentions": 5,
+      "sample_post_url": "https://x.com/MatthewMor60721/status/2138074970899255497"
+    },
+    {
+      "phrase": "XRPCommunity",
+      "mentions": 5,
+      "sample_post_url": "https://x.com/MatthewMor60721/status/2138074970899255497"
+    },
+    {
+      "phrase": "Binance",
+      "mentions": 5,
+      "sample_post_url": "https://x.com/MatthewMor60721/status/2138074970899255497"
+    },
+    {
+      "phrase": "viral",
+      "mentions": 5,
+      "sample_post_url": "https://x.com/MatthewMor60721/status/2138074970899255497"
+    },
+    {
+      "phrase": "helevier",
+      "mentions": 5,
+      "sample_post_url": "https://x.com/TokenPulse_1/status/2138074733568761878"
+    },
+    {
+      "phrase": "memecoin1000x",
+      "mentions": 4,
+      "sample_post_url": "https://x.com/TokenPulse_1/status/2138074733568761878"
+    },
+    {
+      "phrase": "SolanaMemecoins",
+      "mentions": 2,
+      "sample_post_url": "https://x.com/GL33PP/status/2138074918764101721"
+    },
+    {
+      "phrase": "onchain",
       "mentions": 1,
-      "sample_post_url": "https://x.com/7herealpup/status/2138072247428612486"
+      "sample_post_url": "https://x.com/BullishCallsSol/status/2138074413937398170"
+    },
+    {
+      "phrase": "cryptotrading",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/BullishCallsSol/status/2138074413937398170"
+    },
+    {
+      "phrase": "MEME2027",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/Legend_Britney/status/2138074024752136242"
+    },
+    {
+      "phrase": "GOAT",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/ox_distraction/status/2138073738415673590"
     },
     {
       "phrase": "CryptoCommunity",
       "mentions": 1,
-      "sample_post_url": "https://x.com/7herealpup/status/2138072247428612486"
+      "sample_post_url": "https://x.com/ox_distraction/status/2138073738415673590"
     },
     {
-      "phrase": "NoRugs",
+      "phrase": "Transparency",
       "mentions": 1,
-      "sample_post_url": "https://x.com/7herealpup/status/2138072247428612486"
-    },
-    {
-      "phrase": "Conviction",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/7herealpup/status/2138072247428612486"
-    },
-    {
-      "phrase": "CryptoMemes",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/7herealpup/status/2138072247428612486"
-    },
-    {
-      "phrase": "Degen",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/7herealpup/status/2138072247428612486"
-    },
-    {
-      "phrase": "Web3",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/7herealpup/status/2138072247428612486"
-    },
-    {
-      "phrase": "Dewtee",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/0x_Meek1/status/2138072040489759087"
-    },
-    {
-      "phrase": "helevier",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/0x_Meek1/status/2138072040489759087"
-    },
-    {
-      "phrase": "bbvipks5",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/Moonkey_gem/status/2138071560355217824"
-    },
-    {
-      "phrase": "contract address",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/exactchangecoin/status/2138071914111234522"
+      "sample_post_url": "https://x.com/ox_distraction/status/2138073738415673590"
     }
   ],
   "new_launches": [
     {
-      "symbol": null,
-      "mint": "7fSvK2LpAj397hy9arshwnJqEneuHTuy1FRkzC5xpump",
-      "post_url": "https://x.com/streemzfun/status/2138072390504468700",
-      "author": "streemzfun",
-      "created_at": "2026-12-30T00:39:16Z"
+      "symbol": "WIFYEAR",
+      "mint": "6RkMyTetkeGkb4XQEYgVbKViq9x9C4MyW46gRngPpump",
+      "post_url": "https://x.com/Legend_Britney/status/2138074944936325349",
+      "author": "Legend_Britney",
+      "created_at": "2026-12-30T00:49:25Z"
     },
     {
-      "symbol": "OWL",
-      "mint": "9M9GqBdbW1LF4eBvKqCQVmi2hs32Gt3ZR5hAVh6ipump",
-      "post_url": "https://x.com/7herealpup/status/2138072247428612486",
-      "author": "7herealpup",
-      "created_at": "2026-12-30T00:38:41Z"
+      "symbol": "BODYGUIDE",
+      "mint": "2LkmnMSyMvE5ZqihsuV8Xb1c3HUR8MHqNxXZkXWrpump",
+      "post_url": "https://x.com/Legend_Britney/status/2138074896177496233",
+      "author": "Legend_Britney",
+      "created_at": "2026-12-30T00:49:13Z"
+    },
+    {
+      "symbol": "ST",
+      "mint": "B9VJUGNEDH6TXtbWY9mmimjUPoVD338YVF651LSDpump",
+      "post_url": "https://x.com/Legend_Britney/status/2138074811536433321",
+      "author": "Legend_Britney",
+      "created_at": "2026-12-30T00:48:53Z"
     },
     {
       "symbol": "BRIAN",
       "mint": "GNTBQdEjoRZfxFeXJQJSw5rUXZtXqgfYzL1jZnhBpump",
-      "post_url": "https://x.com/Moonkey_gem/status/2138071560355217824",
+      "post_url": "https://x.com/0x_Meek1/status/2138074639934914954",
+      "author": "0x_Meek1",
+      "created_at": "2026-12-30T00:48:12Z"
+    },
+    {
+      "symbol": "INU",
+      "mint": "9DTj5qbvM25zXspa7qSGUW7L8fmn54YnhTvUb2bapump",
+      "post_url": "https://x.com/koraytachl/status/2138074609488670932",
+      "author": "koraytachl",
+      "created_at": "2026-12-30T00:48:05Z"
+    },
+    {
+      "symbol": "OPIUM",
+      "mint": "EW7a12ZTHteXyBjSWmZpy52uEg52CFrPnFXtkkmipump",
+      "post_url": "https://x.com/TokenPulse_1/status/2138074556837335433",
+      "author": "TokenPulse_1",
+      "created_at": "2026-12-30T00:47:52Z"
+    },
+    {
+      "symbol": "AI",
+      "mint": "BDuoxkANtohtpLpsra97eZ96eMr9rmWY46u5Actkpump",
+      "post_url": "https://x.com/BullishCallsSol/status/2138074413937398170",
+      "author": "BullishCallsSol",
+      "created_at": "2026-12-30T00:47:18Z"
+    },
+    {
+      "symbol": "GYURARERU",
+      "mint": "12RqRKxcKd1WodVF6NNkYJBJPRKj1G9n5iErecqWpump",
+      "post_url": "https://x.com/TokenPulse_1/status/2138074313060172117",
+      "author": "TokenPulse_1",
+      "created_at": "2026-12-30T00:46:54Z"
+    },
+    {
+      "symbol": null,
+      "mint": "6pFHKEQdGizPEnA4dtjKUAcYDEazcFEYnRDD9tmMpump",
+      "post_url": "https://x.com/Legend_Britney/status/2138074024752136242",
+      "author": "Legend_Britney",
+      "created_at": "2026-12-30T00:45:45Z"
+    },
+    {
+      "symbol": null,
+      "mint": "DomJ37bn16GivmeJDdapg9CHFt3tfmfesCf61MhMpump",
+      "post_url": "https://x.com/TokenPulse_1/status/2138073990468079945",
+      "author": "TokenPulse_1",
+      "created_at": "2026-12-30T00:45:37Z"
+    },
+    {
+      "symbol": "GEN",
+      "mint": "C1uHiNRPffQrMd9ejdYtg1fgWRSb9SoAS9PXV5gSpump",
+      "post_url": "https://x.com/Legend_Britney/status/2138073809961828669",
+      "author": "Legend_Britney",
+      "created_at": "2026-12-30T00:44:54Z"
+    },
+    {
+      "symbol": "INU",
+      "mint": "B15BeikanNLQ79HQUBYjFuUN3o4sfBtpHj4oSevHpump",
+      "post_url": "https://x.com/Moonkey_gem/status/2138073772640903190",
       "author": "Moonkey_gem",
-      "created_at": "2026-12-30T00:35:58Z"
+      "created_at": "2026-12-30T00:44:45Z"
+    },
+    {
+      "symbol": "GOAT",
+      "mint": "CEoAH7iJjRnZk7Jva4FSQ2LoFBbryXNpjdy8DFo9pump",
+      "post_url": "https://x.com/ox_distraction/status/2138073738415673590",
+      "author": "ox_distraction",
+      "created_at": "2026-12-30T00:44:37Z"
+    },
+    {
+      "symbol": "GROK",
+      "mint": "taUpBCZr8Ak9TeuVmTbx1zfg6eYvnotbF5XH3cnpump",
+      "post_url": "https://x.com/SOLANACHAD0009/status/2138073495628087644",
+      "author": "SOLANACHAD0009",
+      "created_at": "2026-12-30T00:43:39Z"
     }
   ]
 }
