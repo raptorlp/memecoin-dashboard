@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-31T21:11:14Z",
+  "updated_at": "2026-12-31T21:14:52Z",
   "window_minutes": 5,
   "tickers": [
     {
       "symbol": "HAPPYCOING",
       "mint": "42kWTfyA2SjMBc96Tt3Lm3umQTbaLYuMrRtfzxdnpump",
       "mentions": 10,
-      "mentions_prev": 0,
-      "velocity": 10.0,
+      "mentions_prev": 10,
+      "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-31T21:08:03Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/HappycoinG/status/2138744644548678004",
@@ -39,42 +39,14 @@
       ]
     },
     {
-      "symbol": "LEANBOY",
-      "mint": "5C2PmN3aHgiXLysmsWafgQGiy3znLHt1MtAKvgjzpump",
-      "mentions": 2,
-      "mentions_prev": 1,
-      "velocity": 2.0,
-      "engagement": 1,
-      "first_seen_at": "2026-12-31T21:05:43Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/omegacorerz/status/2138743822523736340",
-          "author": "omegacorerz",
-          "text": "$LEANBOY is moving fast on Solana 🚀 MC ~$999K | Liquidity ~$76K | 24h volume $2.7M 8,796 holders, top holder under 5%, main LP 100% locked. Volatile after a huge run — size carefully. Watching for co…",
-          "likes": 1,
-          "reposts": 0,
-          "created_at": "2026-12-31T21:07:17Z"
-        },
-        {
-          "url": "https://x.com/MemCoinsRadar/status/2138743764839743863",
-          "author": "MemCoinsRadar",
-          "text": "$LEANBOY 10.3x 🔥 $94.5K → $970.1K in 5h 39m Spotted by MemCoinsRadar right at migration. Free rug check: paste any CA into our bot 🔎 https://t.co/F2Nf7B4hvH 📱 iOS app: https://t.co/NjV5Fvp3Ir CA: 5C2…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-31T21:07:04Z"
-        }
-      ]
-    },
-    {
       "symbol": "INBRC",
       "mint": "P26io37Xxh1kDjGXKpcU67e3c6ZECKS21bWoeMNpump",
       "mentions": 2,
-      "mentions_prev": 0,
-      "velocity": 2.0,
+      "mentions_prev": 2,
+      "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-31T21:09:56Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/SolanaTren59241/status/2138744519705452716",
@@ -95,14 +67,42 @@
       ]
     },
     {
+      "symbol": "LEANBOY",
+      "mint": null,
+      "mentions": 2,
+      "mentions_prev": 2,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-31T21:05:43Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/21Huncho_sol/status/2138745268543586538",
+          "author": "21Huncho_sol",
+          "text": "$LEANBOY is printing nicely on my Alpha TG Big congrats to Team Alpha #Solana #memecoin #CryptoTrading https://t.co/YBLqysHjZg https://t.co/XqX1e3MuDA",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-31T21:13:02Z"
+        },
+        {
+          "url": "https://x.com/21Huncho_sol/status/2138745091447750806",
+          "author": "21Huncho_sol",
+          "text": "💎 Aped $LEANBOY at $195k mcap → currently $491k mcap in my alpha TG That’s a solid 2.5x gain 🚀🚀 📩 DM if you want to join my alpha TG 🔥📉 ⛓️ #Solana #memecoin #CryptoTrading https://t.co/We5EQbzumX",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-31T21:12:20Z"
+        }
+      ]
+    },
+    {
       "symbol": "GABL",
       "mint": null,
       "mentions": 2,
-      "mentions_prev": 0,
-      "velocity": 2.0,
+      "mentions_prev": 2,
+      "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-31T21:10:14Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/21Huncho_sol/status/2138744729755910477",
@@ -126,11 +126,11 @@
       "symbol": "NUBO",
       "mint": "vRzVYRMWRS6GG1YYbhCd7S295YnDigaFAmG3fL3pump",
       "mentions": 2,
-      "mentions_prev": 0,
-      "velocity": 2.0,
+      "mentions_prev": 2,
+      "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-31T21:08:17Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/0x_Meek1/status/2138744656091660363",
@@ -151,82 +151,14 @@
       ]
     },
     {
-      "symbol": "CRKSPR",
-      "mint": null,
-      "mentions": 2,
-      "mentions_prev": 1,
-      "velocity": 2.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-31T21:04:14Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/CRKSPR/status/2138743630554603701",
-          "author": "CRKSPR",
-          "text": "The pebble's countdown playlist: 🎵 Rock Bottom (been there) 🎵 Still Standing 🎵 Here Comes the Sun. 2.5 hours left. $CRKSPR #memecoin #Solana #pumpfun #Cracklesprout",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-31T21:06:32Z"
-        },
-        {
-          "url": "https://x.com/sammgrgn/status/2138743052525076791",
-          "author": "sammgrgn",
-          "text": "The pebble's countdown playlist: 🎵 Rock Bottom (been there) 🎵 Still Standing 🎵 Here Comes the Sun. 2.5 hours left. $CRKSPR #memecoin #Solana #pumpfun #Cracklesprout",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-31T21:04:14Z"
-        }
-      ]
-    },
-    {
-      "symbol": "TRIPLET",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 1,
-      "velocity": 1.0,
-      "engagement": 1,
-      "first_seen_at": "2026-12-31T21:04:41Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/Alty_og/status/2138743168267129007",
-          "author": "Alty_og",
-          "text": "📅 FEBRUARY 🪙 Feb 24: $TripleT launched on @Pumpfun , and @TripleTsol joined X the same day. 🎭 Feb 20: Mal Ciputra Tangerang, in Indonesia, opened a Ramadan program with a Triple T musical (Disway). ▶…",
-          "likes": 1,
-          "reposts": 0,
-          "created_at": "2026-12-31T21:04:41Z"
-        }
-      ]
-    },
-    {
-      "symbol": "NYNM2027",
-      "mint": "6eeVuRPmco7nEFZUCsFMkmz1zgrYWERkkcv9TQxdpump",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-31T21:06:36Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/NYNM20270/status/2138743648397439447",
-          "author": "NYNM20270",
-          "text": "Final 2 hours of 2026 ⏳🍾 When the clock hits midnight, the 2027 wave starts for real. Don’t chase green candles tomorrow—lock in $NYNM2027 now! 👑🚀 CA: 6eeVuRPmco7nEFZUCsFMkmz1zgrYWERkkcv9TQxdpump 🌐 h…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-31T21:06:36Z"
-        }
-      ]
-    },
-    {
       "symbol": "MCINU",
       "mint": null,
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-31T21:08:40Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/McINUsol/status/2138744167949869130",
@@ -241,8 +173,8 @@
     {
       "symbol": "OPTIMI",
       "mint": "DWXWcEi3KKPziw9EfDT2UV5j6tDQYBKEuLxwQ3C1YDEg",
-      "mentions": 2,
-      "mentions_prev": 4,
+      "mentions": 1,
+      "mentions_prev": 2,
       "velocity": 0.5,
       "engagement": 0,
       "first_seen_at": "2026-12-31T20:42:48Z",
@@ -255,14 +187,6 @@
           "likes": 0,
           "reposts": 0,
           "created_at": "2026-12-31T21:08:17Z"
-        },
-        {
-          "url": "https://x.com/1000XEARLYGEMS/status/2138743877289034066",
-          "author": "1000XEARLYGEMS",
-          "text": "$OPTIMI 🔥 From $2.8K to $228K MCAP! 🚀 The early believers caught the move before the crowd. Being early makes all the difference! 👀📈 Follow + DM for TG &amp; Discord access. CA: DWXWcEi3KKPziw9EfDT2U…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-31T21:07:30Z"
         }
       ]
     }
@@ -270,18 +194,23 @@
   "topics": [
     {
       "phrase": "pumpfun",
-      "mentions": 16,
-      "sample_post_url": "https://x.com/HappycoinG/status/2138744644548678004"
+      "mentions": 14,
+      "sample_post_url": "https://x.com/Trenchlabshq/status/2138744858764345763"
+    },
+    {
+      "phrase": "CryptoTrading",
+      "mentions": 4,
+      "sample_post_url": "https://x.com/21Huncho_sol/status/2138745268543586538"
+    },
+    {
+      "phrase": "helevier",
+      "mentions": 3,
+      "sample_post_url": "https://x.com/WHALECIRCLE05/status/2138745192727433374"
     },
     {
       "phrase": "bbvipks5",
       "mentions": 3,
-      "sample_post_url": "https://x.com/1000XEARLYGEMS/status/2138744743010136445"
-    },
-    {
-      "phrase": "CryptoTrading",
-      "mentions": 2,
-      "sample_post_url": "https://x.com/21Huncho_sol/status/2138744729755910477"
+      "sample_post_url": "https://x.com/EARLYINSIGHTSol/status/2138744908697784544"
     },
     {
       "phrase": "Dewtee",
@@ -289,24 +218,34 @@
       "sample_post_url": "https://x.com/0x_Meek1/status/2138744656091660363"
     },
     {
-      "phrase": "helevier",
-      "mentions": 2,
-      "sample_post_url": "https://x.com/0x_Meek1/status/2138744656091660363"
+      "phrase": "GGOAT",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/Trenchlabshq/status/2138744858764345763"
     },
     {
-      "phrase": "SolanaMemecoins",
-      "mentions": 2,
-      "sample_post_url": "https://x.com/Apex_Gms021/status/2138744302633414959"
+      "phrase": "GregTheGoat",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/Trenchlabshq/status/2138744858764345763"
     },
     {
-      "phrase": "fomo",
-      "mentions": 2,
-      "sample_post_url": "https://x.com/Apex_Gms021/status/2138744302633414959"
+      "phrase": "TrenchLabsHQ",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/Trenchlabshq/status/2138744858764345763"
     },
     {
-      "phrase": "Cracklesprout",
-      "mentions": 2,
-      "sample_post_url": "https://x.com/CRKSPR/status/2138743630554603701"
+      "phrase": "EXP01",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/Trenchlabshq/status/2138744858764345763"
+    },
+    {
+      "phrase": "LoveIslandUK",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/WHALECIRCLE05/status/2138745192727433374"
+    },
+    {
+      "phrase": "LoveIslandAU",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/WHALECIRCLE05/status/2138745192727433374"
     },
     {
       "phrase": "NYE",
@@ -314,27 +253,34 @@
       "sample_post_url": "https://x.com/Larper_coin/status/2138744516609708285"
     },
     {
+      "phrase": "SolanaMemecoins",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/Apex_Gms021/status/2138744302633414959"
+    },
+    {
+      "phrase": "fomo",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/Apex_Gms021/status/2138744302633414959"
+    },
+    {
       "phrase": "HappyNewYear2027",
       "mentions": 1,
       "sample_post_url": "https://x.com/NEXUS__UK/status/2138744247087985042"
     },
     {
-      "phrase": "NYNM2027",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/NYNM20270/status/2138743648397439447"
-    },
-    {
       "phrase": "contract address",
       "mentions": 1,
-      "sample_post_url": "https://x.com/SenatorLTD/status/2138743047403798713"
-    },
-    {
-      "phrase": "Telegram",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/pirate2893/status/2138743309237432579"
+      "sample_post_url": "https://x.com/pashkaBor/status/2138745403319161158"
     }
   ],
   "new_launches": [
+    {
+      "symbol": null,
+      "mint": "4P3tPhdyTAVv1KJHiK3CyUxJkE2VRcQK1wny1gY5pump",
+      "post_url": "https://x.com/Trenchlabshq/status/2138744858764345763",
+      "author": "Trenchlabshq",
+      "created_at": "2026-12-31T21:11:24Z"
+    },
     {
       "symbol": null,
       "mint": "7UxbedeQJMkdLNh7ZRcfikVFYG56b1kMxZ7ggoaDpump",
@@ -350,6 +296,13 @@
       "created_at": "2026-12-31T21:09:56Z"
     },
     {
+      "symbol": null,
+      "mint": "DvdquAUJUri4APpdeMupzSzQADFEQybzr5sKuPXtpump",
+      "post_url": "https://x.com/Apex_Gms021/status/2138744302633414959",
+      "author": "Apex_Gms021",
+      "created_at": "2026-12-31T21:09:12Z"
+    },
+    {
       "symbol": "NUBO",
       "mint": "vRzVYRMWRS6GG1YYbhCd7S295YnDigaFAmG3fL3pump",
       "post_url": "https://x.com/0x_Meek1/status/2138744073053704239",
@@ -362,27 +315,6 @@
       "post_url": "https://x.com/HappycoinG/status/2138744015323341294",
       "author": "HappycoinG",
       "created_at": "2026-12-31T21:08:03Z"
-    },
-    {
-      "symbol": "LEANBOY",
-      "mint": "5C2PmN3aHgiXLysmsWafgQGiy3znLHt1MtAKvgjzpump",
-      "post_url": "https://x.com/MemCoinsRadar/status/2138743764839743863",
-      "author": "MemCoinsRadar",
-      "created_at": "2026-12-31T21:07:04Z"
-    },
-    {
-      "symbol": "NYNM2027",
-      "mint": "6eeVuRPmco7nEFZUCsFMkmz1zgrYWERkkcv9TQxdpump",
-      "post_url": "https://x.com/NYNM20270/status/2138743648397439447",
-      "author": "NYNM20270",
-      "created_at": "2026-12-31T21:06:36Z"
-    },
-    {
-      "symbol": null,
-      "mint": "DvdquAUJUri4APpdeMupzSzQADFEQybzr5sKuPXtpump",
-      "post_url": "https://x.com/SenatorLTD/status/2138743047403798713",
-      "author": "SenatorLTD",
-      "created_at": "2026-12-31T21:04:13Z"
     }
   ]
 }
