@@ -1,24 +1,44 @@
 {
-  "updated_at": "2026-12-31T03:51:57Z",
+  "updated_at": "2026-12-31T03:56:11Z",
   "window_minutes": 5,
   "tickers": [
     {
-      "symbol": "STILT",
-      "mint": "5SBq81zZ8tuqUuPvDVCqv13dwdJ3QM23pbPFobiBpump",
+      "symbol": "PEPE2027",
+      "mint": null,
       "mentions": 1,
       "mentions_prev": 0,
       "velocity": 1.0,
       "engagement": 0,
-      "first_seen_at": "2026-12-31T03:46:22Z",
+      "first_seen_at": "2026-12-31T03:55:42Z",
       "is_new": true,
       "sample_posts": [
         {
-          "url": "https://x.com/dex_kolwatcher/status/2138481867129311468",
-          "author": "dex_kolwatcher",
-          "text": "Detect PAID DEXScreener: $Stilt 👇 PUMPFUN SOLANA CA: 5SBq81zZ8tuqUuPvDVCqv13dwdJ3QM23pbPFobiBpump Volume 24H: $44,052 Liquid: $0 | MC: $20,313 Check Chart Buy 👉 https://t.co/RCNyIgd30a",
+          "url": "https://x.com/milesmorales12/status/2138484216258084974",
+          "author": "milesmorales12",
+          "text": "🐸 $PEPE2027 — HITS $1.8K MC! A fresh low-cap entry on the radar! $PEPE2027 is still at a very early stage, with plenty of room to build visibility. Will more eyes catch this one? 👀 Get access to more…",
           "likes": 0,
           "reposts": 0,
-          "created_at": "2026-12-31T03:46:22Z"
+          "created_at": "2026-12-31T03:55:42Z"
+        }
+      ]
+    },
+    {
+      "symbol": "YUTO",
+      "mint": "Acz33FxfQW3FVQepu2S9rtVQP8i7XDLU8VYUqDRzmHB6",
+      "mentions": 1,
+      "mentions_prev": 1,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-31T03:32:42Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/PandorasCoins/status/2138483907284935025",
+          "author": "PandorasCoins",
+          "text": "$YUTO, 57 minutes old 🐱 Peak: ~$330K MC Now: ~$249K MC Liquidity: ~$33K Pandora’s verdict: curious cat, wild chart. 🐶 CA: Acz33FxfQW3FVQepu2S9rtVQP8i7XDLU8VYUqDRzmHB6 Chart: DexScreener. High risk, n…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-31T03:54:29Z"
         }
       ]
     },
@@ -26,11 +46,11 @@
       "symbol": "LUDLOW",
       "mint": null,
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-31T03:50:41Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/memecoins_trade/status/2138482951570465208",
@@ -46,11 +66,11 @@
       "symbol": "BAGMAX",
       "mint": "4QLp1i6xyEZAC5Qsqm2mH6vqZDQZrs7ZPcJxSKvSpump",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-31T03:49:13Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/BscKOLScanner/status/2138482584741191960",
@@ -61,33 +81,18 @@
           "created_at": "2026-12-31T03:49:13Z"
         }
       ]
-    },
-    {
-      "symbol": "YUTO",
-      "mint": "HSVdrcf4nsUuGKgP1Bds7dwtqQSU2UBwru3yi674pump",
-      "mentions": 1,
-      "mentions_prev": 3,
-      "velocity": 0.33,
-      "engagement": 1,
-      "first_seen_at": "2026-12-31T03:32:42Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/MEMECHAD004/status/2138481638074134969",
-          "author": "MEMECHAD004",
-          "text": "5x profit up on my call on $YUTO Ca&gt;&gt; HSVdrcf4nsUuGKgP1Bds7dwtqQSU2UBwru3yi674pump #Solana #Memecoin #Degen #bbvipks5 https://t.co/JeWbky5wuO https://t.co/n1k77wuqAl",
-          "likes": 1,
-          "reposts": 0,
-          "created_at": "2026-12-31T03:45:28Z"
-        }
-      ]
     }
   ],
   "topics": [
     {
       "phrase": "pumpfun",
-      "mentions": 2,
-      "sample_post_url": "https://x.com/dex_kolwatcher/status/2138481867129311468"
+      "mentions": 1,
+      "sample_post_url": "https://x.com/mickeymantled/status/2138483924086964356"
+    },
+    {
+      "phrase": "YUTO",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/PandorasCoins/status/2138483907284935025"
     },
     {
       "phrase": "cryptoTrading",
@@ -98,21 +103,6 @@
       "phrase": "solana memecoin",
       "mentions": 1,
       "sample_post_url": "https://x.com/IvyMspoison/status/2138482884831047685"
-    },
-    {
-      "phrase": "TRUSTME",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/TRUSTMEtoken999/status/2138481884589891711"
-    },
-    {
-      "phrase": "Degen",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/MEMECHAD004/status/2138481638074134969"
-    },
-    {
-      "phrase": "bbvipks5",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/MEMECHAD004/status/2138481638074134969"
     }
   ],
   "new_launches": [
@@ -122,20 +112,6 @@
       "post_url": "https://x.com/BscKOLScanner/status/2138482584741191960",
       "author": "BscKOLScanner",
       "created_at": "2026-12-31T03:49:13Z"
-    },
-    {
-      "symbol": "STILT",
-      "mint": "5SBq81zZ8tuqUuPvDVCqv13dwdJ3QM23pbPFobiBpump",
-      "post_url": "https://x.com/dex_kolwatcher/status/2138481867129311468",
-      "author": "dex_kolwatcher",
-      "created_at": "2026-12-31T03:46:22Z"
-    },
-    {
-      "symbol": "YUTO",
-      "mint": "HSVdrcf4nsUuGKgP1Bds7dwtqQSU2UBwru3yi674pump",
-      "post_url": "https://x.com/MEMECHAD004/status/2138481638074134969",
-      "author": "MEMECHAD004",
-      "created_at": "2026-12-31T03:45:28Z"
     }
   ]
 }
