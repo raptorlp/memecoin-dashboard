@@ -1,116 +1,160 @@
 {
-  "updated_at": "2026-12-31T07:35:57Z",
+  "updated_at": "2026-12-31T07:39:09Z",
   "window_minutes": 5,
   "tickers": [
     {
-      "symbol": "CHIM",
-      "mint": "6hgDrnAtYRCEF4kj3QMFRdVWTbdETDxo98MFM4nspump",
-      "mentions": 4,
+      "symbol": "MAGIC",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 1,
+      "velocity": 1.0,
+      "engagement": 1,
+      "first_seen_at": "2026-12-31T07:35:39Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/SFlexy77114/status/2138539566655271414",
+          "author": "SFlexy77114",
+          "text": "another badass shit token in for a crime $Magic crime pump! 2027 will even be better than 2026 i can feel it !",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-31T07:35:39Z"
+        }
+      ]
+    },
+    {
+      "symbol": "GOOSE",
+      "mint": null,
+      "mentions": 1,
       "mentions_prev": 0,
-      "velocity": 4.0,
-      "engagement": 2,
-      "first_seen_at": "2026-12-31T07:29:26Z",
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-31T07:37:21Z",
       "is_new": true,
       "sample_posts": [
         {
-          "url": "https://x.com/Great_Meme02/status/2138538031627813147",
-          "author": "Great_Meme02",
-          "text": "277x up from my call on $CHIM CA&gt;&gt; 6hgDrnAtYRCEF4kj3QMFRdVWTbdETDxo98MFM4nspump #solana #solanamemecoins #memecoin #bbvipks5 https://t.co/lZACtU1a1N https://t.co/4MQdj63w4L",
-          "likes": 1,
-          "reposts": 0,
-          "created_at": "2026-12-31T07:29:33Z"
-        },
-        {
-          "url": "https://x.com/Kinscaller_1/status/2138538002582270093",
-          "author": "Kinscaller_1",
-          "text": "293X gain on $CHIM CA #Solana #SolanaMemecoins #Memecoin #bbvipks5 https://t.co/DOylIuABIF https://t.co/RR0Y3kKXry",
-          "likes": 1,
-          "reposts": 0,
-          "created_at": "2026-12-31T07:29:26Z"
-        },
-        {
-          "url": "https://x.com/Kinscaller_1/status/2138538483824124334",
-          "author": "Kinscaller_1",
-          "text": "296X on $CHIM #Solana #SolanaMemecoins #Memecoin #bbvipks5 https://t.co/vSmmjLxnEU https://t.co/RR0Y3kKXry",
+          "url": "https://x.com/crypt_samurai_/status/2138539995010912294",
+          "author": "crypt_samurai_",
+          "text": "👿超アーリー魔界銘柄 Quiet Goose🦆 の紹介 今Xlayerに資金が流れつつあります。 @XenoDotCashは、量子猫で流行りつつあるOKBが提供するXlayer版のローンチパッド。Xlayer版Pumpfunみたいな感じ。 $GOOSE は、Xenoが公式のマーケティング素材で例示用に使ってるトークンです。 「クリエイターが署名した規約」のデモとか、「最初の買い手になれ」みたいな…",
           "likes": 0,
           "reposts": 0,
-          "created_at": "2026-12-31T07:31:21Z"
+          "created_at": "2026-12-31T07:37:21Z"
+        }
+      ]
+    },
+    {
+      "symbol": "NVDA",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-31T07:37:21Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/crypt_samurai_/status/2138539995010912294",
+          "author": "crypt_samurai_",
+          "text": "👿超アーリー魔界銘柄 Quiet Goose🦆 の紹介 今Xlayerに資金が流れつつあります。 @XenoDotCashは、量子猫で流行りつつあるOKBが提供するXlayer版のローンチパッド。Xlayer版Pumpfunみたいな感じ。 $GOOSE は、Xenoが公式のマーケティング素材で例示用に使ってるトークンです。 「クリエイターが署名した規約」のデモとか、「最初の買い手になれ」みたいな…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-31T07:37:21Z"
+        }
+      ]
+    },
+    {
+      "symbol": "HELLO",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-31T07:38:26Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/popeofsolana/status/2138540265480561082",
+          "author": "popeofsolana",
+          "text": "Get Ready Get ready, Solana 👀 $HELLO is getting ready to enter the memecoin world, and the community is already building around the story. We’re getting closer to launch. Stay tuned, guys. The next c…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-31T07:38:26Z"
+        }
+      ]
+    },
+    {
+      "symbol": "AMM",
+      "mint": "FF8t2ixRMnqYwFdXwKYiuj7W7gxcmuiiCs5KyCmdWEeK",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-31T07:37:43Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/GrindKing_x/status/2138540086824230999",
+          "author": "GrindKing_x",
+          "text": "🔥 $AMM now up 9.15X! 🚀💎 $12.9K → $118K MC and still making moves! 📈 Early calls make the difference. Don’t miss the next opportunity! 🔒 Join VIP for exclusive early access. CA: FF8t2ixRMnqYwFdXwKYiuj…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-31T07:37:43Z"
+        }
+      ]
+    },
+    {
+      "symbol": "PUMP",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-31T07:37:01Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/pranaycrypto/status/2138539909392863266",
+          "author": "pranaycrypto",
+          "text": "$PUMP has already rallied 81% from my $0.002 conviction level, and I still think the bigger move is ahead. I'm targeting $0.01 in 2027. PUMP is reclaiming the $0.0034 resistance zone and forming a po…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-31T07:37:01Z"
         }
       ]
     },
     {
       "symbol": "FAUCET",
       "mint": "6Hk8DBCo4XBVBVQSCcLEDZfTqU6bRdP6GxL5pVtVpump",
-      "mentions": 16,
-      "mentions_prev": 6,
-      "velocity": 2.67,
-      "engagement": 0,
+      "mentions": 13,
+      "mentions_prev": 16,
+      "velocity": 0.81,
+      "engagement": 6,
       "first_seen_at": "2026-12-31T06:21:47Z",
       "is_new": false,
       "sample_posts": [
         {
-          "url": "https://x.com/moon_sol_01/status/2138539574347301020",
-          "author": "moon_sol_01",
-          "text": "67x profit on $faucet 6Hk8DBCo4XBVBVQSCcLEDZfTqU6bRdP6GxL5pVtVpump DM now to join private 🔥🖨️ #Solana #SolanaMemecoins #Memecoin #bbvipks5 https://t.co/A1srEf4mz4 https://t.co/Yo9RMP2cP1",
-          "likes": 0,
+          "url": "https://x.com/MemeAlpha_/status/2138539799812485343",
+          "author": "MemeAlpha_",
+          "text": "👀$faucet caught at $4k!🔥 Early call. Keeping a close eye on this one📈🚀 CA: 6Hk8DBCo4XBVBVQSCcLEDZfTqU6bRdP6GxL5pVtVpump #Solana #CryptoAlpha #Memecoin #Degen https://t.co/hpTWu8rDKQ",
+          "likes": 2,
           "reposts": 0,
-          "created_at": "2026-12-31T07:35:41Z"
+          "created_at": "2026-12-31T07:36:35Z"
         },
         {
-          "url": "https://x.com/INSIDERHUB__/status/2138539431569002672",
-          "author": "INSIDERHUB__",
-          "text": "$faucet printing on my private tg 🚀 ⛓️ #solana #memecoin #cryptotrading https://t.co/ouQ6el35oi https://t.co/Qcp6Zjq6zE",
-          "likes": 0,
+          "url": "https://x.com/MemeAlpha_/status/2138540003944960138",
+          "author": "MemeAlpha_",
+          "text": "57.3X on my $faucet call! 🚀💰 Spotted early. Strong momentum, massive results📈🔥 CA: 6Hk8DBCo4XBVBVQSCcLEDZfTqU6bRdP6GxL5pVtVpump #Solana #SolanaMemecoins #Memecoin https://t.co/1MpLwiC3wc https://t.co…",
+          "likes": 1,
           "reposts": 0,
-          "created_at": "2026-12-31T07:35:07Z"
+          "created_at": "2026-12-31T07:37:23Z"
         },
         {
-          "url": "https://x.com/GrindKing_x/status/2138539185267200015",
-          "author": "GrindKing_x",
-          "text": "🔥 $FAUCET hits 7X! 🚀💎 📈 $25K → $175K Market Cap Early positioning. Strong momentum. Impressive move! 💰 🔒 Join VIP for exclusive early calls! CA: 6Hk8DBCo4XBVBVQSCcLEDZfTqU6bRdP6GxL5pVtVpump #Solana #…",
-          "likes": 0,
+          "url": "https://x.com/Apexgems_/status/2138540001604317547",
+          "author": "Apexgems_",
+          "text": "Watch your entry on $faucet Gamble for now CA: 6Hk8DBCo4XBVBVQSCcLEDZfTqU6bRdP6GxL5pVtVpump #Solana #memecoin #Memecoin1000x https://t.co/sN8LA4dSwB",
+          "likes": 1,
           "reposts": 0,
-          "created_at": "2026-12-31T07:34:08Z"
-        }
-      ]
-    },
-    {
-      "symbol": "ATC",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-31T07:29:37Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/ATCBitcoin/status/2138538046379442348",
-          "author": "ATCBitcoin",
-          "text": "@wallstreetbets Alt season is here. $ATC pays you in $BTC Launched on @Pumpfun",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-31T07:29:37Z"
-        }
-      ]
-    },
-    {
-      "symbol": "MAGIC",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-31T07:35:39Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/SFlexy77114/status/2138539566655271414",
-          "author": "SFlexy77114",
-          "text": "another badass shit token in for a crime $Magic crime pump! 2027 will even be better than 2026 i can feel it !",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-31T07:35:39Z"
+          "created_at": "2026-12-31T07:37:23Z"
         }
       ]
     }
@@ -118,38 +162,78 @@
   "topics": [
     {
       "phrase": "SolanaMemecoins",
-      "mentions": 15,
-      "sample_post_url": "https://x.com/moon_sol_01/status/2138539574347301020"
+      "mentions": 8,
+      "sample_post_url": "https://x.com/MemeAlpha_/status/2138540003944960138"
     },
     {
       "phrase": "fomo",
-      "mentions": 12,
+      "mentions": 7,
       "sample_post_url": "https://x.com/crypto_memefx/status/2138539151154971030"
     },
     {
-      "phrase": "bbvipks5",
-      "mentions": 6,
-      "sample_post_url": "https://x.com/moon_sol_01/status/2138539574347301020"
+      "phrase": "pumpfun",
+      "mentions": 5,
+      "sample_post_url": "https://x.com/crypt_samurai_/status/2138539995010912294"
     },
     {
-      "phrase": "pumpfun",
-      "mentions": 3,
-      "sample_post_url": "https://x.com/RurouniYu/status/2138539098189009068"
+      "phrase": "CryptoUSA",
+      "mentions": 2,
+      "sample_post_url": "https://x.com/GrindKing_x/status/2138540086824230999"
+    },
+    {
+      "phrase": "CryptoCanada",
+      "mentions": 2,
+      "sample_post_url": "https://x.com/GrindKing_x/status/2138540086824230999"
+    },
+    {
+      "phrase": "AMM",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/GrindKing_x/status/2138540086824230999"
+    },
+    {
+      "phrase": "Upbit",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/The_NewsCrypto/status/2138540023943238091"
+    },
+    {
+      "phrase": "USDGO",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/The_NewsCrypto/status/2138540023943238091"
+    },
+    {
+      "phrase": "POPCAT",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/The_NewsCrypto/status/2138540023943238091"
+    },
+    {
+      "phrase": "TURBO",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/The_NewsCrypto/status/2138540023943238091"
+    },
+    {
+      "phrase": "Memecoin1000x",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/Apexgems_/status/2138540001604317547"
+    },
+    {
+      "phrase": "CryptoAlpha",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/MemeAlpha_/status/2138539799812485343"
+    },
+    {
+      "phrase": "Degen",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/MemeAlpha_/status/2138539799812485343"
+    },
+    {
+      "phrase": "bbvipks5",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/moon_sol_01/status/2138539574347301020"
     },
     {
       "phrase": "cryptotrading",
       "mentions": 1,
       "sample_post_url": "https://x.com/INSIDERHUB__/status/2138539431569002672"
-    },
-    {
-      "phrase": "CryptoUSA",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/GrindKing_x/status/2138539185267200015"
-    },
-    {
-      "phrase": "CryptoCanada",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/GrindKing_x/status/2138539185267200015"
     },
     {
       "phrase": "CryptoEurope",
@@ -170,39 +254,29 @@
       "phrase": "arab",
       "mentions": 1,
       "sample_post_url": "https://x.com/crypto_memefx/status/2138539151154971030"
-    },
-    {
-      "phrase": "memecoin1000x",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/crypto_memefx/status/2138538045422928333"
-    },
-    {
-      "phrase": "greece",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/crypto_memefx/status/2138538045422928333"
     }
   ],
   "new_launches": [
     {
       "symbol": null,
-      "mint": "13knVooD9fpt6U5mVzgD3MtqR5PvbnQ3WPPRQriYpump",
-      "post_url": "https://x.com/SolTokenScan/status/2138538319193817344",
-      "author": "SolTokenScan",
-      "created_at": "2026-12-31T07:30:42Z"
+      "mint": "2HHPFu729BDt14U8yAaJF84pWgfN6v7j79W4iamMpump",
+      "post_url": "https://x.com/quorttis/status/2138539922768470154",
+      "author": "quorttis",
+      "created_at": "2026-12-31T07:37:04Z"
     },
     {
-      "symbol": "CHIM",
-      "mint": "6hgDrnAtYRCEF4kj3QMFRdVWTbdETDxo98MFM4nspump",
-      "post_url": "https://x.com/Great_Meme02/status/2138538031627813147",
-      "author": "Great_Meme02",
-      "created_at": "2026-12-31T07:29:33Z"
+      "symbol": null,
+      "mint": "7LpRAe2eSVZeEtJkFJafofWxBL6w5Jt8ZqSLKey8pump",
+      "post_url": "https://x.com/mmarketpf/status/2138539750663360980",
+      "author": "mmarketpf",
+      "created_at": "2026-12-31T07:36:23Z"
     },
     {
       "symbol": "FAUCET",
       "mint": "6Hk8DBCo4XBVBVQSCcLEDZfTqU6bRdP6GxL5pVtVpump",
-      "post_url": "https://x.com/Apex_Gms021/status/2138537901088489775",
+      "post_url": "https://x.com/Apex_Gms021/status/2138538678482002133",
       "author": "Apex_Gms021",
-      "created_at": "2026-12-31T07:29:02Z"
+      "created_at": "2026-12-31T07:32:07Z"
     }
   ]
 }
