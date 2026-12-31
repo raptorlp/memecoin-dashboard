@@ -1,112 +1,16 @@
 {
-  "updated_at": "2026-12-31T03:04:34Z",
+  "updated_at": "2026-12-31T03:07:59Z",
   "window_minutes": 5,
   "tickers": [
-    {
-      "symbol": "ELON",
-      "mint": "9SJBtB8DQkjZKYf3xUigdzKSUZzWs9mysdhT4Ev1pump",
-      "mentions": 3,
-      "mentions_prev": 0,
-      "velocity": 3.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-31T02:59:03Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/0x_Meek1/status/2138471007170031702",
-          "author": "0x_Meek1",
-          "text": "4.2x gain on $ELON 9SJBtB8DQkjZKYf3xUigdzKSUZzWs9mysdhT4Ev1pump #memecoin #Dewtee #btc #helevier #solana https://t.co/9StiidIIjQ https://t.co/y76Osvl6eO",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-31T03:03:13Z"
-        },
-        {
-          "url": "https://x.com/GrindKing_x/status/2138470063753625633",
-          "author": "GrindKing_x",
-          "text": "24.2X on my $ELON call! 🚀💰 Spotted early. Strong momentum, massive results📈🔥 CA: 9SJBtB8DQkjZKYf3xUigdzKSUZzWs9mysdhT4Ev1pump #Solana #SolanaMemecoins #Memecoin #bbvipks4 https://t.co/CriZbPXPr0",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-31T02:59:28Z"
-        },
-        {
-          "url": "https://x.com/0x_Meek1/status/2138469957981626641",
-          "author": "0x_Meek1",
-          "text": "$ELON Entry Hit 🔥 🔈 9SJBtB8DQkjZKYf3xUigdzKSUZzWs9mysdhT4Ev1pump #memecoin #Dewtee #btc #helevier #solana https://t.co/i1lthYnaSl",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-31T02:59:03Z"
-        }
-      ]
-    },
-    {
-      "symbol": "BLOOD",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-31T03:00:36Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/fuckeverycrypto/status/2138470346344861949",
-          "author": "fuckeverycrypto",
-          "text": "A two-day-old token sitting -38.3 % below its all-time high is like a lunch meat sandwich with nothing else on it. Blood Client ($BLOOD) is a Solana meme coin from Pump․fun, born on 28 December 2026.…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-31T03:00:36Z"
-        }
-      ]
-    },
-    {
-      "symbol": "GROK",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-31T03:00:40Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/0x_Meek1/status/2138470366435532847",
-          "author": "0x_Meek1",
-          "text": "$Grok 5 0xA9b12aDB1b2a86b67925F4762459272358cF537E #memecoin #Dewtee #btc #helevier #solana https://t.co/WXyjdQpzt9",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-31T03:00:40Z"
-        }
-      ]
-    },
-    {
-      "symbol": "POPEMAX",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-31T02:57:35Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/GrindKing_x/status/2138469590791491935",
-          "author": "GrindKing_x",
-          "text": "$POPEMAX → 22X profit 💸🔥🔥 Called at $18K MC Ran to $248k MC. Early as usual. don’t miss the next call Live Solana entries + updates #memecoin #NFA #HODL #bbvipal6 #bbvipks5 https://t.co/pyougbocHM",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-31T02:57:35Z"
-        }
-      ]
-    },
     {
       "symbol": "ACT",
       "mint": null,
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-31T03:03:55Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/kepooluahhhh/status/2138471183125463309",
@@ -117,73 +21,53 @@
           "created_at": "2026-12-31T03:03:55Z"
         }
       ]
+    },
+    {
+      "symbol": "ELON",
+      "mint": "9SJBtB8DQkjZKYf3xUigdzKSUZzWs9mysdhT4Ev1pump",
+      "mentions": 1,
+      "mentions_prev": 3,
+      "velocity": 0.33,
+      "engagement": 0,
+      "first_seen_at": "2026-12-31T02:59:03Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/0x_Meek1/status/2138471007170031702",
+          "author": "0x_Meek1",
+          "text": "4.2x gain on $ELON 9SJBtB8DQkjZKYf3xUigdzKSUZzWs9mysdhT4Ev1pump #memecoin #Dewtee #btc #helevier #solana https://t.co/9StiidIIjQ https://t.co/y76Osvl6eO",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-31T03:03:13Z"
+        }
+      ]
     }
   ],
   "topics": [
     {
       "phrase": "pumpfun",
-      "mentions": 5,
-      "sample_post_url": "https://x.com/SkillsByGio/status/2138469803270488536"
-    },
-    {
-      "phrase": "Dewtee",
       "mentions": 3,
-      "sample_post_url": "https://x.com/0x_Meek1/status/2138471007170031702"
-    },
-    {
-      "phrase": "helevier",
-      "mentions": 3,
-      "sample_post_url": "https://x.com/0x_Meek1/status/2138471007170031702"
-    },
-    {
-      "phrase": "contract address",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/fuckeverycrypto/status/2138470346344861949"
+      "sample_post_url": "https://x.com/DiamondhandVN/status/2138471785322676530"
     },
     {
       "phrase": "memecoin1000x",
       "mentions": 1,
-      "sample_post_url": "https://x.com/_Shonsol/status/2138470335460626776"
+      "sample_post_url": "https://x.com/_Realnero_1/status/2138471373806641358"
     },
     {
-      "phrase": "campaign",
+      "phrase": "PROJECT2027",
       "mentions": 1,
-      "sample_post_url": "https://x.com/Growbyquest/status/2138470176123167091"
+      "sample_post_url": "https://x.com/MemesOf2027/status/2138471068247482663"
     },
     {
-      "phrase": "web3",
+      "phrase": "Dewtee",
       "mentions": 1,
-      "sample_post_url": "https://x.com/Growbyquest/status/2138470176123167091"
+      "sample_post_url": "https://x.com/0x_Meek1/status/2138471007170031702"
     },
     {
-      "phrase": "SolanaMemecoins",
+      "phrase": "helevier",
       "mentions": 1,
-      "sample_post_url": "https://x.com/GrindKing_x/status/2138470063753625633"
-    },
-    {
-      "phrase": "bbvipks4",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/GrindKing_x/status/2138470063753625633"
-    },
-    {
-      "phrase": "NFA",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/GrindKing_x/status/2138469590791491935"
-    },
-    {
-      "phrase": "HODL",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/GrindKing_x/status/2138469590791491935"
-    },
-    {
-      "phrase": "bbvipal6",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/GrindKing_x/status/2138469590791491935"
-    },
-    {
-      "phrase": "bbvipks5",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/GrindKing_x/status/2138469590791491935"
+      "sample_post_url": "https://x.com/0x_Meek1/status/2138471007170031702"
     }
   ],
   "new_launches": [
@@ -195,25 +79,11 @@
       "created_at": "2026-12-31T03:03:28Z"
     },
     {
-      "symbol": null,
-      "mint": "2HHPFu729BDt14U8yAaJF84pWgfN6v7j79W4iamMpump",
-      "post_url": "https://x.com/KLin3s/status/2138470261599220213",
-      "author": "KLin3s",
-      "created_at": "2026-12-31T03:00:15Z"
-    },
-    {
-      "symbol": null,
-      "mint": "FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump",
-      "post_url": "https://x.com/FaadKv/status/2138469962566262813",
-      "author": "FaadKv",
-      "created_at": "2026-12-31T02:59:04Z"
-    },
-    {
       "symbol": "ELON",
       "mint": "9SJBtB8DQkjZKYf3xUigdzKSUZzWs9mysdhT4Ev1pump",
-      "post_url": "https://x.com/0x_Meek1/status/2138469957981626641",
+      "post_url": "https://x.com/0x_Meek1/status/2138471007170031702",
       "author": "0x_Meek1",
-      "created_at": "2026-12-31T02:59:03Z"
+      "created_at": "2026-12-31T03:03:13Z"
     }
   ]
 }
