@@ -1,16 +1,36 @@
 {
-  "updated_at": "2026-12-31T04:50:35Z",
+  "updated_at": "2026-12-31T04:51:58Z",
   "window_minutes": 5,
   "tickers": [
+    {
+      "symbol": "POPCZ",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 1,
+      "first_seen_at": "2026-12-31T04:51:32Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/itsyouisme/status/2138498266321109388",
+          "author": "itsyouisme",
+          "text": "@jadoodoo $POPCZ 🚀🚀🚀 CA: 0x1c049fbaecec99a4a22c81c41a1ca882b5167777 buy on Fomo, Pancakeswap, Trust Wallet, Pumpfun, DexScreener, Flap 👏👏👏 #BNB https://t.co/6toQtBlp5c",
+          "likes": 0,
+          "reposts": 1,
+          "created_at": "2026-12-31T04:51:32Z"
+        }
+      ]
+    },
     {
       "symbol": "REDWICK",
       "mint": "5U8przARXmj8keP1wGTNNcjk16gQMmPCGXZnXeKGpump",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-31T04:46:59Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/TheRedwick/status/2138497120491700438",
@@ -21,28 +41,63 @@
           "created_at": "2026-12-31T04:46:59Z"
         }
       ]
+    },
+    {
+      "symbol": "ALONEEZER",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-31T04:50:25Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/VolumeOnMEMES/status/2138497985478574160",
+          "author": "VolumeOnMEMES",
+          "text": "🚨 PUMP AMM BREAKOUT 🚨 🔥 Token: Ebaneezer ALON ($ALONEEZER) 📍 Launch: pump_mayhem → Pump AMM 📈 PERFORMANCE & CAPACITY: • All-Time High MC: $0.00 • Total Liquidity: $4.34 • Current Holders: 19 🛡 SECURI…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-31T04:50:25Z"
+        }
+      ]
     }
   ],
   "topics": [
     {
       "phrase": "fomo",
-      "mentions": 10,
-      "sample_post_url": "https://x.com/_hillscaller/status/2138497885939610073"
-    },
-    {
-      "phrase": "memecoin1000x",
-      "mentions": 6,
-      "sample_post_url": "https://x.com/_hillscaller/status/2138497885939610073"
+      "mentions": 13,
+      "sample_post_url": "https://x.com/_hillscaller/status/2138498263674495364"
     },
     {
       "phrase": "SolanaMemecoins",
-      "mentions": 5,
+      "mentions": 7,
       "sample_post_url": "https://x.com/TheRedwick/status/2138497120491700438"
+    },
+    {
+      "phrase": "memecoin1000x",
+      "mentions": 7,
+      "sample_post_url": "https://x.com/_hillscaller/status/2138498263674495364"
     },
     {
       "phrase": "pumpfun",
       "mentions": 5,
-      "sample_post_url": "https://x.com/TheRedwick/status/2138497120491700438"
+      "sample_post_url": "https://x.com/itsyouisme/status/2138498266321109388"
+    },
+    {
+      "phrase": "Kundalini",
+      "mentions": 4,
+      "sample_post_url": "https://x.com/coextinct2026/status/2138498192027062273"
+    },
+    {
+      "phrase": "bonding curve",
+      "mentions": 4,
+      "sample_post_url": "https://x.com/coextinct2026/status/2138498192027062273"
+    },
+    {
+      "phrase": "just launched",
+      "mentions": 4,
+      "sample_post_url": "https://x.com/coextinct2026/status/2138498192027062273"
     },
     {
       "phrase": "meme",
@@ -65,12 +120,19 @@
       "sample_post_url": "https://x.com/TheRedwick/status/2138497120491700438"
     },
     {
-      "phrase": "solana memecoin",
+      "phrase": "TRONEcoStar",
       "mentions": 1,
-      "sample_post_url": "https://x.com/sirakbsq/status/2138496465823764730"
+      "sample_post_url": "https://x.com/De_Indices/status/2138498207294374110"
     }
   ],
   "new_launches": [
+    {
+      "symbol": null,
+      "mint": "72EueqWdW1vbgZidZGU7XHu9giU5rrXTu7MGRNJ9MpQi",
+      "post_url": "https://x.com/coextinct2026/status/2138498115518750923",
+      "author": "coextinct2026",
+      "created_at": "2026-12-31T04:50:56Z"
+    },
     {
       "symbol": "REDWICK",
       "mint": "5U8przARXmj8keP1wGTNNcjk16gQMmPCGXZnXeKGpump",
