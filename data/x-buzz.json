@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-31T21:57:01Z",
+  "updated_at": "2026-12-31T21:59:36Z",
   "window_minutes": 5,
   "tickers": [
     {
       "symbol": "OPTIMI",
       "mint": "DWXWcEi3KKPziw9EfDT2UV5j6tDQYBKEuLxwQ3C1YDEg",
       "mentions": 3,
-      "mentions_prev": 0,
-      "velocity": 3.0,
+      "mentions_prev": 3,
+      "velocity": 1.0,
       "engagement": 3,
       "first_seen_at": "2026-12-31T21:54:20Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/GrayceZoni86131/status/2138756166213570709",
@@ -39,107 +39,11 @@
       ]
     },
     {
-      "symbol": "AMM",
-      "mint": "HKyiH1snMrbEuVJcy4Lxu8rG9Ufjd1xdu82fjbCHpump",
-      "mentions": 3,
-      "mentions_prev": 2,
-      "velocity": 1.5,
-      "engagement": 0,
-      "first_seen_at": "2026-12-31T21:38:06Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/memex_callers/status/2138755559025500492",
-          "author": "memex_callers",
-          "text": "3x on my call $AMM HKyiH1snMrbEuVJcy4Lxu8rG9Ufjd1xdu82fjbCHpump TG 🫴https://t.co/ZaD3M9lOVm ☘️ #solana #memecoin #memecoin1000x #pumpfun https://t.co/hcPWM9vWrl https://t.co/SWEBP1JSa1",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-31T21:53:56Z"
-        },
-        {
-          "url": "https://x.com/memex_callers/status/2138755458118606975",
-          "author": "memex_callers",
-          "text": "Entry on $AMM HKyiH1snMrbEuVJcy4Lxu8rG9Ufjd1xdu82fjbCHpump TG 🫴https://t.co/ZaD3M9lh5O ☘️ #solana #memecoin #memecoin1000x #pumpfun https://t.co/nsVDVfUUuO",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-31T21:53:32Z"
-        },
-        {
-          "url": "https://x.com/SolDegen_/status/2138754600828309802",
-          "author": "SolDegen_",
-          "text": "📈 $AMM flagged around $17k MC. 🔗 HKyiH1snMrbEuVJcy4Lxu8rG9Ufjd1xdu82fjbCHpump 🚨 Live entry alert on my Telegram! 📩 DM to join and access the next opportunities early. Stay ahead of the market. #AMM #…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-31T21:50:07Z"
-        }
-      ]
-    },
-    {
-      "symbol": "PUMP",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 2,
-      "first_seen_at": "2026-12-31T21:56:22Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/MT_X1000/status/2138756172027249062",
-          "author": "MT_X1000",
-          "text": "@anndylian Happy New Year Anndy, check $Pump the lead Token from Pumpfun, looks maxxing promising 😊, NFA💧🌊 💎",
-          "likes": 1,
-          "reposts": 1,
-          "created_at": "2026-12-31T21:56:22Z"
-        }
-      ]
-    },
-    {
-      "symbol": "NEO",
-      "mint": "AMi58TUixz4bZZd55qVVLBMsqKLAViQePoPi9LyXpump",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-31T21:56:44Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/Apex_Gms021/status/2138756264767496700",
-          "author": "Apex_Gms021",
-          "text": "Watch your entry on $NEO AMi58TUixz4bZZd55qVVLBMsqKLAViQePoPi9LyXpump #Solana #SolanaMemecoins #Memecoin #fomo https://t.co/BpxuYWllx6",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-31T21:56:44Z"
-        }
-      ]
-    },
-    {
-      "symbol": "DRB",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-31T21:51:50Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/MuQuinn5/status/2138755034284515681",
-          "author": "MuQuinn5",
-          "text": "base:0x3722264ab15a1dfce5a5af89e6547f7949a8aba3 blasts past $50M mc as @MLeeJr, backed by $100M+ in tax lien fund experience, brings a multibillion-dollar asset class to @base , with @coinbase listin…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-31T21:51:50Z"
-        }
-      ]
-    },
-    {
       "symbol": "NEHO",
       "mint": "3cRRwsW47pxYF2pbLKjGJhp1u2nBajfJLgTqeCaBpump",
       "mentions": 2,
-      "mentions_prev": 5,
-      "velocity": 0.4,
+      "mentions_prev": 2,
+      "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-31T21:48:32Z",
       "is_new": false,
@@ -161,18 +65,86 @@
           "created_at": "2026-12-31T21:54:25Z"
         }
       ]
+    },
+    {
+      "symbol": "PUMP",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 1,
+      "velocity": 1.0,
+      "engagement": 2,
+      "first_seen_at": "2026-12-31T21:56:22Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/MT_X1000/status/2138756172027249062",
+          "author": "MT_X1000",
+          "text": "@anndylian Happy New Year Anndy, check $Pump the lead Token from Pumpfun, looks maxxing promising 😊, NFA💧🌊 💎",
+          "likes": 1,
+          "reposts": 1,
+          "created_at": "2026-12-31T21:56:22Z"
+        }
+      ]
+    },
+    {
+      "symbol": "NEO",
+      "mint": "AMi58TUixz4bZZd55qVVLBMsqKLAViQePoPi9LyXpump",
+      "mentions": 1,
+      "mentions_prev": 1,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-31T21:56:44Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Apex_Gms021/status/2138756264767496700",
+          "author": "Apex_Gms021",
+          "text": "Watch your entry on $NEO AMi58TUixz4bZZd55qVVLBMsqKLAViQePoPi9LyXpump #Solana #SolanaMemecoins #Memecoin #fomo https://t.co/BpxuYWllx6",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-31T21:56:44Z"
+        }
+      ]
+    },
+    {
+      "symbol": "AMM",
+      "mint": "HKyiH1snMrbEuVJcy4Lxu8rG9Ufjd1xdu82fjbCHpump",
+      "mentions": 2,
+      "mentions_prev": 3,
+      "velocity": 0.67,
+      "engagement": 0,
+      "first_seen_at": "2026-12-31T21:38:06Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/memex_callers/status/2138755559025500492",
+          "author": "memex_callers",
+          "text": "3x on my call $AMM HKyiH1snMrbEuVJcy4Lxu8rG9Ufjd1xdu82fjbCHpump TG 🫴https://t.co/ZaD3M9lOVm ☘️ #solana #memecoin #memecoin1000x #pumpfun https://t.co/hcPWM9vWrl https://t.co/SWEBP1JSa1",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-31T21:53:56Z"
+        },
+        {
+          "url": "https://x.com/memex_callers/status/2138755458118606975",
+          "author": "memex_callers",
+          "text": "Entry on $AMM HKyiH1snMrbEuVJcy4Lxu8rG9Ufjd1xdu82fjbCHpump TG 🫴https://t.co/ZaD3M9lh5O ☘️ #solana #memecoin #memecoin1000x #pumpfun https://t.co/nsVDVfUUuO",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-31T21:53:32Z"
+        }
+      ]
     }
   ],
   "topics": [
     {
       "phrase": "pumpfun",
-      "mentions": 8,
+      "mentions": 7,
       "sample_post_url": "https://x.com/null403protocol/status/2138755948571168857"
     },
     {
       "phrase": "SolanaMemecoins",
-      "mentions": 2,
-      "sample_post_url": "https://x.com/Apex_Gms021/status/2138756264767496700"
+      "mentions": 3,
+      "sample_post_url": "https://x.com/Sollegacy01/status/2138756516291178543"
     },
     {
       "phrase": "fomo",
@@ -185,24 +157,19 @@
       "sample_post_url": "https://x.com/memex_callers/status/2138755559025500492"
     },
     {
-      "phrase": "solana memecoin",
+      "phrase": "bbvipks5",
       "mentions": 1,
-      "sample_post_url": "https://x.com/PumpFunMusemSOL/status/2138755548648513927"
+      "sample_post_url": "https://x.com/Sollegacy01/status/2138756516291178543"
     },
     {
-      "phrase": "AMM",
+      "phrase": "AI",
       "mentions": 1,
-      "sample_post_url": "https://x.com/SolDegen_/status/2138754600828309802"
+      "sample_post_url": "https://x.com/SolvyraAI/status/2138756635036094564"
     },
     {
-      "phrase": "Pumpswap",
+      "phrase": "Solvyra",
       "mentions": 1,
-      "sample_post_url": "https://x.com/SolDegen_/status/2138754600828309802"
-    },
-    {
-      "phrase": "scrappy",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/JoinScrappy/status/2138754569740152889"
+      "sample_post_url": "https://x.com/SolvyraAI/status/2138756635036094564"
     }
   ],
   "new_launches": [
@@ -223,9 +190,9 @@
     {
       "symbol": "AMM",
       "mint": "HKyiH1snMrbEuVJcy4Lxu8rG9Ufjd1xdu82fjbCHpump",
-      "post_url": "https://x.com/SolDegen_/status/2138754600828309802",
-      "author": "SolDegen_",
-      "created_at": "2026-12-31T21:50:07Z"
+      "post_url": "https://x.com/memex_callers/status/2138755458118606975",
+      "author": "memex_callers",
+      "created_at": "2026-12-31T21:53:32Z"
     }
   ]
 }
