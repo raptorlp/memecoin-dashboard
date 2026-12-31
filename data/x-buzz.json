@@ -1,7 +1,43 @@
 {
-  "updated_at": "2026-12-31T07:39:09Z",
+  "updated_at": "2026-12-31T07:42:38Z",
   "window_minutes": 5,
   "tickers": [
+    {
+      "symbol": "AMM",
+      "mint": "FF8t2ixRMnqYwFdXwKYiuj7W7gxcmuiiCs5KyCmdWEeK",
+      "mentions": 3,
+      "mentions_prev": 1,
+      "velocity": 3.0,
+      "engagement": 2,
+      "first_seen_at": "2026-12-31T07:37:43Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/MemeAlpha_/status/2138540898908856606",
+          "author": "MemeAlpha_",
+          "text": "10.2X on my $AMM call! 🚀💰 Spotted early. Strong momentum, massive results📈🔥 CA: FF8t2ixRMnqYwFdXwKYiuj7W7gxcmuiiCs5KyCmdWEeK #Solana #SolanaMemecoins #Memecoin https://t.co/P8dBsABHdb https://t.co/V2…",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-31T07:40:57Z"
+        },
+        {
+          "url": "https://x.com/MemeAlpha_/status/2138540714732790205",
+          "author": "MemeAlpha_",
+          "text": "👀$AMM caught at $12.9k!🔥 Early call. Keeping a close eye on this one📈🚀 CA: FF8t2ixRMnqYwFdXwKYiuj7W7gxcmuiiCs5KyCmdWEeK #Solana #CryptoAlpha #Memecoin #Degen https://t.co/2gk9qgMvWi",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-31T07:40:13Z"
+        },
+        {
+          "url": "https://x.com/GrindKing_x/status/2138540086824230999",
+          "author": "GrindKing_x",
+          "text": "🔥 $AMM now up 9.15X! 🚀💎 $12.9K → $118K MC and still making moves! 📈 Early calls make the difference. Don’t miss the next opportunity! 🔒 Join VIP for exclusive early access. CA: FF8t2ixRMnqYwFdXwKYiuj…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-31T07:37:43Z"
+        }
+      ]
+    },
     {
       "symbol": "MAGIC",
       "mint": null,
@@ -26,11 +62,11 @@
       "symbol": "GOOSE",
       "mint": null,
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-31T07:37:21Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/crypt_samurai_/status/2138539995010912294",
@@ -46,11 +82,11 @@
       "symbol": "NVDA",
       "mint": null,
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-31T07:37:21Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/crypt_samurai_/status/2138539995010912294",
@@ -63,54 +99,14 @@
       ]
     },
     {
-      "symbol": "HELLO",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-31T07:38:26Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/popeofsolana/status/2138540265480561082",
-          "author": "popeofsolana",
-          "text": "Get Ready Get ready, Solana 👀 $HELLO is getting ready to enter the memecoin world, and the community is already building around the story. We’re getting closer to launch. Stay tuned, guys. The next c…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-31T07:38:26Z"
-        }
-      ]
-    },
-    {
-      "symbol": "AMM",
-      "mint": "FF8t2ixRMnqYwFdXwKYiuj7W7gxcmuiiCs5KyCmdWEeK",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-31T07:37:43Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/GrindKing_x/status/2138540086824230999",
-          "author": "GrindKing_x",
-          "text": "🔥 $AMM now up 9.15X! 🚀💎 $12.9K → $118K MC and still making moves! 📈 Early calls make the difference. Don’t miss the next opportunity! 🔒 Join VIP for exclusive early access. CA: FF8t2ixRMnqYwFdXwKYiuj…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-31T07:37:43Z"
-        }
-      ]
-    },
-    {
       "symbol": "PUMP",
       "mint": null,
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-31T07:37:01Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/pranaycrypto/status/2138539909392863266",
@@ -125,10 +121,10 @@
     {
       "symbol": "FAUCET",
       "mint": "6Hk8DBCo4XBVBVQSCcLEDZfTqU6bRdP6GxL5pVtVpump",
-      "mentions": 13,
-      "mentions_prev": 16,
-      "velocity": 0.81,
-      "engagement": 6,
+      "mentions": 4,
+      "mentions_prev": 13,
+      "velocity": 0.31,
+      "engagement": 5,
       "first_seen_at": "2026-12-31T06:21:47Z",
       "is_new": false,
       "sample_posts": [
@@ -161,28 +157,68 @@
   ],
   "topics": [
     {
-      "phrase": "SolanaMemecoins",
-      "mentions": 8,
-      "sample_post_url": "https://x.com/MemeAlpha_/status/2138540003944960138"
-    },
-    {
-      "phrase": "fomo",
-      "mentions": 7,
-      "sample_post_url": "https://x.com/crypto_memefx/status/2138539151154971030"
-    },
-    {
       "phrase": "pumpfun",
-      "mentions": 5,
-      "sample_post_url": "https://x.com/crypt_samurai_/status/2138539995010912294"
+      "mentions": 8,
+      "sample_post_url": "https://x.com/BBLonPF/status/2138540676052836544"
+    },
+    {
+      "phrase": "SolanaMemecoins",
+      "mentions": 3,
+      "sample_post_url": "https://x.com/MemeAlpha_/status/2138540898908856606"
+    },
+    {
+      "phrase": "CryptoAlpha",
+      "mentions": 2,
+      "sample_post_url": "https://x.com/MemeAlpha_/status/2138540714732790205"
+    },
+    {
+      "phrase": "Degen",
+      "mentions": 2,
+      "sample_post_url": "https://x.com/MemeAlpha_/status/2138540714732790205"
+    },
+    {
+      "phrase": "SOTOOLY",
+      "mentions": 2,
+      "sample_post_url": "https://x.com/sotoolyglobal/status/2138541046640291844"
+    },
+    {
+      "phrase": "GemPad",
+      "mentions": 2,
+      "sample_post_url": "https://x.com/sotoolyglobal/status/2138541046640291844"
+    },
+    {
+      "phrase": "PumpSwap",
+      "mentions": 2,
+      "sample_post_url": "https://x.com/sotoolyglobal/status/2138541046640291844"
+    },
+    {
+      "phrase": "DeFiSecurity",
+      "mentions": 2,
+      "sample_post_url": "https://x.com/sotoolyglobal/status/2138541046640291844"
+    },
+    {
+      "phrase": "QuantumComputing",
+      "mentions": 2,
+      "sample_post_url": "https://x.com/sotoolyglobal/status/2138541046640291844"
+    },
+    {
+      "phrase": "PostQuantumSecurity",
+      "mentions": 2,
+      "sample_post_url": "https://x.com/sotoolyglobal/status/2138541046640291844"
+    },
+    {
+      "phrase": "just launched",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/stitchdegen/status/2138540516329562259"
     },
     {
       "phrase": "CryptoUSA",
-      "mentions": 2,
+      "mentions": 1,
       "sample_post_url": "https://x.com/GrindKing_x/status/2138540086824230999"
     },
     {
       "phrase": "CryptoCanada",
-      "mentions": 2,
+      "mentions": 1,
       "sample_post_url": "https://x.com/GrindKing_x/status/2138540086824230999"
     },
     {
@@ -216,47 +252,19 @@
       "sample_post_url": "https://x.com/Apexgems_/status/2138540001604317547"
     },
     {
-      "phrase": "CryptoAlpha",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/MemeAlpha_/status/2138539799812485343"
-    },
-    {
-      "phrase": "Degen",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/MemeAlpha_/status/2138539799812485343"
-    },
-    {
       "phrase": "bbvipks5",
       "mentions": 1,
       "sample_post_url": "https://x.com/moon_sol_01/status/2138539574347301020"
-    },
-    {
-      "phrase": "cryptotrading",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/INSIDERHUB__/status/2138539431569002672"
-    },
-    {
-      "phrase": "CryptoEurope",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/GrindKing_x/status/2138539185267200015"
-    },
-    {
-      "phrase": "japan",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/crypto_memefx/status/2138539151154971030"
-    },
-    {
-      "phrase": "capetown",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/crypto_memefx/status/2138539151154971030"
-    },
-    {
-      "phrase": "arab",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/crypto_memefx/status/2138539151154971030"
     }
   ],
   "new_launches": [
+    {
+      "symbol": null,
+      "mint": "kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump",
+      "post_url": "https://x.com/stitchdegen/status/2138540516329562259",
+      "author": "stitchdegen",
+      "created_at": "2026-12-31T07:39:25Z"
+    },
     {
       "symbol": null,
       "mint": "2HHPFu729BDt14U8yAaJF84pWgfN6v7j79W4iamMpump",
@@ -274,9 +282,9 @@
     {
       "symbol": "FAUCET",
       "mint": "6Hk8DBCo4XBVBVQSCcLEDZfTqU6bRdP6GxL5pVtVpump",
-      "post_url": "https://x.com/Apex_Gms021/status/2138538678482002133",
-      "author": "Apex_Gms021",
-      "created_at": "2026-12-31T07:32:07Z"
+      "post_url": "https://x.com/moon_sol_01/status/2138539574347301020",
+      "author": "moon_sol_01",
+      "created_at": "2026-12-31T07:35:41Z"
     }
   ]
 }
