@@ -1,24 +1,72 @@
 {
-  "updated_at": "2026-12-31T23:35:56Z",
+  "updated_at": "2026-12-31T23:39:34Z",
   "window_minutes": 5,
   "tickers": [
     {
-      "symbol": "FTF",
-      "mint": "3AgkgeuYNTnvNG3teH7pK1it5V5yFfuMPDUX2848pump",
+      "symbol": "BOWIE",
+      "mint": "5W5WzeEYQzsUmRhjfe1YBWD4n6FfihvX5hKFYsnHpump",
+      "mentions": 2,
+      "mentions_prev": 1,
+      "velocity": 2.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-31T23:32:38Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/mooncoinx1/status/2138781240308228295",
+          "author": "mooncoinx1",
+          "text": "2x from my call on $BOWIE 5W5WzeEYQzsUmRhjfe1YBWD4n6FfihvX5hKFYsnHpump #Solana #Memecoin #MemeCoins #Mooncoin https://t.co/b9LEYvYjzv https://t.co/cKc2VEO2SF",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-31T23:35:58Z"
+        },
+        {
+          "url": "https://x.com/mooncoinx1/status/2138780398440063008",
+          "author": "mooncoinx1",
+          "text": "Watch your entry on $BOWIE 5W5WzeEYQzsUmRhjfe1YBWD4n6FfihvX5hKFYsnHpump #Solana #Memecoin #MemeCoins #Mooncoin https://t.co/BbuNkZQsBj",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-31T23:32:38Z"
+        }
+      ]
+    },
+    {
+      "symbol": "FAUCET",
+      "mint": null,
       "mentions": 1,
       "mentions_prev": 0,
       "velocity": 1.0,
-      "engagement": 1,
-      "first_seen_at": "2026-12-31T23:30:08Z",
+      "engagement": 0,
+      "first_seen_at": "2026-12-31T23:38:20Z",
       "is_new": true,
       "sample_posts": [
         {
-          "url": "https://x.com/CKJCryptonews/status/2138779770825433377",
-          "author": "CKJCryptonews",
-          "text": "💥Here you go Thank me in the morning 💥💥 I give you a BULL RUN on the last day on 2026 #GainLandEOTyearbullrun $FTF @Pumpfun @coinbase $FTF CA 3AgkgeuYNTnvNG3teH7pK1it5V5yFfuMPDUX2848pump https://t.co…",
-          "likes": 1,
+          "url": "https://x.com/sturridge_sol/status/2138781835287265440",
+          "author": "sturridge_sol",
+          "text": "💰 $faucet 📊 Entry → $22k 📈 Peak → $264k 🔥 Result → 12x No hype. Just early calls, sharp entries, real profits &amp; solid insider alpha. DM for the invite to my Alpha Telegram channel 🔗 #solana #meme…",
+          "likes": 0,
           "reposts": 0,
-          "created_at": "2026-12-31T23:30:08Z"
+          "created_at": "2026-12-31T23:38:20Z"
+        }
+      ]
+    },
+    {
+      "symbol": "SI",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-31T23:37:10Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/0x_Meek1/status/2138781540641288332",
+          "author": "0x_Meek1",
+          "text": "4.6x gain on $SI 💯 DfxxoThSv6CnoXwetWBp39s6XgcgcAusr2wdJaqvRWsS #memecoin #Dewtee #btc #helevier #solana https://t.co/Ozg63ZGVIB https://t.co/H1NLUeqGCr",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-31T23:37:10Z"
         }
       ]
     },
@@ -26,11 +74,11 @@
       "symbol": "LEANBOY",
       "mint": null,
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-31T23:34:31Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/sturridge_sol/status/2138780872920691096",
@@ -39,26 +87,6 @@
           "likes": 0,
           "reposts": 0,
           "created_at": "2026-12-31T23:34:31Z"
-        }
-      ]
-    },
-    {
-      "symbol": "BOWIE",
-      "mint": "5W5WzeEYQzsUmRhjfe1YBWD4n6FfihvX5hKFYsnHpump",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-31T23:32:38Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/mooncoinx1/status/2138780398440063008",
-          "author": "mooncoinx1",
-          "text": "Watch your entry on $BOWIE 5W5WzeEYQzsUmRhjfe1YBWD4n6FfihvX5hKFYsnHpump #Solana #Memecoin #MemeCoins #Mooncoin https://t.co/BbuNkZQsBj",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-31T23:32:38Z"
         }
       ]
     },
@@ -81,64 +109,54 @@
           "created_at": "2026-12-31T23:35:31Z"
         }
       ]
-    },
-    {
-      "symbol": "TENEO",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-31T23:32:07Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/GemChaserSOL/status/2138780267485778252",
-          "author": "GemChaserSOL",
-          "text": "🚨 PUMP AMM BREAKOUT 🚨 🔥 Token: Teneo Protocol ($TENEO) 📍 Launch: Pump Fun → Pump AMM 📈 PERFORMANCE &amp; CAPACITY: • All-Time High MC: $65.8K • Total Liquidity: $58.6K • Current Holders: 147 🛡 SECURI…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-31T23:32:07Z"
-        }
-      ]
     }
   ],
   "topics": [
     {
       "phrase": "pumpfun",
-      "mentions": 2,
-      "sample_post_url": "https://x.com/CKJCryptonews/status/2138779770825433377"
-    },
-    {
-      "phrase": "GainLandEOTyearbullrun",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/CKJCryptonews/status/2138779770825433377"
+      "mentions": 3,
+      "sample_post_url": "https://x.com/SimShady2094/status/2138781637257343481"
     },
     {
       "phrase": "cryptoTrading",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/sturridge_sol/status/2138780872920691096"
+      "mentions": 2,
+      "sample_post_url": "https://x.com/sturridge_sol/status/2138781835287265440"
     },
     {
       "phrase": "Mooncoin",
+      "mentions": 2,
+      "sample_post_url": "https://x.com/mooncoinx1/status/2138781240308228295"
+    },
+    {
+      "phrase": "solana memecoin",
       "mentions": 1,
-      "sample_post_url": "https://x.com/mooncoinx1/status/2138780398440063008"
+      "sample_post_url": "https://x.com/sabrinacallz/status/2138781833550782955"
+    },
+    {
+      "phrase": "Dewtee",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/0x_Meek1/status/2138781540641288332"
+    },
+    {
+      "phrase": "helevier",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/0x_Meek1/status/2138781540641288332"
     }
   ],
   "new_launches": [
+    {
+      "symbol": null,
+      "mint": "2HHPFu729BDt14U8yAaJF84pWgfN6v7j79W4iamMpump",
+      "post_url": "https://x.com/SimShady2094/status/2138781637257343481",
+      "author": "SimShady2094",
+      "created_at": "2026-12-31T23:37:33Z"
+    },
     {
       "symbol": "BOWIE",
       "mint": "5W5WzeEYQzsUmRhjfe1YBWD4n6FfihvX5hKFYsnHpump",
       "post_url": "https://x.com/mooncoinx1/status/2138780398440063008",
       "author": "mooncoinx1",
       "created_at": "2026-12-31T23:32:38Z"
-    },
-    {
-      "symbol": "FTF",
-      "mint": "3AgkgeuYNTnvNG3teH7pK1it5V5yFfuMPDUX2848pump",
-      "post_url": "https://x.com/CKJCryptonews/status/2138779770825433377",
-      "author": "CKJCryptonews",
-      "created_at": "2026-12-31T23:30:08Z"
     }
   ]
 }
