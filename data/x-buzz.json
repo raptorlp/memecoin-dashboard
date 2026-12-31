@@ -1,16 +1,932 @@
 {
-  "updated_at": "2026-12-31T15:36:01Z",
+  "updated_at": "2026-12-31T15:39:45Z",
   "window_minutes": 5,
   "tickers": [
     {
+      "symbol": "STONK",
+      "mint": "BCH4D7278Da8huBtGSKtXsDR55UQoGzTeR6pmQ8UcKgy",
+      "mentions": 3,
+      "mentions_prev": 1,
+      "velocity": 3.0,
+      "engagement": 38,
+      "first_seen_at": "2026-12-31T15:34:02Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2138660639912468988",
+          "author": "Theblackbullxxx",
+          "text": "⚡ AINN Utility on Solana — 10K mcap second shot! CA: BCH4D7278Da8huBtGSKtXsDR55UQoGzTeR6pmQ8UcKgy Original AINN ran to 4M mcap on SOL before cooling off. Now AINN Utility puts low-cap traders back in…",
+          "likes": 14,
+          "reposts": 14,
+          "created_at": "2026-12-31T15:36:45Z"
+        },
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2138661091093696621",
+          "author": "Theblackbullxxx",
+          "text": "@speedyswimmerr shilled $AINN it did 10x, $ZOGE it did 66x, $neet it did 23x, $POPCAT it did 101x . Now he is at it again? THE PLAY: • Token: $AINN • Chain: Solana ($SOL) ⚡ • Status: LIVE on PumpSwap…",
+          "likes": 5,
+          "reposts": 5,
+          "created_at": "2026-12-31T15:38:33Z"
+        },
+        {
+          "url": "https://x.com/Wisemenmentors/status/2138659957801136563",
+          "author": "Wisemenmentors",
+          "text": "We think Pump will continue to thrive too, in the kind of market they're looking to build for, which is quick, fast trades and not long term runners. If it was built for long term runners, their fee…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-31T15:34:02Z"
+        }
+      ]
+    },
+    {
+      "symbol": "FAUCET",
+      "mint": "6Hk8DBCo4XBVBVQSCcLEDZfTqU6bRdP6GxL5pVtVpump",
+      "mentions": 5,
+      "mentions_prev": 2,
+      "velocity": 2.5,
+      "engagement": 0,
+      "first_seen_at": "2026-12-31T15:16:01Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/BlackRocktradez/status/2138661171297173754",
+          "author": "BlackRocktradez",
+          "text": "🚀 $FAUCET JUST HIT AN INCREDIBLE 227X! 🔥 Another massive milestone! The momentum is crazy, and the community is buzzing! 💰👀 Ready for the next gem? DM for entry details! CA: 6Hk8DBCo4XBVBVQSCcLEDZfTq…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-31T15:38:52Z"
+        },
+        {
+          "url": "https://x.com/BlackRocktradez/status/2138661049960382478",
+          "author": "BlackRocktradez",
+          "text": "🚀 $FAUCET HITS ANOTHER MILESTONE — 212X! 🔥 What a phenomenal run! The community is eating, and we’re making serious moves! 💰👀 Ready for the next opportunity? DM for entry details! CA: 6Hk8DBCo4XBVBVQ…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-31T15:38:23Z"
+        },
+        {
+          "url": "https://x.com/BlackRocktradez/status/2138660926391975999",
+          "author": "BlackRocktradez",
+          "text": "🚀 $FAUCET SMASHES AN INCREDIBLE 209X! 🔥 Another monster move! The community is buzzing, and the momentum is unreal! 💰👀 Ready for the next opportunity? DM for entry details! CA: 6Hk8DBCo4XBVBVQSCcLEDZ…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-31T15:37:53Z"
+        }
+      ]
+    },
+    {
+      "symbol": "MAX",
+      "mint": "BCH4D7278Da8huBtGSKtXsDR55UQoGzTeR6pmQ8UcKgy",
+      "mentions": 2,
+      "mentions_prev": 0,
+      "velocity": 2.0,
+      "engagement": 38,
+      "first_seen_at": "2026-12-31T15:36:45Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2138660639912468988",
+          "author": "Theblackbullxxx",
+          "text": "⚡ AINN Utility on Solana — 10K mcap second shot! CA: BCH4D7278Da8huBtGSKtXsDR55UQoGzTeR6pmQ8UcKgy Original AINN ran to 4M mcap on SOL before cooling off. Now AINN Utility puts low-cap traders back in…",
+          "likes": 14,
+          "reposts": 14,
+          "created_at": "2026-12-31T15:36:45Z"
+        },
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2138661091093696621",
+          "author": "Theblackbullxxx",
+          "text": "@speedyswimmerr shilled $AINN it did 10x, $ZOGE it did 66x, $neet it did 23x, $POPCAT it did 101x . Now he is at it again? THE PLAY: • Token: $AINN • Chain: Solana ($SOL) ⚡ • Status: LIVE on PumpSwap…",
+          "likes": 5,
+          "reposts": 5,
+          "created_at": "2026-12-31T15:38:33Z"
+        }
+      ]
+    },
+    {
+      "symbol": "AGENC",
+      "mint": "BCH4D7278Da8huBtGSKtXsDR55UQoGzTeR6pmQ8UcKgy",
+      "mentions": 2,
+      "mentions_prev": 0,
+      "velocity": 2.0,
+      "engagement": 38,
+      "first_seen_at": "2026-12-31T15:36:45Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2138660639912468988",
+          "author": "Theblackbullxxx",
+          "text": "⚡ AINN Utility on Solana — 10K mcap second shot! CA: BCH4D7278Da8huBtGSKtXsDR55UQoGzTeR6pmQ8UcKgy Original AINN ran to 4M mcap on SOL before cooling off. Now AINN Utility puts low-cap traders back in…",
+          "likes": 14,
+          "reposts": 14,
+          "created_at": "2026-12-31T15:36:45Z"
+        },
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2138661091093696621",
+          "author": "Theblackbullxxx",
+          "text": "@speedyswimmerr shilled $AINN it did 10x, $ZOGE it did 66x, $neet it did 23x, $POPCAT it did 101x . Now he is at it again? THE PLAY: • Token: $AINN • Chain: Solana ($SOL) ⚡ • Status: LIVE on PumpSwap…",
+          "likes": 5,
+          "reposts": 5,
+          "created_at": "2026-12-31T15:38:33Z"
+        }
+      ]
+    },
+    {
+      "symbol": "CASHCAT",
+      "mint": "BCH4D7278Da8huBtGSKtXsDR55UQoGzTeR6pmQ8UcKgy",
+      "mentions": 2,
+      "mentions_prev": 0,
+      "velocity": 2.0,
+      "engagement": 38,
+      "first_seen_at": "2026-12-31T15:36:45Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2138660639912468988",
+          "author": "Theblackbullxxx",
+          "text": "⚡ AINN Utility on Solana — 10K mcap second shot! CA: BCH4D7278Da8huBtGSKtXsDR55UQoGzTeR6pmQ8UcKgy Original AINN ran to 4M mcap on SOL before cooling off. Now AINN Utility puts low-cap traders back in…",
+          "likes": 14,
+          "reposts": 14,
+          "created_at": "2026-12-31T15:36:45Z"
+        },
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2138661091093696621",
+          "author": "Theblackbullxxx",
+          "text": "@speedyswimmerr shilled $AINN it did 10x, $ZOGE it did 66x, $neet it did 23x, $POPCAT it did 101x . Now he is at it again? THE PLAY: • Token: $AINN • Chain: Solana ($SOL) ⚡ • Status: LIVE on PumpSwap…",
+          "likes": 5,
+          "reposts": 5,
+          "created_at": "2026-12-31T15:38:33Z"
+        }
+      ]
+    },
+    {
+      "symbol": "IMAGINE",
+      "mint": "BCH4D7278Da8huBtGSKtXsDR55UQoGzTeR6pmQ8UcKgy",
+      "mentions": 2,
+      "mentions_prev": 0,
+      "velocity": 2.0,
+      "engagement": 38,
+      "first_seen_at": "2026-12-31T15:36:45Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2138660639912468988",
+          "author": "Theblackbullxxx",
+          "text": "⚡ AINN Utility on Solana — 10K mcap second shot! CA: BCH4D7278Da8huBtGSKtXsDR55UQoGzTeR6pmQ8UcKgy Original AINN ran to 4M mcap on SOL before cooling off. Now AINN Utility puts low-cap traders back in…",
+          "likes": 14,
+          "reposts": 14,
+          "created_at": "2026-12-31T15:36:45Z"
+        },
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2138661091093696621",
+          "author": "Theblackbullxxx",
+          "text": "@speedyswimmerr shilled $AINN it did 10x, $ZOGE it did 66x, $neet it did 23x, $POPCAT it did 101x . Now he is at it again? THE PLAY: • Token: $AINN • Chain: Solana ($SOL) ⚡ • Status: LIVE on PumpSwap…",
+          "likes": 5,
+          "reposts": 5,
+          "created_at": "2026-12-31T15:38:33Z"
+        }
+      ]
+    },
+    {
+      "symbol": "USELESS",
+      "mint": "BCH4D7278Da8huBtGSKtXsDR55UQoGzTeR6pmQ8UcKgy",
+      "mentions": 2,
+      "mentions_prev": 0,
+      "velocity": 2.0,
+      "engagement": 38,
+      "first_seen_at": "2026-12-31T15:36:45Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2138660639912468988",
+          "author": "Theblackbullxxx",
+          "text": "⚡ AINN Utility on Solana — 10K mcap second shot! CA: BCH4D7278Da8huBtGSKtXsDR55UQoGzTeR6pmQ8UcKgy Original AINN ran to 4M mcap on SOL before cooling off. Now AINN Utility puts low-cap traders back in…",
+          "likes": 14,
+          "reposts": 14,
+          "created_at": "2026-12-31T15:36:45Z"
+        },
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2138661091093696621",
+          "author": "Theblackbullxxx",
+          "text": "@speedyswimmerr shilled $AINN it did 10x, $ZOGE it did 66x, $neet it did 23x, $POPCAT it did 101x . Now he is at it again? THE PLAY: • Token: $AINN • Chain: Solana ($SOL) ⚡ • Status: LIVE on PumpSwap…",
+          "likes": 5,
+          "reposts": 5,
+          "created_at": "2026-12-31T15:38:33Z"
+        }
+      ]
+    },
+    {
+      "symbol": "AI",
+      "mint": "BCH4D7278Da8huBtGSKtXsDR55UQoGzTeR6pmQ8UcKgy",
+      "mentions": 2,
+      "mentions_prev": 0,
+      "velocity": 2.0,
+      "engagement": 38,
+      "first_seen_at": "2026-12-31T15:36:45Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2138660639912468988",
+          "author": "Theblackbullxxx",
+          "text": "⚡ AINN Utility on Solana — 10K mcap second shot! CA: BCH4D7278Da8huBtGSKtXsDR55UQoGzTeR6pmQ8UcKgy Original AINN ran to 4M mcap on SOL before cooling off. Now AINN Utility puts low-cap traders back in…",
+          "likes": 14,
+          "reposts": 14,
+          "created_at": "2026-12-31T15:36:45Z"
+        },
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2138661091093696621",
+          "author": "Theblackbullxxx",
+          "text": "@speedyswimmerr shilled $AINN it did 10x, $ZOGE it did 66x, $neet it did 23x, $POPCAT it did 101x . Now he is at it again? THE PLAY: • Token: $AINN • Chain: Solana ($SOL) ⚡ • Status: LIVE on PumpSwap…",
+          "likes": 5,
+          "reposts": 5,
+          "created_at": "2026-12-31T15:38:33Z"
+        }
+      ]
+    },
+    {
+      "symbol": "SOLC",
+      "mint": "BCH4D7278Da8huBtGSKtXsDR55UQoGzTeR6pmQ8UcKgy",
+      "mentions": 2,
+      "mentions_prev": 0,
+      "velocity": 2.0,
+      "engagement": 38,
+      "first_seen_at": "2026-12-31T15:36:45Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2138660639912468988",
+          "author": "Theblackbullxxx",
+          "text": "⚡ AINN Utility on Solana — 10K mcap second shot! CA: BCH4D7278Da8huBtGSKtXsDR55UQoGzTeR6pmQ8UcKgy Original AINN ran to 4M mcap on SOL before cooling off. Now AINN Utility puts low-cap traders back in…",
+          "likes": 14,
+          "reposts": 14,
+          "created_at": "2026-12-31T15:36:45Z"
+        },
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2138661091093696621",
+          "author": "Theblackbullxxx",
+          "text": "@speedyswimmerr shilled $AINN it did 10x, $ZOGE it did 66x, $neet it did 23x, $POPCAT it did 101x . Now he is at it again? THE PLAY: • Token: $AINN • Chain: Solana ($SOL) ⚡ • Status: LIVE on PumpSwap…",
+          "likes": 5,
+          "reposts": 5,
+          "created_at": "2026-12-31T15:38:33Z"
+        }
+      ]
+    },
+    {
+      "symbol": "THREE",
+      "mint": "BCH4D7278Da8huBtGSKtXsDR55UQoGzTeR6pmQ8UcKgy",
+      "mentions": 2,
+      "mentions_prev": 0,
+      "velocity": 2.0,
+      "engagement": 38,
+      "first_seen_at": "2026-12-31T15:36:45Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2138660639912468988",
+          "author": "Theblackbullxxx",
+          "text": "⚡ AINN Utility on Solana — 10K mcap second shot! CA: BCH4D7278Da8huBtGSKtXsDR55UQoGzTeR6pmQ8UcKgy Original AINN ran to 4M mcap on SOL before cooling off. Now AINN Utility puts low-cap traders back in…",
+          "likes": 14,
+          "reposts": 14,
+          "created_at": "2026-12-31T15:36:45Z"
+        },
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2138661091093696621",
+          "author": "Theblackbullxxx",
+          "text": "@speedyswimmerr shilled $AINN it did 10x, $ZOGE it did 66x, $neet it did 23x, $POPCAT it did 101x . Now he is at it again? THE PLAY: • Token: $AINN • Chain: Solana ($SOL) ⚡ • Status: LIVE on PumpSwap…",
+          "likes": 5,
+          "reposts": 5,
+          "created_at": "2026-12-31T15:38:33Z"
+        }
+      ]
+    },
+    {
+      "symbol": "TROLL",
+      "mint": "BCH4D7278Da8huBtGSKtXsDR55UQoGzTeR6pmQ8UcKgy",
+      "mentions": 2,
+      "mentions_prev": 0,
+      "velocity": 2.0,
+      "engagement": 38,
+      "first_seen_at": "2026-12-31T15:36:45Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2138660639912468988",
+          "author": "Theblackbullxxx",
+          "text": "⚡ AINN Utility on Solana — 10K mcap second shot! CA: BCH4D7278Da8huBtGSKtXsDR55UQoGzTeR6pmQ8UcKgy Original AINN ran to 4M mcap on SOL before cooling off. Now AINN Utility puts low-cap traders back in…",
+          "likes": 14,
+          "reposts": 14,
+          "created_at": "2026-12-31T15:36:45Z"
+        },
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2138661091093696621",
+          "author": "Theblackbullxxx",
+          "text": "@speedyswimmerr shilled $AINN it did 10x, $ZOGE it did 66x, $neet it did 23x, $POPCAT it did 101x . Now he is at it again? THE PLAY: • Token: $AINN • Chain: Solana ($SOL) ⚡ • Status: LIVE on PumpSwap…",
+          "likes": 5,
+          "reposts": 5,
+          "created_at": "2026-12-31T15:38:33Z"
+        }
+      ]
+    },
+    {
+      "symbol": "ANSEM",
+      "mint": "BCH4D7278Da8huBtGSKtXsDR55UQoGzTeR6pmQ8UcKgy",
+      "mentions": 2,
+      "mentions_prev": 0,
+      "velocity": 2.0,
+      "engagement": 38,
+      "first_seen_at": "2026-12-31T15:36:45Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2138660639912468988",
+          "author": "Theblackbullxxx",
+          "text": "⚡ AINN Utility on Solana — 10K mcap second shot! CA: BCH4D7278Da8huBtGSKtXsDR55UQoGzTeR6pmQ8UcKgy Original AINN ran to 4M mcap on SOL before cooling off. Now AINN Utility puts low-cap traders back in…",
+          "likes": 14,
+          "reposts": 14,
+          "created_at": "2026-12-31T15:36:45Z"
+        },
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2138661091093696621",
+          "author": "Theblackbullxxx",
+          "text": "@speedyswimmerr shilled $AINN it did 10x, $ZOGE it did 66x, $neet it did 23x, $POPCAT it did 101x . Now he is at it again? THE PLAY: • Token: $AINN • Chain: Solana ($SOL) ⚡ • Status: LIVE on PumpSwap…",
+          "likes": 5,
+          "reposts": 5,
+          "created_at": "2026-12-31T15:38:33Z"
+        }
+      ]
+    },
+    {
+      "symbol": "SKYNET",
+      "mint": "BCH4D7278Da8huBtGSKtXsDR55UQoGzTeR6pmQ8UcKgy",
+      "mentions": 2,
+      "mentions_prev": 0,
+      "velocity": 2.0,
+      "engagement": 38,
+      "first_seen_at": "2026-12-31T15:36:45Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2138660639912468988",
+          "author": "Theblackbullxxx",
+          "text": "⚡ AINN Utility on Solana — 10K mcap second shot! CA: BCH4D7278Da8huBtGSKtXsDR55UQoGzTeR6pmQ8UcKgy Original AINN ran to 4M mcap on SOL before cooling off. Now AINN Utility puts low-cap traders back in…",
+          "likes": 14,
+          "reposts": 14,
+          "created_at": "2026-12-31T15:36:45Z"
+        },
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2138661091093696621",
+          "author": "Theblackbullxxx",
+          "text": "@speedyswimmerr shilled $AINN it did 10x, $ZOGE it did 66x, $neet it did 23x, $POPCAT it did 101x . Now he is at it again? THE PLAY: • Token: $AINN • Chain: Solana ($SOL) ⚡ • Status: LIVE on PumpSwap…",
+          "likes": 5,
+          "reposts": 5,
+          "created_at": "2026-12-31T15:38:33Z"
+        }
+      ]
+    },
+    {
+      "symbol": "GEOD",
+      "mint": "BCH4D7278Da8huBtGSKtXsDR55UQoGzTeR6pmQ8UcKgy",
+      "mentions": 2,
+      "mentions_prev": 0,
+      "velocity": 2.0,
+      "engagement": 38,
+      "first_seen_at": "2026-12-31T15:36:45Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2138660639912468988",
+          "author": "Theblackbullxxx",
+          "text": "⚡ AINN Utility on Solana — 10K mcap second shot! CA: BCH4D7278Da8huBtGSKtXsDR55UQoGzTeR6pmQ8UcKgy Original AINN ran to 4M mcap on SOL before cooling off. Now AINN Utility puts low-cap traders back in…",
+          "likes": 14,
+          "reposts": 14,
+          "created_at": "2026-12-31T15:36:45Z"
+        },
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2138661091093696621",
+          "author": "Theblackbullxxx",
+          "text": "@speedyswimmerr shilled $AINN it did 10x, $ZOGE it did 66x, $neet it did 23x, $POPCAT it did 101x . Now he is at it again? THE PLAY: • Token: $AINN • Chain: Solana ($SOL) ⚡ • Status: LIVE on PumpSwap…",
+          "likes": 5,
+          "reposts": 5,
+          "created_at": "2026-12-31T15:38:33Z"
+        }
+      ]
+    },
+    {
+      "symbol": "PUNCH",
+      "mint": "BCH4D7278Da8huBtGSKtXsDR55UQoGzTeR6pmQ8UcKgy",
+      "mentions": 2,
+      "mentions_prev": 0,
+      "velocity": 2.0,
+      "engagement": 38,
+      "first_seen_at": "2026-12-31T15:36:45Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2138660639912468988",
+          "author": "Theblackbullxxx",
+          "text": "⚡ AINN Utility on Solana — 10K mcap second shot! CA: BCH4D7278Da8huBtGSKtXsDR55UQoGzTeR6pmQ8UcKgy Original AINN ran to 4M mcap on SOL before cooling off. Now AINN Utility puts low-cap traders back in…",
+          "likes": 14,
+          "reposts": 14,
+          "created_at": "2026-12-31T15:36:45Z"
+        },
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2138661091093696621",
+          "author": "Theblackbullxxx",
+          "text": "@speedyswimmerr shilled $AINN it did 10x, $ZOGE it did 66x, $neet it did 23x, $POPCAT it did 101x . Now he is at it again? THE PLAY: • Token: $AINN • Chain: Solana ($SOL) ⚡ • Status: LIVE on PumpSwap…",
+          "likes": 5,
+          "reposts": 5,
+          "created_at": "2026-12-31T15:38:33Z"
+        }
+      ]
+    },
+    {
+      "symbol": "BATON",
+      "mint": "BCH4D7278Da8huBtGSKtXsDR55UQoGzTeR6pmQ8UcKgy",
+      "mentions": 2,
+      "mentions_prev": 0,
+      "velocity": 2.0,
+      "engagement": 38,
+      "first_seen_at": "2026-12-31T15:36:45Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2138660639912468988",
+          "author": "Theblackbullxxx",
+          "text": "⚡ AINN Utility on Solana — 10K mcap second shot! CA: BCH4D7278Da8huBtGSKtXsDR55UQoGzTeR6pmQ8UcKgy Original AINN ran to 4M mcap on SOL before cooling off. Now AINN Utility puts low-cap traders back in…",
+          "likes": 14,
+          "reposts": 14,
+          "created_at": "2026-12-31T15:36:45Z"
+        },
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2138661091093696621",
+          "author": "Theblackbullxxx",
+          "text": "@speedyswimmerr shilled $AINN it did 10x, $ZOGE it did 66x, $neet it did 23x, $POPCAT it did 101x . Now he is at it again? THE PLAY: • Token: $AINN • Chain: Solana ($SOL) ⚡ • Status: LIVE on PumpSwap…",
+          "likes": 5,
+          "reposts": 5,
+          "created_at": "2026-12-31T15:38:33Z"
+        }
+      ]
+    },
+    {
+      "symbol": "MIHAO",
+      "mint": "BCH4D7278Da8huBtGSKtXsDR55UQoGzTeR6pmQ8UcKgy",
+      "mentions": 2,
+      "mentions_prev": 0,
+      "velocity": 2.0,
+      "engagement": 38,
+      "first_seen_at": "2026-12-31T15:36:45Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2138660639912468988",
+          "author": "Theblackbullxxx",
+          "text": "⚡ AINN Utility on Solana — 10K mcap second shot! CA: BCH4D7278Da8huBtGSKtXsDR55UQoGzTeR6pmQ8UcKgy Original AINN ran to 4M mcap on SOL before cooling off. Now AINN Utility puts low-cap traders back in…",
+          "likes": 14,
+          "reposts": 14,
+          "created_at": "2026-12-31T15:36:45Z"
+        },
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2138661091093696621",
+          "author": "Theblackbullxxx",
+          "text": "@speedyswimmerr shilled $AINN it did 10x, $ZOGE it did 66x, $neet it did 23x, $POPCAT it did 101x . Now he is at it again? THE PLAY: • Token: $AINN • Chain: Solana ($SOL) ⚡ • Status: LIVE on PumpSwap…",
+          "likes": 5,
+          "reposts": 5,
+          "created_at": "2026-12-31T15:38:33Z"
+        }
+      ]
+    },
+    {
+      "symbol": "CHILLGUY",
+      "mint": "BCH4D7278Da8huBtGSKtXsDR55UQoGzTeR6pmQ8UcKgy",
+      "mentions": 2,
+      "mentions_prev": 0,
+      "velocity": 2.0,
+      "engagement": 38,
+      "first_seen_at": "2026-12-31T15:36:45Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2138660639912468988",
+          "author": "Theblackbullxxx",
+          "text": "⚡ AINN Utility on Solana — 10K mcap second shot! CA: BCH4D7278Da8huBtGSKtXsDR55UQoGzTeR6pmQ8UcKgy Original AINN ran to 4M mcap on SOL before cooling off. Now AINN Utility puts low-cap traders back in…",
+          "likes": 14,
+          "reposts": 14,
+          "created_at": "2026-12-31T15:36:45Z"
+        },
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2138661091093696621",
+          "author": "Theblackbullxxx",
+          "text": "@speedyswimmerr shilled $AINN it did 10x, $ZOGE it did 66x, $neet it did 23x, $POPCAT it did 101x . Now he is at it again? THE PLAY: • Token: $AINN • Chain: Solana ($SOL) ⚡ • Status: LIVE on PumpSwap…",
+          "likes": 5,
+          "reposts": 5,
+          "created_at": "2026-12-31T15:38:33Z"
+        }
+      ]
+    },
+    {
+      "symbol": "PUMPCADE",
+      "mint": "BCH4D7278Da8huBtGSKtXsDR55UQoGzTeR6pmQ8UcKgy",
+      "mentions": 2,
+      "mentions_prev": 0,
+      "velocity": 2.0,
+      "engagement": 38,
+      "first_seen_at": "2026-12-31T15:36:45Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2138660639912468988",
+          "author": "Theblackbullxxx",
+          "text": "⚡ AINN Utility on Solana — 10K mcap second shot! CA: BCH4D7278Da8huBtGSKtXsDR55UQoGzTeR6pmQ8UcKgy Original AINN ran to 4M mcap on SOL before cooling off. Now AINN Utility puts low-cap traders back in…",
+          "likes": 14,
+          "reposts": 14,
+          "created_at": "2026-12-31T15:36:45Z"
+        },
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2138661091093696621",
+          "author": "Theblackbullxxx",
+          "text": "@speedyswimmerr shilled $AINN it did 10x, $ZOGE it did 66x, $neet it did 23x, $POPCAT it did 101x . Now he is at it again? THE PLAY: • Token: $AINN • Chain: Solana ($SOL) ⚡ • Status: LIVE on PumpSwap…",
+          "likes": 5,
+          "reposts": 5,
+          "created_at": "2026-12-31T15:38:33Z"
+        }
+      ]
+    },
+    {
+      "symbol": "INJ",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 25,
+      "first_seen_at": "2026-12-31T15:37:02Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/injective/status/2138660708896153830",
+          "author": "injective",
+          "text": "2026 was the biggest year in Injective history. We launched the $INJ ETF and rang the @Nasdaq opening bell. More than $2B in RWAs are now onchain, with major banks and institutions from BNY to Hamilt…",
+          "likes": 21,
+          "reposts": 4,
+          "created_at": "2026-12-31T15:37:02Z"
+        }
+      ]
+    },
+    {
+      "symbol": "AINN",
+      "mint": "BCH4D7278Da8huBtGSKtXsDR55UQoGzTeR6pmQ8UcKgy",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 10,
+      "first_seen_at": "2026-12-31T15:38:33Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2138661091093696621",
+          "author": "Theblackbullxxx",
+          "text": "@speedyswimmerr shilled $AINN it did 10x, $ZOGE it did 66x, $neet it did 23x, $POPCAT it did 101x . Now he is at it again? THE PLAY: • Token: $AINN • Chain: Solana ($SOL) ⚡ • Status: LIVE on PumpSwap…",
+          "likes": 5,
+          "reposts": 5,
+          "created_at": "2026-12-31T15:38:33Z"
+        }
+      ]
+    },
+    {
+      "symbol": "ZOGE",
+      "mint": "BCH4D7278Da8huBtGSKtXsDR55UQoGzTeR6pmQ8UcKgy",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 10,
+      "first_seen_at": "2026-12-31T15:38:33Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2138661091093696621",
+          "author": "Theblackbullxxx",
+          "text": "@speedyswimmerr shilled $AINN it did 10x, $ZOGE it did 66x, $neet it did 23x, $POPCAT it did 101x . Now he is at it again? THE PLAY: • Token: $AINN • Chain: Solana ($SOL) ⚡ • Status: LIVE on PumpSwap…",
+          "likes": 5,
+          "reposts": 5,
+          "created_at": "2026-12-31T15:38:33Z"
+        }
+      ]
+    },
+    {
+      "symbol": "NEET",
+      "mint": "BCH4D7278Da8huBtGSKtXsDR55UQoGzTeR6pmQ8UcKgy",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 10,
+      "first_seen_at": "2026-12-31T15:38:33Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2138661091093696621",
+          "author": "Theblackbullxxx",
+          "text": "@speedyswimmerr shilled $AINN it did 10x, $ZOGE it did 66x, $neet it did 23x, $POPCAT it did 101x . Now he is at it again? THE PLAY: • Token: $AINN • Chain: Solana ($SOL) ⚡ • Status: LIVE on PumpSwap…",
+          "likes": 5,
+          "reposts": 5,
+          "created_at": "2026-12-31T15:38:33Z"
+        }
+      ]
+    },
+    {
+      "symbol": "POPCAT",
+      "mint": "BCH4D7278Da8huBtGSKtXsDR55UQoGzTeR6pmQ8UcKgy",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 10,
+      "first_seen_at": "2026-12-31T15:38:33Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Theblackbullxxx/status/2138661091093696621",
+          "author": "Theblackbullxxx",
+          "text": "@speedyswimmerr shilled $AINN it did 10x, $ZOGE it did 66x, $neet it did 23x, $POPCAT it did 101x . Now he is at it again? THE PLAY: • Token: $AINN • Chain: Solana ($SOL) ⚡ • Status: LIVE on PumpSwap…",
+          "likes": 5,
+          "reposts": 5,
+          "created_at": "2026-12-31T15:38:33Z"
+        }
+      ]
+    },
+    {
+      "symbol": "SIR",
+      "mint": "9D1vMKCHxfQBju7bqTCMuYQTetGdkRZT4NZ3buHUpump",
+      "mentions": 1,
+      "mentions_prev": 1,
+      "velocity": 1.0,
+      "engagement": 1,
+      "first_seen_at": "2026-12-31T15:34:22Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/MEMECHAD004/status/2138660038814093547",
+          "author": "MEMECHAD004",
+          "text": "40x profit up on my call on $SIR Ca&gt;&gt; 9D1vMKCHxfQBju7bqTCMuYQTetGdkRZT4NZ3buHUpump #Solana #Memecoin #Degen #bbvipks5 https://t.co/9FDTDJH8fX https://t.co/fH8lxLm50h",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-31T15:34:22Z"
+        }
+      ]
+    },
+    {
+      "symbol": "HORSEGTA",
+      "mint": "781zFscXhECnzQFTZ3kTmHJ1GDic8SYSM2taBUExpump",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-31T15:38:07Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/HorseCrypto369/status/2138660983530799160",
+          "author": "HorseCrypto369",
+          "text": "Fireworks lighting up the whole sky tonight. Everybody's writing resolutions while $HORSEGTA already owns the new year on https://t.co/Vo1SKfunmw. Happy New Year! 🎆🐎 CA: 781zFscXhECnzQFTZ3kTmHJ1GDic8…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-31T15:38:07Z"
+        }
+      ]
+    },
+    {
+      "symbol": "SWARM",
+      "mint": "13ibvRnxFZwhvU4AtNdbt2oX7iBXjCoKszFc2ePEpump",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-31T15:36:29Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/fsa2z/status/2138660574414479509",
+          "author": "fsa2z",
+          "text": "$swarm | MC: $24.3K 13ibvRnxFZwhvU4AtNdbt2oX7iBXjCoKszFc2ePEpump Self-replicating swarm is a PumpFun coin. It uses its creator fee to automatically airdrop small amounts of the coin to wallets that a…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-31T15:36:29Z"
+        }
+      ]
+    },
+    {
+      "symbol": "GONE",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-31T15:38:37Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/GoneBy2027/status/2138661109598961842",
+          "author": "GoneBy2027",
+          "text": "Introducing https://t.co/UnO9F3PQcw Our first self-destructing memecoin $GONE Built on Solana. Designed to disappear on January 1st, 2027, at 00:00 UTC. How the tech works: • Token-2022 with a hardco…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-31T15:38:37Z"
+        }
+      ]
+    },
+    {
+      "symbol": "JAIL",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-31T15:37:59Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/RAULJAILBEHIND/status/2138660950655865268",
+          "author": "RAULJAILBEHIND",
+          "text": "THE WORLD IS WATCHING 👀🇨🇺 JUSTICE FOR CUBA. FREEDOM IS NOT A CRIME. $JAIL — COMING SOON #JAIL #FreeCuba #CubaLibre #JusticeForCuba #Cuba #CubaLibreYa #FreedomForCuba #Solana #Memecoin #Crypto #Solana…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-31T15:37:59Z"
+        }
+      ]
+    },
+    {
+      "symbol": "GFRAPPE",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-31T15:37:53Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/JaxPrime0/status/2138660922834993294",
+          "author": "JaxPrime0",
+          "text": "🌾 GROWTH TAKES TIME. GREAT THINGS ARE WORTH THE WAIT. Demeter, goddess of harvest, reminds us that every great thing starts with a seed. That's the spirit behind Greek Frappe. We're building our iden…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-31T15:37:53Z"
+        }
+      ]
+    },
+    {
+      "symbol": "APOLLO",
+      "mint": "4UcMRgd11tqiobPeKr7C25vKeV7nXs8CRfoX7u2opump",
+      "mentions": 1,
+      "mentions_prev": 1,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-31T15:34:51Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/BlackRocktradez/status/2138660159828500880",
+          "author": "BlackRocktradez",
+          "text": "👀 $APOLLO IS ONE TO WATCH! 🚀🔥 Potential opportunity, but remember it’s a high-risk play. Watch your entry, manage your risk, and always DYOR before jumping in! 💯 CA: 4UcMRgd11tqiobPeKr7C25vKeV7nXs8CR…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-31T15:34:51Z"
+        }
+      ]
+    },
+    {
+      "symbol": "IRAN",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-31T15:39:02Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/AiSolanaKols/status/2138661214758780955",
+          "author": "AiSolanaKols",
+          "text": "🚨 PUMP AMM BREAKOUT 🚨 🔥 Token: IRANCOIN ($IRAN) 📍 Launch: Pump Fun → Pump AMM 📈 PERFORMANCE & CAPACITY: • All-Time High MC: $43.1K • Total Liquidity: $10.9K • Current Holders: 353 🛡 SECURITY SNAPSHOT…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-31T15:39:02Z"
+        }
+      ]
+    },
+    {
+      "symbol": "EXCEPTME",
+      "mint": "8MPsZYkY7q1KPwjZyNgQ19DVrfHKMrUkv4o8CwRZpump",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-31T15:37:01Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/SirStackalotSol/status/2138660705221968062",
+          "author": "SirStackalotSol",
+          "text": "7 hours to midnight group chat: everyone sending outfit pics me in the same hoodie since tuesday staring at a chart in this town everybody goes out partying except me $EXCEPTME 8MPsZYkY7q1KPwjZyNgQ19…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-31T15:37:01Z"
+        }
+      ]
+    },
+    {
+      "symbol": "CLAUDIA",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 1,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-31T15:34:02Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Wisemenmentors/status/2138659957801136563",
+          "author": "Wisemenmentors",
+          "text": "We think Pump will continue to thrive too, in the kind of market they're looking to build for, which is quick, fast trades and not long term runners. If it was built for long term runners, their fee…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-31T15:34:02Z"
+        }
+      ]
+    },
+    {
+      "symbol": "PNUT",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 1,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-31T15:34:02Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Wisemenmentors/status/2138659957801136563",
+          "author": "Wisemenmentors",
+          "text": "We think Pump will continue to thrive too, in the kind of market they're looking to build for, which is quick, fast trades and not long term runners. If it was built for long term runners, their fee…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-31T15:34:02Z"
+        }
+      ]
+    },
+    {
+      "symbol": "LEANBOY",
+      "mint": "5C2PmN3aHgiXLysmsWafgQGiy3znLHt1MtAKvgjzpump",
+      "mentions": 2,
+      "mentions_prev": 4,
+      "velocity": 0.5,
+      "engagement": 0,
+      "first_seen_at": "2026-12-31T15:24:04Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Chainvirtuoso/status/2138660730916241434",
+          "author": "Chainvirtuoso",
+          "text": "$LEANBOY 17.29x🚀 TG📥💯 #memecoin #SOL #Crypto #Solana #CryptoTrading https://t.co/wzOoePIbOO https://t.co/ByeQdeyTVH",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-31T15:37:07Z"
+        },
+        {
+          "url": "https://x.com/Chainvirtuoso/status/2138660160587362591",
+          "author": "Chainvirtuoso",
+          "text": "$LEANBOY entered the radar at $7K MCAP, first posted in my private Telegram 📍🚨 Tap in 📥 CA: 5C2PmN3aHgiXLysmsWafgQGiy3znLHt1MtAKvgjzpump #Solana #SOL #Memecoin #Crypto #CryptoTrading #LEANBOY https:/…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-31T15:34:51Z"
+        }
+      ]
+    },
+    {
+      "symbol": "PUMP",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 2,
+      "velocity": 0.5,
+      "engagement": 0,
+      "first_seen_at": "2026-12-31T15:29:28Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Wisemenmentors/status/2138659957801136563",
+          "author": "Wisemenmentors",
+          "text": "We think Pump will continue to thrive too, in the kind of market they're looking to build for, which is quick, fast trades and not long term runners. If it was built for long term runners, their fee…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-31T15:34:02Z"
+        }
+      ]
+    },
+    {
       "symbol": "ZOLO",
       "mint": "HcweHzJq8AHmTSqPbBNNcNPq2C1EzcTpSKdcwvPpdzjC",
-      "mentions": 5,
-      "mentions_prev": 0,
-      "velocity": 5.0,
+      "mentions": 2,
+      "mentions_prev": 5,
+      "velocity": 0.4,
       "engagement": 0,
       "first_seen_at": "2026-12-31T15:32:52Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/BlackRocktradez/status/2138660292691460264",
@@ -27,266 +943,6 @@
           "likes": 0,
           "reposts": 0,
           "created_at": "2026-12-31T15:34:16Z"
-        },
-        {
-          "url": "https://x.com/BlackRocktradez/status/2138659894526181764",
-          "author": "BlackRocktradez",
-          "text": "🚀 $ZOLO HITS AN INCREDIBLE 10X! 🔥 What a run! The momentum is building, and the community is buzzing! 💰👀 Still watching? DM for entry details! CA: HcweHzJq8AHmTSqPbBNNcNPq2C1EzcTpSKdcwvPpdzjC #Solana…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-31T15:33:47Z"
-        }
-      ]
-    },
-    {
-      "symbol": "PUMP",
-      "mint": null,
-      "mentions": 2,
-      "mentions_prev": 1,
-      "velocity": 2.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-31T15:29:28Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/Wisemenmentors/status/2138659957801136563",
-          "author": "Wisemenmentors",
-          "text": "We think Pump will continue to thrive too, in the kind of market they're looking to build for, which is quick, fast trades and not long term runners. If it was built for long term runners, their fee…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-31T15:34:02Z"
-        },
-        {
-          "url": "https://x.com/AkanSmart/status/2138658806355648519",
-          "author": "AkanSmart",
-          "text": "Imagine opening a memecoin website and finding an actual arcade waiting for you. 🐙 Four games. Rotating $PUMP prizes. $SQUEEZE rewards. Welcome to the Squeeze gaming ecosystem. Squeeze id: Akansmartj…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-31T15:29:28Z"
-        }
-      ]
-    },
-    {
-      "symbol": "SIR",
-      "mint": "9D1vMKCHxfQBju7bqTCMuYQTetGdkRZT4NZ3buHUpump",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 1,
-      "first_seen_at": "2026-12-31T15:34:22Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/MEMECHAD004/status/2138660038814093547",
-          "author": "MEMECHAD004",
-          "text": "40x profit up on my call on $SIR Ca&gt;&gt; 9D1vMKCHxfQBju7bqTCMuYQTetGdkRZT4NZ3buHUpump #Solana #Memecoin #Degen #bbvipks5 https://t.co/9FDTDJH8fX https://t.co/fH8lxLm50h",
-          "likes": 1,
-          "reposts": 0,
-          "created_at": "2026-12-31T15:34:22Z"
-        }
-      ]
-    },
-    {
-      "symbol": "FY2027",
-      "mint": "7m8mPZTiQSfdJFN1Dk2znGK4zogVG28wxvH9wx2spump",
-      "mentions": 1,
-      "mentions_prev": 1,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-31T15:29:32Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/fsatoshi2027/status/2138658822168236400",
-          "author": "fsatoshi2027",
-          "text": "@S0Lmay0r Fixed the list for you. 2026 belongs to the past — $FY2027 is taking center stage on Solana right now. ⚡🔥 50% dev supply burned forever. Early micro cap gem! 🚀 CA: 7m8mPZTiQSfdJFN1Dk2znGK4z…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-31T15:29:32Z"
-        }
-      ]
-    },
-    {
-      "symbol": "APOLLO",
-      "mint": "4UcMRgd11tqiobPeKr7C25vKeV7nXs8CRfoX7u2opump",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-31T15:34:51Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/BlackRocktradez/status/2138660159828500880",
-          "author": "BlackRocktradez",
-          "text": "👀 $APOLLO IS ONE TO WATCH! 🚀🔥 Potential opportunity, but remember it’s a high-risk play. Watch your entry, manage your risk, and always DYOR before jumping in! 💯 CA: 4UcMRgd11tqiobPeKr7C25vKeV7nXs8CR…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-31T15:34:51Z"
-        }
-      ]
-    },
-    {
-      "symbol": "STONK",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-31T15:34:02Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/Wisemenmentors/status/2138659957801136563",
-          "author": "Wisemenmentors",
-          "text": "We think Pump will continue to thrive too, in the kind of market they're looking to build for, which is quick, fast trades and not long term runners. If it was built for long term runners, their fee…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-31T15:34:02Z"
-        }
-      ]
-    },
-    {
-      "symbol": "CLAUDIA",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-31T15:34:02Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/Wisemenmentors/status/2138659957801136563",
-          "author": "Wisemenmentors",
-          "text": "We think Pump will continue to thrive too, in the kind of market they're looking to build for, which is quick, fast trades and not long term runners. If it was built for long term runners, their fee…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-31T15:34:02Z"
-        }
-      ]
-    },
-    {
-      "symbol": "PNUT",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-31T15:34:02Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/Wisemenmentors/status/2138659957801136563",
-          "author": "Wisemenmentors",
-          "text": "We think Pump will continue to thrive too, in the kind of market they're looking to build for, which is quick, fast trades and not long term runners. If it was built for long term runners, their fee…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-31T15:34:02Z"
-        }
-      ]
-    },
-    {
-      "symbol": "FOG",
-      "mint": "sumsxd65ExxJQLGoha2QrmPqEh4nhr8hg3SuDpPpump",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-31T15:30:38Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/AlphaBullishups/status/2138659102192796017",
-          "author": "AlphaBullishups",
-          "text": "$Fog 📊 $9.4K → $78K MC 🔥 8.3X move! 🚀💎 🎯 Sharp entries. Smart execution 💎 Strategy over hype 🚨 Early calls. Faster moves 📩 DM for TG access! 🤝 sumsxd65ExxJQLGoha2QrmPqEh4nhr8hg3SuDpPpump #PumpFun #So…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-31T15:30:38Z"
-        }
-      ]
-    },
-    {
-      "symbol": "SQUEEZE",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 1,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-31T15:29:28Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/AkanSmart/status/2138658806355648519",
-          "author": "AkanSmart",
-          "text": "Imagine opening a memecoin website and finding an actual arcade waiting for you. 🐙 Four games. Rotating $PUMP prizes. $SQUEEZE rewards. Welcome to the Squeeze gaming ecosystem. Squeeze id: Akansmartj…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-31T15:29:28Z"
-        }
-      ]
-    },
-    {
-      "symbol": "LEANBOY",
-      "mint": "5C2PmN3aHgiXLysmsWafgQGiy3znLHt1MtAKvgjzpump",
-      "mentions": 4,
-      "mentions_prev": 10,
-      "velocity": 0.4,
-      "engagement": 3,
-      "first_seen_at": "2026-12-31T15:24:04Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/VazAlphQ/status/2138659839018483815",
-          "author": "VazAlphQ",
-          "text": "🔥 $LEANBOY [10.2x] ├ VazAlpha └ 14.5K → 147.6K (6m) 5C2PmN3aHgiXLysmsWafgQGiy3znLHt1MtAKvgjzpump #solana #memecoin #helevier #memecoin1000x https://t.co/n32OGcp3aL https://t.co/0dQ2Kgcc0d",
-          "likes": 1,
-          "reposts": 1,
-          "created_at": "2026-12-31T15:33:34Z"
-        },
-        {
-          "url": "https://x.com/Kinscaller_1/status/2138659282392596704",
-          "author": "Kinscaller_1",
-          "text": "15X on $LEANBOY #Solana #SolanaMemecoins #Memecoin #bbvipks5 https://t.co/7xRNkizr6i https://t.co/uvHFNGMR3x",
-          "likes": 1,
-          "reposts": 0,
-          "created_at": "2026-12-31T15:31:21Z"
-        },
-        {
-          "url": "https://x.com/Chainvirtuoso/status/2138660160587362591",
-          "author": "Chainvirtuoso",
-          "text": "$LEANBOY entered the radar at $7K MCAP, first posted in my private Telegram 📍🚨 Tap in 📥 CA: 5C2PmN3aHgiXLysmsWafgQGiy3znLHt1MtAKvgjzpump #Solana #SOL #Memecoin #Crypto #CryptoTrading #LEANBOY https:/…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-31T15:34:51Z"
-        }
-      ]
-    },
-    {
-      "symbol": "FAUCET",
-      "mint": "6Hk8DBCo4XBVBVQSCcLEDZfTqU6bRdP6GxL5pVtVpump",
-      "mentions": 2,
-      "mentions_prev": 6,
-      "velocity": 0.33,
-      "engagement": 0,
-      "first_seen_at": "2026-12-31T15:16:01Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/BlackRocktradez/status/2138659538652069999",
-          "author": "BlackRocktradez",
-          "text": "🚀 $FAUCET IS GOING CRAZY! 🔥 A massive 168X run! The momentum is unreal, and the TG is buzzing! 💰👀 Don’t just watch the move — DM for entry details! CA: 6Hk8DBCo4XBVBVQSCcLEDZfTqU6bRdP6GxL5pVtVpump #S…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-31T15:32:23Z"
-        },
-        {
-          "url": "https://x.com/BlackRocktradez/status/2138659169158697166",
-          "author": "BlackRocktradez",
-          "text": "🚀 $FAUCET HITS AN INSANE 151X! 🔥💰 What a legendary move! The momentum is going crazy, and the community is eating good! 📈👀 Still watching? Slide into my DMs for entry details! DYOR and always manage…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-31T15:30:54Z"
         }
       ]
     }
@@ -294,101 +950,153 @@
   "topics": [
     {
       "phrase": "pumpfun",
-      "mentions": 6,
-      "sample_post_url": "https://x.com/solme_bot/status/2138659227597951106"
+      "mentions": 7,
+      "sample_post_url": "https://x.com/HorseCrypto369/status/2138660983530799160"
     },
     {
-      "phrase": "bbvipks5",
-      "mentions": 3,
-      "sample_post_url": "https://x.com/MEMECHAD004/status/2138660038814093547"
+      "phrase": "ealycalls",
+      "mentions": 4,
+      "sample_post_url": "https://x.com/EalySingal_Sol/status/2138660393698365926"
     },
     {
-      "phrase": "SolanaMemecoins",
-      "mentions": 3,
-      "sample_post_url": "https://x.com/Kinscaller_1/status/2138659913253753298"
+      "phrase": "Cryptocurrency",
+      "mentions": 4,
+      "sample_post_url": "https://x.com/EalySingal_Sol/status/2138660393698365926"
     },
     {
       "phrase": "CryptoTrading",
+      "mentions": 3,
+      "sample_post_url": "https://x.com/Chainvirtuoso/status/2138660730916241434"
+    },
+    {
+      "phrase": "Altcoins",
       "mentions": 2,
-      "sample_post_url": "https://x.com/Chainvirtuoso/status/2138660160587362591"
+      "sample_post_url": "https://x.com/Theblackbullxxx/status/2138661091093696621"
     },
     {
-      "phrase": "Memecoin1000x",
+      "phrase": "SolanaGems",
       "mentions": 2,
-      "sample_post_url": "https://x.com/mooncoinx1/status/2138659886191837195"
+      "sample_post_url": "https://x.com/Theblackbullxxx/status/2138661091093696621"
     },
     {
-      "phrase": "Afterglow",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/solme_bot/status/2138659227597951106"
+      "phrase": "CryptoSignal",
+      "mentions": 2,
+      "sample_post_url": "https://x.com/Theblackbullxxx/status/2138661091093696621"
     },
     {
-      "phrase": "LEANBOY",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/Chainvirtuoso/status/2138660160587362591"
+      "phrase": "memecoin season",
+      "mentions": 2,
+      "sample_post_url": "https://x.com/Zoltoad/status/2138661038807826613"
     },
     {
-      "phrase": "Degen",
+      "phrase": "HorseGTA",
       "mentions": 1,
-      "sample_post_url": "https://x.com/MEMECHAD004/status/2138660038814093547"
+      "sample_post_url": "https://x.com/HorseCrypto369/status/2138660983530799160"
     },
     {
-      "phrase": "Mooncoin",
+      "phrase": "HappyNewYear",
       "mentions": 1,
-      "sample_post_url": "https://x.com/mooncoinx1/status/2138659886191837195"
+      "sample_post_url": "https://x.com/HorseCrypto369/status/2138660983530799160"
     },
     {
-      "phrase": "helevier",
+      "phrase": "JAIL",
       "mentions": 1,
-      "sample_post_url": "https://x.com/VazAlphQ/status/2138659839018483815"
+      "sample_post_url": "https://x.com/RAULJAILBEHIND/status/2138660950655865268"
     },
     {
-      "phrase": "AnonymousEcosystem",
+      "phrase": "FreeCuba",
       "mentions": 1,
-      "sample_post_url": "https://x.com/CoinAnonimous/status/2138659188947427674"
+      "sample_post_url": "https://x.com/RAULJAILBEHIND/status/2138660950655865268"
     },
     {
-      "phrase": "Web3",
+      "phrase": "CubaLibre",
       "mentions": 1,
-      "sample_post_url": "https://x.com/CoinAnonimous/status/2138659188947427674"
+      "sample_post_url": "https://x.com/RAULJAILBEHIND/status/2138660950655865268"
     },
     {
-      "phrase": "ComingSoon",
+      "phrase": "JusticeForCuba",
       "mentions": 1,
-      "sample_post_url": "https://x.com/CoinAnonimous/status/2138659188947427674"
+      "sample_post_url": "https://x.com/RAULJAILBEHIND/status/2138660950655865268"
     },
     {
-      "phrase": "FAUCET",
+      "phrase": "Cuba",
       "mentions": 1,
-      "sample_post_url": "https://x.com/BlackRocktradez/status/2138659169158697166"
+      "sample_post_url": "https://x.com/RAULJAILBEHIND/status/2138660950655865268"
     },
     {
-      "phrase": "CryptoNews",
+      "phrase": "CubaLibreYa",
       "mentions": 1,
-      "sample_post_url": "https://x.com/dzamsatoshi/status/2138659764150194431"
+      "sample_post_url": "https://x.com/RAULJAILBEHIND/status/2138660950655865268"
     },
     {
-      "phrase": "CryptoTok",
+      "phrase": "FreedomForCuba",
       "mentions": 1,
-      "sample_post_url": "https://x.com/dzamsatoshi/status/2138659764150194431"
+      "sample_post_url": "https://x.com/RAULJAILBEHIND/status/2138660950655865268"
     },
     {
-      "phrase": "TheTrenches",
+      "phrase": "SolanaMemecoin",
       "mentions": 1,
-      "sample_post_url": "https://x.com/dzamsatoshi/status/2138659764150194431"
+      "sample_post_url": "https://x.com/RAULJAILBEHIND/status/2138660950655865268"
     },
     {
-      "phrase": "LowCaps",
+      "phrase": "CubaFree",
       "mentions": 1,
-      "sample_post_url": "https://x.com/AlphaBullishups/status/2138659102192796017"
+      "sample_post_url": "https://x.com/RAULJAILBEHIND/status/2138660950655865268"
+    },
+    {
+      "phrase": "PatriaYVida",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/RAULJAILBEHIND/status/2138660950655865268"
     }
   ],
   "new_launches": [
+    {
+      "symbol": "HORSEGTA",
+      "mint": "781zFscXhECnzQFTZ3kTmHJ1GDic8SYSM2taBUExpump",
+      "post_url": "https://x.com/HorseCrypto369/status/2138660983530799160",
+      "author": "HorseCrypto369",
+      "created_at": "2026-12-31T15:38:07Z"
+    },
+    {
+      "symbol": null,
+      "mint": "6cz7V6oZuLoTneSG4o7pBoKPdHU681dmfDoPvGtEpump",
+      "post_url": "https://x.com/BlackRocktradez/status/2138660776093073644",
+      "author": "BlackRocktradez",
+      "created_at": "2026-12-31T15:37:18Z"
+    },
+    {
+      "symbol": "EXCEPTME",
+      "mint": "8MPsZYkY7q1KPwjZyNgQ19DVrfHKMrUkv4o8CwRZpump",
+      "post_url": "https://x.com/SirStackalotSol/status/2138660705221968062",
+      "author": "SirStackalotSol",
+      "created_at": "2026-12-31T15:37:01Z"
+    },
+    {
+      "symbol": "SWARM",
+      "mint": "13ibvRnxFZwhvU4AtNdbt2oX7iBXjCoKszFc2ePEpump",
+      "post_url": "https://x.com/fsa2z/status/2138660574414479509",
+      "author": "fsa2z",
+      "created_at": "2026-12-31T15:36:29Z"
+    },
+    {
+      "symbol": "FAUCET",
+      "mint": "6Hk8DBCo4XBVBVQSCcLEDZfTqU6bRdP6GxL5pVtVpump",
+      "post_url": "https://x.com/BlackRocktradez/status/2138660495921979592",
+      "author": "BlackRocktradez",
+      "created_at": "2026-12-31T15:36:11Z"
+    },
     {
       "symbol": "APOLLO",
       "mint": "4UcMRgd11tqiobPeKr7C25vKeV7nXs8CRfoX7u2opump",
       "post_url": "https://x.com/BlackRocktradez/status/2138660159828500880",
       "author": "BlackRocktradez",
+      "created_at": "2026-12-31T15:34:51Z"
+    },
+    {
+      "symbol": "LEANBOY",
+      "mint": "5C2PmN3aHgiXLysmsWafgQGiy3znLHt1MtAKvgjzpump",
+      "post_url": "https://x.com/Chainvirtuoso/status/2138660160587362591",
+      "author": "Chainvirtuoso",
       "created_at": "2026-12-31T15:34:51Z"
     },
     {
@@ -406,46 +1114,11 @@
       "created_at": "2026-12-31T15:33:55Z"
     },
     {
-      "symbol": "LEANBOY",
-      "mint": "5C2PmN3aHgiXLysmsWafgQGiy3znLHt1MtAKvgjzpump",
-      "post_url": "https://x.com/popmemecoin/status/2138659822597734443",
-      "author": "popmemecoin",
-      "created_at": "2026-12-31T15:33:30Z"
-    },
-    {
       "symbol": null,
       "mint": "8CkvUyhuGPnJj8pdMMhDEc7UkEbajSjLUTytvWMhpump",
       "post_url": "https://x.com/AiSolanaKols/status/2138659790431903798",
       "author": "AiSolanaKols",
       "created_at": "2026-12-31T15:33:23Z"
-    },
-    {
-      "symbol": null,
-      "mint": "6XFLD2pyihwUa9UXgvQ4CuAFihSa2MH7mG8UYP3Dpump",
-      "post_url": "https://x.com/solme_bot/status/2138659227597951106",
-      "author": "solme_bot",
-      "created_at": "2026-12-31T15:31:08Z"
-    },
-    {
-      "symbol": "FAUCET",
-      "mint": "6Hk8DBCo4XBVBVQSCcLEDZfTqU6bRdP6GxL5pVtVpump",
-      "post_url": "https://x.com/BlackRocktradez/status/2138659169158697166",
-      "author": "BlackRocktradez",
-      "created_at": "2026-12-31T15:30:54Z"
-    },
-    {
-      "symbol": "FOG",
-      "mint": "sumsxd65ExxJQLGoha2QrmPqEh4nhr8hg3SuDpPpump",
-      "post_url": "https://x.com/AlphaBullishups/status/2138659102192796017",
-      "author": "AlphaBullishups",
-      "created_at": "2026-12-31T15:30:38Z"
-    },
-    {
-      "symbol": "FY2027",
-      "mint": "7m8mPZTiQSfdJFN1Dk2znGK4zogVG28wxvH9wx2spump",
-      "post_url": "https://x.com/fsatoshi2027/status/2138658822168236400",
-      "author": "fsatoshi2027",
-      "created_at": "2026-12-31T15:29:32Z"
     }
   ]
 }
