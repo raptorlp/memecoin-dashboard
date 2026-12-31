@@ -1,17 +1,25 @@
 {
-  "updated_at": "2026-12-31T04:58:49Z",
+  "updated_at": "2026-12-31T05:01:23Z",
   "window_minutes": 5,
   "tickers": [
     {
       "symbol": "GRASS",
       "mint": "7N1PUQibaywhj6TPNr2n1TzVuqHBJL19eTaT3MrPpump",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 1,
+      "mentions": 2,
+      "mentions_prev": 1,
+      "velocity": 2.0,
+      "engagement": 2,
       "first_seen_at": "2026-12-31T04:58:34Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
+        {
+          "url": "https://x.com/dyt5050/status/2138500197387051028",
+          "author": "dyt5050",
+          "text": "🚀 $GRASS made a serious move! From $7K to $92K MCAP — another impressive run from an early entry. Spotting opportunities early and letting the numbers speak. Timing is everything. 📈🔥 #Solana #Memecoi…",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-31T04:59:13Z"
+        },
         {
           "url": "https://x.com/dyt5050/status/2138500033884598712",
           "author": "dyt5050",
@@ -19,6 +27,26 @@
           "likes": 1,
           "reposts": 0,
           "created_at": "2026-12-31T04:58:34Z"
+        }
+      ]
+    },
+    {
+      "symbol": "OFT",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 2,
+      "first_seen_at": "2026-12-31T04:55:30Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/ikramulweb3/status/2138499265098092814",
+          "author": "ikramulweb3",
+          "text": "Crypto feed is so loud these days. every hour there's a new pump a new \"next 100x\" a new reason to panic so i came across @oftcat recently 🐱 OFT stands for Off The Feed. it's an AI native layer built…",
+          "likes": 2,
+          "reposts": 0,
+          "created_at": "2026-12-31T04:55:30Z"
         }
       ]
     },
@@ -43,14 +71,34 @@
       ]
     },
     {
-      "symbol": "RES",
-      "mint": "HLE7ktXa1iEC3hE2fjcjWCfSV3WPEw2zBRY7wpHgpump",
+      "symbol": "ZKSTRAT",
+      "mint": "EuVcJgSbeHjZbB83ogAxaTCezrTPt9tmy2DBxmdYCnvb",
       "mentions": 1,
       "mentions_prev": 0,
       "velocity": 1.0,
       "engagement": 0,
-      "first_seen_at": "2026-12-31T04:55:32Z",
+      "first_seen_at": "2026-12-31T04:58:46Z",
       "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/sol_lord111/status/2138500085520490871",
+          "author": "sol_lord111",
+          "text": "2x up from my call on $Zkstrat Ca&gt;&gt; EuVcJgSbeHjZbB83ogAxaTCezrTPt9tmy2DBxmdYCnvb #solana #memecoin #Degen https://t.co/UtvD8dV1oM https://t.co/nWhNJ8nutN",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-31T04:58:46Z"
+        }
+      ]
+    },
+    {
+      "symbol": "RES",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 1,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-31T04:55:32Z",
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/Thenameisdivine/status/2138499272991551879",
@@ -61,23 +109,43 @@
           "created_at": "2026-12-31T04:55:32Z"
         }
       ]
+    },
+    {
+      "symbol": "TAILIT",
+      "mint": "9oBPBbkFUETjAEuXLxTLGKFitK83BjWxjffmHXFABAGS",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-31T05:00:49Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/TAILITtrade/status/2138500602124751028",
+          "author": "TAILITtrade",
+          "text": "The $TAILIT token is live on Solana! Launched via @BagsApp! Contract address ⤵️ 9oBPBbkFUETjAEuXLxTLGKFitK83BjWxjffmHXFABAGS https://t.co/lledeCcTQy",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-31T05:00:49Z"
+        }
+      ]
     }
   ],
   "topics": [
     {
       "phrase": "fomo",
-      "mentions": 11,
+      "mentions": 5,
       "sample_post_url": "https://x.com/Apex_Gms021/status/2138499510234120309"
     },
     {
       "phrase": "SolanaMemecoins",
-      "mentions": 8,
+      "mentions": 4,
       "sample_post_url": "https://x.com/Apex_Gms021/status/2138499510234120309"
     },
     {
-      "phrase": "memecoin1000x",
+      "phrase": "Degen",
       "mentions": 3,
-      "sample_post_url": "https://x.com/_hillscaller/status/2138499075318366338"
+      "sample_post_url": "https://x.com/dyt5050/status/2138500197387051028"
     },
     {
       "phrase": "pumpfun",
@@ -90,12 +158,34 @@
       "sample_post_url": "https://x.com/FukunekoCoin/status/2138499939240214919"
     },
     {
-      "phrase": "Degen",
+      "phrase": "trending",
       "mentions": 1,
-      "sample_post_url": "https://x.com/dyt5050/status/2138500033884598712"
+      "sample_post_url": "https://x.com/TrendingMemeCns/status/2138500466396811314"
+    },
+    {
+      "phrase": "trendingmemecoins",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/TrendingMemeCns/status/2138500466396811314"
+    },
+    {
+      "phrase": "memecoin1000x",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/_hillscaller/status/2138499075318366338"
+    },
+    {
+      "phrase": "contract address",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/TAILITtrade/status/2138500602124751028"
     }
   ],
   "new_launches": [
+    {
+      "symbol": "TAILIT",
+      "mint": "9oBPBbkFUETjAEuXLxTLGKFitK83BjWxjffmHXFABAGS",
+      "post_url": "https://x.com/TAILITtrade/status/2138500602124751028",
+      "author": "TAILITtrade",
+      "created_at": "2026-12-31T05:00:49Z"
+    },
     {
       "symbol": "GRASS",
       "mint": "7N1PUQibaywhj6TPNr2n1TzVuqHBJL19eTaT3MrPpump",
@@ -111,18 +201,11 @@
       "created_at": "2026-12-31T04:58:11Z"
     },
     {
-      "symbol": "RES",
-      "mint": "HLE7ktXa1iEC3hE2fjcjWCfSV3WPEw2zBRY7wpHgpump",
-      "post_url": "https://x.com/Thenameisdivine/status/2138499272991551879",
-      "author": "Thenameisdivine",
-      "created_at": "2026-12-31T04:55:32Z"
-    },
-    {
       "symbol": null,
       "mint": "8cZUWpnkDWg1ejqfNu9ynbD5YzT4T3vGdrh7KhTppump",
-      "post_url": "https://x.com/_hillscaller/status/2138498345815474320",
-      "author": "_hillscaller",
-      "created_at": "2026-12-31T04:51:51Z"
+      "post_url": "https://x.com/Apex_Gms021/status/2138499067877478759",
+      "author": "Apex_Gms021",
+      "created_at": "2026-12-31T04:54:43Z"
     }
   ]
 }
