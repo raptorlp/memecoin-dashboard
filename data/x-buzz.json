@@ -1,16 +1,44 @@
 {
-  "updated_at": "2026-12-31T07:50:21Z",
+  "updated_at": "2026-12-31T07:52:43Z",
   "window_minutes": 5,
   "tickers": [
+    {
+      "symbol": "VIRUS",
+      "mint": "ETTnCbfm8osFqdrCYcfYSkWPEojmc6ktcCkc1NqTqtqe",
+      "mentions": 2,
+      "mentions_prev": 0,
+      "velocity": 2.0,
+      "engagement": 2,
+      "first_seen_at": "2026-12-31T07:51:05Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/MemeAlpha_/status/2138543666150977911",
+          "author": "MemeAlpha_",
+          "text": "58.3X on my $VIRUS call! 🚀💰 Spotted early. Strong momentum, massive results📈🔥 CA: ETTnCbfm8osFqdrCYcfYSkWPEojmc6ktcCkc1NqTqtqe #Solana #SolanaMemecoins #Memecoin https://t.co/qSabvtxFel https://t.co/…",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-31T07:51:56Z"
+        },
+        {
+          "url": "https://x.com/MemeAlpha_/status/2138543449473531934",
+          "author": "MemeAlpha_",
+          "text": "👀$VIRUS caught at $3k!🔥 Early call. Keeping a close eye on this one📈🚀 CA: ETTnCbfm8osFqdrCYcfYSkWPEojmc6ktcCkc1NqTqtqe #Solana #CryptoAlpha #Memecoin #Degen https://t.co/rE4BoddZv4",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-31T07:51:05Z"
+        }
+      ]
+    },
     {
       "symbol": "GENUARY",
       "mint": "7cxEvmdGfpNPiwDnGzAxikfE9S9EAmUHtMzL2Qijpump",
       "mentions": 2,
-      "mentions_prev": 0,
-      "velocity": 2.0,
+      "mentions_prev": 2,
+      "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-31T07:46:06Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/dex_kolwatcher/status/2138542282005737765",
@@ -31,14 +59,34 @@
       ]
     },
     {
+      "symbol": "HORSE",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 1,
+      "velocity": 1.0,
+      "engagement": 1,
+      "first_seen_at": "2026-12-31T07:49:39Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/HorseCrypto369/status/2138543091996840245",
+          "author": "HorseCrypto369",
+          "text": "It's New Year's Eve, 31 December. Goodbye to 2026, and a big thank you to everyone in the herd for riding along with us through every up and down this year. 🐎 $HORSE (PulseChain) Market cap is $2,335…",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-31T07:49:39Z"
+        }
+      ]
+    },
+    {
       "symbol": "AIPN",
       "mint": "8iEZNKiCdNTehsffrVFsnb8MxDUXu4J5tePvXHQBpump",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-31T07:47:39Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/aipn_tv/status/2138542587648844130",
@@ -51,114 +99,14 @@
       ]
     },
     {
-      "symbol": "XENO",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-31T07:45:31Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/crypt_samurai_/status/2138542048739500235",
-          "author": "crypt_samurai_",
-          "text": "時価総額2.7M到達したXlayerローンチパッド $Xeno の後を追う新興ローンチパッドPJ @caissonone 『Caisson one』 公式トークン $ONE は20kまで落ちた後、昨夜一気に200kまで到達、現在は100k前後を横ばいで調整中。 CoinGeckoにも申請済✅ 資金流入が加速し続ければさらに飛ぶ可能性あり。 ふつうにPumpfun のSolあれは自動ブリッジしてく…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-31T07:45:31Z"
-        }
-      ]
-    },
-    {
-      "symbol": "XFOMO",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-31T07:43:27Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/XlayerFomo/status/2138541529929273773",
-          "author": "XlayerFomo",
-          "text": "@XLayerOfficial @Pumpfun $XFomo Next generation launchpad on X Layer https://t.co/Qlx919qx3x https://t.co/1PrqcyVuQk CA 0x6a60a13819adc246ea1c2b1df79c28dbb87c2e71",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-31T07:43:27Z"
-        }
-      ]
-    },
-    {
-      "symbol": "HORSE",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-31T07:49:39Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/HorseCrypto369/status/2138543091996840245",
-          "author": "HorseCrypto369",
-          "text": "It's New Year's Eve, 31 December. Goodbye to 2026, and a big thank you to everyone in the herd for riding along with us through every up and down this year. 🐎 $HORSE (PulseChain) Market cap is $2,335…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-31T07:49:39Z"
-        }
-      ]
-    },
-    {
-      "symbol": "CLIPCLOP",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-31T07:49:39Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/HorseCrypto369/status/2138543091996840245",
-          "author": "HorseCrypto369",
-          "text": "It's New Year's Eve, 31 December. Goodbye to 2026, and a big thank you to everyone in the herd for riding along with us through every up and down this year. 🐎 $HORSE (PulseChain) Market cap is $2,335…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-31T07:49:39Z"
-        }
-      ]
-    },
-    {
-      "symbol": "HORSEGTA",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-31T07:49:39Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/HorseCrypto369/status/2138543091996840245",
-          "author": "HorseCrypto369",
-          "text": "It's New Year's Eve, 31 December. Goodbye to 2026, and a big thank you to everyone in the herd for riding along with us through every up and down this year. 🐎 $HORSE (PulseChain) Market cap is $2,335…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-31T07:49:39Z"
-        }
-      ]
-    },
-    {
       "symbol": "BABYZOGE",
       "mint": null,
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-31T07:49:19Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/BabyZogex/status/2138543006802485735",
@@ -174,11 +122,11 @@
       "symbol": "AINN",
       "mint": "kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-31T07:45:47Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/GrindKing_x/status/2138542118104649813",
@@ -191,22 +139,22 @@
       ]
     },
     {
-      "symbol": "BNBGOAT",
+      "symbol": "INJ",
       "mint": null,
       "mentions": 1,
       "mentions_prev": 0,
       "velocity": 1.0,
       "engagement": 0,
-      "first_seen_at": "2026-12-31T07:44:57Z",
+      "first_seen_at": "2026-12-31T07:52:12Z",
       "is_new": true,
       "sample_posts": [
         {
-          "url": "https://x.com/AmiraAldaha4/status/2138541908905390319",
-          "author": "AmiraAldaha4",
-          "text": "@beistnormie @CryptoHayes $BNBGOAT – cutest memecoin on Solana! Fast, fun, ready to moon. Join us! 🚀 X: https://t.co/MbwBRfqvPl CA: 0x42fce662e22186577b47f7051a936de7d96b7777 TG:https://t.co/6ez1GSI3…",
+          "url": "https://x.com/Zephyro_STARK/status/2138543730802233563",
+          "author": "Zephyro_STARK",
+          "text": "Ninjas, i went through everything Injective built in 2026 and put it all in one article. RWAs, institutions, trading, privacy, post-quantum security and a lot more. This year was bigger than most peo…",
           "likes": 0,
           "reposts": 0,
-          "created_at": "2026-12-31T07:44:57Z"
+          "created_at": "2026-12-31T07:52:12Z"
         }
       ]
     }
@@ -214,8 +162,13 @@
   "topics": [
     {
       "phrase": "pumpfun",
-      "mentions": 7,
+      "mentions": 4,
       "sample_post_url": "https://x.com/aipn_tv/status/2138542587648844130"
+    },
+    {
+      "phrase": "SolanaMemecoins",
+      "mentions": 2,
+      "sample_post_url": "https://x.com/solcaller01/status/2138543753409495172"
     },
     {
       "phrase": "BabyZoge",
@@ -223,54 +176,29 @@
       "sample_post_url": "https://x.com/BabyZogex/status/2138543006802485735"
     },
     {
-      "phrase": "HappyNewYear",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/HorseCrypto369/status/2138543091996840245"
-    },
-    {
-      "phrase": "NewYear2027",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/HorseCrypto369/status/2138543091996840245"
-    },
-    {
-      "phrase": "PulseChain",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/HorseCrypto369/status/2138543091996840245"
-    },
-    {
-      "phrase": "PLS",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/HorseCrypto369/status/2138543091996840245"
-    },
-    {
-      "phrase": "PulseX",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/HorseCrypto369/status/2138543091996840245"
-    },
-    {
-      "phrase": "pDAI",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/HorseCrypto369/status/2138543091996840245"
-    },
-    {
-      "phrase": "Australia",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/GrindKing_x/status/2138542118104649813"
-    },
-    {
       "phrase": "bbvipks5",
       "mentions": 1,
-      "sample_post_url": "https://x.com/GrindKing_x/status/2138542118104649813"
+      "sample_post_url": "https://x.com/solcaller01/status/2138543753409495172"
     },
     {
-      "phrase": "CryptoUSA",
+      "phrase": "CryptoAlpha",
       "mentions": 1,
-      "sample_post_url": "https://x.com/GrindKing_x/status/2138542118104649813"
+      "sample_post_url": "https://x.com/MemeAlpha_/status/2138543449473531934"
     },
     {
-      "phrase": "CryptoEurope",
+      "phrase": "Degen",
       "mentions": 1,
-      "sample_post_url": "https://x.com/GrindKing_x/status/2138542118104649813"
+      "sample_post_url": "https://x.com/MemeAlpha_/status/2138543449473531934"
+    },
+    {
+      "phrase": "RugPull",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/SheriffSatoshi/status/2138543089228673324"
+    },
+    {
+      "phrase": "CryptoScams",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/SheriffSatoshi/status/2138543089228673324"
     },
     {
       "phrase": "CAMICAMI",
@@ -321,13 +249,6 @@
       "post_url": "https://x.com/GrindKing_x/status/2138542118104649813",
       "author": "GrindKing_x",
       "created_at": "2026-12-31T07:45:47Z"
-    },
-    {
-      "symbol": null,
-      "mint": "295MQCjcBqjF9PjBa7tb8JQxRFWz5h2eiarKRjnKpump",
-      "post_url": "https://x.com/Inkedpump/status/2138541553362887094",
-      "author": "Inkedpump",
-      "created_at": "2026-12-31T07:43:33Z"
     }
   ]
 }
