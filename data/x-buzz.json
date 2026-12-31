@@ -1,36 +1,36 @@
 {
-  "updated_at": "2026-12-31T03:13:29Z",
+  "updated_at": "2026-12-31T03:16:20Z",
   "window_minutes": 5,
   "tickers": [
     {
       "symbol": "BOBO",
       "mint": "2xNq21nQkMYJVEX3kFPG9gN4pDJuZ1bAJqD4PafPpump",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
-      "engagement": 5,
+      "engagement": 7,
       "first_seen_at": "2026-12-31T03:11:31Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/AntInfluence/status/2138473093287002560",
           "author": "AntInfluence",
           "text": "The lore behind $BOBO Classic. The OG logo before there was ever a bobo crypto token. @rekt_tekashi created this pair on his pump account. 1 of only 2 tokens he created with it. 3% holder rewards. Fr…",
-          "likes": 4,
-          "reposts": 1,
+          "likes": 5,
+          "reposts": 2,
           "created_at": "2026-12-31T03:11:31Z"
         }
       ]
     },
     {
       "symbol": "BAGG",
-      "mint": "C9DkZ5PkEXjFfQHNsrLsxpMVdj2TGymAiXgsNuAqpump",
+      "mint": null,
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 1,
       "first_seen_at": "2026-12-31T03:09:50Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/Cryptorise_1/status/2138472669981082006",
@@ -43,19 +43,79 @@
       ]
     },
     {
-      "symbol": "KOL",
+      "symbol": "ANDY",
+      "mint": "7jF7tjSKLambtJMiAyCXfaj8nVrqF3UfJxgWP9tKLGwT",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-31T03:15:36Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/LaPeT2415/status/2138474122958995866",
+          "author": "LaPeT2415",
+          "text": "BUILT BY ALL OF US!!! 🌳 The King's hammering, the soldiers are hauling planks, lanterns up in every tree!!! Every holder adds a board to this village!!! New here? Grab the ladder, we'll pull you up!!…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-31T03:15:36Z"
+        }
+      ]
+    },
+    {
+      "symbol": "AINN",
       "mint": null,
       "mentions": 1,
       "mentions_prev": 0,
       "velocity": 1.0,
       "engagement": 0,
-      "first_seen_at": "2026-12-31T03:11:22Z",
+      "first_seen_at": "2026-12-31T03:15:48Z",
       "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/AxisAlpha_/status/2138474174998106229",
+          "author": "AxisAlpha_",
+          "text": "$AINN → 225X profit 💸🔥🔥🌙 Called at $8K MC Ran to $1.8M MC. Early as usual. don’t miss the next call Live Solana entries + updates: https://t.co/3Us5gkSGqP #memecoin #DYOR #NFA #HODL https://t.co/RC4n…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-31T03:15:48Z"
+        }
+      ]
+    },
+    {
+      "symbol": "SPUDDROP",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-31T03:15:12Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/OddShiftInk/status/2138474024103739789",
+          "author": "OddShiftInk",
+          "text": "Bitcoin has proof of work. Idaho has proof of starch. 🥔 I launched $SPUDDROP, an unofficial parody of Idaho’s New Year’s Eve potato drop. I hold ~0.16% and earn creator fees. You can lose everything.…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-31T03:15:12Z"
+        }
+      ]
+    },
+    {
+      "symbol": "KOL",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 1,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-31T03:11:22Z",
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/VolumeOnMEMES/status/2138473056477602024",
           "author": "VolumeOnMEMES",
-          "text": "🚨 PUMP AMM BREAKOUT 🚨 🔥 Token: AI KOL ($KOL) 📍 Launch: Pump Fun → Pump AMM 📈 PERFORMANCE & CAPACITY: • All-Time High MC: $28.0K • Total Liquidity: $4.39K • Current Holders: 69 🛡 SECURITY SNAPSHOT: •…",
+          "text": "🚨 PUMP AMM BREAKOUT 🚨 🔥 Token: AI KOL ($KOL) 📍 Launch: Pump Fun → Pump AMM 📈 PERFORMANCE &amp; CAPACITY: • All-Time High MC: $28.0K • Total Liquidity: $4.39K • Current Holders: 69 🛡 SECURITY SNAPSHOT…",
           "likes": 0,
           "reposts": 0,
           "created_at": "2026-12-31T03:11:22Z"
@@ -67,22 +127,42 @@
     {
       "phrase": "pumpfun",
       "mentions": 2,
-      "sample_post_url": "https://x.com/aikollive/status/2138473109971951975"
+      "sample_post_url": "https://x.com/LaPeT2415/status/2138474122958995866"
     },
     {
       "phrase": "solana memecoin",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/Arcane_Crypto_/status/2138472807231340694"
+      "mentions": 2,
+      "sample_post_url": "https://x.com/20267onSol/status/2138473567788646667"
     },
     {
-      "phrase": "BAGG",
+      "phrase": "DYOR",
       "mentions": 1,
-      "sample_post_url": "https://x.com/Cryptorise_1/status/2138472669981082006"
+      "sample_post_url": "https://x.com/AxisAlpha_/status/2138474174998106229"
     },
     {
-      "phrase": "CryptoCommunity",
+      "phrase": "NFA",
       "mentions": 1,
-      "sample_post_url": "https://x.com/Cryptorise_1/status/2138472669981082006"
+      "sample_post_url": "https://x.com/AxisAlpha_/status/2138474174998106229"
+    },
+    {
+      "phrase": "HODL",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/AxisAlpha_/status/2138474174998106229"
+    },
+    {
+      "phrase": "Idaho",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/OddShiftInk/status/2138474024103739789"
+    },
+    {
+      "phrase": "NewYearsEve",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/OddShiftInk/status/2138474024103739789"
+    },
+    {
+      "phrase": "PotatoDrop",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/OddShiftInk/status/2138474024103739789"
     },
     {
       "phrase": "just launched",
@@ -93,11 +173,6 @@
       "phrase": "BOBO",
       "mentions": 1,
       "sample_post_url": "https://x.com/AntInfluence/status/2138473093287002560"
-    },
-    {
-      "phrase": "PUMP",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/CrisisConWiFii/status/2138472959123546344"
     }
   ],
   "new_launches": [
@@ -114,13 +189,6 @@
       "post_url": "https://x.com/AntInfluence/status/2138473093287002560",
       "author": "AntInfluence",
       "created_at": "2026-12-31T03:11:31Z"
-    },
-    {
-      "symbol": "BAGG",
-      "mint": "C9DkZ5PkEXjFfQHNsrLsxpMVdj2TGymAiXgsNuAqpump",
-      "post_url": "https://x.com/Cryptorise_1/status/2138472669981082006",
-      "author": "Cryptorise_1",
-      "created_at": "2026-12-31T03:09:50Z"
     }
   ]
 }
