@@ -1,16 +1,64 @@
 {
-  "updated_at": "2026-12-31T19:24:40Z",
+  "updated_at": "2026-12-31T19:28:01Z",
   "window_minutes": 5,
   "tickers": [
+    {
+      "symbol": "FUN",
+      "mint": null,
+      "mentions": 2,
+      "mentions_prev": 0,
+      "velocity": 2.0,
+      "engagement": 2,
+      "first_seen_at": "2026-12-31T19:25:02Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/AxisAlpha_/status/2138718493893971993",
+          "author": "AxisAlpha_",
+          "text": "$FUN → 13X profit 💸🔥🔥 Called at $7K MC Ran to $98k MC. Early as usual. don’t miss the next call Live Solana entries + updates: https://t.co/3Us5gkSGqP #memecoin #DYOR #NFA #HODL https://t.co/HrSJ2vaT…",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-31T19:26:39Z"
+        },
+        {
+          "url": "https://x.com/AxisAlpha_/status/2138718090233778595",
+          "author": "AxisAlpha_",
+          "text": "$FUN → 10X profit 💸🔥🔥 Called at $7K MC Ran to $73k MC. Early as usual. don’t miss the next call Live Solana entries + updates: https://t.co/3Us5gkS8Bh #memecoin #DYOR #NFA #HODL https://t.co/FuLGNYHL…",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-31T19:25:02Z"
+        }
+      ]
+    },
+    {
+      "symbol": "TAIL",
+      "mint": "7xN5hFCp1ccvN3GHaFcyghDWqAAS82M1vQrqL39spump",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 2,
+      "first_seen_at": "2026-12-31T19:24:57Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/TAILITtrade/status/2138718068838912091",
+          "author": "TAILITtrade",
+          "text": "The $TAIL token is now live on @Pumpfun! Contract address ⤵️ 7xN5hFCp1ccvN3GHaFcyghDWqAAS82M1vQrqL39spump Trade now ⤵️ https://t.co/WEmnlIqzbC https://t.co/EtbpBRWCHh",
+          "likes": 1,
+          "reposts": 1,
+          "created_at": "2026-12-31T19:24:57Z"
+        }
+      ]
+    },
     {
       "symbol": "SIGNAL",
       "mint": null,
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 1,
       "first_seen_at": "2026-12-31T19:23:27Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/AxisAlpha_/status/2138717692152463448",
@@ -23,22 +71,62 @@
       ]
     },
     {
-      "symbol": "VIGGO",
-      "mint": "BHfacaiDnY4fNmYPSw5Q76vdyecvjtFXNbuEXo6dpump",
+      "symbol": "BROKE",
+      "mint": null,
       "mentions": 1,
       "mentions_prev": 0,
       "velocity": 1.0,
-      "engagement": 1,
-      "first_seen_at": "2026-12-31T19:20:44Z",
+      "engagement": 0,
+      "first_seen_at": "2026-12-31T19:27:46Z",
       "is_new": true,
       "sample_posts": [
         {
-          "url": "https://x.com/Sollegacy01/status/2138717006962504008",
-          "author": "Sollegacy01",
-          "text": "Watch your entry on $VIGGO CA&gt;&gt;BHfacaiDnY4fNmYPSw5Q76vdyecvjtFXNbuEXo6dpump #Solana #SolanaMemecoins #Memecoin #bbvipks5 https://t.co/bSbIUfcg8i",
-          "likes": 1,
+          "url": "https://x.com/BROKEAGAIN0/status/2138718777038475552",
+          "author": "BROKEAGAIN0",
+          "text": "Some coins have a roadmap. We have financial trauma 💀 $BROKE #BROKE #Solana #MemeCoin #Crypto",
+          "likes": 0,
           "reposts": 0,
-          "created_at": "2026-12-31T19:20:44Z"
+          "created_at": "2026-12-31T19:27:46Z"
+        }
+      ]
+    },
+    {
+      "symbol": "RACC",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-31T19:26:23Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/RACCOIN01/status/2138718428798071241",
+          "author": "RACCOIN01",
+          "text": "🚨 THE RACCOON HAS ENTERED THE CHAT. 🦝 Meet $RACC — the wildest little troublemaker on Solana. 💜💚 🐾 No suits. 🐾 No boring vibes. 🐾 Just memes, chaos &amp; community. The Raccoon Gang is growing. Are y…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-31T19:26:23Z"
+        }
+      ]
+    },
+    {
+      "symbol": "HAPPYCOING",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 1,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-31T19:16:15Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/HappycoinG/status/2138718364910403957",
+          "author": "HappycoinG",
+          "text": "Dubai looks happier already. 😎👑 Happy King is on a world tour. 🌍 Where should he go next? Miami, Monaco or Tokyo? $HappyCoinG 🙂 #Solana #Dubai #Memecoin https://t.co/24nPHyY03Y",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-31T19:26:08Z"
         }
       ]
     },
@@ -46,11 +134,11 @@
       "symbol": "GABL",
       "mint": null,
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-31T19:23:41Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/INSIDERHUB__/status/2138717748448690551",
@@ -66,11 +154,11 @@
       "symbol": "OPIUMBIRD",
       "mint": null,
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-31T19:22:59Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/kingpunter_/status/2138717571155378455",
@@ -83,42 +171,42 @@
       ]
     },
     {
-      "symbol": "HAPPYCOING",
+      "symbol": "ZIGN",
       "mint": null,
       "mentions": 1,
-      "mentions_prev": 1,
+      "mentions_prev": 0,
       "velocity": 1.0,
       "engagement": 0,
-      "first_seen_at": "2026-12-31T19:16:15Z",
-      "is_new": false,
+      "first_seen_at": "2026-12-31T19:27:32Z",
+      "is_new": true,
       "sample_posts": [
         {
-          "url": "https://x.com/HappycoinG/status/2138716952998920272",
-          "author": "HappycoinG",
-          "text": "Houston, we have a smile. 😎🌕 The universe needs more happiness. Make the world smile again. 🙂 $HappyCoinG #Solana #PumpFun #Memecoin https://t.co/6OItbbJ1OO",
+          "url": "https://x.com/SahinCrypto_/status/2138718719643943270",
+          "author": "SahinCrypto_",
+          "text": "🔎 Deep Dive: Zign ($ZIGN) — Private E-Signing on Solana Just took a closer look at @zignZEC (https://t.co/4WdqjieIxA), a newly launched utility project aiming to bring privacy-first e-signatures and…",
           "likes": 0,
           "reposts": 0,
-          "created_at": "2026-12-31T19:20:31Z"
+          "created_at": "2026-12-31T19:27:32Z"
         }
       ]
     },
     {
-      "symbol": "WOLFY",
-      "mint": "eL5fUxj2J4CiQsmW85k5FG9DvuQjjUoBHoQBi2Kpump",
+      "symbol": "ZEC",
+      "mint": null,
       "mentions": 1,
-      "mentions_prev": 1,
+      "mentions_prev": 0,
       "velocity": 1.0,
       "engagement": 0,
-      "first_seen_at": "2026-12-31T19:15:11Z",
-      "is_new": false,
+      "first_seen_at": "2026-12-31T19:27:32Z",
+      "is_new": true,
       "sample_posts": [
         {
-          "url": "https://x.com/SteveMcGrath69/status/2138716944849158168",
-          "author": "SteveMcGrath69",
-          "text": "FREE Treasure Club Update 2026/12/31 // Steve McGrath Are you a PAPER MILLIONAIRE with your Solana coin? Try my FREE Paper Millionaire Calculator! https://t.co/SaAfGVSCNa On the road to the next mile…",
+          "url": "https://x.com/SahinCrypto_/status/2138718719643943270",
+          "author": "SahinCrypto_",
+          "text": "🔎 Deep Dive: Zign ($ZIGN) — Private E-Signing on Solana Just took a closer look at @zignZEC (https://t.co/4WdqjieIxA), a newly launched utility project aiming to bring privacy-first e-signatures and…",
           "likes": 0,
           "reposts": 0,
-          "created_at": "2026-12-31T19:20:29Z"
+          "created_at": "2026-12-31T19:27:32Z"
         }
       ]
     },
@@ -126,11 +214,11 @@
       "symbol": "HANS",
       "mint": "9ZoXsa8ueioPCZDeTr4de7LQ8asjqf61wjZ9HXR5pump",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-31T19:24:17Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/SolTokenScan/status/2138717901746020729",
@@ -141,131 +229,95 @@
           "created_at": "2026-12-31T19:24:17Z"
         }
       ]
-    },
-    {
-      "symbol": "GURU",
-      "mint": "2x8gXNuF4ofZ5f3ahyjJ1Qp2geDsHzpEtZKXR48Xpump",
-      "mentions": 1,
-      "mentions_prev": 5,
-      "velocity": 0.2,
-      "engagement": 0,
-      "first_seen_at": "2026-12-31T19:03:21Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/CryptoGuru150/status/2138716257851490477",
-          "author": "CryptoGuru150",
-          "text": "@hol_0x_ 🚀 WE HAVE LAUNCHED! 🚀 CRYPTO GURU $GURU is now LIVE on https://t.co/8zdBTgabrC 🦁 If you are a guru, you belong here. CA: 2x8gXNuF4ofZ5f3ahyjJ1Qp2geDsHzpEtZKXR48Xpump Early gurus win 🌙 #Solan…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-31T19:17:45Z"
-        }
-      ]
     }
   ],
   "topics": [
     {
-      "phrase": "bbvipks5",
-      "mentions": 10,
-      "sample_post_url": "https://x.com/Moonkey_gem/status/2138717763069698402"
-    },
-    {
       "phrase": "memecoin1000x",
       "mentions": 6,
-      "sample_post_url": "https://x.com/callerfiona11/status/2138717858083590180"
+      "sample_post_url": "https://x.com/callerfiona11/status/2138718746785022446"
+    },
+    {
+      "phrase": "bbvipks5",
+      "mentions": 6,
+      "sample_post_url": "https://x.com/moon_sol_01/status/2138718603415298120"
+    },
+    {
+      "phrase": "Degen",
+      "mentions": 4,
+      "sample_post_url": "https://x.com/TwingoR2/status/2138718485643444392"
     },
     {
       "phrase": "SolanaMemecoins",
-      "mentions": 5,
-      "sample_post_url": "https://x.com/Sollegacy01/status/2138717551043523062"
-    },
-    {
-      "phrase": "pumpfun",
       "mentions": 3,
-      "sample_post_url": "https://x.com/CryptoGuru150/status/2138716257851490477"
-    },
-    {
-      "phrase": "cryptotrading",
-      "mentions": 2,
-      "sample_post_url": "https://x.com/INSIDERHUB__/status/2138717748448690551"
+      "sample_post_url": "https://x.com/moon_sol_01/status/2138718603415298120"
     },
     {
       "phrase": "DYOR",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/AxisAlpha_/status/2138717692152463448"
+      "mentions": 3,
+      "sample_post_url": "https://x.com/AxisAlpha_/status/2138718493893971993"
     },
     {
       "phrase": "NFA",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/AxisAlpha_/status/2138717692152463448"
+      "mentions": 3,
+      "sample_post_url": "https://x.com/AxisAlpha_/status/2138718493893971993"
     },
     {
       "phrase": "HODL",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/AxisAlpha_/status/2138717692152463448"
+      "mentions": 3,
+      "sample_post_url": "https://x.com/AxisAlpha_/status/2138718493893971993"
     },
     {
-      "phrase": "TokenMilestone",
+      "phrase": "pumpfun",
       "mentions": 1,
-      "sample_post_url": "https://x.com/SteveMcGrath69/status/2138716944849158168"
+      "sample_post_url": "https://x.com/TAILITtrade/status/2138718068838912091"
     },
     {
-      "phrase": "CryptoCharity",
+      "phrase": "contract address",
       "mentions": 1,
-      "sample_post_url": "https://x.com/SteveMcGrath69/status/2138716944849158168"
+      "sample_post_url": "https://x.com/TAILITtrade/status/2138718068838912091"
     },
     {
-      "phrase": "Tokens",
+      "phrase": "BROKE",
       "mentions": 1,
-      "sample_post_url": "https://x.com/SteveMcGrath69/status/2138716944849158168"
+      "sample_post_url": "https://x.com/BROKEAGAIN0/status/2138718777038475552"
     },
     {
-      "phrase": "Beans",
+      "phrase": "RACCOIN",
       "mentions": 1,
-      "sample_post_url": "https://x.com/SteveMcGrath69/status/2138716944849158168"
+      "sample_post_url": "https://x.com/RACCOIN01/status/2138718428798071241"
     },
     {
-      "phrase": "Coinbase",
+      "phrase": "RACC",
       "mentions": 1,
-      "sample_post_url": "https://x.com/SteveMcGrath69/status/2138716944849158168"
+      "sample_post_url": "https://x.com/RACCOIN01/status/2138718428798071241"
     },
     {
-      "phrase": "Moonshot",
+      "phrase": "Dubai",
       "mentions": 1,
-      "sample_post_url": "https://x.com/SteveMcGrath69/status/2138716944849158168"
+      "sample_post_url": "https://x.com/HappycoinG/status/2138718364910403957"
     },
     {
-      "phrase": "MoonPay",
+      "phrase": "cryptotrading",
       "mentions": 1,
-      "sample_post_url": "https://x.com/SteveMcGrath69/status/2138716944849158168"
-    },
-    {
-      "phrase": "Billions",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/SteveMcGrath69/status/2138716944849158168"
-    },
-    {
-      "phrase": "Givingback",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/SteveMcGrath69/status/2138716944849158168"
-    },
-    {
-      "phrase": "EnfantSoleil",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/SteveMcGrath69/status/2138716944849158168"
-    },
-    {
-      "phrase": "RedCross",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/SteveMcGrath69/status/2138716944849158168"
-    },
-    {
-      "phrase": "Diabetes",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/SteveMcGrath69/status/2138716944849158168"
+      "sample_post_url": "https://x.com/INSIDERHUB__/status/2138717748448690551"
     }
   ],
   "new_launches": [
+    {
+      "symbol": null,
+      "mint": "6EXswafTjeCoJ89Fcuu7Zhkq4NFuixWq2rmQibphpump",
+      "post_url": "https://x.com/TwingoR2/status/2138718103630479436",
+      "author": "TwingoR2",
+      "created_at": "2026-12-31T19:25:06Z"
+    },
+    {
+      "symbol": "TAIL",
+      "mint": "7xN5hFCp1ccvN3GHaFcyghDWqAAS82M1vQrqL39spump",
+      "post_url": "https://x.com/TAILITtrade/status/2138718068838912091",
+      "author": "TAILITtrade",
+      "created_at": "2026-12-31T19:24:57Z"
+    },
     {
       "symbol": "HANS",
       "mint": "9ZoXsa8ueioPCZDeTr4de7LQ8asjqf61wjZ9HXR5pump",
@@ -281,39 +333,11 @@
       "created_at": "2026-12-31T19:24:07Z"
     },
     {
-      "symbol": "VIGGO",
-      "mint": "BHfacaiDnY4fNmYPSw5Q76vdyecvjtFXNbuEXo6dpump",
-      "post_url": "https://x.com/Sollegacy01/status/2138717006962504008",
-      "author": "Sollegacy01",
-      "created_at": "2026-12-31T19:20:44Z"
-    },
-    {
-      "symbol": "WOLFY",
-      "mint": "eL5fUxj2J4CiQsmW85k5FG9DvuQjjUoBHoQBi2Kpump",
-      "post_url": "https://x.com/SteveMcGrath69/status/2138716944849158168",
-      "author": "SteveMcGrath69",
-      "created_at": "2026-12-31T19:20:29Z"
-    },
-    {
       "symbol": null,
       "mint": "7UxbedeQJMkdLNh7ZRcfikVFYG56b1kMxZ7ggoaDpump",
-      "post_url": "https://x.com/memexcall/status/2138716544444387643",
-      "author": "memexcall",
-      "created_at": "2026-12-31T19:18:54Z"
-    },
-    {
-      "symbol": null,
-      "mint": "HaoNZaubWi2t3KRvFFonBsKYfx83qCYFeMSk79sZpump",
-      "post_url": "https://x.com/TheFireGoat/status/2138716254727000163",
-      "author": "TheFireGoat",
-      "created_at": "2026-12-31T19:17:45Z"
-    },
-    {
-      "symbol": "GURU",
-      "mint": "2x8gXNuF4ofZ5f3ahyjJ1Qp2geDsHzpEtZKXR48Xpump",
-      "post_url": "https://x.com/CryptoGuru150/status/2138716257851490477",
-      "author": "CryptoGuru150",
-      "created_at": "2026-12-31T19:17:45Z"
+      "post_url": "https://x.com/_Shonsol/status/2138717741481951235",
+      "author": "_Shonsol",
+      "created_at": "2026-12-31T19:23:39Z"
     }
   ]
 }
