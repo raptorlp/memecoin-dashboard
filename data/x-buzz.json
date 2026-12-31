@@ -1,17 +1,53 @@
 {
-  "updated_at": "2026-12-31T05:54:56Z",
+  "updated_at": "2026-12-31T05:56:19Z",
   "window_minutes": 5,
   "tickers": [
+    {
+      "symbol": "YARI",
+      "mint": null,
+      "mentions": 2,
+      "mentions_prev": 1,
+      "velocity": 2.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-31T05:53:03Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/yaari122026/status/2138514359647416492",
+          "author": "yaari122026",
+          "text": "🚀 Introducing $YARI – YARI COIN 💜🤝 Friendship is our strength, unity is our power! 🔥 We are building a community where Yaari meets Crypto! 💎 🌍 Join the Yaari Army 🚀 Let's grow together 💜 One Communit…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-31T05:55:29Z"
+        },
+        {
+          "url": "https://x.com/yaari122026/status/2138513747404820528",
+          "author": "yaari122026",
+          "text": "🚀 Introducing $YARI – YARI COIN 💜🤝 Friendship is our strength, unity is our power! 🔥 We are building a community where Yaari meets Crypto! 💎 🌍 Join the Yaari Army 🚀 Let's grow together 💜 One Communit…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-31T05:53:03Z"
+        }
+      ]
+    },
     {
       "symbol": "NEHO",
       "mint": "3cRRwsW47pxYF2pbLKjGJhp1u2nBajfJLgTqeCaBpump",
       "mentions": 7,
-      "mentions_prev": 1,
-      "velocity": 7.0,
+      "mentions_prev": 7,
+      "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-31T05:48:38Z",
       "is_new": false,
       "sample_posts": [
+        {
+          "url": "https://x.com/CMiracle28145/status/2138514311496532222",
+          "author": "CMiracle28145",
+          "text": "@Rager $NEHO Launched On Solana. 1 Billion Supply CA: 3cRRwsW47pxYF2pbLKjGJhp1u2nBajfJLgTqeCaBpump https://t.co/vhKUPflHF0",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-31T05:55:18Z"
+        },
         {
           "url": "https://x.com/CMiracle28145/status/2138514071263612982",
           "author": "CMiracle28145",
@@ -27,14 +63,6 @@
           "likes": 0,
           "reposts": 0,
           "created_at": "2026-12-31T05:53:39Z"
-        },
-        {
-          "url": "https://x.com/CMiracle28145/status/2138513673328984323",
-          "author": "CMiracle28145",
-          "text": "@Ruxidyor $NEHO Launched On Solana. 1 Billion Supply CA: 3cRRwsW47pxYF2pbLKjGJhp1u2nBajfJLgTqeCaBpump https://t.co/w1HDEoiWxM",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-31T05:52:46Z"
         }
       ]
     },
@@ -42,11 +70,11 @@
       "symbol": "FLYSHIT",
       "mint": "4pxrRje2ANK68LTTJ1PkS41ZAJnr6dfzoJVdrAzQpump",
       "mentions": 2,
-      "mentions_prev": 0,
-      "velocity": 2.0,
+      "mentions_prev": 2,
+      "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-31T05:53:20Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/dex_kolwatcher/status/2138513992201166932",
@@ -70,11 +98,11 @@
       "symbol": "TANTRIC",
       "mint": null,
       "mentions": 2,
-      "mentions_prev": 0,
-      "velocity": 2.0,
+      "mentions_prev": 2,
+      "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-31T05:49:33Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/coextinct2026/status/2138513194909880503",
@@ -98,11 +126,11 @@
       "symbol": "AINN",
       "mint": null,
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 1,
       "first_seen_at": "2026-12-31T05:50:19Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/AxisAlpha_/status/2138513057135415746",
@@ -115,14 +143,34 @@
       ]
     },
     {
+      "symbol": "MEMERADAR",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 1,
+      "velocity": 1.0,
+      "engagement": 1,
+      "first_seen_at": "2026-12-31T05:54:32Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/archie94698/status/2138514120907587925",
+          "author": "archie94698",
+          "text": "MemeRadar $MEMERADAR. Most people find the narrative after the pump. We're building a radar to spot it earlier. 📡 A browser extension that scans X for emerging memecoin narratives and rates them on:…",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2026-12-31T05:54:32Z"
+        }
+      ]
+    },
+    {
       "symbol": "LUDLOW",
       "mint": "2HHPFu729BDt14U8yAaJF84pWgfN6v7j79W4iamMpump",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-31T05:52:18Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/Lalonde01/status/2138513559844008163",
@@ -135,22 +183,42 @@
       ]
     },
     {
-      "symbol": "YARI",
+      "symbol": "MAX",
       "mint": null,
       "mentions": 1,
       "mentions_prev": 0,
       "velocity": 1.0,
       "engagement": 0,
-      "first_seen_at": "2026-12-31T05:53:03Z",
+      "first_seen_at": "2026-12-31T05:55:55Z",
       "is_new": true,
       "sample_posts": [
         {
-          "url": "https://x.com/yaari122026/status/2138513747404820528",
-          "author": "yaari122026",
-          "text": "🚀 Introducing $YARI – YARI COIN 💜🤝 Friendship is our strength, unity is our power! 🔥 We are building a community where Yaari meets Crypto! 💎 🌍 Join the Yaari Army 🚀 Let's grow together 💜 One Communit…",
+          "url": "https://x.com/rosecrypto69/status/2138514468678390109",
+          "author": "rosecrypto69",
+          "text": "🌊 $Max ATH recap · x119.6 · +$71,034.81 (+11665.97%) CA: https://t.co/8q3b1C4IE4 #Solana #memecoin Original update 👇 https://t.co/c0dXhXGAFH https://t.co/r87ksPSUg0",
           "likes": 0,
           "reposts": 0,
-          "created_at": "2026-12-31T05:53:03Z"
+          "created_at": "2026-12-31T05:55:55Z"
+        }
+      ]
+    },
+    {
+      "symbol": "RISK",
+      "mint": "GKKqg7vAkrU6vhnKsdM3tCGi2gZJixbdDzna97VLpump",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2026-12-31T05:54:47Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Lalonde01/status/2138514180747784661",
+          "author": "Lalonde01",
+          "text": "🚀 $RISK PUSHES TOWARD $62K MCAP! ✅ Entry MC: $7K ✅ Peak MC: $62K 💎 8.9X | +785.7% GAIN A strong climb that demands attention! 💎 👉Join my Telegram for more alpha. Ca:GKKqg7vAkrU6vhnKsdM3tCGi2gZJixbdDz…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2026-12-31T05:54:47Z"
         }
       ]
     },
@@ -158,11 +226,11 @@
       "symbol": "CRYPTOK",
       "mint": "EKPUmiyGSqPAJHq3C84b6jP3WAKW9nrJARr9nXETpump",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-31T05:50:23Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/Lalonde01/status/2138513076173602971",
@@ -178,11 +246,11 @@
       "symbol": "CRAZY",
       "mint": null,
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-31T05:50:02Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/crazymemecoin/status/2138512988386512953",
@@ -195,62 +263,22 @@
       ]
     },
     {
-      "symbol": "MEMERADAR",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-31T05:54:32Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/archie94698/status/2138514120907587925",
-          "author": "archie94698",
-          "text": "MemeRadar $MEMERADAR. Most people find the narrative after the pump. We're building a radar to spot it earlier. 📡 A browser extension that scans X for emerging memecoin narratives and rates them on:…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-31T05:54:32Z"
-        }
-      ]
-    },
-    {
       "symbol": "BIGCHUNGUS",
       "mint": null,
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-31T05:50:39Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/SolanaMemesScan/status/2138513141738742165",
           "author": "SolanaMemesScan",
-          "text": "🚨 PUMP AMM BREAKOUT 🚨 🔥 Token: BIG CHUNGUS ($BIGCHUNGUS) 📍 Launch: Pump Fun → Pump AMM 📈 PERFORMANCE & CAPACITY: • All-Time High MC: $13.6K • Total Liquidity: $3.21K • Current Holders: 179 🛡 SECURITY…",
+          "text": "🚨 PUMP AMM BREAKOUT 🚨 🔥 Token: BIG CHUNGUS ($BIGCHUNGUS) 📍 Launch: Pump Fun → Pump AMM 📈 PERFORMANCE &amp; CAPACITY: • All-Time High MC: $13.6K • Total Liquidity: $3.21K • Current Holders: 179 🛡 SECU…",
           "likes": 0,
           "reposts": 0,
           "created_at": "2026-12-31T05:50:39Z"
-        }
-      ]
-    },
-    {
-      "symbol": "CBK",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 2,
-      "velocity": 0.5,
-      "engagement": 0,
-      "first_seen_at": "2026-12-31T05:46:29Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/richestxm0/status/2138512489692217785",
-          "author": "richestxm0",
-          "text": "♟️ HELLO SOLANA COMMUNITY! Meet CHESS BANK ($CBK). A chess-inspired meme coin with a global community vision. We invite traders, builders and crypto enthusiasts to discover our project. @solana @toly…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-31T05:48:03Z"
         }
       ]
     }
@@ -258,7 +286,7 @@
   "topics": [
     {
       "phrase": "pumpfun",
-      "mentions": 9,
+      "mentions": 8,
       "sample_post_url": "https://x.com/dex_kolwatcher/status/2138513992201166932"
     },
     {
@@ -268,8 +296,13 @@
     },
     {
       "phrase": "LowCaps",
-      "mentions": 2,
+      "mentions": 3,
       "sample_post_url": "https://x.com/Lalonde01/status/2138513559844008163"
+    },
+    {
+      "phrase": "YARICOIN",
+      "mentions": 2,
+      "sample_post_url": "https://x.com/yaari122026/status/2138514359647416492"
     },
     {
       "phrase": "TANTRIC",
@@ -285,11 +318,6 @@
       "phrase": "HODL",
       "mentions": 2,
       "sample_post_url": "https://x.com/AxisAlpha_/status/2138513057135415746"
-    },
-    {
-      "phrase": "YARICOIN",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/yaari122026/status/2138513747404820528"
     },
     {
       "phrase": "solana memecoin",
@@ -327,16 +355,6 @@
       "sample_post_url": "https://x.com/crazymemecoin/status/2138512988386512953"
     },
     {
-      "phrase": "CryptoNews",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/WinsionCapital/status/2138513259879645199"
-    },
-    {
-      "phrase": "Stablecoins",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/WinsionCapital/status/2138513259879645199"
-    },
-    {
       "phrase": "cryptocurrency",
       "mentions": 1,
       "sample_post_url": "https://x.com/AppleTreeSOL/status/2138513957623402938"
@@ -355,9 +373,26 @@
       "phrase": "defi",
       "mentions": 1,
       "sample_post_url": "https://x.com/AppleTreeSOL/status/2138513957623402938"
+    },
+    {
+      "phrase": "dexscreener",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/AppleTreeSOL/status/2138513957623402938"
+    },
+    {
+      "phrase": "bullish",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/AppleTreeSOL/status/2138513957623402938"
     }
   ],
   "new_launches": [
+    {
+      "symbol": "RISK",
+      "mint": "GKKqg7vAkrU6vhnKsdM3tCGi2gZJixbdDzna97VLpump",
+      "post_url": "https://x.com/Lalonde01/status/2138514180747784661",
+      "author": "Lalonde01",
+      "created_at": "2026-12-31T05:54:47Z"
+    },
     {
       "symbol": "FLYSHIT",
       "mint": "4pxrRje2ANK68LTTJ1PkS41ZAJnr6dfzoJVdrAzQpump",
@@ -410,9 +445,9 @@
     {
       "symbol": "NEHO",
       "mint": "3cRRwsW47pxYF2pbLKjGJhp1u2nBajfJLgTqeCaBpump",
-      "post_url": "https://x.com/CMiracle28145/status/2138512636153114657",
+      "post_url": "https://x.com/CMiracle28145/status/2138512930404479325",
       "author": "CMiracle28145",
-      "created_at": "2026-12-31T05:48:38Z"
+      "created_at": "2026-12-31T05:49:48Z"
     }
   ]
 }
