@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-31T21:39:41Z",
+  "updated_at": "2026-12-31T21:42:08Z",
   "window_minutes": 5,
   "tickers": [
     {
       "symbol": "BERTCOIN",
       "mint": null,
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 10,
       "first_seen_at": "2026-12-31T21:36:30Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/sabr_tcg/status/2138751173515682058",
@@ -23,14 +23,114 @@
       ]
     },
     {
-      "symbol": "AMM",
-      "mint": "HKyiH1snMrbEuVJcy4Lxu8rG9Ufjd1xdu82fjbCHpump",
+      "symbol": "HS3L",
+      "mint": null,
       "mentions": 1,
       "mentions_prev": 0,
       "velocity": 1.0,
+      "engagement": 3,
+      "first_seen_at": "2026-12-31T21:40:22Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/stoicfleet/status/2138752146241699895",
+          "author": "stoicfleet",
+          "text": "the fleet is running hot. $HS3L long hype / short sol +31.11% $HD2L long hype / short doge +19.93% $PD2L long pump / short doge +11.55% $VV2L long vvv / short virtual +7.69% every ship green. each on…",
+          "likes": 2,
+          "reposts": 1,
+          "created_at": "2026-12-31T21:40:22Z"
+        }
+      ]
+    },
+    {
+      "symbol": "HD2L",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 3,
+      "first_seen_at": "2026-12-31T21:40:22Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/stoicfleet/status/2138752146241699895",
+          "author": "stoicfleet",
+          "text": "the fleet is running hot. $HS3L long hype / short sol +31.11% $HD2L long hype / short doge +19.93% $PD2L long pump / short doge +11.55% $VV2L long vvv / short virtual +7.69% every ship green. each on…",
+          "likes": 2,
+          "reposts": 1,
+          "created_at": "2026-12-31T21:40:22Z"
+        }
+      ]
+    },
+    {
+      "symbol": "PD2L",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 3,
+      "first_seen_at": "2026-12-31T21:40:22Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/stoicfleet/status/2138752146241699895",
+          "author": "stoicfleet",
+          "text": "the fleet is running hot. $HS3L long hype / short sol +31.11% $HD2L long hype / short doge +19.93% $PD2L long pump / short doge +11.55% $VV2L long vvv / short virtual +7.69% every ship green. each on…",
+          "likes": 2,
+          "reposts": 1,
+          "created_at": "2026-12-31T21:40:22Z"
+        }
+      ]
+    },
+    {
+      "symbol": "VV2L",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 3,
+      "first_seen_at": "2026-12-31T21:40:22Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/stoicfleet/status/2138752146241699895",
+          "author": "stoicfleet",
+          "text": "the fleet is running hot. $HS3L long hype / short sol +31.11% $HD2L long hype / short doge +19.93% $PD2L long pump / short doge +11.55% $VV2L long vvv / short virtual +7.69% every ship green. each on…",
+          "likes": 2,
+          "reposts": 1,
+          "created_at": "2026-12-31T21:40:22Z"
+        }
+      ]
+    },
+    {
+      "symbol": "STOIC",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 3,
+      "first_seen_at": "2026-12-31T21:40:22Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/stoicfleet/status/2138752146241699895",
+          "author": "stoicfleet",
+          "text": "the fleet is running hot. $HS3L long hype / short sol +31.11% $HD2L long hype / short doge +19.93% $PD2L long pump / short doge +11.55% $VV2L long vvv / short virtual +7.69% every ship green. each on…",
+          "likes": 2,
+          "reposts": 1,
+          "created_at": "2026-12-31T21:40:22Z"
+        }
+      ]
+    },
+    {
+      "symbol": "AMM",
+      "mint": "HKyiH1snMrbEuVJcy4Lxu8rG9Ufjd1xdu82fjbCHpump",
+      "mentions": 1,
+      "mentions_prev": 1,
+      "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-31T21:38:06Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/dex_kolwatcher/status/2138751575871173092",
@@ -46,11 +146,11 @@
       "symbol": "FTF",
       "mint": "3AgkgeuYNTnvNG3teH7pK1it5V5yFfuMPDUX2848pump",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-31T21:37:12Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/CKJCryptonews/status/2138751351563915422",
@@ -63,22 +163,22 @@
       ]
     },
     {
-      "symbol": "WARHOUND",
-      "mint": "ChbyfUmoGoJHdPrrfq3c8xWK7nBdTYiZvb1E8ovhpump",
+      "symbol": "AINN",
+      "mint": "ypHi7D7r3LdmDmLpY9A4aEGFoo6bzZGX1BKrHHGpump",
       "mentions": 1,
       "mentions_prev": 0,
       "velocity": 1.0,
       "engagement": 0,
-      "first_seen_at": "2026-12-31T21:34:39Z",
+      "first_seen_at": "2026-12-31T21:41:07Z",
       "is_new": true,
       "sample_posts": [
         {
-          "url": "https://x.com/AkifHenk/status/2138750708409311431",
-          "author": "AkifHenk",
-          "text": "🐕 THE FUTURE HAS FOUR PAWS. Introducing $WARHOUND. ⚡ No leash. ⚡ No limits. ⚡ Just memes. A new breed is entering the Solana jungle. 🐾 JOIN THE PACK. CA: ChbyfUmoGoJHdPrrfq3c8xWK7nBdTYiZvb1E8ovhpump…",
+          "url": "https://x.com/Lalonde01/status/2138752335845486813",
+          "author": "Lalonde01",
+          "text": "Patience in accumulation $AINN In: $2K Top: $39K Gain: 19.5x Don't chase green candles. Spot them at zero. 🚨Next play drops in Telegram tonight. Ca:ypHi7D7r3LdmDmLpY9A4aEGFoo6bzZGX1BKrHHGpump #Memeco…",
           "likes": 0,
           "reposts": 0,
-          "created_at": "2026-12-31T21:34:39Z"
+          "created_at": "2026-12-31T21:41:07Z"
         }
       ]
     },
@@ -86,11 +186,11 @@
       "symbol": "OBLIT",
       "mint": null,
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-31T21:38:10Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/VazAlphQ/status/2138751594690908346",
@@ -106,11 +206,11 @@
       "symbol": "GHOSTP",
       "mint": "H48mfiPBpCSgfCikJcgve42UUCPaLPnmrUqL3k1jjkjr",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-31T21:37:08Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/ThomasAlex777/status/2138751333570343420",
@@ -126,11 +226,11 @@
       "symbol": "GSTP",
       "mint": "H48mfiPBpCSgfCikJcgve42UUCPaLPnmrUqL3k1jjkjr",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2026-12-31T21:37:08Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/ThomasAlex777/status/2138751333570343420",
@@ -143,34 +243,14 @@
       ]
     },
     {
-      "symbol": "LEANBOY",
+      "symbol": "FADE",
       "mint": null,
       "mentions": 1,
       "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
-      "first_seen_at": "2026-12-31T21:30:10Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/themasterchart/status/2138750720149229706",
-          "author": "themasterchart",
-          "text": "🚀 FROM $117K TO $856K MCAP! $LEANBOY IS ON THE MOVE! 🔥📈 The ones who spot the gems early know the feeling. 💎👀 That's what happens when momentum meets early conviction. The spotlight is getting bright…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-31T21:34:42Z"
-        }
-      ]
-    },
-    {
-      "symbol": "FADE",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
       "first_seen_at": "2026-12-31T21:36:41Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/Oxglitching/status/2138751221125337399",
@@ -183,50 +263,22 @@
       ]
     },
     {
-      "symbol": "GABL",
-      "mint": "HE1eE6AGYC4f7wrRUSdzSqGK9x1AsnCPA85jjP9Fpump",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2026-12-31T21:34:30Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/Lalonde01/status/2138750668764819754",
-          "author": "Lalonde01",
-          "text": "Timing beats luck. $GABL Entry: $19K Peak: $323K Return: 17x Catch the winners before the crowd. ⏰Hop in TG for the next play. Ca:HE1eE6AGYC4f7wrRUSdzSqGK9x1AsnCPA85jjP9Fpump #Memecoin #Solana #PumpF…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2026-12-31T21:34:30Z"
-        }
-      ]
-    },
-    {
       "symbol": "BAH",
       "mint": "FzdoA2vUmvU9z38buY2bZLYpYfvjBnZFdF8LhjH6pump",
-      "mentions": 4,
-      "mentions_prev": 8,
-      "velocity": 0.5,
-      "engagement": 2,
+      "mentions": 3,
+      "mentions_prev": 4,
+      "velocity": 0.75,
+      "engagement": 0,
       "first_seen_at": "2026-12-31T21:29:58Z",
       "is_new": false,
       "sample_posts": [
         {
-          "url": "https://x.com/Moonkey_gem/status/2138751054418255876",
-          "author": "Moonkey_gem",
-          "text": "9x from my call on $BAH CA&gt; FzdoA2vUmvU9z38buY2bZLYpYfvjBnZFdF8LhjH6pump #bbvipks5 #memecoin #Solana #crypto https://t.co/95eO3yiD5z https://t.co/4098Q4ZUZr",
-          "likes": 1,
+          "url": "https://x.com/addamsol_999/status/2138752185437724774",
+          "author": "addamsol_999",
+          "text": "Smooth 9x up on my call $BAH TG eating good 💸 Dm let's keep printing …… FzdoA2vUmvU9z38buY2bZLYpYfvjBnZFdF8LhjH6pump #memecoin #Dewtee #helevier #Solana #memecoin1000x #CryptoEurope https://t.co/gRzz…",
+          "likes": 0,
           "reposts": 0,
-          "created_at": "2026-12-31T21:36:02Z"
-        },
-        {
-          "url": "https://x.com/Alphamegaups/status/2138750265389982058",
-          "author": "Alphamegaups",
-          "text": "First in wins big. $BAH Called: $5K ATH: $62K Move: 12x Find runners early. Tap into TG for the next drop. FzdoA2vUmvU9z38buY2bZLYpYfvjBnZFdF8LhjH6pump #Memecoin #Solana #PumpFun #LowCaps https://t.c…",
-          "likes": 1,
-          "reposts": 0,
-          "created_at": "2026-12-31T21:32:53Z"
+          "created_at": "2026-12-31T21:40:31Z"
         },
         {
           "url": "https://x.com/Early_Catch/status/2138751534544335111",
@@ -235,26 +287,14 @@
           "likes": 0,
           "reposts": 0,
           "created_at": "2026-12-31T21:37:56Z"
-        }
-      ]
-    },
-    {
-      "symbol": "PROOF",
-      "mint": "rr6MxPMh1qrb6JhuB2hXLwwqqxZiRMUfkHgLtaPpump",
-      "mentions": 1,
-      "mentions_prev": 2,
-      "velocity": 0.5,
-      "engagement": 0,
-      "first_seen_at": "2026-12-31T21:30:40Z",
-      "is_new": false,
-      "sample_posts": [
+        },
         {
-          "url": "https://x.com/Apex_Gms021/status/2138750708187087118",
-          "author": "Apex_Gms021",
-          "text": "14x from my call $PROOF rr6MxPMh1qrb6JhuB2hXLwwqqxZiRMUfkHgLtaPpump #Solana #SolanaMemecoins #Memecoin #fomo https://t.co/jwpuJG2Oy7 https://t.co/bEzE53AkWU",
+          "url": "https://x.com/Early_Catch/status/2138751313706106966",
+          "author": "Early_Catch",
+          "text": "$BAH CA&lt;~ FzdoA2vUmvU9z38buY2bZLYpYfvjBnZFdF8LhjH6pump #Crypto #Memecoin #Solana #100xGems https://t.co/brmlNFj2Ri",
           "likes": 0,
           "reposts": 0,
-          "created_at": "2026-12-31T21:34:39Z"
+          "created_at": "2026-12-31T21:37:03Z"
         }
       ]
     }
@@ -262,23 +302,23 @@
   "topics": [
     {
       "phrase": "HappyCoinG",
-      "mentions": 15,
-      "sample_post_url": "https://x.com/HappycoinG/status/2138751879140004178"
+      "mentions": 17,
+      "sample_post_url": "https://x.com/HappycoinG/status/2138752516439585222"
     },
     {
       "phrase": "pumpfun",
-      "mentions": 10,
-      "sample_post_url": "https://x.com/Lalonde01/status/2138751801973223482"
+      "mentions": 9,
+      "sample_post_url": "https://x.com/Solmemehubtech/status/2138752504490029158"
     },
     {
-      "phrase": "bbvipks5",
+      "phrase": "helevier",
       "mentions": 2,
-      "sample_post_url": "https://x.com/VazAlphQ/status/2138751594690908346"
+      "sample_post_url": "https://x.com/addamsol_999/status/2138752185437724774"
     },
     {
-      "phrase": "LowCaps",
-      "mentions": 2,
-      "sample_post_url": "https://x.com/Lalonde01/status/2138750668764819754"
+      "phrase": "SolMemeHub",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/Solmemehubtech/status/2138752504490029158"
     },
     {
       "phrase": "Memes",
@@ -291,37 +331,56 @@
       "sample_post_url": "https://x.com/CKJCryptonews/status/2138751351563915422"
     },
     {
-      "phrase": "WARHOUND",
+      "phrase": "fair launch",
       "mentions": 1,
-      "sample_post_url": "https://x.com/AkifHenk/status/2138750708409311431"
+      "sample_post_url": "https://x.com/marcecat28/status/2138752348424151254"
     },
     {
-      "phrase": "Cracklesprout",
+      "phrase": "contract address",
       "mentions": 1,
-      "sample_post_url": "https://x.com/sammgrgn/status/2138750244682612810"
+      "sample_post_url": "https://x.com/marcecat28/status/2138752348424151254"
     },
     {
-      "phrase": "helevier",
+      "phrase": "LowCaps",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/Lalonde01/status/2138752335845486813"
+    },
+    {
+      "phrase": "Dewtee",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/addamsol_999/status/2138752185437724774"
+    },
+    {
+      "phrase": "memecoin1000x",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/addamsol_999/status/2138752185437724774"
+    },
+    {
+      "phrase": "CryptoEurope",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/addamsol_999/status/2138752185437724774"
+    },
+    {
+      "phrase": "bbvipks5",
       "mentions": 1,
       "sample_post_url": "https://x.com/VazAlphQ/status/2138751594690908346"
-    },
-    {
-      "phrase": "LEANBOY",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/themasterchart/status/2138750720149229706"
-    },
-    {
-      "phrase": "SolanaMemecoins",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/Apex_Gms021/status/2138750708187087118"
-    },
-    {
-      "phrase": "fomo",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/Apex_Gms021/status/2138750708187087118"
     }
   ],
   "new_launches": [
+    {
+      "symbol": null,
+      "mint": "5C2PmN3aHgiXLysmsWafgQGiy3znLHt1MtAKvgjzpump",
+      "post_url": "https://x.com/Solmemehubtech/status/2138752504490029158",
+      "author": "Solmemehubtech",
+      "created_at": "2026-12-31T21:41:47Z"
+    },
+    {
+      "symbol": "AINN",
+      "mint": "ypHi7D7r3LdmDmLpY9A4aEGFoo6bzZGX1BKrHHGpump",
+      "post_url": "https://x.com/Lalonde01/status/2138752335845486813",
+      "author": "Lalonde01",
+      "created_at": "2026-12-31T21:41:07Z"
+    },
     {
       "symbol": null,
       "mint": "6EXswafTjeCoJ89Fcuu7Zhkq4NFuixWq2rmQibphpump",
@@ -344,39 +403,18 @@
       "created_at": "2026-12-31T21:37:12Z"
     },
     {
-      "symbol": null,
-      "mint": "42kWTfyA2SjMBc96Tt3Lm3umQTbaLYuMrRtfzxdnpump",
-      "post_url": "https://x.com/HappycoinG/status/2138750767834239276",
-      "author": "HappycoinG",
-      "created_at": "2026-12-31T21:34:53Z"
-    },
-    {
-      "symbol": "PROOF",
-      "mint": "rr6MxPMh1qrb6JhuB2hXLwwqqxZiRMUfkHgLtaPpump",
-      "post_url": "https://x.com/Apex_Gms021/status/2138750708187087118",
-      "author": "Apex_Gms021",
-      "created_at": "2026-12-31T21:34:39Z"
-    },
-    {
-      "symbol": "WARHOUND",
-      "mint": "ChbyfUmoGoJHdPrrfq3c8xWK7nBdTYiZvb1E8ovhpump",
-      "post_url": "https://x.com/AkifHenk/status/2138750708409311431",
-      "author": "AkifHenk",
-      "created_at": "2026-12-31T21:34:39Z"
-    },
-    {
-      "symbol": "GABL",
-      "mint": "HE1eE6AGYC4f7wrRUSdzSqGK9x1AsnCPA85jjP9Fpump",
-      "post_url": "https://x.com/Lalonde01/status/2138750668764819754",
-      "author": "Lalonde01",
-      "created_at": "2026-12-31T21:34:30Z"
-    },
-    {
       "symbol": "BAH",
       "mint": "FzdoA2vUmvU9z38buY2bZLYpYfvjBnZFdF8LhjH6pump",
-      "post_url": "https://x.com/Alphamegaups/status/2138750265389982058",
-      "author": "Alphamegaups",
-      "created_at": "2026-12-31T21:32:53Z"
+      "post_url": "https://x.com/Early_Catch/status/2138751313706106966",
+      "author": "Early_Catch",
+      "created_at": "2026-12-31T21:37:03Z"
+    },
+    {
+      "symbol": null,
+      "mint": "42kWTfyA2SjMBc96Tt3Lm3umQTbaLYuMrRtfzxdnpump",
+      "post_url": "https://x.com/HappycoinG/status/2138751276896637004",
+      "author": "HappycoinG",
+      "created_at": "2026-12-31T21:36:55Z"
     }
   ]
 }
