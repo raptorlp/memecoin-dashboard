@@ -1,13 +1,13 @@
 {
-  "updated_at": "2027-01-01T07:30:41Z",
+  "updated_at": "2027-01-01T07:32:08Z",
   "window_minutes": 5,
   "tickers": [
     {
       "symbol": "SIRSNOOZE",
       "mint": "6Wb5YasFaoaSSYLY7NjCAMWEjGNUWJbFJiYrJ4g3pump",
-      "mentions": 2,
+      "mentions": 1,
       "mentions_prev": 2,
-      "velocity": 1.0,
+      "velocity": 0.5,
       "engagement": 4,
       "first_seen_at": "2027-01-01T07:23:56Z",
       "is_new": false,
@@ -19,34 +19,6 @@
           "likes": 3,
           "reposts": 1,
           "created_at": "2027-01-01T07:24:45Z"
-        },
-        {
-          "url": "https://x.com/SirSnoozington/status/2138899006927609897",
-          "author": "SirSnoozington",
-          "text": "Breaking: Sir Snoozington's alarm clock resigned. ⏰🦭 The chart is wide awake, the seal is still under the blanket. $SIRSNOOZE CA: 6Wb5YasFaoaSSYLY7NjCAMWEjGNUWJbFJiYrJ4g3pump #SIRSNOOZE #Solana #meme…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2027-01-01T07:23:56Z"
-        }
-      ]
-    },
-    {
-      "symbol": "APEXRS",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 1,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2027-01-01T07:23:42Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/ApexRiseSol/status/2138898945598218249",
-          "author": "ApexRiseSol",
-          "text": "@crustlanguage @solana @Pumpfun Speaking as a community-owned launch, a token works best when people show up for the product, not just the chart. Grants keep you focused early. Happy to share what we…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2027-01-01T07:23:42Z"
         }
       ]
     }
@@ -54,17 +26,17 @@
   "topics": [
     {
       "phrase": "pumpfun",
-      "mentions": 5,
+      "mentions": 2,
       "sample_post_url": "https://x.com/sharkapescall/status/2138899239019409472"
     },
     {
       "phrase": "SIRSNOOZE",
-      "mentions": 3,
+      "mentions": 1,
       "sample_post_url": "https://x.com/SirSnoozington/status/2138899209952862309"
     },
     {
       "phrase": "SolanaMemecoins",
-      "mentions": 2,
+      "mentions": 1,
       "sample_post_url": "https://x.com/HenryHQ1/status/2138900575236309248"
     },
     {
@@ -86,19 +58,16 @@
       "phrase": "solana memecoin",
       "mentions": 1,
       "sample_post_url": "https://x.com/sirios2023/status/2138899465620591033"
-    },
-    {
-      "phrase": "fomo",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/Apex_Gms021/status/2138899029593293291"
-    },
-    {
-      "phrase": "Memecoin1000x",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/HenryHQ1/status/2138898839356555371"
     }
   ],
   "new_launches": [
+    {
+      "symbol": null,
+      "mint": "7vot5ePUwwmYK3oQme84nmAPB1S7ggcMkbC2gF2fpump",
+      "post_url": "https://x.com/HenryHQ1/status/2138900575236309248",
+      "author": "HenryHQ1",
+      "created_at": "2027-01-01T07:30:10Z"
+    },
     {
       "symbol": null,
       "mint": "2pSytQbuUfrsfYMYrEUsw7snFiVVjydMkB6VnBxEpump",
@@ -107,25 +76,11 @@
       "created_at": "2027-01-01T07:24:52Z"
     },
     {
-      "symbol": null,
-      "mint": "kSdrZDM3gWvFAF3d92vMZijB67UN5pXKoHzeSp1pump",
-      "post_url": "https://x.com/Apex_Gms021/status/2138899029593293291",
-      "author": "Apex_Gms021",
-      "created_at": "2027-01-01T07:24:02Z"
-    },
-    {
       "symbol": "SIRSNOOZE",
       "mint": "6Wb5YasFaoaSSYLY7NjCAMWEjGNUWJbFJiYrJ4g3pump",
-      "post_url": "https://x.com/SirSnoozington/status/2138899006927609897",
+      "post_url": "https://x.com/SirSnoozington/status/2138899209952862309",
       "author": "SirSnoozington",
-      "created_at": "2027-01-01T07:23:56Z"
-    },
-    {
-      "symbol": null,
-      "mint": "7vot5ePUwwmYK3oQme84nmAPB1S7ggcMkbC2gF2fpump",
-      "post_url": "https://x.com/HenryHQ1/status/2138898839356555371",
-      "author": "HenryHQ1",
-      "created_at": "2027-01-01T07:23:16Z"
+      "created_at": "2027-01-01T07:24:45Z"
     }
   ]
 }
