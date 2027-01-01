@@ -1,17 +1,33 @@
 {
-  "updated_at": "2027-01-01T05:44:04Z",
+  "updated_at": "2027-01-01T05:47:15Z",
   "window_minutes": 5,
   "tickers": [
     {
       "symbol": "FIRST2027",
       "mint": "EuZqVgiQfLCWhV4ZKHkUreYfBy7dTQN3hRe1GPZBpump",
-      "mentions": 2,
-      "mentions_prev": 0,
-      "velocity": 2.0,
+      "mentions": 3,
+      "mentions_prev": 2,
+      "velocity": 1.5,
       "engagement": 0,
       "first_seen_at": "2027-01-01T05:38:39Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
+        {
+          "url": "https://x.com/callerfiona11/status/2138874352733217108",
+          "author": "callerfiona11",
+          "text": "9x up on my call $FIRST2027 EuZqVgiQfLCWhV4ZKHkUreYfBy7dTQN3hRe1GPZBpump #solana #memecoin #Memecoin1000x https://t.co/Fgjwn28SAR https://t.co/RPGJRcPYqd",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2027-01-01T05:45:58Z"
+        },
+        {
+          "url": "https://x.com/crypto_war05/status/2138873873462337847",
+          "author": "crypto_war05",
+          "text": "2.9X win on $FiRST2027 EuZqVgiQfLCWhV4ZKHkUreYfBy7dTQN3hRe1GPZBpump #Solana #SolanaMemecoins #Memecoin #bbvipks5 https://t.co/w2JQuD0j4V https://t.co/rHFGHV3tay",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2027-01-01T05:44:04Z"
+        },
         {
           "url": "https://x.com/callerfiona11/status/2138873059817689543",
           "author": "callerfiona11",
@@ -19,14 +35,46 @@
           "likes": 0,
           "reposts": 0,
           "created_at": "2027-01-01T05:40:50Z"
-        },
+        }
+      ]
+    },
+    {
+      "symbol": "LOFAMINUS",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 6,
+      "first_seen_at": "2027-01-01T05:45:02Z",
+      "is_new": true,
+      "sample_posts": [
         {
-          "url": "https://x.com/callerfiona11/status/2138872509114007812",
-          "author": "callerfiona11",
-          "text": "Watch your entry on $FIRST2027 High risk gamble Ca EuZqVgiQfLCWhV4ZKHkUreYfBy7dTQN3hRe1GPZBpump #solana #memecoin #Memecoin1000x https://t.co/FjXsbOQ3p2",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2027-01-01T05:38:39Z"
+          "url": "https://x.com/LOFAMINUS2027/status/2138874116203565113",
+          "author": "LOFAMINUS2027",
+          "text": "🚀 **LOFAMINUS BIGGEST GIVEAWAY?** 🎁 If $LOFAMINUS takes off, I'm planning something BIG for the community! 👀🔥 The mission is simple: SHARE, spread the word, and support the movement! 💜 Are you ready…",
+          "likes": 4,
+          "reposts": 2,
+          "created_at": "2027-01-01T05:45:02Z"
+        }
+      ]
+    },
+    {
+      "symbol": "ALBERTUS",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 2,
+      "first_seen_at": "2027-01-01T05:44:16Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/ALBERTUS0000/status/2138873922783518930",
+          "author": "ALBERTUS0000",
+          "text": "👑 **ALBERTUS GIVEAWAY IS LIVE!** 🚀 The Albertus Army is growing, and we're rewarding the community! 🏆 **PRIZE: 1,000,000 $ALBERTUS** **HOW TO ENTER:** 1. Follow our official account. 2. Like and repo…",
+          "likes": 1,
+          "reposts": 1,
+          "created_at": "2027-01-01T05:44:16Z"
         }
       ]
     },
@@ -49,13 +97,43 @@
           "created_at": "2027-01-01T05:40:44Z"
         }
       ]
+    },
+    {
+      "symbol": "BALLSDROP",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2027-01-01T05:44:18Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/BscKOLScanner/status/2138873932081971638",
+          "author": "BscKOLScanner",
+          "text": "🚨 PUMP AMM BREAKOUT 🚨 🔥 Token: balls drop ($BALLSDROP) 📍 Launch: pump_mayhem → Pump AMM 📈 PERFORMANCE &amp; CAPACITY: • All-Time High MC: $42.5K • Total Liquidity: $196.41 • Current Holders: 26 🛡 SEC…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2027-01-01T05:44:18Z"
+        }
+      ]
     }
   ],
   "topics": [
     {
-      "phrase": "memecoin1000x",
+      "phrase": "Memecoin1000x",
       "mentions": 2,
-      "sample_post_url": "https://x.com/callerfiona11/status/2138873059817689543"
+      "sample_post_url": "https://x.com/callerfiona11/status/2138874352733217108"
+    },
+    {
+      "phrase": "SolanaMemecoins",
+      "mentions": 2,
+      "sample_post_url": "https://x.com/crypto_war05/status/2138873873462337847"
+    },
+    {
+      "phrase": "bbvipks5",
+      "mentions": 2,
+      "sample_post_url": "https://x.com/crypto_war05/status/2138873873462337847"
     },
     {
       "phrase": "pumpfun",
@@ -63,40 +141,35 @@
       "sample_post_url": "https://x.com/coextinct2026/status/2138873033649483867"
     },
     {
-      "phrase": "SolanaMemecoins",
+      "phrase": "LOFAMINUS",
       "mentions": 1,
-      "sample_post_url": "https://x.com/crypto_war05/status/2138873366190891271"
+      "sample_post_url": "https://x.com/LOFAMINUS2027/status/2138874116203565113"
     },
     {
-      "phrase": "bbvipks5",
+      "phrase": "GIVEAWAY",
       "mentions": 1,
-      "sample_post_url": "https://x.com/crypto_war05/status/2138873366190891271"
+      "sample_post_url": "https://x.com/LOFAMINUS2027/status/2138874116203565113"
     },
     {
       "phrase": "ROLLO",
       "mentions": 1,
       "sample_post_url": "https://x.com/RolloPangolin/status/2138872884806512663"
-    },
-    {
-      "phrase": "titty",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/pumpfunbaddie/status/2138872411034472700"
     }
   ],
   "new_launches": [
+    {
+      "symbol": "FIRST2027",
+      "mint": "EuZqVgiQfLCWhV4ZKHkUreYfBy7dTQN3hRe1GPZBpump",
+      "post_url": "https://x.com/callerfiona11/status/2138873059817689543",
+      "author": "callerfiona11",
+      "created_at": "2027-01-01T05:40:50Z"
+    },
     {
       "symbol": "MMXXVII",
       "mint": "DzafCKJvaUof9Dapdbizd7GRHG9mGDACv7b5Pcgppump",
       "post_url": "https://x.com/coextinct2026/status/2138873033649483867",
       "author": "coextinct2026",
       "created_at": "2027-01-01T05:40:44Z"
-    },
-    {
-      "symbol": "FIRST2027",
-      "mint": "EuZqVgiQfLCWhV4ZKHkUreYfBy7dTQN3hRe1GPZBpump",
-      "post_url": "https://x.com/callerfiona11/status/2138872509114007812",
-      "author": "callerfiona11",
-      "created_at": "2027-01-01T05:38:39Z"
     }
   ]
 }
