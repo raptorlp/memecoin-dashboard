@@ -1,16 +1,52 @@
 {
-  "updated_at": "2027-01-01T02:26:00Z",
+  "updated_at": "2027-01-01T02:28:19Z",
   "window_minutes": 5,
   "tickers": [
+    {
+      "symbol": "FREE",
+      "mint": "no8XwMvnRRmRs9HSDPNPXWvqghp9cn49QpKyLT7pump",
+      "mentions": 14,
+      "mentions_prev": 10,
+      "velocity": 1.4,
+      "engagement": 0,
+      "first_seen_at": "2027-01-01T02:16:08Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/callerfiona11/status/2138824478016573802",
+          "author": "callerfiona11",
+          "text": "30x up on my call $free no8XwMvnRRmRs9HSDPNPXWvqghp9cn49QpKyLT7pump #solana #memecoin #memecoin1000x https://t.co/g6y4o0Fzhp https://t.co/RUfiK7lG8o",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2027-01-01T02:27:47Z"
+        },
+        {
+          "url": "https://x.com/mooncoinx1/status/2138824439819276607",
+          "author": "mooncoinx1",
+          "text": "3x up from my call on $FREE no8XwMvnRRmRs9HSDPNPXWvqghp9cn49QpKyLT7pump #Solana #Memecoin #MemeCoins #Mooncoin https://t.co/gv5Y1Ee1Ue https://t.co/RkP2lvBmqt",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2027-01-01T02:27:38Z"
+        },
+        {
+          "url": "https://x.com/Apex_Gms021/status/2138824357921083876",
+          "author": "Apex_Gms021",
+          "text": "18x from my call $free Ca: no8XwMvnRRmRs9HSDPNPXWvqghp9cn49QpKyLT7pump #Solana #SolanaMemecoins #Memecoin #fomo https://t.co/piHe33Ifxi https://t.co/if2QKZ5HHE",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2027-01-01T02:27:19Z"
+        }
+      ]
+    },
     {
       "symbol": "GMP",
       "mint": "FCHZW17ckPQUnSirpC6cj4XESgcsoHBhiujWuTZFpump",
       "mentions": 2,
-      "mentions_prev": 0,
-      "velocity": 2.0,
+      "mentions_prev": 2,
+      "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2027-01-01T02:21:33Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/_kraven_sol/status/2138823159025406375",
@@ -31,50 +67,14 @@
       ]
     },
     {
-      "symbol": "FREE",
-      "mint": "no8XwMvnRRmRs9HSDPNPXWvqghp9cn49QpKyLT7pump",
-      "mentions": 10,
-      "mentions_prev": 7,
-      "velocity": 1.43,
-      "engagement": 0,
-      "first_seen_at": "2027-01-01T02:16:08Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/mooncoinx1/status/2138823673788142024",
-          "author": "mooncoinx1",
-          "text": "Watch your entry on $FREE no8XwMvnRRmRs9HSDPNPXWvqghp9cn49QpKyLT7pump #Solana #Memecoin #MemeCoins #Mooncoin https://t.co/ECcmNNjulg",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2027-01-01T02:24:35Z"
-        },
-        {
-          "url": "https://x.com/Apex_Gms021/status/2138823474563121360",
-          "author": "Apex_Gms021",
-          "text": "$free Ca: no8XwMvnRRmRs9HSDPNPXWvqghp9cn49QpKyLT7pump #Solana #SolanaMemecoins #Memecoin #fomo https://t.co/d1XS5u7yho",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2027-01-01T02:23:48Z"
-        },
-        {
-          "url": "https://x.com/callerfiona11/status/2138823374369632524",
-          "author": "callerfiona11",
-          "text": "25x up on my call $free no8XwMvnRRmRs9HSDPNPXWvqghp9cn49QpKyLT7pump #solana #memecoin #Memecoin1000x https://t.co/4V5rMi17jk https://t.co/RUfiK7mdXW",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2027-01-01T02:23:24Z"
-        }
-      ]
-    },
-    {
       "symbol": "TENEO",
       "mint": "7MdSrk5qEBmfLwnbxypMJWc93aYirPhQXXnQvc2dpump",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 1,
       "first_seen_at": "2027-01-01T02:23:07Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/Alphamegaups/status/2138823301954970078",
@@ -107,22 +107,82 @@
       ]
     },
     {
-      "symbol": "VAR",
-      "mint": "GGmC6jX4Wo2mTScfCHK8KkcPBhPGCHr6c2sXvPsypump",
+      "symbol": "JOEY",
+      "mint": null,
       "mentions": 1,
-      "mentions_prev": 1,
+      "mentions_prev": 0,
       "velocity": 1.0,
       "engagement": 1,
-      "first_seen_at": "2027-01-01T02:20:25Z",
-      "is_new": false,
+      "first_seen_at": "2027-01-01T02:26:33Z",
+      "is_new": true,
       "sample_posts": [
         {
-          "url": "https://x.com/Alphamegaups/status/2138822625187012985",
-          "author": "Alphamegaups",
-          "text": "Patience in accumulation $VAR In: $5K Top: $59K Gain: 11.8x Don't chase green candles. Spot them at zero. Next play drops in Telegram tonight. GGmC6jX4Wo2mTScfCHK8KkcPBhPGCHr6c2sXvPsypump #Memecoin #…",
-          "likes": 1,
+          "url": "https://x.com/kabirunner/status/2138824166329786487",
+          "author": "kabirunner",
+          "text": "@KuroonBNB @blubsui $Joey is a dog token. But Joey utility is a Wallet and Swap for Sui chain. Just like Pumpfun wallet too. It’s HOME for all tokens. https://t.co/f28XolMEoH",
+          "likes": 0,
+          "reposts": 1,
+          "created_at": "2027-01-01T02:26:33Z"
+        }
+      ]
+    },
+    {
+      "symbol": "LEANBOY",
+      "mint": "5C2PmN3aHgiXLysmsWafgQGiy3znLHt1MtAKvgjzpump",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2027-01-01T02:26:50Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/whale_pump_ups/status/2138824236365930752",
+          "author": "whale_pump_ups",
+          "text": "$LEANBOY was first highlighted at just $140K market cap and has now surged beyond $686K MCAP a massive 4.9x gain 5C2PmN3aHgiXLysmsWafgQGiy3znLHt1MtAKvgjzpump DM to get started earning profits withdra…",
+          "likes": 0,
           "reposts": 0,
-          "created_at": "2027-01-01T02:20:25Z"
+          "created_at": "2027-01-01T02:26:50Z"
+        }
+      ]
+    },
+    {
+      "symbol": "PEPEF",
+      "mint": "4MLajWrjsCSuDf5WJhEFyzPSw6MwDcd5AFHHwiVfpump",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2027-01-01T02:25:39Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Roberto_eniesee/status/2138823939522732235",
+          "author": "Roberto_eniesee",
+          "text": "Pepe never dies. 🐸♾️ solana:4MLajWrjsCSuDf5WJhEFyzPSw6MwDcd5AFHHwiVfpump is forever on Solana. One frog. Generations of memes. One life, it’s worth an attempt. CA: 4MLajWrjsCSuDf5WJhEFyzPSw6MwDcd5AFH…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2027-01-01T02:25:39Z"
+        }
+      ]
+    },
+    {
+      "symbol": "PEPE",
+      "mint": "4MLajWrjsCSuDf5WJhEFyzPSw6MwDcd5AFHHwiVfpump",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2027-01-01T02:25:39Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Roberto_eniesee/status/2138823939522732235",
+          "author": "Roberto_eniesee",
+          "text": "Pepe never dies. 🐸♾️ solana:4MLajWrjsCSuDf5WJhEFyzPSw6MwDcd5AFHHwiVfpump is forever on Solana. One frog. Generations of memes. One life, it’s worth an attempt. CA: 4MLajWrjsCSuDf5WJhEFyzPSw6MwDcd5AFH…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2027-01-01T02:25:39Z"
         }
       ]
     },
@@ -130,11 +190,11 @@
       "symbol": "XPAY",
       "mint": "SZjTMrwzycfGxZuvWwVgcpLVPMzK1CUgyWcH4m9pump",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2027-01-01T02:24:53Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/Apex_Gms021/status/2138823749076140286",
@@ -150,11 +210,11 @@
       "symbol": "BIGRED",
       "mint": "FGQe6wQYMF7p7x6gERWaUpHYDTxjaKJWGuyzuvDYpump",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2027-01-01T02:23:33Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/SOLANACHAD0009/status/2138823411220517015",
@@ -170,11 +230,11 @@
       "symbol": "FUTURE27",
       "mint": null,
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2027-01-01T02:22:56Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/Future2027coin/status/2138823255997784110",
@@ -190,11 +250,11 @@
       "symbol": "PUMP",
       "mint": null,
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2027-01-01T02:25:07Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/Coiniseasy/status/2138823806026490080",
@@ -209,9 +269,24 @@
   ],
   "topics": [
     {
-      "phrase": "Memecoin1000x",
-      "mentions": 7,
-      "sample_post_url": "https://x.com/callerfiona11/status/2138823374369632524"
+      "phrase": "memecoin1000x",
+      "mentions": 6,
+      "sample_post_url": "https://x.com/callerfiona11/status/2138824478016573802"
+    },
+    {
+      "phrase": "SolanaMemecoins",
+      "mentions": 5,
+      "sample_post_url": "https://x.com/Apex_Gms021/status/2138824357921083876"
+    },
+    {
+      "phrase": "fomo",
+      "mentions": 5,
+      "sample_post_url": "https://x.com/Apex_Gms021/status/2138824357921083876"
+    },
+    {
+      "phrase": "Degen",
+      "mentions": 5,
+      "sample_post_url": "https://x.com/SOLANACHAD0009/status/2138824262337118287"
     },
     {
       "phrase": "pumpfun",
@@ -219,24 +294,9 @@
       "sample_post_url": "https://x.com/Alphamegaups/status/2138823301954970078"
     },
     {
-      "phrase": "Degen",
-      "mentions": 4,
-      "sample_post_url": "https://x.com/SOLANACHAD0009/status/2138823411220517015"
-    },
-    {
-      "phrase": "SolanaMemecoins",
-      "mentions": 2,
-      "sample_post_url": "https://x.com/Apex_Gms021/status/2138823749076140286"
-    },
-    {
-      "phrase": "fomo",
-      "mentions": 2,
-      "sample_post_url": "https://x.com/Apex_Gms021/status/2138823749076140286"
-    },
-    {
-      "phrase": "LowCaps",
-      "mentions": 2,
-      "sample_post_url": "https://x.com/Alphamegaups/status/2138823301954970078"
+      "phrase": "Mooncoin",
+      "mentions": 3,
+      "sample_post_url": "https://x.com/mooncoinx1/status/2138824439819276607"
     },
     {
       "phrase": "Dewtee",
@@ -254,9 +314,34 @@
       "sample_post_url": "https://x.com/_kraven_sol/status/2138823159025406375"
     },
     {
-      "phrase": "Mooncoin",
+      "phrase": "viral",
       "mentions": 1,
-      "sample_post_url": "https://x.com/mooncoinx1/status/2138823673788142024"
+      "sample_post_url": "https://x.com/whale_pump_ups/status/2138824236365930752"
+    },
+    {
+      "phrase": "Altcoin",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/whale_pump_ups/status/2138824236365930752"
+    },
+    {
+      "phrase": "Finance",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/whale_pump_ups/status/2138824236365930752"
+    },
+    {
+      "phrase": "freedom",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/whale_pump_ups/status/2138824236365930752"
+    },
+    {
+      "phrase": "PEPEF",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/Roberto_eniesee/status/2138823939522732235"
+    },
+    {
+      "phrase": "LowCaps",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/Alphamegaups/status/2138823301954970078"
     },
     {
       "phrase": "NewYear",
@@ -270,6 +355,20 @@
     }
   ],
   "new_launches": [
+    {
+      "symbol": "LEANBOY",
+      "mint": "5C2PmN3aHgiXLysmsWafgQGiy3znLHt1MtAKvgjzpump",
+      "post_url": "https://x.com/whale_pump_ups/status/2138824236365930752",
+      "author": "whale_pump_ups",
+      "created_at": "2027-01-01T02:26:50Z"
+    },
+    {
+      "symbol": "PEPEF",
+      "mint": "4MLajWrjsCSuDf5WJhEFyzPSw6MwDcd5AFHHwiVfpump",
+      "post_url": "https://x.com/Roberto_eniesee/status/2138823939522732235",
+      "author": "Roberto_eniesee",
+      "created_at": "2027-01-01T02:25:39Z"
+    },
     {
       "symbol": "XPAY",
       "mint": "SZjTMrwzycfGxZuvWwVgcpLVPMzK1CUgyWcH4m9pump",
@@ -299,25 +398,18 @@
       "created_at": "2027-01-01T02:21:33Z"
     },
     {
+      "symbol": "FREE",
+      "mint": "no8XwMvnRRmRs9HSDPNPXWvqghp9cn49QpKyLT7pump",
+      "post_url": "https://x.com/callerfiona11/status/2138822824315748858",
+      "author": "callerfiona11",
+      "created_at": "2027-01-01T02:21:13Z"
+    },
+    {
       "symbol": "KISS",
       "mint": "CmSp69wGehffKU4BNvtYQ9bqaRn9WtJsnnnDRSr7pump",
       "post_url": "https://x.com/Enterprise9k/status/2138822754329677899",
       "author": "Enterprise9k",
       "created_at": "2027-01-01T02:20:56Z"
-    },
-    {
-      "symbol": "VAR",
-      "mint": "GGmC6jX4Wo2mTScfCHK8KkcPBhPGCHr6c2sXvPsypump",
-      "post_url": "https://x.com/Alphamegaups/status/2138822625187012985",
-      "author": "Alphamegaups",
-      "created_at": "2027-01-01T02:20:25Z"
-    },
-    {
-      "symbol": "FREE",
-      "mint": "no8XwMvnRRmRs9HSDPNPXWvqghp9cn49QpKyLT7pump",
-      "post_url": "https://x.com/callerfiona11/status/2138822350317785383",
-      "author": "callerfiona11",
-      "created_at": "2027-01-01T02:19:20Z"
     }
   ]
 }
