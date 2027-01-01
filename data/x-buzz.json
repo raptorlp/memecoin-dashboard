@@ -1,52 +1,44 @@
 {
-  "updated_at": "2027-01-01T06:22:25Z",
+  "updated_at": "2027-01-01T06:27:48Z",
   "window_minutes": 5,
   "tickers": [
-    {
-      "symbol": "MARGARET",
-      "mint": "2QdssqtHorHBGmAwa65TjJ6k8K5ub6omZAYNnfdWpump",
-      "mentions": 2,
-      "mentions_prev": 1,
-      "velocity": 2.0,
-      "engagement": 0,
-      "first_seen_at": "2027-01-01T06:15:41Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/MemCoinsRadar/status/2138883158380548332",
-          "author": "MemCoinsRadar",
-          "text": "$MARGARET 2.43x 🚀 $29.6K → $71.8K in 4 min Spotted by MemCoinsRadar right at migration. Free rug check: paste any CA into our bot 🔎 https://t.co/F2Nf7B3JG9 📱 iOS app: https://t.co/NjV5FvovST CA: 2Qds…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2027-01-01T06:20:58Z"
-        },
-        {
-          "url": "https://x.com/SolanaTren59241/status/2138881829788942527",
-          "author": "SolanaTren59241",
-          "text": "🚨 PUMP AMM BREAKOUT 🚨 🔥 Token: margaret ($MARGARET) 📍 Launch: Pump Fun → Pump AMM 📈 PERFORMANCE & CAPACITY: • All-Time High MC: $30.6K • Total Liquidity: $8.77K • Current Holders: 1735 🛡 SECURITY SNA…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2027-01-01T06:15:41Z"
-        }
-      ]
-    },
     {
       "symbol": "BATON",
       "mint": "Hg5Ja55T5wESq4vyFoiVCMeHXtGyVA69X2UHq8hgpump",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
-      "engagement": 1,
+      "engagement": 2,
       "first_seen_at": "2027-01-01T06:20:56Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/cfm_sol/status/2138883152160633077",
           "author": "cfm_sol",
           "text": "I have been following $baton since September. When I first researched it, its market cap was approximately $7.7M. In my second analysis on October 5, I focused more on how it had been repriced by the…",
-          "likes": 1,
+          "likes": 2,
           "reposts": 0,
           "created_at": "2027-01-01T06:20:56Z"
+        }
+      ]
+    },
+    {
+      "symbol": "FREE",
+      "mint": "no8XwMvnRRmRs9HSDPNPXWvqghp9cn49QpKyLT7pump",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 1,
+      "first_seen_at": "2027-01-01T06:26:23Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/ElectraGGs/status/2138884521269624883",
+          "author": "ElectraGGs",
+          "text": "$free will recover and takeover the charts! Follow &amp; DM to win with us in the TG 🐐 no8XwMvnRRmRs9HSDPNPXWvqghp9cn49QpKyLT7pump #Memecoin #Solana #PumpFun #LowCaps",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2027-01-01T06:26:23Z"
         }
       ]
     },
@@ -54,11 +46,11 @@
       "symbol": "ORSU",
       "mint": "4CrXXoikBTsCu1kiXEcvvNjnNJ8MGtHJ2KTSSgA6pump",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2027-01-01T06:21:51Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/dex_kolwatcher/status/2138883380175671736",
@@ -71,22 +63,42 @@
       ]
     },
     {
-      "symbol": "ROREO",
+      "symbol": "ANAME",
       "mint": null,
       "mentions": 1,
       "mentions_prev": 0,
       "velocity": 1.0,
       "engagement": 0,
-      "first_seen_at": "2027-01-01T06:19:42Z",
+      "first_seen_at": "2027-01-01T06:26:44Z",
       "is_new": true,
       "sample_posts": [
         {
-          "url": "https://x.com/ROREO2035/status/2138882840628760788",
-          "author": "ROREO2035",
-          "text": "$ROREO is launching soon. Official announcement will be dropped in Telegram first. Join now so you don’t miss it: https://t.co/xa0Slumz4K #ROREO #Solana #SolanaMemecoin #Memecoin #Crypto #PumpFun #So…",
+          "url": "https://x.com/anoname_aname/status/2138884610511806958",
+          "author": "anoname_aname",
+          "text": "🔥 ANONAME ($ANAME) — THE UNKNOWN IS COMING! The Solana meme universe is about to welcome a new identity. Inspired by the energy of the meme community, ANONAME aims to stand alongside the biggest name…",
           "likes": 0,
           "reposts": 0,
-          "created_at": "2027-01-01T06:19:42Z"
+          "created_at": "2027-01-01T06:26:44Z"
+        }
+      ]
+    },
+    {
+      "symbol": "MARGARET",
+      "mint": "2QdssqtHorHBGmAwa65TjJ6k8K5ub6omZAYNnfdWpump",
+      "mentions": 1,
+      "mentions_prev": 2,
+      "velocity": 0.5,
+      "engagement": 0,
+      "first_seen_at": "2027-01-01T06:15:41Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/MemCoinsRadar/status/2138883158380548332",
+          "author": "MemCoinsRadar",
+          "text": "$MARGARET 2.43x 🚀 $29.6K → $71.8K in 4 min Spotted by MemCoinsRadar right at migration. Free rug check: paste any CA into our bot 🔎 https://t.co/F2Nf7B3JG9 📱 iOS app: https://t.co/NjV5FvovST CA: 2Qds…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2027-01-01T06:20:58Z"
         }
       ]
     }
@@ -94,31 +106,45 @@
   "topics": [
     {
       "phrase": "pumpfun",
-      "mentions": 8,
-      "sample_post_url": "https://x.com/dex_kolwatcher/status/2138883380175671736"
+      "mentions": 7,
+      "sample_post_url": "https://x.com/LiveWarsonSOL/status/2138884612864803126"
     },
     {
       "phrase": "Grok",
-      "mentions": 2,
+      "mentions": 1,
       "sample_post_url": "https://x.com/Randompancake14/status/2138883053070189025"
     },
     {
-      "phrase": "ROREO",
+      "phrase": "ANONAME",
       "mentions": 1,
-      "sample_post_url": "https://x.com/ROREO2035/status/2138882840628760788"
+      "sample_post_url": "https://x.com/anoname_aname/status/2138884610511806958"
     },
     {
-      "phrase": "SolanaMemecoin",
+      "phrase": "ANAME",
       "mentions": 1,
-      "sample_post_url": "https://x.com/ROREO2035/status/2138882840628760788"
+      "sample_post_url": "https://x.com/anoname_aname/status/2138884610511806958"
     },
     {
-      "phrase": "SolanaEcosystem",
+      "phrase": "LowCaps",
       "mentions": 1,
-      "sample_post_url": "https://x.com/ROREO2035/status/2138882840628760788"
+      "sample_post_url": "https://x.com/ElectraGGs/status/2138884521269624883"
     }
   ],
   "new_launches": [
+    {
+      "symbol": null,
+      "mint": "CSEA9njzt2JSf5NaG3etfxc3xuHXzC38tKJmRKoupump",
+      "post_url": "https://x.com/LiveWarsonSOL/status/2138884612864803126",
+      "author": "LiveWarsonSOL",
+      "created_at": "2027-01-01T06:26:44Z"
+    },
+    {
+      "symbol": "FREE",
+      "mint": "no8XwMvnRRmRs9HSDPNPXWvqghp9cn49QpKyLT7pump",
+      "post_url": "https://x.com/ElectraGGs/status/2138884521269624883",
+      "author": "ElectraGGs",
+      "created_at": "2027-01-01T06:26:23Z"
+    },
     {
       "symbol": "ORSU",
       "mint": "4CrXXoikBTsCu1kiXEcvvNjnNJ8MGtHJ2KTSSgA6pump",
@@ -143,9 +169,9 @@
     {
       "symbol": null,
       "mint": "JBP8WJXqnxreEDBgU1eBD6dTiHNQ6ZVNmLZS5D34pump",
-      "post_url": "https://x.com/Randompancake14/status/2138883014998303196",
+      "post_url": "https://x.com/Randompancake14/status/2138883053070189025",
       "author": "Randompancake14",
-      "created_at": "2027-01-01T06:20:23Z"
+      "created_at": "2027-01-01T06:20:33Z"
     }
   ]
 }
