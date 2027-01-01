@@ -1,16 +1,16 @@
 {
-  "updated_at": "2027-01-01T05:05:19Z",
+  "updated_at": "2027-01-01T05:10:10Z",
   "window_minutes": 5,
   "tickers": [
     {
       "symbol": "ALBERTUS",
       "mint": null,
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 2,
       "first_seen_at": "2027-01-01T05:02:57Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/Ethanglnt/status/2138863527977013669",
@@ -23,14 +23,34 @@
       ]
     },
     {
-      "symbol": "NITE",
-      "mint": null,
+      "symbol": "FREE",
+      "mint": "no8XwMvnRRmRs9HSDPNPXWvqghp9cn49QpKyLT7pump",
       "mentions": 1,
       "mentions_prev": 0,
       "velocity": 1.0,
       "engagement": 0,
-      "first_seen_at": "2027-01-01T05:04:57Z",
+      "first_seen_at": "2027-01-01T05:08:59Z",
       "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/callerfiona11/status/2138865046294049181",
+          "author": "callerfiona11",
+          "text": "164x up on my call $free Entry still ongoing no8XwMvnRRmRs9HSDPNPXWvqghp9cn49QpKyLT7pump #solana #memecoin #memecoin1000x https://t.co/OONP9FKzkb https://t.co/RUfiK7mdXW",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2027-01-01T05:08:59Z"
+        }
+      ]
+    },
+    {
+      "symbol": "NITE",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 1,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2027-01-01T05:04:57Z",
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/NafterG/status/2138864030093890047",
@@ -41,63 +61,13 @@
           "created_at": "2027-01-01T05:04:57Z"
         }
       ]
-    },
-    {
-      "symbol": "GMONT",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2027-01-01T05:01:03Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/basedarmyboi/status/2138863047141658849",
-          "author": "basedarmyboi",
-          "text": "The Shiba from the mountains has entered the chat. Even the goats stopped to listen 🏔️ $GMONT #Solana #memecoin https://t.co/MfmcWGnce3",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2027-01-01T05:01:03Z"
-        }
-      ]
-    },
-    {
-      "symbol": "CRKSPR",
-      "mint": "BdtTk7DZehjCL844nbCV4dJXdvx4DvxKznf6vo9Mpump",
-      "mentions": 1,
-      "mentions_prev": 2,
-      "velocity": 0.5,
-      "engagement": 3,
-      "first_seen_at": "2027-01-01T04:53:53Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/CRKSPR/status/2138862477622534482",
-          "author": "CRKSPR",
-          "text": "First sunrise of 2027. First sunrise for $CRKSPR. ☀️🪨 CA: BdtTk7DZehjCL844nbCV4dJXdvx4DvxKznf6vo9Mpump No promise of returns. #memecoin #Solana #pumpfun #Cracklesprout https://t.co/CU2hJYwp3m",
-          "likes": 2,
-          "reposts": 1,
-          "created_at": "2027-01-01T04:58:47Z"
-        }
-      ]
     }
   ],
   "topics": [
     {
-      "phrase": "pumpfun",
-      "mentions": 2,
-      "sample_post_url": "https://x.com/CRKSPR/status/2138862477622534482"
-    },
-    {
-      "phrase": "contract address",
-      "mentions": 2,
-      "sample_post_url": "https://x.com/DipJarToken/status/2138862867546055140"
-    },
-    {
-      "phrase": "Cracklesprout",
+      "phrase": "memecoin1000x",
       "mentions": 1,
-      "sample_post_url": "https://x.com/CRKSPR/status/2138862477622534482"
+      "sample_post_url": "https://x.com/callerfiona11/status/2138865046294049181"
     },
     {
       "phrase": "solana memecoin",
@@ -105,54 +75,30 @@
       "sample_post_url": "https://x.com/NafterG/status/2138864030093890047"
     },
     {
-      "phrase": "AGENT4",
+      "phrase": "contract address",
       "mentions": 1,
-      "sample_post_url": "https://x.com/MemesDontLies/status/2138862992855101508"
+      "sample_post_url": "https://x.com/MemeCoinnz/status/2138864015418052655"
     },
     {
-      "phrase": "SolanaDeFi",
+      "phrase": "pumpfun",
       "mentions": 1,
-      "sample_post_url": "https://x.com/MemesDontLies/status/2138862992855101508"
-    },
-    {
-      "phrase": "trending",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/TrendingMemeCns/status/2138862818799563257"
-    },
-    {
-      "phrase": "trendingmemecoins",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/TrendingMemeCns/status/2138862818799563257"
+      "sample_post_url": "https://x.com/darrenriscoll/status/2138864740399292435"
     }
   ],
   "new_launches": [
+    {
+      "symbol": "FREE",
+      "mint": "no8XwMvnRRmRs9HSDPNPXWvqghp9cn49QpKyLT7pump",
+      "post_url": "https://x.com/callerfiona11/status/2138865046294049181",
+      "author": "callerfiona11",
+      "created_at": "2027-01-01T05:08:59Z"
+    },
     {
       "symbol": null,
       "mint": "HpGAddRKyRaPpdLLFLqWkCf1DarXYj6z4QQm6vDZzeR1",
       "post_url": "https://x.com/MemeCoinnz/status/2138864015418052655",
       "author": "MemeCoinnz",
       "created_at": "2027-01-01T05:04:54Z"
-    },
-    {
-      "symbol": null,
-      "mint": "GsAMBQpDWuZZuRyC6yGTDWUWKscoCyFjfpazoTtqpump",
-      "post_url": "https://x.com/MemesDontLies/status/2138862992855101508",
-      "author": "MemesDontLies",
-      "created_at": "2027-01-01T05:00:50Z"
-    },
-    {
-      "symbol": "CRKSPR",
-      "mint": "BdtTk7DZehjCL844nbCV4dJXdvx4DvxKznf6vo9Mpump",
-      "post_url": "https://x.com/CRKSPR/status/2138862477622534482",
-      "author": "CRKSPR",
-      "created_at": "2027-01-01T04:58:47Z"
-    },
-    {
-      "symbol": null,
-      "mint": "4tezGGBwu2AUBsjLPS5fMm5zPdhmze7sKPCde8kJpump",
-      "post_url": "https://x.com/TRENCHCAT1920/status/2138862311687504157",
-      "author": "TRENCHCAT1920",
-      "created_at": "2027-01-01T04:58:07Z"
     }
   ]
 }
