@@ -1,16 +1,36 @@
 {
-  "updated_at": "2027-01-01T04:08:58Z",
+  "updated_at": "2027-01-01T04:11:38Z",
   "window_minutes": 5,
   "tickers": [
     {
-      "symbol": "SF",
+      "symbol": "MCINU",
       "mint": null,
       "mentions": 1,
       "mentions_prev": 0,
       "velocity": 1.0,
+      "engagement": 1,
+      "first_seen_at": "2027-01-01T04:11:17Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/AlaynaaRose/status/2138850522568470874",
+          "author": "AlaynaaRose",
+          "text": "🚀 Introducing $McINU! 🐕 A new name in the crypto space, bringing meme energy and community spirit together! The journey starts with the community. Stay connected, follow the project, and be part of t…",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2027-01-01T04:11:17Z"
+        }
+      ]
+    },
+    {
+      "symbol": "SF",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 1,
+      "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2027-01-01T04:07:01Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/lujianzm/status/2138849448587403516",
@@ -26,11 +46,11 @@
       "symbol": "ISR",
       "mint": null,
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2027-01-01T04:06:07Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/Jaycvdickerson/status/2138849225421262978",
@@ -43,34 +63,14 @@
       ]
     },
     {
-      "symbol": "FAUCET",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2027-01-01T04:03:37Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/Jaycvdickerson/status/2138848593272303787",
-          "author": "Jaycvdickerson",
-          "text": "💰Token : $faucet 📊Entry: $4k 📈Peak: $177k 🔥Gain: 44.2x Profit No hype — just early calls, sharp entries, serious profits and solid insider info Dm for the invite link to my Alpha telegram Channel now…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2027-01-01T04:03:37Z"
-        }
-      ]
-    },
-    {
       "symbol": "AGENT4",
       "mint": "GsAMBQpDWuZZuRyC6yGTDWUWKscoCyFjfpazoTtqpump",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2027-01-01T04:05:28Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/GemChaserSOL/status/2138849059024535582",
@@ -85,14 +85,24 @@
   ],
   "topics": [
     {
-      "phrase": "cryptoTrading",
-      "mentions": 2,
-      "sample_post_url": "https://x.com/Jaycvdickerson/status/2138849225421262978"
+      "phrase": "McINU",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/AlaynaaRose/status/2138850522568470874"
     },
     {
-      "phrase": "contract address",
+      "phrase": "CryptoCommunity",
       "mentions": 1,
-      "sample_post_url": "https://x.com/WHOOPZEE37/status/2138849310489854303"
+      "sample_post_url": "https://x.com/AlaynaaRose/status/2138850522568470874"
+    },
+    {
+      "phrase": "Web3",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/AlaynaaRose/status/2138850522568470874"
+    },
+    {
+      "phrase": "cryptoTrading",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/Jaycvdickerson/status/2138849225421262978"
     }
   ],
   "new_launches": [
@@ -102,13 +112,6 @@
       "post_url": "https://x.com/mmarketpf/status/2138849531110301899",
       "author": "mmarketpf",
       "created_at": "2027-01-01T04:07:20Z"
-    },
-    {
-      "symbol": null,
-      "mint": "68ZWJjjnxdnLD7p9A2qrGtSjUdNQJFW29B9haqZdTXKa",
-      "post_url": "https://x.com/WHOOPZEE37/status/2138849310489854303",
-      "author": "WHOOPZEE37",
-      "created_at": "2027-01-01T04:06:28Z"
     },
     {
       "symbol": "AGENT4",
