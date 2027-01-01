@@ -1,16 +1,56 @@
 {
-  "updated_at": "2027-01-01T03:50:54Z",
+  "updated_at": "2027-01-01T03:55:41Z",
   "window_minutes": 5,
   "tickers": [
+    {
+      "symbol": "TCC",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 7,
+      "first_seen_at": "2027-01-01T03:51:55Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/thecommunity111/status/2138845651634946496",
+          "author": "thecommunity111",
+          "text": "🏆🔥 WE HAVE A WINNER! $50 GOES TO… The creativity, dedication, and community spirit shown in this contest is exactly what $TCC — THE COMMUNITY COIN stands for! 💎 Huge congratulations to our $50 meme c…",
+          "likes": 5,
+          "reposts": 2,
+          "created_at": "2027-01-01T03:51:55Z"
+        }
+      ]
+    },
+    {
+      "symbol": "CHAOS",
+      "mint": "4Chaos777YnJ6WpZ9mZqSgRk8E4xVb8N7B2P1Q8VpUMP",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 1,
+      "first_seen_at": "2027-01-01T03:53:39Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/DemonsAngel1313/status/2138846088094179469",
+          "author": "DemonsAngel1313",
+          "text": "THE WATCHTOWER OF HVERGELMIR &amp; THE HORIZON OF LIF — $CHAOS TOKEN CA: 4Chaos777YnJ6WpZ9mZqSgRk8E4xVb8N7B2P1Q8VpUMP [ SOLANA • ZERO TAX • LIQUIDITY REFORGED • 100% BONDING CURVE TO GRADUATION ] THE…",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2027-01-01T03:53:39Z"
+        }
+      ]
+    },
     {
       "symbol": "PEPEF",
       "mint": "4MLajWrjsCSuDf5WJhEFyzPSw6MwDcd5AFHHwiVfpump",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2027-01-01T03:50:27Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/TokenPulse_1/status/2138845282985005520",
@@ -26,11 +66,11 @@
       "symbol": "SNAPE",
       "mint": "4xiJeoxuZxuHURTLWfWtvbNdbhz1kEAPjPh7s7Zcpump",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2027-01-01T03:49:29Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/TokenPulse_1/status/2138845037064749341",
@@ -46,11 +86,11 @@
       "symbol": "OBLIT",
       "mint": null,
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2027-01-01T03:48:30Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/TokenPulse_1/status/2138844790766682581",
@@ -59,26 +99,6 @@
           "likes": 0,
           "reposts": 0,
           "created_at": "2027-01-01T03:48:30Z"
-        }
-      ]
-    },
-    {
-      "symbol": "NOBODY",
-      "mint": "CshYmFFwSztwftsK4saBJkUxoETYs73iUaYoYLX5pump",
-      "mentions": 1,
-      "mentions_prev": 4,
-      "velocity": 0.25,
-      "engagement": 0,
-      "first_seen_at": "2027-01-01T03:17:54Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/NOBODYGPTT/status/2138843627426291947",
-          "author": "NOBODYGPTT",
-          "text": "@AshCrypto Something BIG is coming. 👀 Incredible surprises ahead. 🎯 First ambitious target: $20M Market Cap. A goal, not a guarantee. The rise of $NOBODY has just begun. 🟣 CA: CshYmFFwSztwftsK4saBJkU…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2027-01-01T03:43:53Z"
         }
       ]
     }
@@ -95,17 +115,61 @@
       "sample_post_url": "https://x.com/TokenPulse_1/status/2138845282985005520"
     },
     {
-      "phrase": "NOBODY",
+      "phrase": "Web3",
+      "mentions": 2,
+      "sample_post_url": "https://x.com/OfficialJulieP/status/2138845580809978175"
+    },
+    {
+      "phrase": "Unity",
       "mentions": 1,
-      "sample_post_url": "https://x.com/NOBODYGPTT/status/2138843627426291947"
+      "sample_post_url": "https://x.com/thecommunity111/status/2138845651634946496"
+    },
+    {
+      "phrase": "Anime",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/thecommunity111/status/2138845651634946496"
+    },
+    {
+      "phrase": "PRIME",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/OfficialJulieP/status/2138845580809978175"
+    },
+    {
+      "phrase": "Innovation",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/OfficialJulieP/status/2138845580809978175"
+    },
+    {
+      "phrase": "contract address",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/OfficialJulieP/status/2138845580809978175"
     },
     {
       "phrase": "pumpfun",
       "mentions": 1,
-      "sample_post_url": "https://x.com/NOBODYGPTT/status/2138843627426291947"
+      "sample_post_url": "https://x.com/RingsSOL/status/2138846297234809096"
+    },
+    {
+      "phrase": "bonding curve",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/DemonsAngel1313/status/2138846088094179469"
     }
   ],
   "new_launches": [
+    {
+      "symbol": "CHAOS",
+      "mint": "4Chaos777YnJ6WpZ9mZqSgRk8E4xVb8N7B2P1Q8VpUMP",
+      "post_url": "https://x.com/DemonsAngel1313/status/2138846088094179469",
+      "author": "DemonsAngel1313",
+      "created_at": "2027-01-01T03:53:39Z"
+    },
+    {
+      "symbol": null,
+      "mint": "GLcWAav7RkCSppapEqaAe2r9WReYb4k2ZuuWsS7Xpump",
+      "post_url": "https://x.com/OfficialJulieP/status/2138845580809978175",
+      "author": "OfficialJulieP",
+      "created_at": "2027-01-01T03:51:38Z"
+    },
     {
       "symbol": "PEPEF",
       "mint": "4MLajWrjsCSuDf5WJhEFyzPSw6MwDcd5AFHHwiVfpump",
@@ -119,13 +183,6 @@
       "post_url": "https://x.com/TokenPulse_1/status/2138845037064749341",
       "author": "TokenPulse_1",
       "created_at": "2027-01-01T03:49:29Z"
-    },
-    {
-      "symbol": "NOBODY",
-      "mint": "CshYmFFwSztwftsK4saBJkUxoETYs73iUaYoYLX5pump",
-      "post_url": "https://x.com/NOBODYGPTT/status/2138843627426291947",
-      "author": "NOBODYGPTT",
-      "created_at": "2027-01-01T03:43:53Z"
     }
   ]
 }
