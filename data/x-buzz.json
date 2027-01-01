@@ -1,16 +1,52 @@
 {
-  "updated_at": "2027-01-01T05:33:20Z",
+  "updated_at": "2027-01-01T05:36:38Z",
   "window_minutes": 5,
   "tickers": [
+    {
+      "symbol": "FREE",
+      "mint": "no8XwMvnRRmRs9HSDPNPXWvqghp9cn49QpKyLT7pump",
+      "mentions": 3,
+      "mentions_prev": 1,
+      "velocity": 3.0,
+      "engagement": 0,
+      "first_seen_at": "2027-01-01T05:08:59Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/apx_gmso2I/status/2138871193381834814",
+          "author": "apx_gmso2I",
+          "text": "15x from my call $free Ca: no8XwMvnRRmRs9HSDPNPXWvqghp9cn49QpKyLT7pump #Solana #SolanaMemecoins #Memecoin #fomo https://t.co/wK5yk8bwGq https://t.co/6fUWXk25Gy",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2027-01-01T05:33:25Z"
+        },
+        {
+          "url": "https://x.com/apx_gmso2I/status/2138871116881907953",
+          "author": "apx_gmso2I",
+          "text": "7x from my call $free Ca: no8XwMvnRRmRs9HSDPNPXWvqghp9cn49QpKyLT7pump #Solana #SolanaMemecoins #Memecoin #fomo https://t.co/cYFX492F7u https://t.co/6fUWXk25Gy",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2027-01-01T05:33:07Z"
+        },
+        {
+          "url": "https://x.com/apx_gmso2I/status/2138870926045233589",
+          "author": "apx_gmso2I",
+          "text": "$free Ca: no8XwMvnRRmRs9HSDPNPXWvqghp9cn49QpKyLT7pump #Solana #SolanaMemecoins #Memecoin #fomo https://t.co/TXzV3oIt6A",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2027-01-01T05:32:21Z"
+        }
+      ]
+    },
     {
       "symbol": "SF",
       "mint": null,
       "mentions": 5,
-      "mentions_prev": 0,
-      "velocity": 5.0,
+      "mentions_prev": 5,
+      "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2027-01-01T05:29:32Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/apx_gmso2I/status/2138870547320656012",
@@ -42,11 +78,11 @@
       "symbol": "GI",
       "mint": "D4ARDhsLtsw7DvjjgbbiP9zvQNaFzNCZ4dRgzG5fpump",
       "mentions": 4,
-      "mentions_prev": 0,
-      "velocity": 4.0,
+      "mentions_prev": 4,
+      "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2027-01-01T05:31:03Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/apx_gmso2I/status/2138870808080777707",
@@ -78,11 +114,11 @@
       "symbol": "XPAY",
       "mint": "SZjTMrwzycfGxZuvWwVgcpLVPMzK1CUgyWcH4m9pump",
       "mentions": 2,
-      "mentions_prev": 0,
-      "velocity": 2.0,
+      "mentions_prev": 2,
+      "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2027-01-01T05:32:08Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/apx_gmso2I/status/2138871043687375191",
@@ -103,62 +139,42 @@
       ]
     },
     {
-      "symbol": "FREE",
-      "mint": "no8XwMvnRRmRs9HSDPNPXWvqghp9cn49QpKyLT7pump",
+      "symbol": "JR",
+      "mint": null,
       "mentions": 1,
-      "mentions_prev": 1,
+      "mentions_prev": 0,
       "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2027-01-01T05:08:59Z",
-      "is_new": false,
+      "engagement": 25,
+      "first_seen_at": "2027-01-01T05:30:32Z",
+      "is_new": true,
       "sample_posts": [
         {
-          "url": "https://x.com/apx_gmso2I/status/2138870926045233589",
-          "author": "apx_gmso2I",
-          "text": "$free Ca: no8XwMvnRRmRs9HSDPNPXWvqghp9cn49QpKyLT7pump #Solana #SolanaMemecoins #Memecoin #fomo https://t.co/TXzV3oIt6A",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2027-01-01T05:32:21Z"
+          "url": "https://x.com/soljr_fun/status/2138870466001707048",
+          "author": "soljr_fun",
+          "text": "Meet SolJr 👽 Born from meme culture. Built for the quantum era. Our mission is to become the first post-quantum SVM Layer 2 on Solana to emerge from https://t.co/7bo2x1nLbu, bringing meme culture and…",
+          "likes": 22,
+          "reposts": 3,
+          "created_at": "2027-01-01T05:30:32Z"
         }
       ]
     },
     {
-      "symbol": "MINT",
+      "symbol": "ESPORTS",
       "mint": null,
       "mentions": 1,
       "mentions_prev": 0,
       "velocity": 1.0,
       "engagement": 0,
-      "first_seen_at": "2027-01-01T05:28:16Z",
+      "first_seen_at": "2027-01-01T05:34:31Z",
       "is_new": true,
       "sample_posts": [
         {
-          "url": "https://x.com/michael_fi96125/status/2138869896146567224",
-          "author": "michael_fi96125",
-          "text": "What makes $MINT different from the usual memecoin, @toly: • 124 markets: crypto, stocks, pre-IPO, ETFs, gold, FX • fills on Phoenix's live onchain order books • desks from $19, free practice desk •…",
+          "url": "https://x.com/0xzxcom/status/2138871471057649836",
+          "author": "0xzxcom",
+          "text": "$ESPORTS is up ~11% today with zero public news behind it. Yooldo's GameFi token bounced off its Dec 29 low near $0.0054 and Binance perps churned ~$11M in 24h against an FDV under $6M. The volume-to…",
           "likes": 0,
           "reposts": 0,
-          "created_at": "2027-01-01T05:28:16Z"
-        }
-      ]
-    },
-    {
-      "symbol": "GIANT",
-      "mint": "CnBnq2K5PYGoV22AWQ7KKyDZT9qKLbPFzpMGRTLfpump",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2027-01-01T05:26:37Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/memecoinmayor/status/2138869482311585895",
-          "author": "memecoinmayor",
-          "text": "🐜 🔥The ants are moving. Strong community. Clean narrative. Pure memecoin energy. This one feels different. Don’t fade it. Buy $giANT. CA: CnBnq2K5PYGoV22AWQ7KKyDZT9qKLbPFzpMGRTLfpump #giANT #Solana h…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2027-01-01T05:26:37Z"
+          "created_at": "2027-01-01T05:34:31Z"
         }
       ]
     },
@@ -166,11 +182,11 @@
       "symbol": "MMXXVII",
       "mint": "5iqvCKXCUhpc3bn4q1QKhhVV6GfN2FGgeM7qJVYQpump",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2027-01-01T05:29:46Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/BscKOLScanner/status/2138870276343447951",
@@ -186,18 +202,43 @@
   "topics": [
     {
       "phrase": "SolanaMemecoins",
-      "mentions": 12,
-      "sample_post_url": "https://x.com/apx_gmso2I/status/2138871043687375191"
+      "mentions": 14,
+      "sample_post_url": "https://x.com/apx_gmso2I/status/2138871193381834814"
     },
     {
       "phrase": "fomo",
-      "mentions": 12,
-      "sample_post_url": "https://x.com/apx_gmso2I/status/2138871043687375191"
+      "mentions": 14,
+      "sample_post_url": "https://x.com/apx_gmso2I/status/2138871193381834814"
     },
     {
-      "phrase": "giANT",
+      "phrase": "ButtCat",
       "mentions": 1,
-      "sample_post_url": "https://x.com/memecoinmayor/status/2138869482311585895"
+      "sample_post_url": "https://x.com/ButtCatFun/status/2138871502242042032"
+    },
+    {
+      "phrase": "SolJr",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/soljr_fun/status/2138870466001707048"
+    },
+    {
+      "phrase": "PostQuantum",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/soljr_fun/status/2138870466001707048"
+    },
+    {
+      "phrase": "SVM",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/soljr_fun/status/2138870466001707048"
+    },
+    {
+      "phrase": "Layer2",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/soljr_fun/status/2138870466001707048"
+    },
+    {
+      "phrase": "pumpfun",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/soljr_fun/status/2138870466001707048"
     }
   ],
   "new_launches": [
@@ -228,13 +269,6 @@
       "post_url": "https://x.com/BscKOLScanner/status/2138870276343447951",
       "author": "BscKOLScanner",
       "created_at": "2027-01-01T05:29:46Z"
-    },
-    {
-      "symbol": "GIANT",
-      "mint": "CnBnq2K5PYGoV22AWQ7KKyDZT9qKLbPFzpMGRTLfpump",
-      "post_url": "https://x.com/memecoinmayor/status/2138869482311585895",
-      "author": "memecoinmayor",
-      "created_at": "2027-01-01T05:26:37Z"
     }
   ]
 }
