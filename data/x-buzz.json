@@ -1,16 +1,52 @@
 {
-  "updated_at": "2027-01-01T03:39:56Z",
+  "updated_at": "2027-01-01T03:42:07Z",
   "window_minutes": 5,
   "tickers": [
     {
+      "symbol": "NOBODY",
+      "mint": "CshYmFFwSztwftsK4saBJkUxoETYs73iUaYoYLX5pump",
+      "mentions": 4,
+      "mentions_prev": 2,
+      "velocity": 2.0,
+      "engagement": 0,
+      "first_seen_at": "2027-01-01T03:17:54Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/NOBODYGPTT/status/2138842709410590929",
+          "author": "NOBODYGPTT",
+          "text": "@Spar_tacuss Something BIG is coming. 👀 Incredible surprises ahead. 🎯 First ambitious target: $20M Market Cap. A goal, not a guarantee. The rise of $NOBODY has just begun. 🟣 CA: CshYmFFwSztwftsK4saBJ…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2027-01-01T03:40:14Z"
+        },
+        {
+          "url": "https://x.com/NOBODYGPTT/status/2138842641198723567",
+          "author": "NOBODYGPTT",
+          "text": "@cb_doge Something BIG is coming. 👀 Incredible surprises ahead. 🎯 First ambitious target: $20M Market Cap. A goal, not a guarantee. The rise of $NOBODY has just begun. 🟣 CA: CshYmFFwSztwftsK4saBJkUxo…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2027-01-01T03:39:58Z"
+        },
+        {
+          "url": "https://x.com/NOBODYGPTT/status/2138842451724865956",
+          "author": "NOBODYGPTT",
+          "text": "@BillyM2k Something BIG is coming. 👀 Incredible surprises ahead. 🎯 First ambitious target: $20M Market Cap. A goal, not a guarantee. The rise of $NOBODY has just begun. 🟣 CA: CshYmFFwSztwftsK4saBJkUx…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2027-01-01T03:39:12Z"
+        }
+      ]
+    },
+    {
       "symbol": "BLACKCOIN",
-      "mint": null,
+      "mint": "Gqdw9DgDQuPekAwcvLvK7wgLGohGQntP45nVeAsZpump",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2027-01-01T03:35:51Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/CryptoButcher28/status/2138841605545107961",
@@ -26,11 +62,11 @@
       "symbol": "BONK",
       "mint": null,
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2027-01-01T03:35:04Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/0xLira/status/2138841411399118925",
@@ -41,51 +77,43 @@
           "created_at": "2027-01-01T03:35:04Z"
         }
       ]
-    },
-    {
-      "symbol": "NOBODY",
-      "mint": "CshYmFFwSztwftsK4saBJkUxoETYs73iUaYoYLX5pump",
-      "mentions": 2,
-      "mentions_prev": 3,
-      "velocity": 0.67,
-      "engagement": 0,
-      "first_seen_at": "2027-01-01T03:17:54Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/NOBODYGPTT/status/2138842451724865956",
-          "author": "NOBODYGPTT",
-          "text": "@BillyM2k Something BIG is coming. 👀 Incredible surprises ahead. 🎯 First ambitious target: $20M Market Cap. A goal, not a guarantee. The rise of $NOBODY has just begun. 🟣 CA: CshYmFFwSztwftsK4saBJkUx…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2027-01-01T03:39:12Z"
-        },
-        {
-          "url": "https://x.com/NOBODYGPTT/status/2138842131489755374",
-          "author": "NOBODYGPTT",
-          "text": "Something BIG is coming. 👀 Incredible surprises ahead. 🎯 First ambitious target: $20M Market Cap. A goal, not a guarantee. The rise of $NOBODY has just begun. 🟣 CA: CshYmFFwSztwftsK4saBJkUxoETYs73iUa…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2027-01-01T03:37:56Z"
-        }
-      ]
     }
   ],
   "topics": [
     {
       "phrase": "pumpfun",
-      "mentions": 4,
-      "sample_post_url": "https://x.com/NOBODYGPTT/status/2138842451724865956"
+      "mentions": 6,
+      "sample_post_url": "https://x.com/NOBODYGPTT/status/2138842709410590929"
     },
     {
       "phrase": "NOBODY",
-      "mentions": 2,
-      "sample_post_url": "https://x.com/NOBODYGPTT/status/2138842451724865956"
+      "mentions": 4,
+      "sample_post_url": "https://x.com/NOBODYGPTT/status/2138842709410590929"
     },
     {
       "phrase": "Horsmen",
       "mentions": 1,
       "sample_post_url": "https://x.com/horsmen_neck/status/2138842219293327496"
+    },
+    {
+      "phrase": "ConvictionGOLD",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/CryptoButcher28/status/2138841605545107961"
+    },
+    {
+      "phrase": "BlackCoinArmy",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/CryptoButcher28/status/2138841605545107961"
+    },
+    {
+      "phrase": "PureConvictionAsset",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/CryptoButcher28/status/2138841605545107961"
+    },
+    {
+      "phrase": "UnTraceYourMoney",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/CryptoButcher28/status/2138841605545107961"
     },
     {
       "phrase": "solana memecoin",
@@ -116,11 +144,11 @@
       "created_at": "2027-01-01T03:37:48Z"
     },
     {
-      "symbol": null,
-      "mint": "34skLrW5abaUYANMYkncDUAxGXoMm6amggpCfLp9pump",
-      "post_url": "https://x.com/Nath55186732/status/2138841151415173127",
-      "author": "Nath55186732",
-      "created_at": "2027-01-01T03:34:02Z"
+      "symbol": "BLACKCOIN",
+      "mint": "Gqdw9DgDQuPekAwcvLvK7wgLGohGQntP45nVeAsZpump",
+      "post_url": "https://x.com/CryptoButcher28/status/2138841605545107961",
+      "author": "CryptoButcher28",
+      "created_at": "2027-01-01T03:35:51Z"
     }
   ]
 }
