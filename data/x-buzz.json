@@ -1,24 +1,40 @@
 {
-  "updated_at": "2027-01-02T01:43:07Z",
+  "updated_at": "2027-01-02T01:47:15Z",
   "window_minutes": 5,
   "tickers": [
     {
-      "symbol": "CREATE",
-      "mint": "8sxXWBdybdDgbT34Pea2Rj2L6vtvJUPkNEdgdNZopump",
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 1,
-      "first_seen_at": "2027-01-02T01:36:37Z",
-      "is_new": true,
+      "symbol": "CLUSTER",
+      "mint": "EqGYqn3i7xS1QhaTx5fXWf1cePMW8xu2ZnJgMfEDpump",
+      "mentions": 5,
+      "mentions_prev": 1,
+      "velocity": 5.0,
+      "engagement": 9,
+      "first_seen_at": "2027-01-02T01:42:44Z",
+      "is_new": false,
       "sample_posts": [
         {
-          "url": "https://x.com/Sol_Ficra/status/2139173989193003505",
-          "author": "Sol_Ficra",
-          "text": "I called $CREATE at a $15K market cap in my private Telegram group. CA: 8sxXWBdybdDgbT34Pea2Rj2L6vtvJUPkNEdgdNZopump #CREATE #memecoin #Solana #crypto https://t.co/bxovC0NBMQ",
+          "url": "https://x.com/cluster_browser/status/2139175527479152782",
+          "author": "cluster_browser",
+          "text": "$CLUSTER is live on @Pumpfun ca: 8XX4QfVoaWHJZi6ftqE9jmrnyQrkR8chmucNb9uFpump The browser built for memecoin traders. Your X, Telegram and wallet in one window. See a coin on your feed, buy it right…",
+          "likes": 5,
+          "reposts": 2,
+          "created_at": "2027-01-02T01:42:44Z"
+        },
+        {
+          "url": "https://x.com/TrueAlphaPump/status/2139175741128347963",
+          "author": "TrueAlphaPump",
+          "text": "$CLUSTER spotted at $15.1K MCAP 👀 Early positioning. Watching for momentum. CA:EqGYqn3i7xS1QhaTx5fXWf1cePMW8xu2ZnJgMfEDpump #Solana #CryptoAlpha #Memecoin #Degen https://t.co/YNw8sQ21j3",
           "likes": 1,
           "reposts": 0,
-          "created_at": "2027-01-02T01:36:37Z"
+          "created_at": "2027-01-02T01:43:35Z"
+        },
+        {
+          "url": "https://x.com/MEMECHAD004/status/2139175528225739208",
+          "author": "MEMECHAD004",
+          "text": "2x profit up on my call on $CLUSTER Ca&gt;&gt; EqGYqn3i7xS1QhaTx5fXWf1cePMW8xu2ZnJgMfEDpump #Solana #Memecoin #Degen #bbvipks5 https://t.co/WjXUngOCBV https://t.co/eqyo8D7NBh",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2027-01-02T01:42:44Z"
         }
       ]
     },
@@ -26,11 +42,11 @@
       "symbol": "CORP",
       "mint": "5zeUe153uwXYqh6oDSGLcdcWzQjwLQEYeDbi3nXypump",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2027-01-02T01:38:58Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/dex_kolwatcher/status/2139174580568862954",
@@ -43,22 +59,42 @@
       ]
     },
     {
-      "symbol": "CLUSTER",
-      "mint": "8XX4QfVoaWHJZi6ftqE9jmrnyQrkR8chmucNb9uFpump",
+      "symbol": "GMONT",
+      "mint": null,
       "mentions": 1,
       "mentions_prev": 0,
       "velocity": 1.0,
       "engagement": 0,
-      "first_seen_at": "2027-01-02T01:42:44Z",
+      "first_seen_at": "2027-01-02T01:45:02Z",
       "is_new": true,
       "sample_posts": [
         {
-          "url": "https://x.com/cluster_browser/status/2139175527479152782",
-          "author": "cluster_browser",
-          "text": "$CLUSTER is live on @Pumpfun ca: 8XX4QfVoaWHJZi6ftqE9jmrnyQrkR8chmucNb9uFpump The browser built for memecoin traders. Your X, Telegram and wallet in one window. See a coin on your feed, buy it right…",
+          "url": "https://x.com/basedarmyboi/status/2139176108683624640",
+          "author": "basedarmyboi",
+          "text": "Other people: who was your midnight kiss? Me: leftover pizza, please 🍕 $GMONT #Solana #memecoin Memecoin. Not financial advice. https://t.co/0Keyu95cpb",
           "likes": 0,
           "reposts": 0,
-          "created_at": "2027-01-02T01:42:44Z"
+          "created_at": "2027-01-02T01:45:02Z"
+        }
+      ]
+    },
+    {
+      "symbol": "TRADER",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2027-01-02T01:43:22Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Traderinaworld/status/2139175685574828154",
+          "author": "Traderinaworld",
+          "text": "@corncatfun @Mabsvegas Historically accurate. Painfully relatable. 🫡 \"Getting dipped again\" is the one call every trader has nailed at least once. Real traders don't hide their losses. They laugh, th…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2027-01-02T01:43:22Z"
         }
       ]
     }
@@ -67,7 +103,22 @@
     {
       "phrase": "pumpfun",
       "mentions": 4,
-      "sample_post_url": "https://x.com/dex_kolwatcher/status/2139174580568862954"
+      "sample_post_url": "https://x.com/cluster_browser/status/2139175527479152782"
+    },
+    {
+      "phrase": "Degen",
+      "mentions": 3,
+      "sample_post_url": "https://x.com/MEMECHAD004/status/2139175853867389095"
+    },
+    {
+      "phrase": "bbvipks5",
+      "mentions": 2,
+      "sample_post_url": "https://x.com/MEMECHAD004/status/2139175853867389095"
+    },
+    {
+      "phrase": "CryptoAlpha",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/TrueAlphaPump/status/2139175741128347963"
     },
     {
       "phrase": "solana memecoin",
@@ -75,37 +126,19 @@
       "sample_post_url": "https://x.com/Cryptocitizen49/status/2139174714606268793"
     },
     {
-      "phrase": "CREATE",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/Sol_Ficra/status/2139173989193003505"
-    },
-    {
       "phrase": "contract address",
       "mentions": 1,
       "sample_post_url": "https://x.com/Trevayame/status/2139174885188673619"
-    },
-    {
-      "phrase": "GIWA",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/mrbeenai/status/2139174055182021029"
-    },
-    {
-      "phrase": "Ammora",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/mrbeenai/status/2139174055182021029"
-    },
-    {
-      "phrase": "BuildOnGIWA",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/mrbeenai/status/2139174055182021029"
-    },
-    {
-      "phrase": "bonding curve",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/mrbeenai/status/2139174055182021029"
     }
   ],
   "new_launches": [
+    {
+      "symbol": "CLUSTER",
+      "mint": "EqGYqn3i7xS1QhaTx5fXWf1cePMW8xu2ZnJgMfEDpump",
+      "post_url": "https://x.com/MEMECHAD004/status/2139175528225739208",
+      "author": "MEMECHAD004",
+      "created_at": "2027-01-02T01:42:44Z"
+    },
     {
       "symbol": "CLUSTER",
       "mint": "8XX4QfVoaWHJZi6ftqE9jmrnyQrkR8chmucNb9uFpump",
@@ -126,13 +159,6 @@
       "post_url": "https://x.com/TokenHunter000/status/2139174429725008044",
       "author": "TokenHunter000",
       "created_at": "2027-01-02T01:38:22Z"
-    },
-    {
-      "symbol": "CREATE",
-      "mint": "8sxXWBdybdDgbT34Pea2Rj2L6vtvJUPkNEdgdNZopump",
-      "post_url": "https://x.com/Sol_Ficra/status/2139173989193003505",
-      "author": "Sol_Ficra",
-      "created_at": "2027-01-02T01:36:37Z"
     }
   ]
 }
