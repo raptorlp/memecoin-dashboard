@@ -1,124 +1,188 @@
 {
-  "updated_at": "2027-01-02T06:56:42Z",
+  "updated_at": "2027-01-02T07:04:01Z",
   "window_minutes": 5,
   "tickers": [
     {
+      "symbol": "WILLOW",
+      "mint": "8WnK5psDf7sXY1fCWB6LyLH5pkZfGfTqw2ChkpMbpump",
+      "mentions": 3,
+      "mentions_prev": 0,
+      "velocity": 3.0,
+      "engagement": 0,
+      "first_seen_at": "2027-01-02T06:56:22Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/JohnB1tcoin/status/2139255868940075186",
+          "author": "JohnB1tcoin",
+          "text": "Someone posted about a willow tree on X. 20 seconds later, there was a memecoin. 🌳 Welcome to Solana in 2027. I checked the timestamps on $Willow. 02:58:47 UTC — A post about a willow tree goes live…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2027-01-02T07:01:59Z"
+        },
+        {
+          "url": "https://x.com/U7Z__/status/2139255280756015239",
+          "author": "U7Z__",
+          "text": "$Willow is printing massively on my Alpha telegram group 🏆💰🚀🤝🤝 Fams are celebrating as usual, Join my TG let's hit 🎯 it hard and enjoy 😊 Ca: 8WnK5psDf7sXY1fCWB6LyLH5pkZfGfTqw2ChkpMbpump #Solana #Sola…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2027-01-02T06:59:39Z"
+        },
+        {
+          "url": "https://x.com/U7Z__/status/2139254457057620321",
+          "author": "U7Z__",
+          "text": "$Willow Another low-cap opportunity delivered. $3.1K ➜ $301K MC. Early positioning remains the advantage. Private TG ahead once again. Follow + DM for exclusive TG &amp; Discord access. Ca: 8WnK5psDf…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2027-01-02T06:56:22Z"
+        }
+      ]
+    },
+    {
+      "symbol": "CROWN",
+      "mint": null,
+      "mentions": 2,
+      "mentions_prev": 0,
+      "velocity": 2.0,
+      "engagement": 0,
+      "first_seen_at": "2027-01-02T07:01:34Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Danielmich706/status/2139256025098170406",
+          "author": "Danielmich706",
+          "text": "$CROWN is birthed for the trenches. Every eight hours you get opportuned to hold top one trending ticker on pumpfun. And that's how it keeps going. @PumpRoyals @WWFanAlmanac https://t.co/IS4UaLTfON",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2027-01-02T07:02:36Z"
+        },
+        {
+          "url": "https://x.com/Danielmich706/status/2139255764367675494",
+          "author": "Danielmich706",
+          "text": "$CROWN is birthed for the trenches. Every eight hours you get opportuned to hold top one trending ticker on pumpfun. And that's how it keeps going. https://t.co/U6zrV7TsNC",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2027-01-02T07:01:34Z"
+        }
+      ]
+    },
+    {
+      "symbol": "NEROS",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 2,
+      "first_seen_at": "2027-01-02T06:56:45Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/newereroscoin/status/2139254553673695368",
+          "author": "newereroscoin",
+          "text": "🚀 $NEROS is live! ❤️ In a world powered by AI, let's build something powered by love. Join our community. Official link: https://t.co/KBruab2ZTk #NEWEREROS #NEROS #Web3 #Solana #MemeCoin https://t.co…",
+          "likes": 2,
+          "reposts": 0,
+          "created_at": "2027-01-02T06:56:45Z"
+        }
+      ]
+    },
+    {
+      "symbol": "DARWIN",
+      "mint": "EwTzz53f4E7knfKpR35LrzAiLU8HY3See2qgzUnYpump",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2027-01-02T07:00:04Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/dex_kolwatcher/status/2139255387841069348",
+          "author": "dex_kolwatcher",
+          "text": "Detect PAID DEXScreener: $Darwin 👇 PUMPFUN SOLANA CA: EwTzz53f4E7knfKpR35LrzAiLU8HY3See2qgzUnYpump Volume 24H: $22,442 Liquid: $0 | MC: $10,038 Check Chart Buy 👉 https://t.co/Javnn1lHsd",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2027-01-02T07:00:04Z"
+        }
+      ]
+    },
+    {
       "symbol": "GROKBOY",
-      "mint": "3uNM6kPk8QKut216se7wpJJ5gVhjycuJtgE5gCjjpump",
+      "mint": "FP73ZVGhyeL2SDLfJyaetdZB7Sa99QTGSub1zniUyZAQ",
       "mentions": 1,
       "mentions_prev": 1,
       "velocity": 1.0,
-      "engagement": 1,
+      "engagement": 0,
       "first_seen_at": "2027-01-02T06:41:40Z",
       "is_new": false,
       "sample_posts": [
         {
-          "url": "https://x.com/HenryHQ1/status/2139253689311223953",
-          "author": "HenryHQ1",
-          "text": "12X 🚀🔥 from my $GROKBOY call. Called early. Momentum went CRAZY. 📈💰 CA&gt;&gt;&gt; 3uNM6kPk8QKut216se7wpJJ5gVhjycuJtgE5gCjjpump #Solana #SolanaMemecoins #Memecoin https://t.co/8eUoEWJbnz https://t.co…",
-          "likes": 1,
-          "reposts": 0,
-          "created_at": "2027-01-02T06:53:19Z"
-        }
-      ]
-    },
-    {
-      "symbol": "NUBO",
-      "mint": "BqJcgux8N3cYigRbnoLL93ues2TJHx33ndXakZnZpump",
-      "mentions": 1,
-      "mentions_prev": 1,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2027-01-02T06:49:45Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/UseNubo/status/2139252790740533678",
-          "author": "UseNubo",
-          "text": "$NUBO is LIVE on @pumpfun ⚡ Autonomous AI agents. Dedicated cloud computers. Intelligent workflow automation. The next generation of AI agents, built for Solana. CA: BqJcgux8N3cYigRbnoLL93ues2TJHx33n…",
+          "url": "https://x.com/Great_Calls/status/2139255396271333879",
+          "author": "Great_Calls",
+          "text": "Decent 2x profit up on $GROKBOY CA: FP73ZVGhyeL2SDLfJyaetdZB7Sa99QTGSub1zniUyZAQ #Solana #memecoin #memecoin1000x #helevier https://t.co/WXQzl8HO2R https://t.co/aisDymgW3H",
           "likes": 0,
           "reposts": 0,
-          "created_at": "2027-01-02T06:49:45Z"
+          "created_at": "2027-01-02T07:00:06Z"
         }
       ]
     },
     {
-      "symbol": "GIANT",
+      "symbol": "BOOPA",
       "mint": null,
       "mentions": 1,
       "mentions_prev": 0,
       "velocity": 1.0,
       "engagement": 0,
-      "first_seen_at": "2027-01-02T06:53:57Z",
+      "first_seen_at": "2027-01-02T06:58:24Z",
       "is_new": true,
       "sample_posts": [
         {
-          "url": "https://x.com/memecoinmayor/status/2139253849198125270",
-          "author": "memecoinmayor",
-          "text": "🐜 2026 tested the crypto market, but the ants are ready to make 2027 a different story. A stronger colony. Bigger ambitions. One journey. 🖤💛 The $giANT chapter is just getting started. 🚀 🔗 https://t.…",
+          "url": "https://x.com/Grinch7777/status/2139254968028676545",
+          "author": "Grinch7777",
+          "text": "gm. POV: it's Saturday, you finally go touch grass, and Boopa still touches charts ☕🐶 Be honest, $BOOPA fam: grass or charts today? 👇 #gm #Solana #SOL #memecoin #cryptomemes #meme https://t.co/uR83QD…",
           "likes": 0,
           "reposts": 0,
-          "created_at": "2027-01-02T06:53:57Z"
+          "created_at": "2027-01-02T06:58:24Z"
         }
       ]
     },
     {
-      "symbol": "WARROOM",
+      "symbol": "IPG",
+      "mint": "5mqwhzbKU6h35fATQSxzpK2eosRkGruP9vFziHwcpump",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2027-01-02T06:57:21Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Great_Calls/status/2139254701879414812",
+          "author": "Great_Calls",
+          "text": "Decent 7x profit up on $IPG CA; 5mqwhzbKU6h35fATQSxzpK2eosRkGruP9vFziHwcpump #Solana #memecoin #memecoin1000x #helevier https://t.co/hd3k2ICagk https://t.co/skM7hdd4p4",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2027-01-02T06:57:21Z"
+        }
+      ]
+    },
+    {
+      "symbol": "RAT",
       "mint": null,
       "mentions": 1,
       "mentions_prev": 0,
       "velocity": 1.0,
       "engagement": 0,
-      "first_seen_at": "2027-01-02T06:52:58Z",
+      "first_seen_at": "2027-01-02T06:57:24Z",
       "is_new": true,
       "sample_posts": [
         {
-          "url": "https://x.com/Nostalgicgareth/status/2139253602816270481",
-          "author": "Nostalgicgareth",
-          "text": "every coin on solana gets launched. none of them get questioned. so we built a war room. you bring a name, a ticker and a pitch. five generals from five different AI labs tear it apart live. grok run…",
+          "url": "https://x.com/RateAToken/status/2139254714931794310",
+          "author": "RateAToken",
+          "text": "@CryptoMask588 Checking $RAT · Rate A Token · CA 6uDC…pump Every claim it makes, its site with a sandbox wallet, copies of it, its X account, the dev wallets and the chain. Full scan right here in ab…",
           "likes": 0,
           "reposts": 0,
-          "created_at": "2027-01-02T06:52:58Z"
-        }
-      ]
-    },
-    {
-      "symbol": "GARVI",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2027-01-02T06:51:42Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/SolanaTren59241/status/2139253280589185047",
-          "author": "SolanaTren59241",
-          "text": "🚨 PUMP AMM BREAKOUT 🚨 🔥 Token: Garvi Bear ($GARVI) 📍 Launch: pump_mayhem → Pump AMM 📈 PERFORMANCE &amp; CAPACITY: • All-Time High MC: $1.65K • Total Liquidity: $23.04 • Current Holders: 24 🛡 SECURITY…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2027-01-02T06:51:42Z"
-        }
-      ]
-    },
-    {
-      "symbol": "PUMP",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 1,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2027-01-02T06:50:57Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/genwealthXD/status/2139253093489328197",
-          "author": "genwealthXD",
-          "text": "@blknoiz06 i'd take the cash drip every time $300m token drop would've been the biggest one day dump for $pump, and everyone crying now would just be crying about the chart instead this way atleast p…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2027-01-02T06:50:57Z"
+          "created_at": "2027-01-02T06:57:24Z"
         }
       ]
     }
@@ -126,34 +190,98 @@
   "topics": [
     {
       "phrase": "pumpfun",
-      "mentions": 2,
-      "sample_post_url": "https://x.com/UseNubo/status/2139252790740533678"
+      "mentions": 4,
+      "sample_post_url": "https://x.com/dex_kolwatcher/status/2139255387841069348"
     },
     {
-      "phrase": "giANT",
+      "phrase": "memecoin1000x",
+      "mentions": 2,
+      "sample_post_url": "https://x.com/Great_Calls/status/2139255396271333879"
+    },
+    {
+      "phrase": "helevier",
+      "mentions": 2,
+      "sample_post_url": "https://x.com/Great_Calls/status/2139255396271333879"
+    },
+    {
+      "phrase": "bbvipks5",
+      "mentions": 2,
+      "sample_post_url": "https://x.com/Great_Meme02/status/2139255235285815768"
+    },
+    {
+      "phrase": "HowBurnt",
       "mentions": 1,
-      "sample_post_url": "https://x.com/memecoinmayor/status/2139253849198125270"
+      "sample_post_url": "https://x.com/howburnt/status/2139255573619036238"
+    },
+    {
+      "phrase": "contract address",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/howburnt/status/2139255573619036238"
+    },
+    {
+      "phrase": "SolanaNFTs",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/U7Z__/status/2139255280756015239"
     },
     {
       "phrase": "SolanaMemecoins",
       "mentions": 1,
-      "sample_post_url": "https://x.com/HenryHQ1/status/2139253689311223953"
+      "sample_post_url": "https://x.com/Great_Meme02/status/2139255235285815768"
+    },
+    {
+      "phrase": "cryptomemes",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/Grinch7777/status/2139254968028676545"
+    },
+    {
+      "phrase": "meme",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/Grinch7777/status/2139254968028676545"
+    },
+    {
+      "phrase": "NEWEREROS",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/newereroscoin/status/2139254553673695368"
+    },
+    {
+      "phrase": "NEROS",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/newereroscoin/status/2139254553673695368"
+    },
+    {
+      "phrase": "Web3",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/newereroscoin/status/2139254553673695368"
     }
   ],
   "new_launches": [
     {
-      "symbol": "GROKBOY",
-      "mint": "3uNM6kPk8QKut216se7wpJJ5gVhjycuJtgE5gCjjpump",
-      "post_url": "https://x.com/HenryHQ1/status/2139253689311223953",
-      "author": "HenryHQ1",
-      "created_at": "2027-01-02T06:53:19Z"
+      "symbol": "DARWIN",
+      "mint": "EwTzz53f4E7knfKpR35LrzAiLU8HY3See2qgzUnYpump",
+      "post_url": "https://x.com/dex_kolwatcher/status/2139255387841069348",
+      "author": "dex_kolwatcher",
+      "created_at": "2027-01-02T07:00:04Z"
     },
     {
-      "symbol": "NUBO",
-      "mint": "BqJcgux8N3cYigRbnoLL93ues2TJHx33ndXakZnZpump",
-      "post_url": "https://x.com/UseNubo/status/2139252790740533678",
-      "author": "UseNubo",
-      "created_at": "2027-01-02T06:49:45Z"
+      "symbol": null,
+      "mint": "7S6DBGaG5tjRTehaPN4124BDQuaVDnqrko7WsJj1pump",
+      "post_url": "https://x.com/Great_Meme02/status/2139255235285815768",
+      "author": "Great_Meme02",
+      "created_at": "2027-01-02T06:59:28Z"
+    },
+    {
+      "symbol": "IPG",
+      "mint": "5mqwhzbKU6h35fATQSxzpK2eosRkGruP9vFziHwcpump",
+      "post_url": "https://x.com/Great_Calls/status/2139254701879414812",
+      "author": "Great_Calls",
+      "created_at": "2027-01-02T06:57:21Z"
+    },
+    {
+      "symbol": "WILLOW",
+      "mint": "8WnK5psDf7sXY1fCWB6LyLH5pkZfGfTqw2ChkpMbpump",
+      "post_url": "https://x.com/U7Z__/status/2139254457057620321",
+      "author": "U7Z__",
+      "created_at": "2027-01-02T06:56:22Z"
     }
   ]
 }
