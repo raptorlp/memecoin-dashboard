@@ -1,24 +1,24 @@
 {
-  "updated_at": "2027-01-02T04:46:00Z",
+  "updated_at": "2027-01-02T04:50:54Z",
   "window_minutes": 5,
   "tickers": [
     {
-      "symbol": "GMONT",
-      "mint": null,
+      "symbol": "EVERYTICK",
+      "mint": "B7VaCgQ2o7ozdPoR8BpJNp8ACEyfceSXYYqyycNSpump",
       "mentions": 1,
       "mentions_prev": 0,
       "velocity": 1.0,
-      "engagement": 1,
-      "first_seen_at": "2027-01-02T04:40:03Z",
+      "engagement": 0,
+      "first_seen_at": "2027-01-02T04:48:46Z",
       "is_new": true,
       "sample_posts": [
         {
-          "url": "https://x.com/basedarmyboi/status/2139220150645653700",
-          "author": "basedarmyboi",
-          "text": "The museum says the pizza slice is a priceless artifact. Evidence suggests otherwise. #memecoin $GMONT #Solana https://t.co/EXZmW7Pm8b",
+          "url": "https://x.com/everytickxyz/status/2139222345961406975",
+          "author": "everytickxyz",
+          "text": "$everytick is now live on pumpfun ca: B7VaCgQ2o7ozdPoR8BpJNp8ACEyfceSXYYqyycNSpump",
           "likes": 0,
-          "reposts": 1,
-          "created_at": "2027-01-02T04:40:03Z"
+          "reposts": 0,
+          "created_at": "2027-01-02T04:48:46Z"
         }
       ]
     },
@@ -26,11 +26,11 @@
       "symbol": "PINATA",
       "mint": "8dfBttE4ypnwkPqZMVCJ2KqmeaKTjMFPVYeJBYJWpump",
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2027-01-02T04:43:03Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/dex_kolwatcher/status/2139220906233008545",
@@ -43,22 +43,42 @@
       ]
     },
     {
-      "symbol": "AINN",
+      "symbol": "FAUCAT",
+      "mint": "83gtXpaHWW7L52yMmEP2NayWmvxX3ug8vCQDpTZ6pump",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2027-01-02T04:46:35Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/mooncoinx1/status/2139221793441190100",
+          "author": "mooncoinx1",
+          "text": "Nice 5x from my call on $FAUCAT sending to the moon 🚀🥳 Tg always printing🎉 CA: 👉https://t.co/fbP5EYo9JQ let print 🔥 83gtXpaHWW7L52yMmEP2NayWmvxX3ug8vCQDpTZ6pump #Solana #Memecoin #MemeCoins #Mooncoin…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2027-01-02T04:46:35Z"
+        }
+      ]
+    },
+    {
+      "symbol": "LM",
       "mint": null,
       "mentions": 1,
       "mentions_prev": 0,
       "velocity": 1.0,
       "engagement": 0,
-      "first_seen_at": "2027-01-02T04:45:07Z",
+      "first_seen_at": "2027-01-02T04:49:56Z",
       "is_new": true,
       "sample_posts": [
         {
-          "url": "https://x.com/SpadeOnChain/status/2139221427769205138",
-          "author": "SpadeOnChain",
-          "text": "$AINN at ~$1M is a clear read on the current market: a live 24/7 AI newsroom with real infrastructure is still priced like a short-lived experiment. It aggregates hundreds of feeds, runs dual Claude…",
+          "url": "https://x.com/Jekav0/status/2139222638300103085",
+          "author": "Jekav0",
+          "text": "Watch your gamble on $LM Called at $162k Mc &gt;&gt; Might post profits later 🤞 Ca… 0x4641b533feb0b12a27685721c753fd165d2cba86 #Pump #memecoin https://t.co/9eaT1HjtHF",
           "likes": 0,
           "reposts": 0,
-          "created_at": "2027-01-02T04:45:07Z"
+          "created_at": "2027-01-02T04:49:56Z"
         }
       ]
     }
@@ -66,11 +86,99 @@
   "topics": [
     {
       "phrase": "pumpfun",
+      "mentions": 5,
+      "sample_post_url": "https://x.com/dex_kolwatcher/status/2139222400382427147"
+    },
+    {
+      "phrase": "zeudiners",
       "mentions": 1,
-      "sample_post_url": "https://x.com/dex_kolwatcher/status/2139220906233008545"
+      "sample_post_url": "https://x.com/WHALECIRCLE05/status/2139222348612108735"
+    },
+    {
+      "phrase": "LEMON",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/jafartutivc/status/2139221995103633774"
+    },
+    {
+      "phrase": "LEMONMemeContest",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/jafartutivc/status/2139221995103633774"
+    },
+    {
+      "phrase": "YingYang",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/yingyangcoinsol/status/2139221956499022166"
+    },
+    {
+      "phrase": "CryptoCommunity",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/yingyangcoinsol/status/2139221956499022166"
+    },
+    {
+      "phrase": "Mooncoin",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/mooncoinx1/status/2139221793441190100"
+    },
+    {
+      "phrase": "bbvipks5",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/MEMECHAD004/status/2139221582367343006"
+    },
+    {
+      "phrase": "Degen",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/MEMECHAD004/status/2139221582367343006"
+    },
+    {
+      "phrase": "Rarecoin",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/TherealRarecoin/status/2139222318089990455"
+    },
+    {
+      "phrase": "CryptoEducation",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/TherealRarecoin/status/2139222318089990455"
+    },
+    {
+      "phrase": "contract address",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/TherealRarecoin/status/2139222318089990455"
+    },
+    {
+      "phrase": "Pump",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/Jekav0/status/2139222638300103085"
     }
   ],
   "new_launches": [
+    {
+      "symbol": null,
+      "mint": "8sxXWBdybdDgbT34Pea2Rj2L6vtvJUPkNEdgdNZopump",
+      "post_url": "https://x.com/WHALECIRCLE05/status/2139222348612108735",
+      "author": "WHALECIRCLE05",
+      "created_at": "2027-01-02T04:48:47Z"
+    },
+    {
+      "symbol": "EVERYTICK",
+      "mint": "B7VaCgQ2o7ozdPoR8BpJNp8ACEyfceSXYYqyycNSpump",
+      "post_url": "https://x.com/everytickxyz/status/2139222345961406975",
+      "author": "everytickxyz",
+      "created_at": "2027-01-02T04:48:46Z"
+    },
+    {
+      "symbol": null,
+      "mint": "jX6565vyY3WJAVmwsXFNMVaxM9vQaD9SvbRGsD3pooL",
+      "post_url": "https://x.com/TherealRarecoin/status/2139222318089990455",
+      "author": "TherealRarecoin",
+      "created_at": "2027-01-02T04:48:40Z"
+    },
+    {
+      "symbol": "FAUCAT",
+      "mint": "83gtXpaHWW7L52yMmEP2NayWmvxX3ug8vCQDpTZ6pump",
+      "post_url": "https://x.com/mooncoinx1/status/2139221793441190100",
+      "author": "mooncoinx1",
+      "created_at": "2027-01-02T04:46:35Z"
+    },
     {
       "symbol": "PINATA",
       "mint": "8dfBttE4ypnwkPqZMVCJ2KqmeaKTjMFPVYeJBYJWpump",
