@@ -1,127 +1,82 @@
 {
-  "updated_at": "2027-01-02T04:40:32Z",
+  "updated_at": "2027-01-02T04:46:00Z",
   "window_minutes": 5,
   "tickers": [
     {
-      "symbol": "PUMP",
+      "symbol": "GMONT",
       "mint": null,
       "mentions": 1,
-      "mentions_prev": 1,
+      "mentions_prev": 0,
       "velocity": 1.0,
-      "engagement": 2,
-      "first_seen_at": "2027-01-02T04:34:23Z",
-      "is_new": false,
+      "engagement": 1,
+      "first_seen_at": "2027-01-02T04:40:03Z",
+      "is_new": true,
       "sample_posts": [
         {
-          "url": "https://x.com/ryftxbt/status/2139218726281162920",
-          "author": "ryftxbt",
-          "text": "$PUMP is up about 62% over the past year, but it's still about 60% below its September 2025 high. https://t.co/R7Kcf8nTEK has spent around half a billion dollars buying the token back and burning it.…",
-          "likes": 1,
+          "url": "https://x.com/basedarmyboi/status/2139220150645653700",
+          "author": "basedarmyboi",
+          "text": "The museum says the pizza slice is a priceless artifact. Evidence suggests otherwise. #memecoin $GMONT #Solana https://t.co/EXZmW7Pm8b",
+          "likes": 0,
           "reposts": 1,
-          "created_at": "2027-01-02T04:34:23Z"
+          "created_at": "2027-01-02T04:40:03Z"
         }
       ]
     },
     {
-      "symbol": "JAIB",
+      "symbol": "PINATA",
+      "mint": "8dfBttE4ypnwkPqZMVCJ2KqmeaKTjMFPVYeJBYJWpump",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2027-01-02T04:43:03Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/dex_kolwatcher/status/2139220906233008545",
+          "author": "dex_kolwatcher",
+          "text": "Detect PAID DEXScreener: $PINATA 👇 PUMPFUN SOLANA CA: 8dfBttE4ypnwkPqZMVCJ2KqmeaKTjMFPVYeJBYJWpump Volume 24H: $22,488 Liquid: $0 | MC: $12,200 Check Chart Buy 👉 https://t.co/FnbNbChu9U",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2027-01-02T04:43:03Z"
+        }
+      ]
+    },
+    {
+      "symbol": "AINN",
       "mint": null,
       "mentions": 1,
       "mentions_prev": 0,
       "velocity": 1.0,
       "engagement": 0,
-      "first_seen_at": "2027-01-02T04:38:05Z",
+      "first_seen_at": "2027-01-02T04:45:07Z",
       "is_new": true,
       "sample_posts": [
         {
-          "url": "https://x.com/Jaibkhali/status/2139219656061616601",
-          "author": "Jaibkhali",
-          "text": "Saturday morning check ☀️ Jaibu woke up, checked his empty pocket, and still chose chai and big moon dreams. What is your Saturday morning move when the pocket is empty? $JAIB has NOT launched yet —…",
+          "url": "https://x.com/SpadeOnChain/status/2139221427769205138",
+          "author": "SpadeOnChain",
+          "text": "$AINN at ~$1M is a clear read on the current market: a live 24/7 AI newsroom with real infrastructure is still priced like a short-lived experiment. It aggregates hundreds of feeds, runs dual Claude…",
           "likes": 0,
           "reposts": 0,
-          "created_at": "2027-01-02T04:38:05Z"
-        }
-      ]
-    },
-    {
-      "symbol": "MAGMA",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 1,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2027-01-02T04:34:45Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/godfather686868/status/2139218817159221614",
-          "author": "godfather686868",
-          "text": "$MAGMA It’s really hard to predict Magma. Magma has a massive token unlock this week, so I think MM will pump the price to dump, and as they push it up, the Short ratio will grow and drive the price…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2027-01-02T04:34:45Z"
+          "created_at": "2027-01-02T04:45:07Z"
         }
       ]
     }
   ],
   "topics": [
     {
-      "phrase": "FeralPossum",
+      "phrase": "pumpfun",
       "mentions": 1,
-      "sample_post_url": "https://x.com/FeralPossumm/status/2139218907454202165"
-    },
-    {
-      "phrase": "Bros",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/FeralPossumm/status/2139218907454202165"
-    },
-    {
-      "phrase": "RoadTrip",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/FeralPossumm/status/2139218907454202165"
-    },
-    {
-      "phrase": "VacationMode",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/FeralPossumm/status/2139218907454202165"
-    },
-    {
-      "phrase": "PartyLife",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/FeralPossumm/status/2139218907454202165"
-    },
-    {
-      "phrase": "CasinoNight",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/FeralPossumm/status/2139218907454202165"
-    },
-    {
-      "phrase": "NightShift",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/FeralPossumm/status/2139218907454202165"
-    },
-    {
-      "phrase": "StayTuned",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/FeralPossumm/status/2139218907454202165"
-    },
-    {
-      "phrase": "JaibKhali",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/Jaibkhali/status/2139219656061616601"
-    },
-    {
-      "phrase": "JAIB",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/Jaibkhali/status/2139219656061616601"
+      "sample_post_url": "https://x.com/dex_kolwatcher/status/2139220906233008545"
     }
   ],
   "new_launches": [
     {
-      "symbol": null,
-      "mint": "8Uk9f5WfJndkC9VkFRLDwEpHgD2KD8BcFbqh5zuBpump",
-      "post_url": "https://x.com/M7madsharif1987/status/2139218505765663196",
-      "author": "M7madsharif1987",
-      "created_at": "2027-01-02T04:33:31Z"
+      "symbol": "PINATA",
+      "mint": "8dfBttE4ypnwkPqZMVCJ2KqmeaKTjMFPVYeJBYJWpump",
+      "post_url": "https://x.com/dex_kolwatcher/status/2139220906233008545",
+      "author": "dex_kolwatcher",
+      "created_at": "2027-01-02T04:43:03Z"
     }
   ]
 }
