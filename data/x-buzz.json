@@ -1,100 +1,164 @@
 {
-  "updated_at": "2027-01-02T01:47:15Z",
+  "updated_at": "2027-01-02T01:54:08Z",
   "window_minutes": 5,
   "tickers": [
     {
+      "symbol": "NOOT",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 3,
+      "first_seen_at": "2027-01-02T01:50:55Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/ramo_m00/status/2139177586098164102",
+          "author": "ramo_m00",
+          "text": "🔥 $NOOT IS ON THE MOVE! 🔥 A fresh meme project stepping onto clanker with a fun brand, community energy, and plenty of room to make some noise. 🚀 💎 Token: $NOOT 📜 CA: 0x1F109044d562597B3e7ec0A5149Bd9…",
+          "likes": 2,
+          "reposts": 1,
+          "created_at": "2027-01-02T01:50:55Z"
+        }
+      ]
+    },
+    {
+      "symbol": "PANIC",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 3,
+      "first_seen_at": "2027-01-02T01:46:25Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/PanicGooseSOL/status/2139176454726517179",
+          "author": "PanicGooseSOL",
+          "text": "Everyone in crypto has an exit strategy. Our goose stole the exit sign. 🪿💨 $PANIC #Solana #Memecoin https://t.co/Uy851yU6Jd",
+          "likes": 2,
+          "reposts": 1,
+          "created_at": "2027-01-02T01:46:25Z"
+        }
+      ]
+    },
+    {
+      "symbol": "LEANBOY",
+      "mint": "5C2PmN3aHgiXLysmsWafgQGiy3znLHt1MtAKvgjzpump",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 1,
+      "first_seen_at": "2027-01-02T01:50:49Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/CryptoLaunchers/status/2139177561817272551",
+          "author": "CryptoLaunchers",
+          "text": "🚀 $LEANBOY MORE THAN JUST A MEME 💵 MORE THAN JUST A MEME 🔥 $LEANBOY is bringing a unique vision to Solana security, combining meme culture with real technology. ✅The future of Solana security is gett…",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2027-01-02T01:50:49Z"
+        }
+      ]
+    },
+    {
+      "symbol": "PKC",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2027-01-02T01:49:28Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/PKC100_/status/2139177221877280794",
+          "author": "PKC100_",
+          "text": "Back home, the queen didn't climb to the highest cushion. 🌙 Pink covered her with a blanket. Muscle dimmed the lights. At midnight, CEO's cushion felt a little warm. In the morning, CEO woke up squee…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2027-01-02T01:49:28Z"
+        }
+      ]
+    },
+    {
+      "symbol": "JAN1",
+      "mint": "2QUqR5JfM4iUcU3v1MSoN4oQTT42hUQ1hjr5YCXXpump",
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2027-01-02T01:53:04Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/JAN1sol/status/2139178129335722348",
+          "author": "JAN1sol",
+          "text": "@solana $JAN1 just launched 🎆 Dev bought 7M, holding, live in Space now CA: 2QUqR5JfM4iUcU3v1MSoN4oQTT42hUQ1hjr5YCXXpump",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2027-01-02T01:53:04Z"
+        }
+      ]
+    },
+    {
+      "symbol": "FYBN",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2027-01-02T01:52:05Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/ConComCen/status/2139177882337386889",
+          "author": "ConComCen",
+          "text": "SpaceX launched 141 times in 2026. Only the last launch changed what a rocket is. The year, from SpaceX's own Dec 31 recap: • 136 Falcon missions (133 Falcon 9, 3 Falcon Heavy) • 5 Starship flights •…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2027-01-02T01:52:05Z"
+        }
+      ]
+    },
+    {
+      "symbol": "PEACE",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2027-01-02T01:48:38Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/SolTokenScan/status/2139177013768274123",
+          "author": "SolTokenScan",
+          "text": "🚨 PUMP AMM BREAKOUT 🚨 🔥 Token: World Peace ($PEACE) 📍 Launch: Pump Fun → Pump AMM 📈 PERFORMANCE &amp; CAPACITY: • All-Time High MC: $322.63 • Total Liquidity: $430.01 • Current Holders: 3 🛡 SECURITY…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2027-01-02T01:48:38Z"
+        }
+      ]
+    },
+    {
       "symbol": "CLUSTER",
       "mint": "EqGYqn3i7xS1QhaTx5fXWf1cePMW8xu2ZnJgMfEDpump",
-      "mentions": 5,
-      "mentions_prev": 1,
-      "velocity": 5.0,
-      "engagement": 9,
+      "mentions": 1,
+      "mentions_prev": 5,
+      "velocity": 0.2,
+      "engagement": 0,
       "first_seen_at": "2027-01-02T01:42:44Z",
       "is_new": false,
       "sample_posts": [
         {
-          "url": "https://x.com/cluster_browser/status/2139175527479152782",
-          "author": "cluster_browser",
-          "text": "$CLUSTER is live on @Pumpfun ca: 8XX4QfVoaWHJZi6ftqE9jmrnyQrkR8chmucNb9uFpump The browser built for memecoin traders. Your X, Telegram and wallet in one window. See a coin on your feed, buy it right…",
-          "likes": 5,
-          "reposts": 2,
-          "created_at": "2027-01-02T01:42:44Z"
-        },
-        {
-          "url": "https://x.com/TrueAlphaPump/status/2139175741128347963",
-          "author": "TrueAlphaPump",
-          "text": "$CLUSTER spotted at $15.1K MCAP 👀 Early positioning. Watching for momentum. CA:EqGYqn3i7xS1QhaTx5fXWf1cePMW8xu2ZnJgMfEDpump #Solana #CryptoAlpha #Memecoin #Degen https://t.co/YNw8sQ21j3",
-          "likes": 1,
-          "reposts": 0,
-          "created_at": "2027-01-02T01:43:35Z"
-        },
-        {
-          "url": "https://x.com/MEMECHAD004/status/2139175528225739208",
-          "author": "MEMECHAD004",
-          "text": "2x profit up on my call on $CLUSTER Ca&gt;&gt; EqGYqn3i7xS1QhaTx5fXWf1cePMW8xu2ZnJgMfEDpump #Solana #Memecoin #Degen #bbvipks5 https://t.co/WjXUngOCBV https://t.co/eqyo8D7NBh",
-          "likes": 1,
-          "reposts": 0,
-          "created_at": "2027-01-02T01:42:44Z"
-        }
-      ]
-    },
-    {
-      "symbol": "CORP",
-      "mint": "5zeUe153uwXYqh6oDSGLcdcWzQjwLQEYeDbi3nXypump",
-      "mentions": 1,
-      "mentions_prev": 1,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2027-01-02T01:38:58Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/dex_kolwatcher/status/2139174580568862954",
-          "author": "dex_kolwatcher",
-          "text": "Detect PAID DEXScreener: $CORP 👇 PUMPFUN SOLANA CA: 5zeUe153uwXYqh6oDSGLcdcWzQjwLQEYeDbi3nXypump Volume 24H: $31,050 Liquid: $0 | MC: $7,223 Check Chart Buy 👉 https://t.co/dJVXU6RP8d",
+          "url": "https://x.com/BullishCallsSol/status/2139176075502501965",
+          "author": "BullishCallsSol",
+          "text": "🚨 $CLUSTER reached a new milestone 2.6X | $17.4K → $45.2K Network: SOLANA CA: EqGYqn3i7xS1QhaTx5fXWf1cePMW8xu2ZnJgMfEDpump #SOLANA #pump #pumpfun #crypto #moonshot https://t.co/x5KwpMpHYT",
           "likes": 0,
           "reposts": 0,
-          "created_at": "2027-01-02T01:38:58Z"
-        }
-      ]
-    },
-    {
-      "symbol": "GMONT",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2027-01-02T01:45:02Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/basedarmyboi/status/2139176108683624640",
-          "author": "basedarmyboi",
-          "text": "Other people: who was your midnight kiss? Me: leftover pizza, please 🍕 $GMONT #Solana #memecoin Memecoin. Not financial advice. https://t.co/0Keyu95cpb",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2027-01-02T01:45:02Z"
-        }
-      ]
-    },
-    {
-      "symbol": "TRADER",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2027-01-02T01:43:22Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/Traderinaworld/status/2139175685574828154",
-          "author": "Traderinaworld",
-          "text": "@corncatfun @Mabsvegas Historically accurate. Painfully relatable. 🫡 \"Getting dipped again\" is the one call every trader has nailed at least once. Real traders don't hide their losses. They laugh, th…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2027-01-02T01:43:22Z"
+          "created_at": "2027-01-02T01:44:55Z"
         }
       ]
     }
@@ -102,63 +166,133 @@
   "topics": [
     {
       "phrase": "pumpfun",
-      "mentions": 4,
-      "sample_post_url": "https://x.com/cluster_browser/status/2139175527479152782"
-    },
-    {
-      "phrase": "Degen",
-      "mentions": 3,
-      "sample_post_url": "https://x.com/MEMECHAD004/status/2139175853867389095"
-    },
-    {
-      "phrase": "bbvipks5",
       "mentions": 2,
-      "sample_post_url": "https://x.com/MEMECHAD004/status/2139175853867389095"
+      "sample_post_url": "https://x.com/TokenRadar99/status/2139176083325079812"
     },
     {
-      "phrase": "CryptoAlpha",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/TrueAlphaPump/status/2139175741128347963"
+      "phrase": "moonshot",
+      "mentions": 2,
+      "sample_post_url": "https://x.com/BullishCallsSol/status/2139176075502501965"
     },
     {
-      "phrase": "solana memecoin",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/Cryptocitizen49/status/2139174714606268793"
+      "phrase": "just launched",
+      "mentions": 2,
+      "sample_post_url": "https://x.com/JAN1sol/status/2139178129335722348"
     },
     {
-      "phrase": "contract address",
+      "phrase": "pump",
       "mentions": 1,
-      "sample_post_url": "https://x.com/Trevayame/status/2139174885188673619"
+      "sample_post_url": "https://x.com/BullishCallsSol/status/2139176075502501965"
+    },
+    {
+      "phrase": "NOOT",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/ramo_m00/status/2139177586098164102"
+    },
+    {
+      "phrase": "Clanker",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/ramo_m00/status/2139177586098164102"
+    },
+    {
+      "phrase": "LEANBOY",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/CryptoLaunchers/status/2139177561817272551"
+    },
+    {
+      "phrase": "pkc",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/PKC100_/status/2139177221877280794"
+    },
+    {
+      "phrase": "punkykongzclub",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/PKC100_/status/2139177221877280794"
+    },
+    {
+      "phrase": "punkvism",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/PKC100_/status/2139177221877280794"
+    },
+    {
+      "phrase": "Meme",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/PKC100_/status/2139177221877280794"
+    },
+    {
+      "phrase": "Memes",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/PKC100_/status/2139177221877280794"
+    },
+    {
+      "phrase": "POPCOIN",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/PopcoinOffsp888/status/2139176747769676034"
+    },
+    {
+      "phrase": "POP",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/PopcoinOffsp888/status/2139176747769676034"
+    },
+    {
+      "phrase": "CryptoCommunity",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/PopcoinOffsp888/status/2139176747769676034"
+    },
+    {
+      "phrase": "Web3",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/PopcoinOffsp888/status/2139176747769676034"
+    },
+    {
+      "phrase": "Blockchain",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/PopcoinOffsp888/status/2139176747769676034"
+    },
+    {
+      "phrase": "Crypto2027",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/PopcoinOffsp888/status/2139176747769676034"
+    },
+    {
+      "phrase": "SolanaCommunity",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/PopcoinOffsp888/status/2139176747769676034"
+    },
+    {
+      "phrase": "Popcorn",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/PopcoinOffsp888/status/2139176747769676034"
     }
   ],
   "new_launches": [
     {
-      "symbol": "CLUSTER",
-      "mint": "EqGYqn3i7xS1QhaTx5fXWf1cePMW8xu2ZnJgMfEDpump",
-      "post_url": "https://x.com/MEMECHAD004/status/2139175528225739208",
-      "author": "MEMECHAD004",
-      "created_at": "2027-01-02T01:42:44Z"
+      "symbol": "JAN1",
+      "mint": "2QUqR5JfM4iUcU3v1MSoN4oQTT42hUQ1hjr5YCXXpump",
+      "post_url": "https://x.com/JAN1sol/status/2139178129335722348",
+      "author": "JAN1sol",
+      "created_at": "2027-01-02T01:53:04Z"
     },
     {
-      "symbol": "CLUSTER",
-      "mint": "8XX4QfVoaWHJZi6ftqE9jmrnyQrkR8chmucNb9uFpump",
-      "post_url": "https://x.com/cluster_browser/status/2139175527479152782",
-      "author": "cluster_browser",
-      "created_at": "2027-01-02T01:42:44Z"
-    },
-    {
-      "symbol": "CORP",
-      "mint": "5zeUe153uwXYqh6oDSGLcdcWzQjwLQEYeDbi3nXypump",
-      "post_url": "https://x.com/dex_kolwatcher/status/2139174580568862954",
-      "author": "dex_kolwatcher",
-      "created_at": "2027-01-02T01:38:58Z"
+      "symbol": "LEANBOY",
+      "mint": "5C2PmN3aHgiXLysmsWafgQGiy3znLHt1MtAKvgjzpump",
+      "post_url": "https://x.com/CryptoLaunchers/status/2139177561817272551",
+      "author": "CryptoLaunchers",
+      "created_at": "2027-01-02T01:50:49Z"
     },
     {
       "symbol": null,
       "mint": "b1ubJ3C62TXSM8KLDGr2xzpG1r7JvGP47TH3axtpump",
-      "post_url": "https://x.com/TokenHunter000/status/2139174429725008044",
-      "author": "TokenHunter000",
-      "created_at": "2027-01-02T01:38:22Z"
+      "post_url": "https://x.com/TokenRadar99/status/2139176083325079812",
+      "author": "TokenRadar99",
+      "created_at": "2027-01-02T01:44:56Z"
+    },
+    {
+      "symbol": "CLUSTER",
+      "mint": "EqGYqn3i7xS1QhaTx5fXWf1cePMW8xu2ZnJgMfEDpump",
+      "post_url": "https://x.com/BullishCallsSol/status/2139176075502501965",
+      "author": "BullishCallsSol",
+      "created_at": "2027-01-02T01:44:55Z"
     }
   ]
 }
