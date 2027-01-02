@@ -1,44 +1,16 @@
 {
-  "updated_at": "2027-01-02T04:35:07Z",
+  "updated_at": "2027-01-02T04:40:32Z",
   "window_minutes": 5,
   "tickers": [
-    {
-      "symbol": "YOUCHAN",
-      "mint": "BZfZ7YNrjhR3okXPTQ2oa24PQUMtpQtzcnz5uRuUpump",
-      "mentions": 2,
-      "mentions_prev": 1,
-      "velocity": 2.0,
-      "engagement": 0,
-      "first_seen_at": "2027-01-02T04:28:29Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/BullishCallsSol/status/2139218079213068370",
-          "author": "BullishCallsSol",
-          "text": "⚡ Momentum update: $YOUCHAN Result: 2.3X Market cap moved $15.0K → $34.5K CA: BZfZ7YNrjhR3okXPTQ2oa24PQUMtpQtzcnz5uRuUpump #SOLANA #sol #pumpfun #crypto #degen https://t.co/fL7tEjDAjY",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2027-01-02T04:31:49Z"
-        },
-        {
-          "url": "https://x.com/SolTokenScan/status/2139217239006224796",
-          "author": "SolTokenScan",
-          "text": "⚡️ FRESH PUMP MIGRATED $YOUCHAN | MC $30.8K | Liq $8.01K Holders 371 | CTO No | DEX No Burn Yes | Locked Yes CA: BZfZ7YNrjhR3okXPTQ2oa24PQUMtpQtzcnz5uRuUpump 🚀 Trade Token: https://t.co/75nU164Uz8",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2027-01-02T04:28:29Z"
-        }
-      ]
-    },
     {
       "symbol": "PUMP",
       "mint": null,
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 2,
       "first_seen_at": "2027-01-02T04:34:23Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/ryftxbt/status/2139218726281162920",
@@ -51,22 +23,22 @@
       ]
     },
     {
-      "symbol": "CROWN",
+      "symbol": "JAIB",
       "mint": null,
       "mentions": 1,
       "mentions_prev": 0,
       "velocity": 1.0,
-      "engagement": 1,
-      "first_seen_at": "2027-01-02T04:33:25Z",
+      "engagement": 0,
+      "first_seen_at": "2027-01-02T04:38:05Z",
       "is_new": true,
       "sample_posts": [
         {
-          "url": "https://x.com/starcrowntoken/status/2139218483200319792",
-          "author": "starcrowntoken",
-          "text": "👑 Star Crown is preparing for a Solana test launch! If $CROWN graduates on https://t.co/v2LrFbP6X0, it will succeed our WolfSwap token and enable RIP Pack openings on https://t.co/Xbzl4qyD2J. Graduat…",
-          "likes": 1,
+          "url": "https://x.com/Jaibkhali/status/2139219656061616601",
+          "author": "Jaibkhali",
+          "text": "Saturday morning check ☀️ Jaibu woke up, checked his empty pocket, and still chose chai and big moon dreams. What is your Saturday morning move when the pocket is empty? $JAIB has NOT launched yet —…",
+          "likes": 0,
           "reposts": 0,
-          "created_at": "2027-01-02T04:33:25Z"
+          "created_at": "2027-01-02T04:38:05Z"
         }
       ]
     },
@@ -74,11 +46,11 @@
       "symbol": "MAGMA",
       "mint": null,
       "mentions": 1,
-      "mentions_prev": 0,
+      "mentions_prev": 1,
       "velocity": 1.0,
       "engagement": 0,
       "first_seen_at": "2027-01-02T04:34:45Z",
-      "is_new": true,
+      "is_new": false,
       "sample_posts": [
         {
           "url": "https://x.com/godfather686868/status/2139218817159221614",
@@ -89,63 +61,58 @@
           "created_at": "2027-01-02T04:34:45Z"
         }
       ]
-    },
-    {
-      "symbol": "FAUCAT",
-      "mint": "83gtXpaHWW7L52yMmEP2NayWmvxX3ug8vCQDpTZ6pump",
-      "mentions": 1,
-      "mentions_prev": 2,
-      "velocity": 0.5,
-      "engagement": 0,
-      "first_seen_at": "2027-01-02T04:14:35Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/mooncoinx1/status/2139217134907711970",
-          "author": "mooncoinx1",
-          "text": "Watch your entry on $FAUCAT Tg is mooning higher 🚀 Gable for now CA: 👉https://t.co/fbP5EYoHzo let print 🔥 83gtXpaHWW7L52yMmEP2NayWmvxX3ug8vCQDpTZ6pump #Solana #Memecoin #MemeCoins #Mooncoin https://t…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2027-01-02T04:28:04Z"
-        }
-      ]
     }
   ],
   "topics": [
     {
-      "phrase": "pumpfun",
-      "mentions": 5,
-      "sample_post_url": "https://x.com/BullishCallsSol/status/2139218079213068370"
+      "phrase": "FeralPossum",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/FeralPossumm/status/2139218907454202165"
     },
     {
-      "phrase": "degen",
+      "phrase": "Bros",
       "mentions": 1,
-      "sample_post_url": "https://x.com/BullishCallsSol/status/2139218079213068370"
+      "sample_post_url": "https://x.com/FeralPossumm/status/2139218907454202165"
     },
     {
-      "phrase": "Retirement",
+      "phrase": "RoadTrip",
       "mentions": 1,
-      "sample_post_url": "https://x.com/bittybwain/status/2139217301673254975"
+      "sample_post_url": "https://x.com/FeralPossumm/status/2139218907454202165"
     },
     {
-      "phrase": "Mooncoin",
+      "phrase": "VacationMode",
       "mentions": 1,
-      "sample_post_url": "https://x.com/mooncoinx1/status/2139217134907711970"
+      "sample_post_url": "https://x.com/FeralPossumm/status/2139218907454202165"
     },
     {
-      "phrase": "just launched",
+      "phrase": "PartyLife",
       "mentions": 1,
-      "sample_post_url": "https://x.com/Nlerperp/status/2139218264756801883"
+      "sample_post_url": "https://x.com/FeralPossumm/status/2139218907454202165"
     },
     {
-      "phrase": "StarCrown",
+      "phrase": "CasinoNight",
       "mentions": 1,
-      "sample_post_url": "https://x.com/starcrowntoken/status/2139218483200319792"
+      "sample_post_url": "https://x.com/FeralPossumm/status/2139218907454202165"
     },
     {
-      "phrase": "Game",
+      "phrase": "NightShift",
       "mentions": 1,
-      "sample_post_url": "https://x.com/starcrowntoken/status/2139218483200319792"
+      "sample_post_url": "https://x.com/FeralPossumm/status/2139218907454202165"
+    },
+    {
+      "phrase": "StayTuned",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/FeralPossumm/status/2139218907454202165"
+    },
+    {
+      "phrase": "JaibKhali",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/Jaibkhali/status/2139219656061616601"
+    },
+    {
+      "phrase": "JAIB",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/Jaibkhali/status/2139219656061616601"
     }
   ],
   "new_launches": [
@@ -155,27 +122,6 @@
       "post_url": "https://x.com/M7madsharif1987/status/2139218505765663196",
       "author": "M7madsharif1987",
       "created_at": "2027-01-02T04:33:31Z"
-    },
-    {
-      "symbol": "YOUCHAN",
-      "mint": "BZfZ7YNrjhR3okXPTQ2oa24PQUMtpQtzcnz5uRuUpump",
-      "post_url": "https://x.com/SolTokenScan/status/2139217239006224796",
-      "author": "SolTokenScan",
-      "created_at": "2027-01-02T04:28:29Z"
-    },
-    {
-      "symbol": "FAUCAT",
-      "mint": "83gtXpaHWW7L52yMmEP2NayWmvxX3ug8vCQDpTZ6pump",
-      "post_url": "https://x.com/mooncoinx1/status/2139217134907711970",
-      "author": "mooncoinx1",
-      "created_at": "2027-01-02T04:28:04Z"
-    },
-    {
-      "symbol": null,
-      "mint": "4TRci3ZmQE3X6EVtLu65iVecVCu7qdbA4RoVtYydpump",
-      "post_url": "https://x.com/War_replicator/status/2139217021501833606",
-      "author": "War_replicator",
-      "created_at": "2027-01-02T04:27:37Z"
     }
   ]
 }
