@@ -1,24 +1,156 @@
 {
-  "updated_at": "2027-01-02T07:39:53Z",
+  "updated_at": "2027-01-02T07:44:49Z",
   "window_minutes": 5,
   "tickers": [
     {
+      "symbol": "WILLOW",
+      "mint": "8WnK5psDf7sXY1fCWB6LyLH5pkZfGfTqw2ChkpMbpump",
+      "mentions": 4,
+      "mentions_prev": 0,
+      "velocity": 4.0,
+      "engagement": 8,
+      "first_seen_at": "2027-01-02T07:39:19Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/Sol_Ficra/status/2139265682093023286",
+          "author": "Sol_Ficra",
+          "text": "$28K → $343K MC = 12.25x 🚀 My $WILLOW call. Called early. Momentum followed. 🔥 Keep watching — the next move could be bigger. 👀 CA: 8WnK5psDf7sXY1fCWB6LyLH5pkZfGfTqw2ChkpMbpump #Solana #SolanaMemecoi…",
+          "likes": 2,
+          "reposts": 0,
+          "created_at": "2027-01-02T07:40:58Z"
+        },
+        {
+          "url": "https://x.com/Sol_Ficra/status/2139265539746975965",
+          "author": "Sol_Ficra",
+          "text": "$28K → $319K MC = 11.39x 🚀 My $WILLOW call. Called early. Momentum followed. 🔥 Keep watching — the next move could be bigger. 👀 CA: 8WnK5psDf7sXY1fCWB6LyLH5pkZfGfTqw2ChkpMbpump #Solana #SolanaMemecoi…",
+          "likes": 2,
+          "reposts": 0,
+          "created_at": "2027-01-02T07:40:24Z"
+        },
+        {
+          "url": "https://x.com/Sol_Ficra/status/2139265387950739862",
+          "author": "Sol_Ficra",
+          "text": "$28K → $246K MC = 8.79x 🚀 My $WILLOW call. Called early. Momentum followed. 🔥 Keep watching — the next move could be bigger. 👀 CA: 8WnK5psDf7sXY1fCWB6LyLH5pkZfGfTqw2ChkpMbpump #Solana #SolanaMemecoin…",
+          "likes": 2,
+          "reposts": 0,
+          "created_at": "2027-01-02T07:39:48Z"
+        }
+      ]
+    },
+    {
+      "symbol": "FORK",
+      "mint": "EiQFPuw5zgXQpLk5XSqvMtKTWjf5xiLRZdHftseDpump",
+      "mentions": 2,
+      "mentions_prev": 0,
+      "velocity": 2.0,
+      "engagement": 2,
+      "first_seen_at": "2027-01-02T07:39:10Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/crypt_josh_/status/2139265414882594874",
+          "author": "crypt_josh_",
+          "text": "5X on $FORK CA EiQFPuw5zgXQpLk5XSqvMtKTWjf5xiLRZdHftseDpump #Solana #SolanaMemecoins #Memecoin #bbvipks5 https://t.co/zTJoAvBDqm https://t.co/tboEoDN03h",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2027-01-02T07:39:55Z"
+        },
+        {
+          "url": "https://x.com/crypt_josh_/status/2139265227812458567",
+          "author": "crypt_josh_",
+          "text": "$FORK CA EiQFPuw5zgXQpLk5XSqvMtKTWjf5xiLRZdHftseDpump #Solana #SolanaMemecoins #Memecoin #bbvipks5 https://t.co/Ut9YCe5ZKb",
+          "likes": 1,
+          "reposts": 0,
+          "created_at": "2027-01-02T07:39:10Z"
+        }
+      ]
+    },
+    {
+      "symbol": "QSOL",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2027-01-02T07:44:03Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/g0nzotrades/status/2139266456621625748",
+          "author": "g0nzotrades",
+          "text": "my TOP 2 conviction plays RIGHT NOW: $qSOL - quantum security race is on and solana might win + goated sol dev stealth launched it $miu - 3yr old OG cat that solana interacted 6 times https://t.co/KE…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2027-01-02T07:44:03Z"
+        }
+      ]
+    },
+    {
+      "symbol": "MIU",
+      "mint": null,
+      "mentions": 1,
+      "mentions_prev": 0,
+      "velocity": 1.0,
+      "engagement": 0,
+      "first_seen_at": "2027-01-02T07:44:03Z",
+      "is_new": true,
+      "sample_posts": [
+        {
+          "url": "https://x.com/g0nzotrades/status/2139266456621625748",
+          "author": "g0nzotrades",
+          "text": "my TOP 2 conviction plays RIGHT NOW: $qSOL - quantum security race is on and solana might win + goated sol dev stealth launched it $miu - 3yr old OG cat that solana interacted 6 times https://t.co/KE…",
+          "likes": 0,
+          "reposts": 0,
+          "created_at": "2027-01-02T07:44:03Z"
+        }
+      ]
+    },
+    {
+      "symbol": "GROKBOY",
+      "mint": "3uNM6kPk8QKut216se7wpJJ5gVhjycuJtgE5gCjjpump",
+      "mentions": 2,
+      "mentions_prev": 3,
+      "velocity": 0.67,
+      "engagement": 4,
+      "first_seen_at": "2027-01-02T07:36:44Z",
+      "is_new": false,
+      "sample_posts": [
+        {
+          "url": "https://x.com/HenryHQ1/status/2139265004650086610",
+          "author": "HenryHQ1",
+          "text": "29X 🚀🔥 from my $GROKBOY call. Called early. Momentum went CRAZY. 📈💰 CA&gt;&gt;&gt; 3uNM6kPk8QKut216se7wpJJ5gVhjycuJtgE5gCjjpump #Solana #SolanaMemecoins #Memecoin https://t.co/IvQ0gckKJ5 https://t.co…",
+          "likes": 2,
+          "reposts": 0,
+          "created_at": "2027-01-02T07:38:17Z"
+        },
+        {
+          "url": "https://x.com/HenryHQ1/status/2139264827117695323",
+          "author": "HenryHQ1",
+          "text": "25X 🚀🔥 from my $GROKBOY call. Called early. Momentum went CRAZY. 📈💰 CA&gt;&gt;&gt; 3uNM6kPk8QKut216se7wpJJ5gVhjycuJtgE5gCjjpump #Solana #SolanaMemecoins #Memecoin https://t.co/p0KYXPd3TP https://t.co…",
+          "likes": 2,
+          "reposts": 0,
+          "created_at": "2027-01-02T07:37:35Z"
+        }
+      ]
+    },
+    {
       "symbol": "QIXIA",
       "mint": "93gGz14Jy3gJxaqVvP7483oDVvC3mvK39XEF93p9pump",
-      "mentions": 3,
-      "mentions_prev": 1,
-      "velocity": 3.0,
-      "engagement": 3,
+      "mentions": 2,
+      "mentions_prev": 3,
+      "velocity": 0.67,
+      "engagement": 0,
       "first_seen_at": "2027-01-02T07:28:30Z",
       "is_new": false,
       "sample_posts": [
         {
-          "url": "https://x.com/VazAlphQ/status/2139264472946446607",
-          "author": "VazAlphQ",
-          "text": "New Gem, new opportunity 🚀 Watch your entry $QIXIA Timing is everything 👀💰 Ca; 93gGz14Jy3gJxaqVvP7483oDVvC3mvK39XEF93p9pump #solana #memecoin #helevier #bbvipks5 https://t.co/ypsvSEUdgt",
-          "likes": 3,
+          "url": "https://x.com/Apex_Gms021/status/2139265824250556669",
+          "author": "Apex_Gms021",
+          "text": "8x from my call $QIXIA Tg group is still Cooking🔥👨🏻‍🍳🚀 93gGz14Jy3gJxaqVvP7483oDVvC3mvK39XEF93p9pump #Solana #SolanaMemecoins #Memecoin #fomo https://t.co/FsKVhl98W2 https://t.co/Cwfr4k4Do3",
+          "likes": 0,
           "reposts": 0,
-          "created_at": "2027-01-02T07:36:10Z"
+          "created_at": "2027-01-02T07:41:32Z"
         },
         {
           "url": "https://x.com/Apex_Gms021/status/2139264981866881351",
@@ -27,166 +159,6 @@
           "likes": 0,
           "reposts": 0,
           "created_at": "2027-01-02T07:38:11Z"
-        },
-        {
-          "url": "https://x.com/MemCoinsRadar/status/2139264400850649560",
-          "author": "MemCoinsRadar",
-          "text": "$QIXIA 2.02x 🚀 $25.4K → $51.4K in 16 min Spotted by MemCoinsRadar right at migration. Free rug check: paste any CA into our bot 🔎 https://t.co/F2Nf7B3JG9 📱 iOS app: https://t.co/NjV5FvovST CA: 93gGz1…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2027-01-02T07:35:53Z"
-        }
-      ]
-    },
-    {
-      "symbol": "GROKBOY",
-      "mint": "3uNM6kPk8QKut216se7wpJJ5gVhjycuJtgE5gCjjpump",
-      "mentions": 3,
-      "mentions_prev": 0,
-      "velocity": 3.0,
-      "engagement": 2,
-      "first_seen_at": "2027-01-02T07:36:44Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/HenryHQ1/status/2139265004650086610",
-          "author": "HenryHQ1",
-          "text": "29X 🚀🔥 from my $GROKBOY call. Called early. Momentum went CRAZY. 📈💰 CA&gt;&gt;&gt; 3uNM6kPk8QKut216se7wpJJ5gVhjycuJtgE5gCjjpump #Solana #SolanaMemecoins #Memecoin https://t.co/IvQ0gckKJ5 https://t.co…",
-          "likes": 1,
-          "reposts": 0,
-          "created_at": "2027-01-02T07:38:17Z"
-        },
-        {
-          "url": "https://x.com/HenryHQ1/status/2139264827117695323",
-          "author": "HenryHQ1",
-          "text": "25X 🚀🔥 from my $GROKBOY call. Called early. Momentum went CRAZY. 📈💰 CA&gt;&gt;&gt; 3uNM6kPk8QKut216se7wpJJ5gVhjycuJtgE5gCjjpump #Solana #SolanaMemecoins #Memecoin https://t.co/p0KYXPd3TP https://t.co…",
-          "likes": 1,
-          "reposts": 0,
-          "created_at": "2027-01-02T07:37:35Z"
-        },
-        {
-          "url": "https://x.com/HenryHQ1/status/2139264614466531511",
-          "author": "HenryHQ1",
-          "text": "15X 🚀🔥 from my $GROKBOY call. Called early. Momentum went CRAZY. 📈💰 CA&gt;&gt;&gt; 3uNM6kPk8QKut216se7wpJJ5gVhjycuJtgE5gCjjpump #Solana #SolanaMemecoins #Memecoin https://t.co/jK2c0deRZl https://t.co…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2027-01-02T07:36:44Z"
-        }
-      ]
-    },
-    {
-      "symbol": "BIGPURR",
-      "mint": null,
-      "mentions": 2,
-      "mentions_prev": 1,
-      "velocity": 2.0,
-      "engagement": 4,
-      "first_seen_at": "2027-01-02T07:33:44Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/blockheadd5/status/2139264329312883071",
-          "author": "blockheadd5",
-          "text": "🐱🔥 THE BIG PURR MOVEMENT IS HERE! @BigPurrCoin Get ready for $BIGPURR — where meme culture meets unstoppable community energy! 🚀 Big vibes, strong community, and a journey full of exciting possibilit…",
-          "likes": 3,
-          "reposts": 0,
-          "created_at": "2027-01-02T07:35:36Z"
-        },
-        {
-          "url": "https://x.com/blockheadd5/status/2139263861861802486",
-          "author": "blockheadd5",
-          "text": "🐱🔥 THE BIG PURR MOVEMENT IS HERE! Get ready for $BIGPURR — where meme culture meets unstoppable community energy! 🚀 Big vibes, strong community, and a journey full of exciting possibilities. This is…",
-          "likes": 1,
-          "reposts": 0,
-          "created_at": "2027-01-02T07:33:44Z"
-        }
-      ]
-    },
-    {
-      "symbol": "REVU",
-      "mint": null,
-      "mentions": 2,
-      "mentions_prev": 0,
-      "velocity": 2.0,
-      "engagement": 0,
-      "first_seen_at": "2027-01-02T07:37:58Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/get_revuto/status/2139264969346613515",
-          "author": "get_revuto",
-          "text": "Some basic information about REVUTO for newcomers. 👉 Revuto has been around since 2021 and now has +470k registered users. Of course, this number doesn't reflect daily active users, as many old users…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2027-01-02T07:38:08Z"
-        },
-        {
-          "url": "https://x.com/get_revuto/status/2139264924513710361",
-          "author": "get_revuto",
-          "text": "Some basic information about REVUTO for newcomers. 👉 Revuto has been around since 2021 and now has +470k registered users. Of course, this number doesn't reflect daily active users, as many old users…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2027-01-02T07:37:58Z"
-        }
-      ]
-    },
-    {
-      "symbol": "SX3",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 1,
-      "velocity": 1.0,
-      "engagement": 2,
-      "first_seen_at": "2027-01-02T07:33:14Z",
-      "is_new": false,
-      "sample_posts": [
-        {
-          "url": "https://x.com/Tror_GID/status/2139263732798632249",
-          "author": "Tror_GID",
-          "text": "GM CT ☀️💜💚 Day 2 of @SX3Protocol on Solana Yesterday we launched together, today we keep building together. Transparent 3x SOL, public wallets, USDT rewards and staking. No hiding. Just tracking. Sta…",
-          "likes": 1,
-          "reposts": 1,
-          "created_at": "2027-01-02T07:33:14Z"
-        }
-      ]
-    },
-    {
-      "symbol": "PIL",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2027-01-02T07:36:23Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/cooldevisback/status/2139264525119500555",
-          "author": "cooldevisback",
-          "text": "we need to have a talk, trenches Defi llama is one of the most reliable DEX data source and confirms we had 113,000 active traders in the first day of 2027. 113,000 niggas traded yesterday and we can…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2027-01-02T07:36:23Z"
-        }
-      ]
-    },
-    {
-      "symbol": "PILL",
-      "mint": null,
-      "mentions": 1,
-      "mentions_prev": 0,
-      "velocity": 1.0,
-      "engagement": 0,
-      "first_seen_at": "2027-01-02T07:36:23Z",
-      "is_new": true,
-      "sample_posts": [
-        {
-          "url": "https://x.com/cooldevisback/status/2139264525119500555",
-          "author": "cooldevisback",
-          "text": "we need to have a talk, trenches Defi llama is one of the most reliable DEX data source and confirms we had 113,000 active traders in the first day of 2027. 113,000 niggas traded yesterday and we can…",
-          "likes": 0,
-          "reposts": 0,
-          "created_at": "2027-01-02T07:36:23Z"
         }
       ]
     }
@@ -194,44 +166,73 @@
   "topics": [
     {
       "phrase": "SolanaMemecoins",
-      "mentions": 4,
-      "sample_post_url": "https://x.com/HenryHQ1/status/2139265004650086610"
-    },
-    {
-      "phrase": "pumpfun",
-      "mentions": 2,
-      "sample_post_url": "https://x.com/cooldevisback/status/2139264525119500555"
+      "mentions": 9,
+      "sample_post_url": "https://x.com/Apex_Gms021/status/2139265824250556669"
     },
     {
       "phrase": "fomo",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/Apex_Gms021/status/2139264981866881351"
-    },
-    {
-      "phrase": "helevier",
-      "mentions": 1,
-      "sample_post_url": "https://x.com/VazAlphQ/status/2139264472946446607"
+      "mentions": 2,
+      "sample_post_url": "https://x.com/Apex_Gms021/status/2139265824250556669"
     },
     {
       "phrase": "bbvipks5",
+      "mentions": 2,
+      "sample_post_url": "https://x.com/crypt_josh_/status/2139265414882594874"
+    },
+    {
+      "phrase": "CryptoAlpha",
       "mentions": 1,
-      "sample_post_url": "https://x.com/VazAlphQ/status/2139264472946446607"
+      "sample_post_url": "https://x.com/Sol_Ficra/status/2139265264847905215"
+    },
+    {
+      "phrase": "Degen",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/Sol_Ficra/status/2139265264847905215"
+    },
+    {
+      "phrase": "bbvpicks4",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/Sol_Ficra/status/2139265264847905215"
+    },
+    {
+      "phrase": "TRONEcoStar",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/tomdrawneth/status/2139265464337682609"
+    },
+    {
+      "phrase": "AINFT",
+      "mentions": 1,
+      "sample_post_url": "https://x.com/tomdrawneth/status/2139265464337682609"
     }
   ],
   "new_launches": [
     {
-      "symbol": "GROKBOY",
-      "mint": "3uNM6kPk8QKut216se7wpJJ5gVhjycuJtgE5gCjjpump",
-      "post_url": "https://x.com/HenryHQ1/status/2139264614466531511",
-      "author": "HenryHQ1",
-      "created_at": "2027-01-02T07:36:44Z"
+      "symbol": "WILLOW",
+      "mint": "8WnK5psDf7sXY1fCWB6LyLH5pkZfGfTqw2ChkpMbpump",
+      "post_url": "https://x.com/Sol_Ficra/status/2139265264847905215",
+      "author": "Sol_Ficra",
+      "created_at": "2027-01-02T07:39:19Z"
+    },
+    {
+      "symbol": "FORK",
+      "mint": "EiQFPuw5zgXQpLk5XSqvMtKTWjf5xiLRZdHftseDpump",
+      "post_url": "https://x.com/crypt_josh_/status/2139265227812458567",
+      "author": "crypt_josh_",
+      "created_at": "2027-01-02T07:39:10Z"
     },
     {
       "symbol": "QIXIA",
       "mint": "93gGz14Jy3gJxaqVvP7483oDVvC3mvK39XEF93p9pump",
-      "post_url": "https://x.com/MemCoinsRadar/status/2139264400850649560",
-      "author": "MemCoinsRadar",
-      "created_at": "2027-01-02T07:35:53Z"
+      "post_url": "https://x.com/Apex_Gms021/status/2139264981866881351",
+      "author": "Apex_Gms021",
+      "created_at": "2027-01-02T07:38:11Z"
+    },
+    {
+      "symbol": "GROKBOY",
+      "mint": "3uNM6kPk8QKut216se7wpJJ5gVhjycuJtgE5gCjjpump",
+      "post_url": "https://x.com/HenryHQ1/status/2139264827117695323",
+      "author": "HenryHQ1",
+      "created_at": "2027-01-02T07:37:35Z"
     }
   ]
 }
